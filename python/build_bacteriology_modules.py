@@ -392,6 +392,12 @@ def fix_persian_bidi_plain(text: str) -> str:
         lambda m: "\u2066" + m.group(1) + "\u2069\u200f-",
         out,
     )
+    # 5. Anchor em-dash/en-dash/spaced-hyphen between Latin term and Persian text (e.g. "C. minutissimum — اریتراسما")
+    out = re.sub(
+        r"(^|[\s«(‏])([A-Za-z][A-Za-z0-9.\-\s/]{1,55}?)\s+([—–\-])\s+(?=[\u0600-\u06FF])",
+        lambda m: m.group(1) + "\u2066" + m.group(2).strip() + "\u2069\u200f " + m.group(3) + " \u200f",
+        out,
+    )
     return out
 
 
@@ -452,7 +458,14 @@ def format_table_cell_html(cell_md: str, table_is_fa: bool) -> str:
         clean = clean.replace("‏", "")
         return f'<span class="td-ltr" dir="ltr">{clean}</span>'
     # Keep "number + $math$" together as one LTR unit (e.g. "۴ $\text{CO}_2$")
-    rendered = re.sub(r'([0-9۰-۹]+\s*\$[^$]+\$)', r'<bdi dir="ltr">\1</bdi>', rendered)
+    t_maths: list[str] = []
+    def _stash_tm(m: re.Match[str]) -> str:
+        t_maths.append(m.group(0))
+        return f"\x02TM{len(t_maths)-1}\x02"
+    rendered = MATH_RE.sub(_stash_tm, rendered)
+    rendered = re.sub(r"(^|[\s>+(\u200f])([0-9۰-۹]+\s*\x02TM\d+\x02)", lambda m: m.group(1) + '<bdi dir="ltr">' + m.group(2) + '</bdi>', rendered)
+    for ti, tm in enumerate(t_maths):
+        rendered = rendered.replace(f"\x02TM{ti}\x02", tm)
     # Persian cell with English parenthetical: move longer/multi-word English terms cleanly to the next line
     def _move_en_paren(m: re.Match[str]) -> str:
         inner = m.group(1).strip()

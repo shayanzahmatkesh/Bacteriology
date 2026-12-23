@@ -708,7 +708,7 @@
       const before = r;
       r = r.replace(/[ \t]+$/, '');
       if (/[.,;:\u066B\u066C]$/.test(r)) { r = r.slice(0, -1); continue; }
-      if (/[=\/×÷→]$/.test(r)) { r = r.slice(0, -1); continue; }
+      if (/[=\/×÷→\-–—−]$/.test(r)) { r = r.slice(0, -1); continue; }
       const last = r[r.length - 1];
       if (last === '(' || last === '[' || last === '{') { r = r.slice(0, -1); continue; }
       if (last === ')' || last === ']' || last === '}') {
@@ -743,6 +743,7 @@
         if (!p) return NodeFilter.FILTER_REJECT;
         if (p.closest(BIDI_SKIP)) return NodeFilter.FILTER_REJECT;
         const val = node.nodeValue || '';
+        if (val.includes('$') && /\$[^$]+\$/.test(val)) return NodeFilter.FILTER_REJECT;
         return (BIDI_STRONG_RE.test(val) || /[<>≤≥]/.test(val)) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
       }
     });
