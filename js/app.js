@@ -1223,6 +1223,56 @@
   }
 
   // ---------- Homepage Rendering ----------
+  function buildWinterCardDecor(idx) {
+    // Festive Gift-Box cards on landmark/periodic modules; Snow-Capped winter cards on the rest
+    const giftIndices = new Set([0, 4, 7, 10, 13, 17, 20, 23]);
+    if (giftIndices.has(idx)) {
+      const variants = ['gift-crimson', 'gift-gold', 'gift-teal'];
+      const v = variants[idx % variants.length];
+      return {
+        cls: `winter-card-gift ${v}`,
+        badgeIcon: '🎁',
+        html: `
+          <span class="winter-gift-ribbon" aria-hidden="true"></span>
+          <span class="winter-gift-bow" aria-hidden="true">
+            <svg viewBox="0 0 80 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M40 20 C31 6, 12 4, 14 16 C16 24, 30 23, 40 21 Z" fill="var(--gift-ribbon)"/>
+              <path d="M40 20 C33 11, 20 9, 20 16 C20 20, 31 20, 40 20 Z" fill="var(--gift-ribbon-light)" opacity="0.55"/>
+              <path d="M40 20 C49 6, 68 4, 66 16 C64 24, 50 23, 40 21 Z" fill="var(--gift-ribbon)"/>
+              <path d="M40 20 C47 11, 60 9, 60 16 C60 20, 49 20, 40 20 Z" fill="var(--gift-ribbon-light)" opacity="0.55"/>
+              <path d="M36 21 L27 32 L34 30 L39 22 Z" fill="var(--gift-ribbon)"/>
+              <path d="M44 21 L53 32 L46 30 L41 22 Z" fill="var(--gift-ribbon)"/>
+              <rect x="35" y="15" width="10" height="9" rx="4" fill="var(--gift-ribbon-light)"/>
+              <rect x="36.5" y="16.5" width="7" height="6" rx="3" fill="var(--gift-ribbon)"/>
+            </svg>
+          </span>
+        `
+      };
+    }
+    const snowPath = (idx % 2 === 0)
+      ? `<path class="snow-fill-shade" d="M0 13 Q35 2 75 11 T155 9 T235 12 T315 8 T400 13 L400 18 Q365 25 330 16 Q295 26 260 17 Q215 24 175 15 Q130 25 90 16 Q45 24 0 17 Z"/>
+         <path class="snow-fill-main" d="M0 11 Q35 0 75 9 T155 7 T235 10 T315 6 T400 11 L400 15 Q365 21 330 13 Q295 22 260 14 Q215 20 175 12 Q130 21 90 13 Q45 20 0 14 Z"/>
+         <path class="snow-icicle" d="M58 17 L62 27 L66 17 Z M188 15 L191 25 L195 15 Z M336 16 L340 27 L344 16 Z"/>`
+      : `<path class="snow-fill-shade" d="M0 12 Q45 3 95 11 T195 8 T295 12 T400 10 L400 17 Q355 24 310 15 Q265 25 220 16 Q170 25 125 15 Q65 24 0 16 Z"/>
+         <path class="snow-fill-main" d="M0 10 Q45 1 95 9 T195 6 T295 10 T400 8 L400 14 Q355 20 310 12 Q265 21 220 13 Q170 21 125 12 Q65 20 0 13 Z"/>
+         <path class="snow-icicle" d="M96 15 L99 26 L103 15 Z M264 17 L268 27 L272 17 Z"/>`;
+    return {
+      cls: 'winter-card-snow',
+      badgeIcon: '❄️',
+      html: `
+        <span class="winter-snow-cap" aria-hidden="true">
+          <svg viewBox="0 0 400 30" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">${snowPath}</svg>
+        </span>
+        <span class="winter-flake-corner" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+            <path d="M16 3v26M3 16h26M6.8 6.8l18.4 18.4M25.2 6.8L6.8 25.2"/>
+            <path d="M13 6l3 3 3-3M13 26l3-3 3 3M6 13l3 3-3 3M26 13l-3 3 3 3"/>
+          </svg>
+        </span>
+      `
+    };
+  }
+
   function renderHomepage() {
     const grid = $('#portalModulesGrid');
     if (!grid) return;
@@ -1232,13 +1282,17 @@
       const mod = window.PORTAL_MODULES[id];
       const qCount = (mod.quiz || []).length || mod.quizCount || 0;
       const chCount = (mod.data && mod.data.chapters) ? mod.data.chapters.length : (mod.chapterCount || 0);
+      const winter = buildWinterCardDecor(idx);
       const card = document.createElement('article');
-      card.className = 'portal-mod-card';
+      card.className = `portal-mod-card ${winter.cls}`;
+      card.setAttribute('data-mod', id);
       card.innerHTML = `
+        ${winter.html}
         <div>
           <div class="pmod-top">
             <span class="pmod-icon" aria-hidden="true">${mod.icon || giIconMarkup(id)}</span>
             <span class="pmod-status">
+              <span aria-hidden="true">${winter.badgeIcon} </span>
               <span class="lang-fa">مبحث ${idx + 1}</span>
               <span class="lang-en">Module ${idx + 1}</span>
             </span>
@@ -1693,8 +1747,23 @@
     const f = figures[0];
     const delBtn = IS_PUBLIC ? '' : `<button type="button" class="blk-btn del editor-only-el" data-gal-del="${chIdx},${spIdx},0">حذف تصویر</button>`;
     const navBtns = figures.length > 1 ? `
-      <button type="button" class="gallery-nav-btn prev" aria-label="تصویر قبلی" data-gal-nav="${chIdx},${spIdx},-1">‹</button>
-      <button type="button" class="gallery-nav-btn next" aria-label="تصویر بعدی" data-gal-nav="${chIdx},${spIdx},1">›</button>
+      <button type="button" class="gallery-nav-btn prev" aria-label="تصویر قبلی" data-gal-nav="${chIdx},${spIdx},-1">›</button>
+      <button type="button" class="gallery-nav-btn next" aria-label="تصویر بعدی" data-gal-nav="${chIdx},${spIdx},1">‹</button>
+    ` : '';
+    const mobileNav = figures.length > 1 ? `
+      <div class="gallery-mobile-nav">
+        <button type="button" class="gallery-mob-btn" aria-label="تصویر قبلی" data-gal-nav="${chIdx},${spIdx},-1">
+          <span aria-hidden="true">›</span>
+          <span class="lang-fa">قبلی</span>
+          <span class="lang-en">Prev</span>
+        </button>
+        <span class="gallery-mob-counter" dir="ltr">1 / ${figures.length}</span>
+        <button type="button" class="gallery-mob-btn" aria-label="تصویر بعدی" data-gal-nav="${chIdx},${spIdx},1">
+          <span class="lang-fa">بعدی</span>
+          <span class="lang-en">Next</span>
+          <span aria-hidden="true">‹</span>
+        </button>
+      </div>
     ` : '';
     const thumbs = figures.length > 1 ? '<div class="gallery-thumbs">' + figures.map((fig, i) => `
       <button type="button" class="gallery-thumb ${i === 0 ? 'active' : ''}" data-gal-idx="${chIdx},${spIdx},${i}" title="${galleryText(figPlain(fig, 'tag'))}">
@@ -1730,6 +1799,7 @@
             <img src="${galleryText(resolveFigSrc(f.src))}" data-orig-src="${galleryText(f.src)}" alt="${galleryText(figPlain(f, 'tag'))}" loading="lazy">
           </div>
         </div>
+        ${mobileNav}
         <div class="gallery-footer">
           <div class="gallery-info-panel">
             <div class="gallery-fig-title-row">
@@ -2676,7 +2746,7 @@
 
     const { media, img } = lbEls();
     if (!media) return;
-    const src = galleryText(f.src);
+    const src = galleryText(resolveFigSrc(f.src));
     const key = `${index}|${src}`;
     if (!img || lightboxView.srcKey !== key) {
       lightboxView.srcKey = key;
@@ -3227,6 +3297,32 @@
       }
     });
 
+    // Touch swipe support on inline gallery stages for mobile
+    let galTouch = null;
+    $('#atlasContent').addEventListener('touchstart', e => {
+      if (e.touches.length !== 1) { galTouch = null; return; }
+      const stage = e.target.closest('.gallery-stage');
+      if (!stage) { galTouch = null; return; }
+      galTouch = { x: e.touches[0].clientX, y: e.touches[0].clientY, box: stage.closest('.figure-gallery-box') };
+    }, { passive: true });
+    $('#atlasContent').addEventListener('touchend', e => {
+      if (!galTouch || !galTouch.box || !e.changedTouches.length) return;
+      const dx = e.changedTouches[0].clientX - galTouch.x;
+      const dy = e.changedTouches[0].clientY - galTouch.y;
+      const box = galTouch.box;
+      galTouch = null;
+      if (Math.abs(dx) < 44 || Math.abs(dx) < Math.abs(dy) * 1.3) return;
+      const c = Number(box.dataset.galCh);
+      const s = Number(box.dataset.galSp);
+      const figs = currentData && currentData.chapters[c] && currentData.chapters[c].spreads[s]
+        ? currentData.chapters[c].spreads[s].figures : null;
+      if (!figs || figs.length < 2) return;
+      const isRtl = document.documentElement.dir === 'rtl';
+      const dir = (dx < 0) ? (isRtl ? -1 : 1) : (isRtl ? 1 : -1);
+      const next = (Number(box.dataset.cur) + dir + figs.length) % figs.length;
+      updateGalleryBox(box, c, s, next);
+    }, { passive: true });
+
     const lbOverlay = $('#imageLightbox');
     const lbClose = $('#lightboxCloseBtn');
     const lbPrev = $('#lightboxPrevBtn');
@@ -3648,7 +3744,10 @@
     const f = figs[idx];
     if (!f) return;
     box.dataset.cur = idx;
-    $('.gallery-counter', box).textContent = `${idx + 1} / ${figs.length}`;
+    const counterText = `${idx + 1} / ${figs.length}`;
+    $('.gallery-counter', box).textContent = counterText;
+    const mobCounter = $('.gallery-mob-counter', box);
+    if (mobCounter) mobCounter.textContent = counterText;
     $('.gallery-media img', box).alt = figPlain(f, 'tag');
     $('.gallery-fig-tag', box).innerHTML = figText(f, 'tag') || 'تصویر';
     $('.gallery-media img', box).src = resolveFigSrc(f.src); $('.gallery-media img', box).setAttribute('data-orig-src', f.src);
