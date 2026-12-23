@@ -1,0 +1,982 @@
+[
+  {
+    "id": "m9-op-1",
+    "source": "olumpaye",
+    "sectionId": "ch9-s4",
+    "stemFa": "زن ۲۸ ساله‌ای دچار سوزش و تکرار ادرار می‌شود؛ در کشت ادرار او اشرشیاکلای ایزوله می‌گردد. کدام‌یک مهم‌ترین عامل ویرولانس و بقای باکتری در مجاری ادرار است؟ (پزشکی اسفند ۹۵ – قطب تبریز)",
+    "stemEn": "A 28-year-old woman presents with dysuria and urinary frequency; urine culture grows E. coli. Which is the most important virulence factor for adherence and survival in the urinary tract?",
+    "options": [
+      {
+        "fa": "کپسول",
+        "en": "Capsule"
+      },
+      {
+        "fa": "لیپید A",
+        "en": "Lipid A"
+      },
+      {
+        "fa": "پیلی (Pili)",
+        "en": "Pili"
+      },
+      {
+        "fa": "توکسین",
+        "en": "Toxin"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «پیلی (Pili)»\nتحلیل علمی: UPEC برای ایجاد عفونت ادراری ابتدا باید به اپیتلیوم مثانه بچسبد و از شسته‌شدن با جریان ادرار فرار کند؛ پیلی نوع ۱ با ادهسین FimH به گیرنده‌های مانوزدار (یوروپلاکین Ia و IIIa و اینتگرین‌های α3β1) روی سلول‌های چتری متصل می‌شود و پیلی P با PapG به دی‌ساکارید Gal-Gal آنتی‌ژن گروه خونی P می‌چسبد. همین اتصال پایهٔ تشکیل جوامع باکتریایی داخل‌سلولی (IBCs/Pods) و مخازن خفتهٔ QIRs است که عامل عود عفونت ادراری به شمار می‌روند. بنابراین پیلی مهم‌ترین عامل ویرولانس و بقای باکتری در مجاری ادرار است.\nرد سایر گزینه‌ها:\nالف) «کپسول» — کپسول (آنتی‌ژن K) با مهار فاگوسیتوز و مقاومت سرمی در عفونت ادراری فوقانی و پیلونفریت نقش دارد، اما عامل اصلی اتصال و بقای اولیه در مثانه نیست.\nب) «لیپید A» — لیپید A بخش اندوتوکسینی LPS است که با طوفان سایتوکاینی تب، التهاب و شوک سپتیک می‌سازد و نقشی در چسبندگی ندارد.\nد) «توکسین» — توکسین‌هایی مانند همولیزین A، CNF1 و Sat با آسیب بافتی و آزادسازی آهن کمک می‌کنند، اما ماندگاری اصلی باکتری بر پیلی استوار است.",
+    "rationaleEn": "Type 1 pili (FimH) and P pili (PapG) are the principal adherence factors of UPEC, enabling bladder colonization and intracellular persistence; capsule, lipid A and toxins contribute to immune evasion and tissue damage rather than primary adherence."
+  },
+  {
+    "id": "m9-op-2",
+    "source": "olumpaye",
+    "sectionId": "ch9-s3",
+    "stemFa": "آسیب‌های A/E (Attaching and Effacing) در سطح انتروسیت‌های دستگاه گوارش توسط کدام‌یک از سویه‌های E. coli رخ می‌دهد؟ (دندانپزشکی و پزشکی شهریور ۹۵ – قطب تهران و مشترک کشوری)",
+    "stemEn": "Attaching and effacing (A/E) lesions on intestinal enterocytes are characteristically caused by which E. coli pathotype?",
+    "options": [
+      {
+        "fa": "EAEC",
+        "en": "EAEC"
+      },
+      {
+        "fa": "EIEC",
+        "en": "EIEC"
+      },
+      {
+        "fa": "EPEC",
+        "en": "EPEC"
+      },
+      {
+        "fa": "ETEC",
+        "en": "ETEC"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «EPEC»\nتحلیل علمی: ضایعهٔ A/E (اتصال و محو شدن) با تزریق افکتورها از طریق T3SS جزیرهٔ LEE رخ می‌دهد؛ پروتئین Tir در غشای انتروسیت به اینتیمین (محصول ژن eae) متصل می‌شود و با بازآرایی اکتین، میکروویلی‌ها محو و پدستال فنجانی‌شکل ساخته می‌شود. این مکانیسم نمونهٔ کلاسیک EPEC است و در EHEC نیز با مسیر مولکولی متفاوت دیده می‌شود، اما در میان گزینه‌ها تنها EPEC چنین ضایعه‌ای می‌سازد.\nرد سایر گزینه‌ها:\nالف) «EAEC» — EAEC با فیمبریه‌های AAF به شکل آجرهای روی‌هم‌چیده و بیوفیلم می‌چسبد و ضایعهٔ LEE-وابستهٔ A/E نمی‌سازد.\nب) «EIEC» — EIEC تهاجمی است و با پلاسمید pInv وارد سلول‌های کولون می‌شود، نه با چسبندگی نزدیک و محو میکروویلی.\nد) «ETEC» — ETEC فقط فاکتور کلونیزاسیون CFA دارد و با سموم LT/ST اسهال ترشحی می‌سازد؛ ضایعهٔ A/E ندارد.",
+    "rationaleEn": "Attaching/effacing lesions are the hallmark of EPEC: the LEE-encoded T3SS injects Tir, which binds intimin and triggers actin rearrangement with microvillus effacement and pedestal formation."
+  },
+  {
+    "id": "m9-op-3",
+    "source": "olumpaye",
+    "sectionId": "ch9-s3",
+    "stemFa": "کدام پاتوتایپ اشرشیاکلای در نتیجه تخریب میکروویلی‌های روده کوچک، ضایعات فنجانی‌شکل پدستال (Pedestal) ایجاد کرده و منجر به اسهال می‌گردد؟ (دندانپزشکی شهریور ۹۷ – قطب مشهد)",
+    "stemEn": "Which E. coli pathotype destroys small intestinal microvilli and forms cup-like pedestal structures causing diarrhea?",
+    "options": [
+      {
+        "fa": "ETEC",
+        "en": "ETEC"
+      },
+      {
+        "fa": "EAEC",
+        "en": "EAEC"
+      },
+      {
+        "fa": "EPEC",
+        "en": "EPEC"
+      },
+      {
+        "fa": "EHEC",
+        "en": "EHEC"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «EPEC»\nتحلیل علمی: EPEC به رودهٔ کوچک می‌چسبد و Tir فسفریله‌شده توسط کینازهای میزبان، پروتئین آداپتور Nck را فرا می‌خواند؛ سپس N-WASP و کمپلکس ARP2/3 اکتین را پلیمریزه کرده و میکروویلی‌ها محو شده و پدستال فنجانی ساخته می‌شود. نتیجهٔ این بازآرایی، اختلال جذب و اسهال آبکی است. EHEC نیز پدستال می‌سازد، اما عمدتاً در رودهٔ بزرگ و با Tir غیرفسفریله و محور IRTKS-TccP/EspFU مستقل از Nck.\nرد سایر گزینه‌ها:\nالف) «ETEC» — ETEC در رودهٔ کوچک فقط کلونیزه می‌شود و با توکسین LT/ST اسهال می‌دهد؛ پدستال و محو میکروویلی ندارد.\nب) «EAEC» — EAEC چسبندگی تجمعی و بیوفیلم دارد و ضایعهٔ A/E ایجاد نمی‌کند.\nد) «EHEC» — EHEC هم پدستال می‌سازد، اما محل اصلی آن رودهٔ بزرگ است و مسیر Tir غیرفسفریله و IRTKS-TccP/EspFU (مستقل از Nck) را طی می‌کند؛ سؤال به تخریب میکروویلی رودهٔ کوچک اشاره دارد.",
+    "rationaleEn": "EPEC destroys small-intestinal microvilli and forms pedestals through Tir phosphorylation, Nck, N-WASP and ARP2/3; ETEC and EAEC lack A/E lesions, and EHEC's Nck-independent pedestal occurs mainly in the colon."
+  },
+  {
+    "id": "m9-op-4",
+    "source": "olumpaye",
+    "sectionId": "ch9-s3",
+    "stemFa": "کدام عبارت زیر در مورد اشرشیاکلای انتروپاتوژن (EPEC) صحیح است؟ (پزشکی اسفند ۹۳ – قطب شیراز؛ پزشکی و دندانپزشکی اسفند ۹۵ – قطب اصفهان)",
+    "stemEn": "Which statement is TRUE regarding enteropathogenic E. coli (EPEC)?",
+    "options": [
+      {
+        "fa": "مهم‌ترین عامل اسهال نوزادان است",
+        "en": "Major cause of infantile diarrhea"
+      },
+      {
+        "fa": "عامل اسهال مسافرتی است",
+        "en": "Cause of traveler's diarrhea"
+      },
+      {
+        "fa": "عامل سندرم اورمی همولیتیک است",
+        "en": "Cause of hemolytic uremic syndrome"
+      },
+      {
+        "fa": "عامل اسهال خونی است",
+        "en": "Cause of bloody diarrhea"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «مهم‌ترین عامل اسهال نوزادان است»\nتحلیل علمی: EPEC عامل کلاسیک اسهال آبکی نوزادان و شیرخواران در کشورهای در حال توسعه و طغیان‌های بخش نوزادان است؛ به رودهٔ کوچک می‌چسبد، ضایعهٔ A/E می‌سازد و توکسین کلاسیک ندارد. به همین دلیل مهم‌ترین عامل اسهال نوزادان شمرده می‌شود و سروتیپ‌های O26، O55، O86 و O111 در آن شایع‌اند.\nرد سایر گزینه‌ها:\nب) «عامل اسهال مسافرتی است» — ETEC عامل اصلی اسهال مسافران (و اسهال کودکان مناطق بومی) است، نه نوزادان به‌طور خاص.\nج) «عامل سندرم اورمی همولیتیک است» — سندرم اورمی همولیتیک عارضهٔ شیگاتوکسین EHEC/STEC است، نه EPEC.\nد) «عامل اسهال خونی است» — اسهال خونی (دیسانتری) از آنِ EIEC، شیگلا و EHEC است؛ EPEC معمولاً آبکی و بدون خون است.",
+    "rationaleEn": "EPEC is the classic cause of infantile watery diarrhea in developing countries, producing A/E lesions in the small intestine without classic toxins; ETEC is the traveler's diarrhea agent, EHEC causes HUS and EIEC/Shigella cause bloody dysentery."
+  },
+  {
+    "id": "m9-op-5",
+    "source": "olumpaye",
+    "sectionId": "ch9-s3",
+    "stemFa": "عملکرد کدام‌یک از توکسین‌های زیر مشابه توکسین وبا (Vibrio cholerae) است؟ (دندانپزشکی و پزشکی شهریور ۹۵ – قطب تهران؛ اسفند ۹۵ – آزاد و زنجان؛ شهریور ۹۳ – مشهد؛ شهریور ۹۶ – آزاد)",
+    "stemEn": "Which toxin has a mechanism of action similar to cholera toxin?",
+    "options": [
+      {
+        "fa": "توکسین LT در E. coli (ETEC)",
+        "en": "Heat-labile toxin (LT) of E. coli (ETEC)"
+      },
+      {
+        "fa": "توکسین شیگا",
+        "en": "Shiga toxin"
+      },
+      {
+        "fa": "اگزوتوکسین A سودوموناس",
+        "en": "Pseudomonas exotoxin A"
+      },
+      {
+        "fa": "توکسین دیفتری",
+        "en": "Diphtheria toxin"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «توکسین LT در E. coli (ETEC)»\nتحلیل علمی: توکسین LT اشریشیاکلای ($AB_5$) از نظر ساختار، عملکرد و آنتی‌ژن با سم وبا همولوگ است؛ زیرواحد B به گانگلیوزید GM1 متصل می‌شود و زیرواحد A با ADP-ریبوزیلاسیون $G_s$، آدنیلیل سیکلاز را به‌طور دائم فعال نگه می‌دارد و $\\text{cAMP}$ را بالا می‌برد. نتیجه، ترشح کلر و آب و مهار بازجذب سدیم است که اسهال آبکی می‌دهد.\nرد سایر گزینه‌ها:\nب) «توکسین شیگا» — توکسین شیگا 28S rRNA را دپورینه می‌کند و سنتز پروتئین را متوقف می‌سازد؛ مکانیسم آن cAMP نیست.\nج) «اگزوتوکسین A سودوموناس» — اگزوتوکسین A سودوموناس با ADP-ریبوزیلاسیون EF-2 سنتز پروتئین را مهار می‌کند، نه $G_s$ و $\\text{cAMP}$.\nد) «توکسین دیفتری» — توکسین دیفتری نیز EF-2 را ADP-ریبوزیله می‌کند و با سم وبا همولوگ نیست.",
+    "rationaleEn": "LT of ETEC is an $AB_5$ toxin homologous to cholera toxin: B binds GM1 and A ADP-ribosylates $G_s$, raising $\\text{cAMP}$ and causing secretory diarrhea; Shiga, Pseudomonas exotoxin A and diphtheria toxin act on rRNA or EF-2 instead."
+  },
+  {
+    "id": "m9-op-6",
+    "source": "olumpaye",
+    "sectionId": "ch9-s3",
+    "stemFa": "کدام پاتوتایپ اشرشیاکلای، توکسین مشابه وبا تولید می‌کند؟ (دندانپزشکی اسفند ۹۵ – قطب زنجان)",
+    "stemEn": "Which E. coli pathotype produces a cholera-like enterotoxin?",
+    "options": [
+      {
+        "fa": "ETEC",
+        "en": "ETEC"
+      },
+      {
+        "fa": "EHEC",
+        "en": "EHEC"
+      },
+      {
+        "fa": "EPEC",
+        "en": "EPEC"
+      },
+      {
+        "fa": "EIEC",
+        "en": "EIEC"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «ETEC»\nتحلیل علمی: در میان پاتوتایپ‌ها، ETEC با تولید LT (شبیه سم وبا، گیرندهٔ GM1 و افزایش cAMP) و ST (افزایش cGMP) اسهال ترشحی آبکی ایجاد می‌کند. به همین دلیل توکسین آن مشابه وبا توصیف می‌شود و ایمنی مخاطی کوتاه‌مدت sIgA دارد.\nرد سایر گزینه‌ها:\nب) «EHEC» — EHEC شیگاتوکسین/وروتوکسین تولید می‌کند که با دپوریناسیون 28S rRNA سنتز پروتئین را مهار می‌کند.\nج) «EPEC» — EPEC توکسین کلاسیک تولید نمی‌کند و پاتوژنز آن بر ضایعهٔ A/E استوار است.\nد) «EIEC» — EIEC غیرتوکسیژنیک است و با تهاجم به کولون بیماری می‌سازد.",
+    "rationaleEn": "ETEC is the pathotype whose heat-labile toxin mirrors cholera toxin (GM1 receptor, $G_s$ ADP-ribosylation, cAMP rise); EHEC makes Shiga toxin, EPEC has no classic toxin and EIEC is invasive."
+  },
+  {
+    "id": "m9-op-7",
+    "source": "olumpaye",
+    "sectionId": "ch9-s3",
+    "stemFa": "عفونت با کدام‌یک از پاتوتایپ‌های اشرشیاکلای باعث ایجاد نارسایی کلیه و کم‌خونی (سندرم همولیتیک اورمیک) می‌گردد؟ (پزشکی شهریور ۹۴ – قطب همدان؛ دندانپزشکی شهریور ۹۴ – قطب اصفهان)",
+    "stemEn": "Infection with which E. coli pathotype causes renal failure and hemolytic anemia (HUS)?",
+    "options": [
+      {
+        "fa": "EHEC",
+        "en": "EHEC"
+      },
+      {
+        "fa": "EPEC",
+        "en": "EPEC"
+      },
+      {
+        "fa": "EAEC",
+        "en": "EAEC"
+      },
+      {
+        "fa": "ETEC",
+        "en": "ETEC"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «EHEC»\nتحلیل علمی: شیگاتوکسین EHEC پس از اتصال به Gb3 روی اندوتلیوم عروق ریز، با دپوریناسیون 28S rRNA سنتز پروتئین را متوقف کرده و مرگ اندوتلیال و میکروترومبوز می‌سازد. مصرف پلاکت (ترومبوسیتوپنی)، آنمی همولیتیک میکروآنژیوپاتیک و نارسایی حاد کلیه، سه‌گانهٔ HUS را تشکیل می‌دهند. این عارضه در ۲ تا ۸ درصد بیماران رخ می‌دهد و درگیری CNS در ۲۰ تا ۵۰ درصد موارد HUS دیده می‌شود.\nرد سایر گزینه‌ها:\nب) «EPEC» — EPEC اسهال آبکی نوزادان می‌دهد و توکسین شیگا ندارد.\nج) «EAEC» — EAEC اسهال مزمن و پایدار بیش از ۱۴ روز و تأخیر رشد می‌دهد.\nد) «ETEC» — ETEC اسهال مسافران با LT/ST ایجاد می‌کند و به HUS نمی‌رسد.",
+    "rationaleEn": "EHEC/STEC causes HUS through Shiga toxin-mediated endothelial damage, microthrombi, thrombocytopenia, hemolytic anemia and acute renal failure; EPEC, EAEC and ETEC do not produce Shiga toxin."
+  },
+  {
+    "id": "m9-op-8",
+    "source": "olumpaye",
+    "sectionId": "ch9-s3",
+    "stemFa": "کدام‌یک از باکتری‌های زیر اگزوتوکسین مشابه شیگلا تولید می‌کند؟ (پزشکی اسفند ۹۴ – قطب همدان)",
+    "stemEn": "Which bacterium produces an exotoxin similar to Shiga toxin of Shigella?",
+    "options": [
+      {
+        "fa": "یرسینیا انتروکولیتیکا",
+        "en": "Yersinia enterocolitica"
+      },
+      {
+        "fa": "سالمونلا تایفی",
+        "en": "Salmonella typhi"
+      },
+      {
+        "fa": "پروتئوس میرابیلیس",
+        "en": "Proteus mirabilis"
+      },
+      {
+        "fa": "اشرشیا کلای (EHEC)",
+        "en": "Escherichia coli (EHEC)"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «اشرشیا کلای (EHEC)»\nتحلیل علمی: EHEC/STEC با باکتریوفاژ لیزوژنیک، ژن‌های Stx1/Stx2 را حمل می‌کند؛ این سم (وروتوکسین) از نظر عملکرد با سم شیگلا دیسانتری مشابه است، هرچند از نظر آنتی‌ژنی و ژنتیکی متمایز محسوب می‌شود. زیرواحد A آن با فعالیت N-گلیکوزیدازی، یک آدنین را از 28S rRNA حذف می‌کند.\nرد سایر گزینه‌ها:\nالف) «یرسینیا انتروکولیتیکا» — یرسینیا انتروکولیتیکا با Yop و T3SS و انتروتوکسین مقاوم به حرارت Yst بیماری می‌سازد و سم شبه‌شیگلا ندارد.\nب) «سالمونلا تایفی» — سالمونلا تایفی فاقد سم شیگا است و ویرولانس آن بر آنتی‌ژن Vi، LPS و افکتورهای SPI-1/SPI-2 استوار است.\nج) «پروتئوس میرابیلیس» — پروتئوس میرابیلیس با اوره‌آز، همولیزین و سوآرمینگ عفونت ادراری می‌سازد و شیگاتوکسین تولید نمی‌کند.",
+    "rationaleEn": "EHEC carries phage-encoded Shiga-like toxin (Stx1/Stx2); Yersinia, Salmonella Typhi and Proteus do not produce Shiga toxin."
+  },
+  {
+    "id": "m9-op-9",
+    "source": "olumpaye",
+    "sectionId": "ch9-s3",
+    "stemFa": "وروتوکسین (Verotoxin) اشرشیاکلای مسئول ایجاد کدام‌یک از بیماری‌های زیر است؟ (پزشکی اسفند ۹۳ – قطب تهران؛ پزشکی و دندانپزشکی اسفند ۹۵ – قطب زنجان)",
+    "stemEn": "Verotoxin of E. coli (EHEC) is responsible for which clinical syndrome?",
+    "options": [
+      {
+        "fa": "کولیت خونریزی‌دهنده (Hemorrhagic colitis) و HUS",
+        "en": "Hemorrhagic colitis and HUS"
+      },
+      {
+        "fa": "اسهال خودمحدودشونده نوزادان",
+        "en": "Self-limited infantile diarrhea"
+      },
+      {
+        "fa": "اسهال مسافرتی",
+        "en": "Traveler's diarrhea"
+      },
+      {
+        "fa": "عفونت ادراری",
+        "en": "Urinary tract infection"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «کولیت خونریزی‌دهنده (Hemorrhagic colitis) و HUS»\nتحلیل علمی: وروتوکسین همان شیگاتوکسین است که در سلول‌های Vero اثر سیتوتوکسیک دارد؛ اتصال به Gb3 اندوتلیال و توقف سنتز پروتئین، ابتدا کولیت خونریزی‌دهنده و سپس HUS می‌دهد. بنابراین پاسخ، کولیت خونریزی‌دهنده و HUS است.\nرد سایر گزینه‌ها:\nب) «اسهال خودمحدودشونده نوزادان» — اسهال خودمحدودشوندهٔ نوزادان با EPEC مرتبط است که وروتوکسین نمی‌سازد.\nج) «اسهال مسافرتی» — اسهال مسافران به ETEC (LT/ST) نسبت داده می‌شود.\nد) «عفونت ادراری» — عفونت ادراری عمدتاً کار UPEC (پیلی ۱ و P، کپسول و همولیزین) است.",
+    "rationaleEn": "Verotoxin (Shiga toxin) of E. coli causes hemorrhagic colitis and HUS; infant diarrhea, traveler's diarrhea and UTI are linked to EPEC, ETEC and UPEC respectively."
+  },
+  {
+    "id": "m9-op-10",
+    "source": "olumpaye",
+    "sectionId": "ch9-s3",
+    "stemFa": "توکسین کدام‌یک از باکتری‌های زیر سبب مهار سنتز پروتئین در سلول‌های میزبان می‌گردد؟ (پزشکی اسفند ۹۴ – قطب کرمان)",
+    "stemEn": "The toxin of which bacterium inhibits host cell protein synthesis?",
+    "options": [
+      {
+        "fa": "اشرشیاکلای انتروهموراژیک (EHEC)",
+        "en": "Enterohemorrhagic E. coli (EHEC)"
+      },
+      {
+        "fa": "اشرشیاکلای انتروتوکسوژنیک (ETEC)",
+        "en": "Enterotoxigenic E. coli (ETEC)"
+      },
+      {
+        "fa": "کمپیلوباکتر ژژونی",
+        "en": "Campylobacter jejuni"
+      },
+      {
+        "fa": "ویبریو کلرا",
+        "en": "Vibrio cholerae"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «اشرشیاکلای انتروهموراژیک (EHEC)»\nتحلیل علمی: سم شیگای EHEC ($AB_5$) با اتصال به Gb3 وارد سلول می‌شود و با انتقال رتروگراد به گلژی و شبکهٔ آندوپلاسمی می‌رسد؛ زیرواحد A یک آدنین از 28S rRNA را جدا می‌کند و ریبوزوم 60S از کار می‌افتد. نتیجه، توقف کامل سنتز پروتئین و مرگ سلول میزبان است.\nرد سایر گزینه‌ها:\nب) «اشرشیاکلای انتروتوکسوژنیک (ETEC)» — توکسین LT/ST در ETEC با افزایش cAMP/cGMP ترشح را تحریک می‌کند و مستقیماً سنتز پروتئین را مهار نمی‌کند.\nج) «کمپیلوباکتر ژژونی» — کمپیلوباکتر ژژونی عمدتاً با تهاجم و سم CDT (اثر DNase روی DNA میزبان) آسیب می‌زند، نه با دپوریناسیون rRNA.\nد) «ویبریو کلرا» — سم وبا با ADP-ریبوزیلاسیون $G_s$ و افزایش cAMP عمل می‌کند.",
+    "rationaleEn": "EHEC's Shiga toxin halts host protein synthesis by depurinating 28S rRNA; ETEC and Vibrio act through cAMP/cGMP and Campylobacter through invasion and CDT."
+  },
+  {
+    "id": "m9-op-11",
+    "source": "olumpaye",
+    "sectionId": "ch9-s3",
+    "stemFa": "در عفونت‌های گوارشی، درمان آنتی‌بیوتیکی جهت کدام‌یک از باکتری‌های زیر انجام نمی‌شود؟ (دندانپزشکی اسفند ۹۶ – قطب تهران)",
+    "stemEn": "Antibiotic therapy is generally contraindicated / avoided in gastrointestinal infection caused by:",
+    "options": [
+      {
+        "fa": "Escherichia coli O157:H7",
+        "en": "Escherichia coli O157:H7"
+      },
+      {
+        "fa": "Campylobacter jejuni",
+        "en": "Campylobacter jejuni"
+      },
+      {
+        "fa": "Shigella dysenteriae",
+        "en": "Shigella dysenteriae"
+      },
+      {
+        "fa": "Vibrio cholerae",
+        "en": "Vibrio cholerae"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «Escherichia coli O157:H7»\nتحلیل علمی: در EHEC O157:H7 تجویز آنتی‌بیوتیک (به‌ویژه فلوروکینولون و بتالاکتام) و داروهای ضدموتیلیتی اکیداً ممنوع است؛ استرس باکتریایی پاسخ SOS را فعال کرده و چرخهٔ لیتیک فاژهای حامل ژن stx را القا می‌کند که آزادسازی سم و خطر HUS را بالا می‌برد. درمان صرفاً حمایتی است: مایع‌درمانی دقیق، تزریق پلاکت، تعویض پلاسما و دیالیز.\nرد سایر گزینه‌ها:\nب) «Campylobacter jejuni» — کمپیلوباکتر ژژونی در موارد شدید با ماکرولید مانند آزیترومایسین درمان می‌شود.\nج) «Shigella dysenteriae» — شیگلا دیسانتری با فلوروکینولون یا سفالوسپورین نسل سوم درمان می‌شود.\nد) «Vibrio cholerae» — ویبریو کلرا با مایع‌درمانی تهاجمی و یک دوز آنتی‌بیوتیک مانند داکسی‌سیکلین یا آزیترومایسین درمان می‌شود.",
+    "rationaleEn": "Antibiotics and antimotility drugs are contraindicated in EHEC O157:H7 because SOS induction of stx-carrying phages increases Shiga toxin release and HUS risk, whereas Campylobacter, Shigella and Vibrio cholerae are usually treated with antibiotics plus fluids."
+  },
+  {
+    "id": "m9-op-12",
+    "source": "olumpaye",
+    "sectionId": "ch9-s3",
+    "stemFa": "ایجاد اسهال مزمن و تأخیر در رشد کودکان در مورد کدام‌یک از سویه‌های اشرشیاکلای مشاهده می‌شود؟ (پزشکی شهریور ۹۷ – قطب همدان)",
+    "stemEn": "Chronic diarrhea and growth retardation in children are associated with which E. coli pathotype?",
+    "options": [
+      {
+        "fa": "Enteroinvasive E. coli (EIEC)",
+        "en": "EIEC"
+      },
+      {
+        "fa": "Enterotoxigenic E. coli (ETEC)",
+        "en": "ETEC"
+      },
+      {
+        "fa": "Enteroaggregative E. coli (EAEC)",
+        "en": "EAEC"
+      },
+      {
+        "fa": "Shigatoxin-producing E. coli (STEC)",
+        "en": "STEC"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «Enteroaggregative E. coli (EAEC)»\nتحلیل علمی: EAEC با فیمبریه‌های AAF (الگوی آجرهای روی‌هم‌چیده)، بیوفیلم و سموم EAST-1/Pet به اسهال پایدار بیش از ۱۴ روز و سوءجذب مزمن می‌انجامد که در کودکان کشورهای در حال توسعه به تأخیر رشد تبدیل می‌شود. این الگوی چسبندگی روی سلول‌های HEp-2 قابل مشاهده است.\nرد سایر گزینه‌ها:\nالف) «Enteroinvasive E. coli (EIEC)» — EIEC دیسانتری حاد تب‌دار با WBC/RBC فراوان و دورهٔ کوتاه‌تر ایجاد می‌کند.\nب) «Enterotoxigenic E. coli (ETEC)» — ETEC اسهال آبکی حاد خودمحدودشونده (اسهال مسافران) می‌دهد.\nد) «Shigatoxin-producing E. coli (STEC)» — STEC کولیت هموراژیک و HUS می‌دهد، نه اسهال مزمن با تأخیر رشد.",
+    "rationaleEn": "EAEC produces persistent diarrhea lasting more than 14 days with growth retardation in children; EIEC and ETEC give acute illness and STEC causes hemorrhagic colitis/HUS."
+  },
+  {
+    "id": "m9-op-13",
+    "source": "olumpaye",
+    "sectionId": "ch9-s3",
+    "stemFa": "گزینه صحیح در مورد عفونت‌های اسهالی E. coli کدام است؟ (دندانپزشکی شهریور ۹۷ – قطب مشهد)",
+    "stemEn": "Which statement regarding diarrheagenic E. coli is CORRECT?",
+    "options": [
+      {
+        "fa": "EPEC عفونت بزرگسالان در کشورهای پیشرفته را باعث می‌گردد",
+        "en": "EPEC causes adult diarrhea in developed countries"
+      },
+      {
+        "fa": "ETEC توکسین حساس به حرارت با مکانیسم مشابه با سم باکتری وبا دارد",
+        "en": "ETEC produces a heat-labile toxin acting like cholera toxin"
+      },
+      {
+        "fa": "EAEC عفونت کودکان در کشورهای پیشرفته را باعث می‌گردد",
+        "en": "EAEC affects children mainly in developed countries"
+      },
+      {
+        "fa": "EIEC عفونت شبه‌حصبه ای ایجاد می‌کند",
+        "en": "EIEC causes typhoid-like illness"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «ETEC توکسین حساس به حرارت با مکانیسم مشابه با سم باکتری وبا دارد»\nتحلیل علمی: در ETEC، توکسین LT با ساختار $AB_5$ به GM1 متصل شده و $G_s$ را ADP-ریبوزیله می‌کند که دقیقاً همان مکانیسم سم وبا در افزایش cAMP است؛ بنابراین عبارت B صحیح است.\nرد سایر گزینه‌ها:\nالف) «EPEC عفونت بزرگسالان در کشورهای پیشرفته را باعث می‌گردد» — EPEC بیشتر اسهال نوزادان و شیرخواران در کشورهای در حال توسعه را می‌دهد، نه عفونت بزرگسالان در کشورهای پیشرفته.\nج) «EAEC عفونت کودکان در کشورهای پیشرفته را باعث می‌گردد» — EAEC در کودکان کشورهای در حال توسعه به اسهال مزمن و تأخیر رشد منجر می‌شود؛ در کشورهای صنعتی طغیان‌های غذایی دیده می‌شود، نه عفونت شایع کودکان.\nد) «EIEC عفونت شبه‌حصبه ای ایجاد می‌کند» — EIEC دیسانتری التهابی شبه‌شیگلوز می‌دهد، نه تب تیفوئید (شبه‌حصبه).",
+    "rationaleEn": "The true statement is that ETEC's heat-labile toxin shares cholera toxin's mechanism; EPEC affects infants mostly in developing countries, EAEC causes chronic childhood diarrhea there, and EIEC gives dysentery, not typhoid-like illness."
+  },
+  {
+    "id": "m9-op-14",
+    "source": "olumpaye",
+    "sectionId": "ch9-s3",
+    "stemFa": "کدام‌یک از موارد زیر در ارتباط با اشرشیاکلای غلط است؟ (پزشکی اسفند ۹۷ – قطب آزاد)",
+    "stemEn": "Which statement about E. coli is FALSE?",
+    "options": [
+      {
+        "fa": "در کنار استرپتوکوک گروه B از عوامل مننژیت در نوزادان است",
+        "en": "Causes neonatal meningitis alongside Group B streptococci"
+      },
+      {
+        "fa": "اشرشیاکلای انتروتوکسینوژن (ETEC) عامل سندرم اورمی همولیتیک است",
+        "en": "ETEC causes hemolytic uremic syndrome"
+      },
+      {
+        "fa": "شایع‌ترین عامل عفونت‌های ادراری است",
+        "en": "Most common cause of UTIs"
+      },
+      {
+        "fa": "جزئی از فلور نرمال دستگاه گوارش است",
+        "en": "Part of normal gut flora"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «اشرشیاکلای انتروتوکسینوژن (ETEC) عامل سندرم اورمی همولیتیک است»\nتحلیل علمی: این پرسش صورت منفی دارد و عبارت نادرست خواسته شده است. سندرم اورمی همولیتیک عارضهٔ شیگاتوکسین EHEC/STEC است، نه ETEC که با LT/ST اسهال آبکی می‌دهد؛ پس B تنها عبارت غلط و پاسخ پرسش است.\nرد سایر گزینه‌ها:\nالف) «در کنار استرپتوکوک گروه B از عوامل مننژیت در نوزادان است» — این عبارت درست است؛ اشریشیاکلای در کنار استرپتوکوک گروه B از علل اصلی مننژیت نوزادان است.\nج) «شایع‌ترین عامل عفونت‌های ادراری است» — این عبارت درست است؛ اشریشیاکلای شایع‌ترین عامل عفونت ادراری (۸۰ تا ۹۰ درصد موارد جامعه‌اکتساب) است.\nد) «جزئی از فلور نرمال دستگاه گوارش است» — این عبارت درست است؛ اشریشیاکلای عضو فلور طبیعی روده است.",
+    "rationaleEn": "The false statement is B: HUS is caused by Shiga toxin from EHEC/STEC, not ETEC; E. coli is indeed a leading neonatal meningitis agent, the most common UTI pathogen and part of normal gut flora."
+  },
+  {
+    "id": "m9-op-15",
+    "source": "olumpaye",
+    "sectionId": "ch9-s4",
+    "stemFa": "در سپتی‌سمی نوزادان به‌وسیله اشرشیاکلای، همه گزینه‌های زیر صحیح می‌باشند، به‌جز: (دندانپزشکی شهریور ۹۷ – قطب اهواز)",
+    "stemEn": "All of the following are true regarding neonatal E. coli septicemia, EXCEPT:",
+    "options": [
+      {
+        "fa": "متعاقب عفونت مجاری ادراری ایجاد می‌شود",
+        "en": "Can follow urinary tract infection"
+      },
+      {
+        "fa": "ضعف سیستم ایمنی در بروز آن دخالت دارد",
+        "en": "Host immunodeficiency plays a role"
+      },
+      {
+        "fa": "فقدان IgM حساسیت نوزاد را افزایش می‌دهد",
+        "en": "Lack of IgM increases susceptibility"
+      },
+      {
+        "fa": "از طریق جفت قابل انتقال است",
+        "en": "Transmitted transplacentally across the placenta"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «از طریق جفت قابل انتقال است»\nتحلیل علمی: این پرسش «همه صحیح‌اند به‌جز» است. خود اشریشیاکلای از کانال زایمان مادر منتقل می‌شود و از جفت عبور نمی‌کند؛ آنتی‌بادی IgM برخلاف IgG از جفت نمی‌گذرد و همین فقدان IgM دفاع نوزاد را در برابر باکتری‌های گرم‌منفی تضعیف می‌کند. بنابراین D عبارت نادرست است.\nرد سایر گزینه‌ها:\nالف) «متعاقب عفونت مجاری ادراری ایجاد می‌شود» — این عبارت صحیح است؛ سپتی‌سمی نوزادی می‌تواند ثانویه به عفونت مجاری ادراری باشد.\nب) «ضعف سیستم ایمنی در بروز آن دخالت دارد» — این عبارت صحیح است؛ ضعف سیستم ایمنی نوزاد زمینه‌ساز بیماری است.\nج) «فقدان IgM حساسیت نوزاد را افزایش می‌دهد» — این عبارت صحیح است؛ نبود IgM که از جفت عبور نمی‌کند، حساسیت نوزاد را بالا می‌برد.",
+    "rationaleEn": "The exception is D: E. coli is acquired perinatally from the birth canal, not across the placenta; IgM does not cross the placenta, explaining neonatal susceptibility. Options A to C are true."
+  },
+  {
+    "id": "m9-op-16",
+    "source": "olumpaye",
+    "sectionId": "ch9-s4",
+    "stemFa": "همه ارگانیسم‌های زیر به‌عنوان عامل رایج مننژیت نوزادی محسوب می‌شوند، به‌جز: (پزشکی شهریور ۹۷ – قطب تبریز)",
+    "stemEn": "All of the following are common causes of neonatal meningitis, EXCEPT:",
+    "options": [
+      {
+        "fa": "استرپتوکوکوس پنومونیه (S. pneumoniae)",
+        "en": "Streptococcus pneumoniae"
+      },
+      {
+        "fa": "لیستریا مونوسیتوژنز (L. monocytogenes)",
+        "en": "Listeria monocytogenes"
+      },
+      {
+        "fa": "اشرشیا کلای K1 (E. coli K1)",
+        "en": "E. coli K1"
+      },
+      {
+        "fa": "استرپتوکوکوس آگالاکتیه (S. agalactiae)",
+        "en": "Streptococcus agalactiae"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «استرپتوکوکوس پنومونیه (S. pneumoniae)»\nتحلیل علمی: این پرسش استثنا می‌خواهد. اشریشیاکلای (به‌ویژه K1) و استرپتوکوکوس آگالاکتیه (گروه B) دو علت اصلی مننژیت و سپتی‌سمی نوزادان‌اند و لیستریا مونوسیتوژنز در ردیف بعدی قرار دارد؛ استرپتوکوکوس پنومونیه عامل شایع مننژیت در سنین بالاتر و بزرگسالان است، نه نوزادان. پس A استثناست.\nرد سایر گزینه‌ها:\nب) «لیستریا مونوسیتوژنز (L. monocytogenes)» — لیستریا مونوسیتوژنز از عوامل مننژیت نوزادی است.\nج) «اشرشیا کلای K1 (E. coli K1)» — اشریشیاکلای K1 حدود ۷۵ درصد جدایه‌های مننژیت نوزادی را می‌سازد و عامل رایج است.\nد) «استرپتوکوکوس آگالاکتیه (S. agalactiae)» — استرپتوکوکوس آگالاکتیه (گروه B) عامل اصلی مننژیت و سپسیس نوزادی است.",
+    "rationaleEn": "S. pneumoniae is not a common neonatal meningitis cause; E. coli K1, group B Streptococcus and Listeria are the classic neonatal agents, so A is the exception."
+  },
+  {
+    "id": "m9-op-17",
+    "source": "olumpaye",
+    "sectionId": "ch9-s2",
+    "stemFa": "برای جداسازی اختصاصی سروتیپ EHEC O157:H7 از نمونه مدفوع و افتراق آن از سایر سویه‌های E. coli، کدام محیط کشت و کدام الگوی IMViC مربوط به E. coli است؟ (علوم پایه پزشکی – تشخیص آزمایشگاهی EHEC و IMViC)",
+    "stemEn": "Which medium isolates EHEC O157:H7 from stool and what is the classic IMViC profile of E. coli?",
+    "options": [
+      {
+        "fa": "محیط TCBS — الگوی - - + +",
+        "en": "TCBS; --++"
+      },
+      {
+        "fa": "محیط سوربیتول مک‌کانکی آگار (SMAC) با کلونی بی‌رنگ — الگوی + + - -",
+        "en": "Sorbitol MacConkey agar (SMAC) with colorless colonies; ++--"
+      },
+      {
+        "fa": "محیط تایر–مارتین — الگوی + - + -",
+        "en": "Thayer-Martin; +-+-"
+      },
+      {
+        "fa": "محیط برده–ژانگو — الگوی - + - +",
+        "en": "Bordet-Gengou; -+-+"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «محیط سوربیتول مک‌کانکی آگار (SMAC) با کلونی بی‌رنگ — الگوی + + - -»\nتحلیل علمی: O157:H7 سوربیتول را تخمیر نمی‌کند و روی سوربیتول مک‌کانکی آگار (SMAC) کلونی بی‌رنگ می‌سازد، در حالی که سایر سویه‌های اشریشیاکلای کلونی صورتی دارند؛ سپس با آنتی‌سرم O157 و H7 تأیید می‌شود. الگوی IMViC اشریشیاکلای $+\\ +\\ -\\ -$ است: ایندول و متیل رد مثبت، VP و سیترات منفی.\nرد سایر گزینه‌ها:\nالف) «محیط TCBS — الگوی - - + +» — TCBS محیط ویبریو است و انتروباکتریاسه را مهار می‌کند؛ الگوی $-\\ -\\ +\\ +$ نیز الگوی کلبسیلا/انتروباکتر است، نه اشریشیاکلای.\nج) «محیط تایر–مارتین — الگوی + - + -» — تایرمارتین (شکلات آگار با آنتی‌بیوتیک) برای نایسریا است و الگوی $+\\ -\\ +\\ -$ مربوط به اشریشیاکلای نیست.\nد) «محیط برده–ژانگو — الگوی - + - +» — برده‌ژانگو محیط بوردتلا پرتوسیس است و الگوی $-\\ +\\ -\\ +$ مربوط به اشریشیاکلای نیست.",
+    "rationaleEn": "O157:H7 is sorbitol-negative and gives colorless colonies on SMAC, while E. coli's IMViC is $+\\ +\\ -\\ -$; TCBS, Thayer-Martin and Bordet-Gengou are media for Vibrio, Neisseria and Bordetella."
+  },
+  {
+    "id": "m9-op-18",
+    "source": "olumpaye",
+    "sectionId": "ch9-s1",
+    "stemFa": "کدام‌یک از ویژگی‌های زیر در مورد تمامی اعضای خانواده انتروباکتریاسه صادق نیست؟ (دندانپزشکی شهریور و اسفند ۹۴ – قطب تبریز)",
+    "stemEn": "Which of the following is NOT true for all members of the family Enterobacteriaceae?",
+    "options": [
+      {
+        "fa": "تخمیر گلوکز",
+        "en": "Glucose fermentation"
+      },
+      {
+        "fa": "احیای نیترات به نیتریت",
+        "en": "Nitrate reduction to nitrite"
+      },
+      {
+        "fa": "هوازی / بی‌هوازی اختیاری",
+        "en": "Aerobic / facultatively anaerobic"
+      },
+      {
+        "fa": "حرکت (Motility)",
+        "en": "Motility"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «حرکت (Motility)»\nتحلیل علمی: همهٔ اعضای انتروباکتریاسه گلوکز را تخمیر می‌کنند، نیترات را به نیتریت احیا می‌کنند و بیهوازی اختیاری‌اند؛ اما حرکت در همه صادق نیست، چون شیگلا، کلبسیلا و اغلب سویه‌های EIEC فاقد تاژک و غیرمتحرک‌اند. بنابراین تنها ویژگی‌ای که برای تمام اعضا صادق نیست حرکت است.\nرد سایر گزینه‌ها:\nالف) «تخمیر گلوکز» — تخمیر گلوکز ویژگی مشترک همهٔ اعضای خانواده است.\nب) «احیای نیترات به نیتریت» — احیای نیترات به نیتریت در همهٔ اعضا دیده می‌شود و اساس مثبت شدن نیتریت ادرار است.\nج) «هوازی / بی‌هوازی اختیاری» — بی‌هوازی اختیاری بودن مشخصهٔ مشترک تمام اعضاست.",
+    "rationaleEn": "Motility is not shared by all Enterobacteriaceae because Shigella, Klebsiella and most EIEC strains are non-motile; glucose fermentation, nitrate reduction and facultative anaerobiosis are universal."
+  },
+  {
+    "id": "m9-op-19",
+    "source": "olumpaye",
+    "sectionId": "ch9-s1",
+    "stemFa": "همگی باسیل‌های گرم منفی غیرتخمیری هستند، به‌جز: (پزشکی شهریور ۹۴ – قطب تبریز)",
+    "stemEn": "All of the following are non-fermenting Gram-negative bacilli, EXCEPT:",
+    "options": [
+      {
+        "fa": "کلبسیلا اکسی‌توکا (Klebsiella oxytoca)",
+        "en": "Klebsiella oxytoca"
+      },
+      {
+        "fa": "سودوموناس آئروژینوزا",
+        "en": "Pseudomonas aeruginosa"
+      },
+      {
+        "fa": "آسینتوباکتر بومانی",
+        "en": "Acinetobacter baumannii"
+      },
+      {
+        "fa": "استنوتروفوموناس مالتوفیلیا",
+        "en": "Stenotrophomonas maltophilia"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «کلبسیلا اکسی‌توکا (Klebsiella oxytoca)»\nتحلیل علمی: کلبسیلا اکسی‌توکا عضو انتروباکتریاسه و تخمیرکنندهٔ لاکتوز و گلوکز است؛ سه گزینهٔ دیگر باسیل‌های گرم‌منفی غیرتخمیری‌اند که روی TSI قلیایی/قلیایی می‌مانند. بنابراین A استثنای پرسش است.\nرد سایر گزینه‌ها:\nب) «سودوموناس آئروژینوزا» — سودوموناس آئروژینوزا اکسیداز مثبت و غیرتخمیری است.\nج) «آسینتوباکتر بومانی» — آسینتوباکتر بومانی کوکوباسیل غیرتخمیری و اکسیداز منفی است.\nد) «استنوتروفوموناس مالتوفیلیا» — استنوتروفوموناس مالتوفیلیا غیرتخمیری و اکسیداز منفی است.",
+    "rationaleEn": "Klebsiella oxytoca ferments glucose like other Enterobacteriaceae, whereas Pseudomonas, Acinetobacter and Stenotrophomonas are non-fermenting gram-negative rods."
+  },
+  {
+    "id": "m9-op-20",
+    "source": "olumpaye",
+    "sectionId": "ch9-s3",
+    "stemFa": "کدام‌یک از باکتری‌های زیر موجب سندرم اورمی همولیتیک (HUS) می‌شود؟ (پزشکی شهریور ۹۵ – قطب آزاد)",
+    "stemEn": "Which bacterium causes hemolytic uremic syndrome (HUS)?",
+    "options": [
+      {
+        "fa": "مایکوپلاسما پنومونیه",
+        "en": "Mycoplasma pneumoniae"
+      },
+      {
+        "fa": "اشرشیاکلای سروتیپ O157:H7",
+        "en": "Escherichia coli serotype O157:H7"
+      },
+      {
+        "fa": "هموفیلوس آنفولانزا سروتیپ b",
+        "en": "Haemophilus influenzae type b"
+      },
+      {
+        "fa": "کلامیدیا تراکوماتیس سرووار L1",
+        "en": "Chlamydia trachomatis LGV1"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «اشرشیاکلای سروتیپ O157:H7»\nتحلیل علمی: HUS با شیگاتوکسین سروتیپ O157:H7 (و سایر STEC) مرتبط است؛ سم به Gb3 اندوتلیال کلیه متصل شده و میکروآنژیوپاتی ترومبوتیک می‌سازد. اشریشیاکلای O157:H7 مخزن گاوی دارد و از گوشت نیم‌پز و لبنیات غیرپاستوریزه منتقل می‌شود.\nرد سایر گزینه‌ها:\nالف) «مایکوپلاسما پنومونیه» — مایکوپلاسما پنومونیه پنومونی آتیپیک می‌دهد و سم شیگا ندارد.\nج) «هموفیلوس آنفولانزا سروتیپ b» — هموفیلوس آنفولانزا سروتیپ b مننژیت و اپیگلوتیت می‌سازد.\nد) «کلامیدیا تراکوماتیس سرووار L1» — کلامیدیا تراکوماتیس سرووار L1 لنفوگرانولوم ونروم ایجاد می‌کند.",
+    "rationaleEn": "HUS is caused by Shiga toxin-producing E. coli O157:H7; Mycoplasma, Hib and Chlamydia L1 cause atypical pneumonia, meningitis/epiglottitis and lymphogranuloma venereum."
+  },
+  {
+    "id": "m9-op-21",
+    "source": "olumpaye",
+    "sectionId": "ch9-s3",
+    "stemFa": "کدام‌یک از گزینه‌های زیر جزء علائم سندرم همولیتیک اورمیک (HUS) ناشی از EHEC O157:H7 نیست؟ (پزشکی شهریور ۹۴ – قطب تبریز)",
+    "stemEn": "Which of the following is NOT part of the classic triad of HUS caused by EHEC O157:H7?",
+    "options": [
+      {
+        "fa": "لکوسیتوز (Leukocytosis)",
+        "en": "Leukocytosis"
+      },
+      {
+        "fa": "کم‌خونی همولیتیک",
+        "en": "Hemolytic anemia"
+      },
+      {
+        "fa": "نارسایی حاد کلیوی",
+        "en": "Acute renal failure"
+      },
+      {
+        "fa": "ترومبوسیتوپنی",
+        "en": "Thrombocytopenia"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «لکوسیتوز (Leukocytosis)»\nتحلیل علمی: سه‌گانهٔ کلاسیک HUS شامل آنمی همولیتیک میکروآنژیوپاتیک، ترومبوسیتوپنی و نارسایی حاد کلیوی است؛ لکوسیتوز جزء این سه‌گانه نیست، هرچند در پاسخ التهابی عمومی ممکن است دیده شود. بنابراین A پاسخ پرسش است.\nرد سایر گزینه‌ها:\nب) «کم‌خونی همولیتیک» — کم‌خونی همولیتیک با شیستوسیت یکی از اجزای سه‌گانه است.\nج) «نارسایی حاد کلیوی» — نارسایی حاد کلیه یکی از اجزای سه‌گانه است.\nد) «ترومبوسیتوپنی» — ترومبوسیتوپنی از مصرف پلاکت در میکروترومبوز ناشی می‌شود و جزء سه‌گانه است.",
+    "rationaleEn": "Leukocytosis is not part of the HUS triad, which consists of microangiopathic hemolytic anemia, thrombocytopenia and acute renal failure."
+  },
+  {
+    "id": "m9-op-23",
+    "source": "olumpaye",
+    "sectionId": "ch9-s1",
+    "stemFa": "از بیمار مبتلا به عفونت ادراری، اشرشیاکلای مولد متالوبتالاکتاماز (MBL) جداسازی شده است. کدام آنتی‌بیوتیک برای درمان مناسب‌تر است؟ (پزشکی ریفرم شهریور ۹۸ – قطب تهران)",
+    "stemEn": "A metallo-beta-lactamase (MBL)-producing E. coli is isolated from a UTI patient. Which antibiotic is appropriate?",
+    "options": [
+      {
+        "fa": "سیپروفلوکساسین (Ciprofloxacin)",
+        "en": "Ciprofloxacin"
+      },
+      {
+        "fa": "پنی‌سیلین",
+        "en": "Penicillin"
+      },
+      {
+        "fa": "ونکومایسین",
+        "en": "Vancomycin"
+      },
+      {
+        "fa": "سفیکسیم",
+        "en": "Cefixime"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «سیپروفلوکساسین (Ciprofloxacin)»\nتحلیل علمی: سویهٔ تولیدکنندهٔ MBL (متالوبتالاکتاماز مانند NDM یا VIM) پنی‌سیلین‌ها و سفالوسپورین‌ها را هیدرولیز می‌کند؛ در میان گزینه‌ها تنها سیپروفلوکساسین، فلوروکینولون فعال علیه باسیل‌های گرم‌منفی است و در صورت حساسیت در آنتی‌بیوگرام گزینهٔ منطقی محسوب می‌شود. ونکومایسین بر گرم‌منفی‌ها اثری ندارد و انتخاب نهایی باید بر آنتی‌بیوگرام استوار باشد.\nرد سایر گزینه‌ها:\nب) «پنی‌سیلین» — پنی‌سیلین توسط بتالاکتاماز (از جمله MBL) تخریب می‌شود.\nج) «ونکومایسین» — ونکومایسین گلیکوپپتید است، از غشای خارجی گرم‌منفی عبور نمی‌کند و صرفاً بر گرم‌مثبت‌ها اثر دارد.\nد) «سفیکسیم» — سفیکسیم سفالوسپورین نسل سوم است و توسط MBL/ESBL هیدرولیز می‌شود.",
+    "rationaleEn": "For an MBL-producing E. coli, ciprofloxacin is the only reasonable option listed (guided by susceptibility), since penicillins and cefixime are hydrolyzed and vancomycin is inactive against gram-negative rods."
+  },
+  {
+    "id": "m9-op-24",
+    "source": "olumpaye",
+    "sectionId": "ch9-s1",
+    "stemFa": "کدام‌یک از گروه‌های باکتریایی زیر شایع‌ترین عوامل عفونت‌های بیمارستانی محسوب می‌گردند؟ (دندانپزشکی اسفند ۹۵ – قطب تبریز)",
+    "stemEn": "Which group represents the most common causes of nosocomial (hospital-acquired) infections?",
+    "options": [
+      {
+        "fa": "استافیلوکوکوس اورئوس – انتروباکتریاسه – سودوموناس",
+        "en": "S. aureus – Enterobacteriaceae – Pseudomonas"
+      },
+      {
+        "fa": "کلبسیلا – آسینتوباکتر – کورینه‌باکتریوم جیکئوم",
+        "en": "Klebsiella – Acinetobacter – C. jeikeium"
+      },
+      {
+        "fa": "لیستریا مونوسیتوژنز – انتروباکتریاسه – کلستریدیوم دیفیسیل",
+        "en": "L. monocytogenes – Enterobacteriaceae – C. difficile"
+      },
+      {
+        "fa": "سودوموناس – استرپتوکوکوس پیوژنز – هموفیلوس آنفولانزا",
+        "en": "Pseudomonas – S. pyogenes – H. influenzae"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «استافیلوکوکوس اورئوس – انتروباکتریاسه – سودوموناس»\nتحلیل علمی: استافیلوکوکوس اورئوس، انتروباکتریاسه و سودوموناس سه گروه کلاسیک و شایع‌ترین عوامل عفونت‌های بیمارستانی‌اند. انتروباکتریاسه از طریق دست پرسنل، تجهیزات و کاتترها منتقل می‌شود و مقاومت پلاسمیدی خود را به‌سرعت گسترش می‌دهد؛ از این رو کنترل عفونت بیمارستانی بر شست‌وشوی دست، آسپسیس و سیستم تخلیهٔ بستهٔ ادراری استوار است.\nرد سایر گزینه‌ها:\nب) «کلبسیلا – آسینتوباکتر – کورینه‌باکتریوم جیکئوم» — کورینه‌باکتریوم جیکئوم عامل نادر و فرصت‌طلب است و کلبسیلا/آسینتوباکتر تنها بخشی از خانواده‌اند؛ این ترکیب شایع‌ترین گروه‌ها را پوشش نمی‌دهد.\nج) «لیستریا مونوسیتوژنز – انتروباکتریاسه – کلستریدیوم دیفیسیل» — لیستریا بیشتر منشأ غذایی دارد و کلستریدیوم دیفیسیل پس از آنتی‌بیوتیک‌درمانی مطرح است؛ ترکیب آن‌ها شایع‌ترین گروه‌های عفونت بیمارستانی نیست.\nد) «سودوموناس – استرپتوکوکوس پیوژنز – هموفیلوس آنفولانزا» — استرپتوکوکوس پیوژنز و هموفیلوس آنفولانزا بیشتر عفونت‌های جامعه‌اند، نه شایع‌ترین عوامل بیمارستانی.",
+    "rationaleEn": "S. aureus, Enterobacteriaceae and Pseudomonas are the classic most common nosocomial pathogens; the other combinations include non-representative or community-acquired organisms."
+  },
+  {
+    "id": "m9-op-25",
+    "source": "olumpaye",
+    "sectionId": "ch9-s1",
+    "stemFa": "در کشت خون بیمار ۵۵ ساله‌ای که دچار شوک سپتیک است، باسیل گرم منفی رشد می‌نماید. همه ارگانیسم‌های زیر می‌توانند عامل بیماری باشند، به‌جز: (دندانپزشکی اسفند ۹۵ – قطب تبریز)",
+    "stemEn": "Blood culture from a 55-year-old patient in septic shock grows a Gram-negative rod. All could be the cause, EXCEPT:",
+    "options": [
+      {
+        "fa": "E. coli",
+        "en": "E. coli"
+      },
+      {
+        "fa": "بوردتلا پرتوسیس (Bordetella pertussis)",
+        "en": "Bordetella pertussis"
+      },
+      {
+        "fa": "سودوموناس آئروژینوزا",
+        "en": "Pseudomonas aeruginosa"
+      },
+      {
+        "fa": "سراشیا مارسسنس",
+        "en": "Serratia marcescens"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «بوردتلا پرتوسیس (Bordetella pertussis)»\nتحلیل علمی: در کشت خون بیمار با شوک سپتیک، باسیل‌های گرم‌منفی روده‌ای مانند اشریشیاکلای، سودوموناس و سراشییا با LPS و طوفان سایتوکاینی می‌توانند شوک بسازند. بوردتلا پرتوسیس کوکوباسیل گرم‌منفی کوچک و سخت‌پس‌د است که دستگاه تنفسی را کلونیزه کرده و سیاه‌سرفه می‌سازد؛ عامل شوک سپتیک نیست، پس استثناست.\nرد سایر گزینه‌ها:\nالف) «E. coli» — اشریشیاکلای از عوامل شایع باکتریمی و شوک سپتیک گرم‌منفی است.\nج) «سودوموناس آئروژینوزا» — سودوموناس آئروژینوزا در بیماران بستری و کاتتردار عامل سپسیس است.\nد) «سراشیا مارسسنس» — سراشییا مارسسنس پاتوژن فرصت‌طلب بیمارستانی است و می‌تواند سپسیس بسازد.",
+    "rationaleEn": "B. pertussis is not a cause of septic shock; E. coli, Pseudomonas and Serratia are gram-negative rods that can produce septic shock."
+  },
+  {
+    "id": "m9-op-26",
+    "source": "olumpaye",
+    "sectionId": "ch9-s3",
+    "stemFa": "کدام گزینه در مورد EIEC و پیشگیری از اسهال مسافران (ETEC) صحیح است؟ (علوم پایه – پاتوتایپ‌های اسهال‌زای E. coli و پیشگیری اسهال مسافران)",
+    "stemEn": "Which statement about EIEC and ETEC traveler's diarrhea prophylaxis is CORRECT?",
+    "options": [
+      {
+        "fa": "EIEC دارای ژن‌های پلاسمیدی pInv و آنتی‌ژن VMA است و بیسموت ساب‌سالیسیلات در پیشگیری از ETEC کاربرد دارد",
+        "en": "EIEC carries plasmid pInv genes/VMA, and bismuth subsalicylate helps prevent ETEC diarrhea"
+      },
+      {
+        "fa": "EIEC با تولید توکسین LT اسهال آبکی ایجاد می‌کند",
+        "en": "EIEC causes watery diarrhea via LT toxin"
+      },
+      {
+        "fa": "EHEC با تخریب سلول‌های M در ایلئوم بدون توکسین عمل می‌کند",
+        "en": "EHEC acts without toxins in ileal M cells"
+      },
+      {
+        "fa": "بیسموت ساب‌سالیسیلات در درمان اسهال‌های ویروسی نیز کاملاً مؤثر است",
+        "en": "Bismuth subsalicylate is equally effective against viral diarrhea"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «EIEC دارای ژن‌های پلاسمیدی pInv و آنتی‌ژن VMA است و بیسموت ساب‌سالیسیلات در پیشگیری از ETEC کاربرد دارد»\nتحلیل علمی: EIEC با پلاسمید تهاجمی pInv و آنتی‌ژن VMA همانند شیگلا وارد کولون می‌شود؛ برای پیشگیری از اسهال مسافران ناشی از ETEC، بیسموت ساب‌سالیسیلات در غیرفعال‌سازی سم کاربرد دارد. بنابراین عبارت A که هر دو نکته را درست بیان می‌کند جامع صحیح است.\nرد سایر گزینه‌ها:\nب) «EIEC با تولید توکسین LT اسهال آبکی ایجاد می‌کند» — EIEC غیرتوکسیژنیک است و LT تولید نمی‌کند؛ اسهال آن التهابی و دیسانتری‌مانند است.\nج) «EHEC با تخریب سلول‌های M در ایلئوم بدون توکسین عمل می‌کند» — EHEC عمدتاً رودهٔ بزرگ را درگیر می‌کند و شیگاتوکسین تولید می‌کند؛ «بدون توکسین» نادرست است.\nد) «بیسموت ساب‌سالیسیلات در درمان اسهال‌های ویروسی نیز کاملاً مؤثر است» — اثر بیسموت بر اسهال ویروسی اثبات‌شده نیست و درمان اسهال ویروسی عمدتاً مایع‌درمانی است.",
+    "rationaleEn": "EIEC carries pInv/VMA like Shigella and bismuth subsalicylate helps prevent ETEC traveler's diarrhea; EIEC does not make LT, EHEC is toxigenic in the colon and bismuth is not proven for viral diarrhea."
+  },
+  {
+    "id": "m9-mb-27",
+    "source": "olumpaye",
+    "sectionId": "ch9-s1",
+    "stemFa": "،از بیمار مبتلا به عفونت ادراری اشرشیا کلای مولد متالوبتالاکتاماز جداسازی شده است کدام آنتی بیوتیک برای درمان مناسب است؟ (پزشکی ریفرم شهریور۹۸ – قطب تهران)",
+    "stemEn": "A metallo-beta-lactamase-producing E. coli has been isolated from a patient with urinary tract infection. Which antibiotic is appropriate for treatment? (Medicine refresher, Shahrivar 98 - Tehran region)",
+    "options": [
+      {
+        "fa": "سپیروفلوکساسین",
+        "en": "Ciprofloxacin"
+      },
+      {
+        "fa": "پنی‌سیلین",
+        "en": "Penicillin"
+      },
+      {
+        "fa": "ونکومایسین",
+        "en": "Vancomycin"
+      },
+      {
+        "fa": "سفکسیم",
+        "en": "Cefixime"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «سپیروفلوکساسین»\nتحلیل علمی: در این سؤال (با خواندن درست صورت: مبتلا به عفونت ادراری، اشرشیاکلای مولد متالوبتالاکتاماز)، MBL طیف وسیعی از بتالاکتام‌ها را هیدرولیز می‌کند؛ در میان گزینه‌ها سیپروفلوکساسین تنها داروی بالقوه مؤثر بر این باسیل گرم‌منفی است، مشروط به حساسیت در آنتی‌بیوگرام. پنی‌سیلین و سفیکسیم سوبسترای بتالاکتامازند و ونکومایسین روی گرم‌منفی‌ها اثری ندارد.\nرد سایر گزینه‌ها:\nب) «پنی‌سیلین» — پنی‌سیلین سوبسترای بتالاکتاماز است.\nج) «ونکومایسین» — ونکومایسین بر باسیل‌های گرم‌منفی اثری ندارد.\nد) «سفکسیم» — سفیکسیم توسط MBL تخریب می‌شود.",
+    "rationaleEn": "In MBL-producing E. coli, ciprofloxacin is the only potentially active listed agent if susceptible; penicillin and cefixime are hydrolyzed and vancomycin is inactive against gram-negatives."
+  },
+  {
+    "id": "m9-mb-28",
+    "source": "olumpaye",
+    "sectionId": "ch9-s3",
+    "stemFa": "کدام‌یک از گز ینه های زیر جزء علائم سندرم همولیتیک اورمیک ناشی از EHEC 7 H 157: O نیست؟ (پزشکی شهریور۹۴ – قطب تبریز)",
+    "stemEn": "Which of the following is NOT a symptom of hemolytic uremic syndrome caused by EHEC O157:H7? (Medicine, Shahrivar 94 - Tabriz region)",
+    "options": [
+      {
+        "fa": "لکوسیتوز",
+        "en": "Leukocytosis"
+      },
+      {
+        "fa": "کم خونی همولیتیک",
+        "en": "Hemolytic anemia"
+      },
+      {
+        "fa": "نارسایی حاد کلیوی",
+        "en": "Acute renal failure"
+      },
+      {
+        "fa": "ترومبوسایتوپنی",
+        "en": "Thrombocytopenia"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «لکوسیتوز»\nتحلیل علمی: این پرسش صورت منفی دارد و به سروتیپ O157:H7 (با خواندن درست عبارت به‌هم‌ریختهٔ صورت سؤال) اشاره می‌کند؛ سه‌گانهٔ HUS شامل آنمی همولیتیک، نارسایی حاد کلیوی و ترومبوسیتوپنی است. لکوسیتوز جزء این سه‌گانه نیست.\nرد سایر گزینه‌ها:\nب) «کم خونی همولیتیک» — کم‌خونی همولیتیک جزء سه‌گانه است.\nج) «نارسایی حاد کلیوی» — نارسایی حاد کلیوی جزء سه‌گانه است.\nد) «ترومبوسایتوپنی» — ترومبوسایتوپنی جزء سه‌گانه است.",
+    "rationaleEn": "For EHEC O157:H7 HUS, the triad is hemolytic anemia, acute renal failure and thrombocytopenia, so leukocytosis is not part of it."
+  },
+  {
+    "id": "m9-mb-29",
+    "source": "olumpaye",
+    "sectionId": "ch9-s3",
+    "stemFa": "عفونت با کدام پاتوتایپ E. coli منجر به از بین رفتن میکروویلی های مخاط روده می‌گردد؟ (پزشکی اسفند۹۷ - قطب مشهد)",
+    "stemEn": "Infection with which E. coli pathotype leads to loss of intestinal mucosal microvilli? (Medicine, Esfand 97 - Mashhad region)",
+    "options": [
+      {
+        "fa": "آنتروتوکسیژنیک (ETEC)",
+        "en": "Enterotoxigenic (ETEC)"
+      },
+      {
+        "fa": "آنترواگریگاتیو (EAEC)",
+        "en": "Enteroaggregative (EAEC)"
+      },
+      {
+        "fa": "آنترواینویسیو (EIEC)",
+        "en": "Enteroinvasive (EIEC)"
+      },
+      {
+        "fa": "آنتروپاتوژنیک (EPEC)",
+        "en": "Enteropathogenic (EPEC)"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «آنتروپاتوژنیک (EPEC)»\nتحلیل علمی: EPEC با جزیرهٔ LEE و T3SS، Tir را تزریق می‌کند؛ Tir پس از فسفریلاسیون، Nck و سپس N-WASP/ARP2/3 را فعال کرده و اکتین پلیمریزه می‌شود تا میکروویلی‌ها محو و پدستال ساخته شود. این ضایعهٔ A/E مشخصهٔ EPEC است.\nرد سایر گزینه‌ها:\nالف) «آنتروتوکسیژنیک (ETEC)» — ETEC ضایعهٔ A/E ندارد و فقط کلونیزاسیون و سم LT/ST دارد.\nب) «آنترواگریگاتیو (EAEC)» — EAEC چسبندگی تجمعی و بیوفیلم دارد، نه محو میکروویلی LEE-وابسته.\nج) «آنترواینویسیو (EIEC)» — EIEC با تهاجم و نکروز مخاط کولون عمل می‌کند.",
+    "rationaleEn": "EPEC causes microvillus effacement via A/E lesions (LEE, Tir, intimin, Nck/N-WASP/ARP2/3); ETEC, EAEC and EIEC do not efface microvilli."
+  },
+  {
+    "id": "m9-mb-30",
+    "source": "olumpaye",
+    "sectionId": "ch9-s3",
+    "stemFa": "سویه ی O157: H7 اشرشیا کلای عامل اتیولوژیک کدام‌یک از عوارض زیر است؟ (دندانپزشکی اسفند۹۷ - قطب شیراز)",
+    "stemEn": "E. coli O157:H7 is the etiologic agent of which of the following complications? (Dentistry, Esfand 97 - Shiraz region)",
+    "options": [
+      {
+        "fa": ") کولیت با غشاء کاذب",
+        "en": "Pseudomembranous colitis"
+      },
+      {
+        "fa": "سندروم اورمی همولتیک",
+        "en": "Hemolytic uremic syndrome"
+      },
+      {
+        "fa": "اسهال نوزادان",
+        "en": "Infant diarrhea"
+      },
+      {
+        "fa": "اسهال مسافرین",
+        "en": "Traveler's diarrhea"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «سندروم اورمی همولتیک»\nتحلیل علمی: سروتیپ O157:H7 از STEC است و شیگاتوکسین آن پس از اتصال به Gb3 روی اندوتلیوم گلومرول، میکروترومبوز و سه‌گانهٔ آنمی همولیتیک، ترومبوسیتوپنی و نارسایی کلیه (سندرم اورمی همولتیک) می‌سازد.\nرد سایر گزینه‌ها:\nالف) «کولیت با غشای کاذب» — کولیت با غشای کاذب از کلستریدیوم دیفیسیل (توکسین A/B) است.\nج) «اسهال نوزادان» — اسهال نوزادان بیشتر با EPEC مرتبط است.\nد) «اسهال مسافرین» — اسهال مسافران با ETEC مرتبط است.",
+    "rationaleEn": "E. coli O157:H7 (STEC) is the etiologic agent of HUS through Shiga toxin; pseudomembranous colitis, infant diarrhea and traveler's diarrhea belong to C. difficile, EPEC and ETEC."
+  },
+  {
+    "id": "m9-mb-31",
+    "source": "olumpaye",
+    "sectionId": "ch9-s3",
+    "stemFa": "سندرم همولیتیک اورمیک (HUS) با کدام فاکتور بیماری زایی باکتری‌ها مرتبط است؟ (دندانپزشکی شهریور۹۹ - کشوری)",
+    "stemEn": "Hemolytic uremic syndrome (HUS) is associated with which bacterial virulence factor? (Dentistry, Shahrivar 99 - National)",
+    "options": [
+      {
+        "fa": "لیپوپلی ساکارید",
+        "en": "Lipopolysaccharide"
+      },
+      {
+        "fa": "ادما فاکتور",
+        "en": "Edema factor"
+      },
+      {
+        "fa": "تهاجم باکتری",
+        "en": "Bacterial invasion"
+      },
+      {
+        "fa": "شیگا توکسین",
+        "en": "Shiga toxin"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «شیگا توکسین»\nتحلیل علمی: شیگاتوکسین (Stx1/Stx2) عامل کلیدی HUS است؛ زیرواحد A با دپوریناسیون 28S rRNA سنتز پروتئین اندوتلیال را متوقف کرده و با آسیب اندوتلیوم، میکروآنژیوپاتی ترومبوتیک می‌سازد. نتیجهٔ آن مصرف پلاکت، آنمی همولیتیک و نارسایی کلیوی است.\nرد سایر گزینه‌ها:\nالف) «لیپوپلی ساکارید» — لیپوپلی‌ساکارید با TLR4 التهاب و شوک می‌سازد اما سه‌گانهٔ HUS را ایجاد نمی‌کند.\nب) «ادما فاکتور» — ادما فاکتور آنتراکس (آدنیلات سیکلاز وابسته به کالمودولین) ادم می‌سازد.\nج) «تهاجم باکتری» — تهاجم باکتری در EIEC/شیگلا دیسانتری التهابی می‌دهد و معمولاً به HUS نمی‌رسد.",
+    "rationaleEn": "HUS is linked to Shiga toxin, which depurinates 28S rRNA and damages endothelium; LPS, edema factor and invasion do not produce the HUS triad."
+  },
+  {
+    "id": "m9-mb-32",
+    "source": "olumpaye",
+    "sectionId": "ch9-s3",
+    "stemFa": "کدام عبارت زیر از خصوصیات اشریشیا کلی انتروپاتوژن (EPEC) محسوب می‌شود؟ (علوم پایه دندانپزشکی خرداد۱۴۰۰ - میان دوره کشوری)",
+    "stemEn": "Which of the following is a characteristic of enteropathogenic E. coli (EPEC)? (Basic Sciences, Dentistry, Khordad 1400 - National midterm)",
+    "options": [
+      {
+        "fa": "اگزوتوکسین حساس به حرارت تولید می‌کند.",
+        "en": "Produces a heat-labile exotoxin."
+      },
+      {
+        "fa": "خاصیت تهاجمی به سلول اپی‌تلیال مخاط روده دارد.",
+        "en": "Has invasive properties against intestinal epithelial cells."
+      },
+      {
+        "fa": "باعث ایجاد ضایعات فنجانی شکل می‌شود.",
+        "en": "Causes cup-shaped lesions."
+      },
+      {
+        "fa": "عامل مهم اسهال مسافرتی است.",
+        "en": "Is an important cause of traveler's diarrhea."
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «باعث ایجاد ضایعات فنجانی شکل می‌شود.»\nتحلیل علمی: EPEC با LEE و T3SS، Tir و اینتیمین را به کار می‌گیرد و پدستال فنجانی‌شکل با محو میکروویلی می‌سازد؛ بنابراین گزینهٔ ج صحیح است.\nرد سایر گزینه‌ها:\nالف) «اگزوتوکسین حساس به حرارت تولید می‌کند.» — اگزوتوکسین حساس به حرارت (LT) ویژگی ETEC است.\nب) «خاصیت تهاجمی به سلول اپی‌تلیال مخاط روده دارد.» — تهاجم به اپیتلیوم مشخصهٔ EIEC (و شیگلا) است، نه EPEC.\nد) «عامل مهم اسهال مسافرتی است.» — اسهال مسافرتی به ETEC نسبت داده می‌شود.",
+    "rationaleEn": "EPEC forms pedestal (cup-like) lesions through A/E; LT production, epithelial invasion and traveler's diarrhea belong to ETEC, EIEC and ETEC."
+  },
+  {
+    "id": "m9-mb-33",
+    "source": "olumpaye",
+    "sectionId": "ch9-s2",
+    "stemFa": "در ایجاد پوسیدگی دندان، به عنوان یک عفونت باکتریایی، کدام‌یک از قندهای زیر به علت پاکسازی دهانی (Oral clearance) کندتر نقش مهم تری دارد؟ (دندانپزشکی شهریور۹۶ - قطب مشهد)",
+    "stemEn": "In the development of dental caries as a bacterial infection, which of the following sugars plays a more important role due to slower oral clearance? (Dentistry, Shahrivar 96 - Mashhad region)",
+    "options": [
+      {
+        "fa": "فروکتوز",
+        "en": "Fructose"
+      },
+      {
+        "fa": "سوکروز",
+        "en": "Sucrose"
+      },
+      {
+        "fa": "گلوکز",
+        "en": "Glucose"
+      },
+      {
+        "fa": "لاکتوز",
+        "en": "Lactose"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «سوکروز»\nتحلیل علمی: استرپتوکوکوس موتانس از سوکروز با گلوکوزیل‌ترانسفرازها، گلوکان نامحلول چسبنده می‌سازد که پلاک را مستحکم و پاکسازی دهانی را کند می‌کند؛ سوکروز دی‌ساکارید (گلوکز+فروکتوز) است و اسید تولیدی آن مینای دندان را دمینرالیزه می‌کند. مونوساکاریدها سریع‌تر پاک می‌شوند و پیش‌ساز گلوکان نیستند.\nرد سایر گزینه‌ها:\nالف) «فروکتوز» — فروکتوز مونوساکارید است، سریع پاک می‌شود و گلوکان نمی‌سازد.\nج) «گلوکز» — گلوکز مونوساکارید با پاکسازی سریع است.\nد) «لاکتوز» — لاکتوز دی‌ساکارید است اما برای تخمیر به بتاگالاکتوزیداز نیاز دارد و کمتر پوسیدگی‌زاست.",
+    "rationaleEn": "Sucrose is the most cariogenic sugar because mutans streptococci convert it into sticky insoluble glucan, slowing oral clearance and sustaining acid production; fructose, glucose and lactose are less cariogenic."
+  },
+  {
+    "id": "m9-mb-34",
+    "source": "olumpaye",
+    "sectionId": "ch9-s3",
+    "stemFa": "کدام‌یک از موارد زیر در مورد اشرشیا کلای غلط است؟ (پزشکی اسفند۹۴ – قطب آزاد)",
+    "stemEn": "Which of the following statements about E. coli is FALSE? (Medicine, Esfand 94 - Azad region)",
+    "options": [
+      {
+        "fa": "هیچکدام از اعضای این ارگانیسم موجب بروز اسهال نمی‌شوند.",
+        "en": "None of the members of this organism cause diarrhea."
+      },
+      {
+        "fa": "شایع ترین عامل عفونت های ادراری است.",
+        "en": "It is the most common cause of urinary tract infections."
+      },
+      {
+        "fa": "از عوامل بروز عفونت در محل های زخم و جراحی و سپتی سمی است.",
+        "en": "It is a cause of wound and surgical site infections and septicemia."
+      },
+      {
+        "fa": "در محیط کشت EMB، جلای فلزی تولید می‌کند.",
+        "en": "On EMB culture medium, it produces a metallic green sheen."
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «هیچکدام از اعضای این ارگانیسم موجب بروز اسهال نمی‌شوند.»\nتحلیل علمی: این پرسش عبارت غلط دربارهٔ اشریشیاکلای را می‌خواهد؛ چندین پاتوتایپ (ETEC، EPEC، EHEC، EIEC، EAEC و DAEC) اسهال می‌سازند، بنابراین A نادرست است. سایر عبارات ویژگی‌های درست این باکتری را بیان می‌کنند.\nرد سایر گزینه‌ها:\nب) «شایع ترین عامل عفونت های ادراری است.» — این عبارت درست است؛ UPEC شایع‌ترین عامل عفونت ادراری است.\nج) «از عوامل بروز عفونت در محل های زخم و جراحی و سپتی سمی است.» — این عبارت درست است؛ اشریشیاکلای عامل عفونت زخم و جراحی و سپتی‌سمی (SEPEC) است.\nد) «در محیط کشت EMB، جلای فلزی تولید می‌کند.» — این عبارت درست است؛ روی EMB جلای فلزی سبز ساخته می‌شود.",
+    "rationaleEn": "The false statement is A, since several E. coli pathotypes cause diarrhea; E. coli is indeed the top UTI agent, a wound/sepsis pathogen and produces metallic green sheen on EMB."
+  },
+  {
+    "id": "m9-mb-36",
+    "source": "olumpaye",
+    "sectionId": "ch9-s3",
+    "stemFa": "کدام‌یک از پاتوتیپ های اشرشیا کلای باعث ایجاد اسهال خونی حجیم می‌شود؟ (دندانپزشکی اسفند۹۴ - قطب شیراز)",
+    "stemEn": "Which E. coli pathotype causes gross bloody diarrhea? (Dentistry, Esfand 94 - Shiraz region)",
+    "options": [
+      {
+        "fa": "EPEC",
+        "en": "EPEC"
+      },
+      {
+        "fa": "ETEC",
+        "en": "ETEC"
+      },
+      {
+        "fa": "STEC",
+        "en": "STEC"
+      },
+      {
+        "fa": "UPEC",
+        "en": "UPEC"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «STEC»\nتحلیل علمی: STEC/EHEC با شیگاتوکسین و ضایعهٔ A/E در کولون، کولیت هموراژیک (اسهال خونی) و در مواردی HUS می‌دهد؛ بنابراین پاسخ C است.\nرد سایر گزینه‌ها:\nالف) «EPEC» — EPEC اسهال آبکی نوزادان می‌دهد.\nب) «ETEC» — ETEC اسهال آبکی مسافران می‌دهد.\nد) «UPEC» — UPEC عفونت ادراری و پیلونفریت می‌سازد، نه اسهال.",
+    "rationaleEn": "STEC causes hemorrhagic colitis (bloody diarrhea) and HUS; EPEC and ETEC cause watery diarrhea and UPEC causes UTI."
+  },
+  {
+    "id": "m9-moved-m14-mb-13",
+    "source": "olumpaye",
+    "sectionId": "ch14-s3",
+    "stemFa": "در یک مهدکودک از مدفوع خونی8 کودک3 تا5 ساله سویه O157:H7 اشریشیا کلی جدا شده است. این کودکان در معرض خطر ابتلا به کدام‌یک از بیماری های زیر می‌باشند؟ (علوم پایه دندانپزشکی آبان۱۴۰۰ - کشوری)",
+    "stemEn": "In a kindergarten, E. coli O157:H7 was isolated from the bloody stool of 8 children aged 3-5 years. Which of the following diseases are these children at risk of? (Basic Dental Sciences, Aban 1400 - National)",
+    "options": [
+      {
+        "fa": "سندروم اورمی همولیتیک",
+        "en": "Hemolytic uremic syndrome"
+      },
+      {
+        "fa": "بوتولیسم کودکان",
+        "en": "Infant botulism"
+      },
+      {
+        "fa": "سنگ های کلیوی",
+        "en": "Kidney stones"
+      },
+      {
+        "fa": "مدفوع آب برنجی",
+        "en": "Rice-water stool"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «سندروم اورمی همولیتیک»\nتحلیل علمی: اشریشیا کلی O157:H7 با توکسین شیگا خطر سندرم همولیتیک اورمیک (کم‌خونی همولیتیک، ترومبوسیتوپنی، نارسایی کلیه) را افزایش می‌دهد.\nرد سایر گزینه‌ها:\nب) «بوتولیسم کودکان» — بوتولیسم کودکان به اسپور در عسل مربوط است، نه O157.\nج) «سنگ های کلیوی» — سنگ کلیه در این زمینه کلاسیک نیست.\nد) «مدفوع آب برنجی» — مدفوع آب برنجی از وبا است، نه O157 که مدفوع خونی می‌دهد.",
+    "rationaleEn": "E. coli O157:H7 is a risk for hemolytic uremic syndrome."
+  }
+]

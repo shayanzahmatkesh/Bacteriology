@@ -1,0 +1,4435 @@
+# EXTRACTED SOURCE BUNDLE — CHAPTER 01
+
+
+======================================================================
+## SLIDE SOURCE: History of Microbiology_play_farsi.pptx
+======================================================================
+--- Slide 1 ---
+History of Microbiology
+تاریخچه ای از علم میکروب شناسی
+
+--- Slide 2 ---
+History of microbiology
+Microbe:
+Micro (French): minute
+Bios (Greek): life
+Microbe is a term for tiny creatures that individually are too small to be seen with the unaided eye.
+Simple in structure,
+Usually small in size
+Neither plants nor animals
+They include bacteria, algae, fungi, protozoa, and viruses
+[Notes Slide 2]: ended
+the arguments that unheated air or the infusions themselves contained
+a “vital force” necessary for spontaneous generation.
+
+--- Slide 3 ---
+History of microbiology
+They are the oldest (250 million) form of life on earth.
+Without microbes, we couldn’t eat or breathe.
+Without us, they’d probably be just fine.
+Microbes are in the air we breathe, the ground we walk on, the food we eat—they're even inside us!
+We couldn't digest food without them, animals couldn't, either.
+Without microbes, plants couldn't grow, garbage wouldn't decay
+Without them, our planet wouldn't survive as we know it!
+[Notes Slide 3]: chlorinated lime - a white powder comprised of calcium hydroxide and chloride and hypochlorite and used to bleach and/or disinfect
+
+--- Slide 4 ---
+History of microbiology: Luminaries of Microbiology
+Microbiology as a science was born in 1674 when Antony van Leeuwenhoek (1632–1723), an inquisitive Dutch drapery merchant, peered at a drop of lake water through a glass lens that he had carefully ground.
+What he observed through this simple magnifying glass was undoubtedly one of the most startling and amazing sights that humans have ever beheld.
+As van Leeuwenhoek wrote in a letter to the Royal Society of London, he saw
+
+--- Slide 5 ---
+History of microbiology
+Antonie van Leeuwenhoek (1632-1723): Microorganisms first seen & described by the Dutch lens-maker
+devised simple microscopes capable of giving magnifications of c. x300.
+He observed & described microorganisms (bacteria & protozoa) as ‘animalcules’
+He made the first accurate drawings of various types of bacteria
+
+--- Slide 6 ---
+Francesco Redi (1626-1697)
+Until the second half of the nineteenth century, most scientists believed in the theory of spontaneous generation or abiogenesis: life from non-living materials
+He tried to disprove this theory
+Jars filled with decaying meat with & without sealing them
+No maggots in the sealing jars
+[Notes Slide 6]: On multivariable analysis, stress, socioeconomic status, smoking, H pylori infection, and use of nonsteroidal anti-inflammatory drugs were independent predictors of ulcer.
+
+--- Slide 7 ---
+History of microbiology
+Louis Pasteur: (1822-1895)
+father of medical microbiology
+In 1862 suggested: mild heating to 62.8 C for 30 min enough to destroy undesirable organisms without ruining the taste of products, the process called Pasteurization
+Coined the terms: microbiology, aerobic, anaerobic
+Development of vaccines against: rabies & anthrax
+Disproved the theory of spontaneous germination
+
+--- Slide 8 ---
+Louis Pasteur: disprove the theory of Spontaneous generation
+swan-necked flasks
+
+--- Slide 9 ---
+History of microbiology
+John Tyndall (1820-1893)
+Discovered highly resistant bacterial structure, later known as endospore
+Tyndall concluded that some microorganisms could exist in two forms: a cell that is readily killed by boiling, and one that is heat resistant
+Prolonged boiling or intermittent heating: necessary to kill these spores, to make the infusion completely sterilized, a process known as Tyndallisation
+Tyndallization process can be used to destroy spores.
+
+--- Slide 10 ---
+History of microbiology
+Tyndallization essentially consists of heating the substance for 15 minutes for three days in a row (usually by boiling it).
+On the second day most of the spores that survived the first day will have germinated into bacterial cells.
+These cells will be killed by the second day's heating.
+The third day kills bacterial cells from late-germinating spores. Generally effective but not 100% certified.
+
+--- Slide 11 ---
+History of microbiology: Koch′s postulates
+Robert Koch (1843-1910)
+Demonstrated the role of bacteria in causing disease
+Perfected the technique of isolating bacteria in pure culture
+In 1877: anthrax was caused by Bacillus anthracis and that the usual means of transmission in animals was by means of resistant spores.
+1882 : Koch identifies the causative agent of tuberculosis.
+1884: Koch states Koch’s postulates
+
+--- Slide 12 ---
+Koch's postulates
+
+--- Slide 13 ---
+Robert Koch
+Robert Koch:
+Developed the ‘streak plate method’: establishment of pure-culture technique
+Koch demonstration proved: one kind of bacterium in pure culture could be obtained from a sample containing a mixture of microbes
+
+--- Slide 14 ---
+History of microbiology
+Edward Jenner (1749-1823)
+In 1798 he developed the first vaccination
+Milkmaids exposed to cowpox did not succumb to smallpox
+
+--- Slide 15 ---
+On May 14, 1796, Jenner took fluid from a cowpox blister and scratched it into the skin of James Phipps, an eight-year-old boy. A single blister rose up on the spot, but James soon recovered.
+On July 1, Jenner inoculated the boy again, this time with smallpox matter, and no disease developed. The vaccine was a success
+
+--- Slide 16 ---
+History of microbiology
+Ignaz Semmelweiz (1818-1865)
+A physician in Hungary in1840 in the obstetrics in hospital
+Puerperal fever much higher in the portion of the ward covered by the physicians, as compared to that in another area of the ward that operated by midwives
+Midwives were frequent hand washers, but physicians not
+Advocated frequent hand washing with chlorinated lime between the treatment of patients to prevent the spread of infection
+
+--- Slide 17 ---
+History of microbiology
+Lord Joseph Lister: Father of antiseptic surgery
+Concluded: wound infections due to microorganisms
+Devised a method to destroy microorganisms in the operation theatre by spraying a fine mist of carbolic acid (phenol) into the air
+
+--- Slide 18 ---
+History of microbiology
+Richard Petri (1887)
+Developed the Petri dish (plate), a container used for solid culture media
+Fanne Hesse (1850-1934)
+Koch assistant: proposed the use of agar in culture media
+Better than gelatin, because of its higher melting point (96C) and solidifying points (40-45 C)
+
+--- Slide 19 ---
+Paul Ehrlich (1854-1915)
+1908 Paul Ehrlich develops the drug Salvarsan to treat syphilis, thereby starting the use of chemotherapy to treat diseases
+Chemotherapy: treatment of disease with chemical substances
+The Nobel Prize in Physiology or Medicine 1908
+
+--- Slide 20 ---
+History of microbiology
+Alexander Fleming (1881-1955)
+Discovered penicillin from penicillium notatum destroy several pathogenic bacteria
+Accidental discovery of penicillin:
+Fleming noticed that one culture was contaminated with a fungus, and that the colonies of Staphylococci immediately surrounding the fungus had been destroyed, whereas other Staphylococci colonies farther away were normal
+The Nobel Prize in Physiology or Medicine 1945
+
+--- Slide 21 ---
+History of microbiology
+Gerhard Domagk (1895-1964)
+He found the sulfonamide (Prontosil) to be effective against Streptococcus, and treated his own daughter with it, saving her the amputation of an arm.
+In 1939, Domagk received the Nobel Prize in Medicine for this discovery, the first drug effective against bacterial infections.
+
+--- Slide 22 ---
+History of microbiology
+Barry James Marshall, born 1951) is an Australian physician, Nobel Prize laureate in Physiology or Medicine.
+Marshall & Robin Warren showed that the bacterium Helicobacter pylori (H. pylori) is the cause of most peptic ulcers, reversing decades of medical doctrine holding that ulcers were caused by stress, spicy foods, and too much acid. This discovery has allowed for a breakthrough in understanding a causative link between Helicobacter pylori infection and stomach cancer.
+
+--- Slide 23 ---
+Research in continue...
+Deep focus in research of microbiology is on the:
+Microbiome (mostly gut microbiota) and their composition with
+Obesity
+Autism
+Inflammatory diseases like:
+Multiple sclerosis
+Inflammatory bowel disease (IBD)
+Asthma
+
+--- Slide 24 ---
+`
+Thank you
+
+======================================================================
+## SLIDE NOTES (all_slides_notes.txt): History of Microbiology_play_farsi.pptx
+======================================================================
+--- اسلاید 8 ---
+ended
+the arguments that unheated air or the infusions themselves contained
+a “vital force” necessary for spontaneous generation.
+
+--- اسلاید 16 ---
+chlorinated lime - a white powder comprised of calcium hydroxide and chloride and hypochlorite and used to bleach and/or disinfect
+
+--- اسلاید 22 ---
+On multivariable analysis, stress, socioeconomic status, smoking, H pylori infection, and use of nonsteroidal anti-inflammatory drugs were independent predictors of ulcer.
+
+======================================================================
+## SLIDE SOURCE: Classification_play-farsi (3).pptx
+======================================================================
+--- Slide 1 ---
+Taxonomy of bacteria
+طبقه بندی باکتریها
+[Notes Slide 1]: Subcategory
+
+--- Slide 2 ---
+Microbe definition
+Microbe:
+Micro (French): minute
+Bios (Greek): life
+Microbe is a term for tiny creatures that individually are too small to be seen with the unaided eye.
+Simple in structure,
+Usually small in size
+Neither plants nor animals
+They include bacteria, algae, fungi, protozoa, and viruses
+[Notes Slide 2]: Importance: provides central framework for organizing our current understanding of microorganisms and providing appropriate terminology for effectively using and communicating this knowledge.
+
+--- Slide 3 ---
+Taxonomy
+Taxonomy: scientific classification of organisms into specially named groups based on either shared characteristics or on the evolutionary relationships
+[Notes Slide 3]: For example, isolation of E.coli from a clinical speciemen should bring the same concepts and details in clinician's and laboratory technician's minds.
+
+--- Slide 4 ---
+Taxonomy of microorganisms
+Taxonomy: establish a universal language of communication used by scientists and microbiologists around the world
+[Notes Slide 4]: Tripod
+
+--- Slide 5 ---
+Importance of microorganism ́s taxonomy
+For example: diagnostic laboratory must be able to communicate with the clinician in terms of bacterial nomenclature.
+If the system is so confused and rapidly changing then this will be unworkable.
+[Notes Slide 5]: The classification system is hierarchic and consists of the following taxa designations:
+
+--- Slide 6 ---
+Taxonomy
+Classification
+Nomenclature
+Identification
+Provides a consistent means to classify, name & identify organisms
+In diagnostic microbiology: classification, nomenclature & identification of microorganisms play a central role in providing accurate and timely diagnosis of infectious diseases
+[Notes Slide 6]: Archaebacteria is used in the bioleaching of minerals and in the production of gobar gas which is used as fuel, such as Methanobacterium
+
+--- Slide 7 ---
+Taxonomy: classification
+Classification: organization of microorganisms that share similar morphologic, physiologic & genetic traits into specific groups
+Classification system:
+Species
+Genus (composed of similar species)
+Family (composed of similar genera)
+Order (composed of similar families)
+Class (composed of similar orders)
+phylum (composed of similar classes)
+Kingdom (composed of similar division or phylum): Prokaryotes
+Prokaryotes
+Archaea
+Eukaryotes
+Prokaryotes
+Bacteria
+Gracilicutes
+Scotobacteria
+Eubacteria
+Entrobacteriaceae
+Escherichia
+Coli
+Example
+
+--- Slide 8 ---
+Taxonomy: Classification
+Organisms fall into three Domains based on type of cell organization & function:
+Prokaryotes (bacteria): relatively small size (1 μm) in diameter & absence of a nuclear membrane. DNA is circular, & a single chromosome. Nucleoid is a specialized region of cell containing DNA.
+Eukaryotes (fungi, algea, protozoa, [microbial eukaryotes- protists], animal cells & plants): the true nucleus, membrane bound organelles, microtubules & microfilaments ; a complex structure unlike that found in prokaryotes
+Archaeobacteria ( not encountered in clinical microbiology)
+
+--- Slide 11 ---
+Classification system
+Species: the most basic taxonomic group
+Species: Collection of bacterial strains share many common physiologic & genetic features
+Subspecies: share specific but relatively minor characteristics (subsp. or ssp.): under certain circumstances (epidemic) important to distinguish between strains of a given species
+Example: more than 130 serogroups of Vibrio cholerae based on antigen O, only O1 & O139 serogroups cause epidemic & pandemic cholera.
+
+--- Slide 13 ---
+Classification system
+Genus (plural: genera):
+Comprises different species, have several important features in common but differ sufficiently to still maintain their status as individual species
+Example: Staphylococcus aureus, Staphylococcus epidermidis, Staphylococcus saprophyticus
+
+--- Slide 14 ---
+Taxonomy: nomenclature
+Nomenclature
+Naming of microorganisms according to established rule & guidelines, provides the accepted labels by which organisms universally recognized
+Every organism has a scientific label consisting of two parts;
+Genus designation which is always capitalized,
+Species designation never capitalized
+Both printed in italics or underlined in script
+For example: Streptococcus pneumoniae or S. pneumoniae
+
+--- Slide 16 ---
+Taxonomy: identification
+Identification:
+Bacterial identification: process by which a bacterial′s key features are described
+After these features established: the profile compared with those of other previously characterized microorganisms; organism in question can be classified within the most appropriate taxa
+
+--- Slide 17 ---
+Taxonomy : identification
+Identification methods:
+Variety of methods are used to establish a microorganisms identity:
+Genotypic characteristics: relate to an organisms genetic makeup,
+Phenotypic characteristics: based on features beyond the genetic level & include readily observable characteristics
+In diagnostic microbiology laboratory: accomplished by testing each bacterial culture for a variety of metabolic characteristics
+Comparing the results with those listed in established charts
+
+--- Slide 18 ---
+Phenotypic tests: biochemical tests
+
+--- Slide 19 ---
+`
+Phenotypic criteria examples
+principles
+Macroscopic morphology
+Include the size, texture & pigmentation of bacterial colonies (unaided eye)
+Microscopic morphology
+Size, shape, intracellular inclusions, arrangement of cells observed with microscopic magnification
+Staining characteristics
+Gram stain for bacteria critical criterion for identification
+Environmental requirement
+Ability: grow at various tmp, presence of oxygen, various pH levels, presence of salt
+Nutritional requirements
+Ability: utilize various carbon & nitrogen sources as nutritional substances
+Resistance profiles
+Inherent resistance to specific antibiotics, heavy metals
+Antigenic properties
+Establishment of profiles of microorganisms by various serologic & immunologic methods
+Subcellular properties
+Cell wall component, components of cell membrane, enzymatic content of microbial cell
+Genotypic criteria examples
+Principles
+DNA base composition ratio
+G+C content
+Nucleic acid base sequence analysis
+Order of bases along a strand of DNA is known as base sequence
+
+--- Slide 20 ---
+Bacterial genotyping
+
+--- Slide 21 ---
+`
+Thank you
+
+======================================================================
+## SLIDE NOTES (all_slides_notes.txt): Classification_play-farsi (3).pptx
+======================================================================
+--- اسلاید 3 ---
+Subcategory
+
+--- اسلاید 4 ---
+Importance: provides central framework for organizing our current understanding of microorganisms and providing appropriate terminology for effectively using and communicating this knowledge.
+
+--- اسلاید 5 ---
+For example, isolation of E.coli from a clinical speciemen should bring the same concepts and details in clinician's and laboratory technician's minds.
+
+--- اسلاید 6 ---
+Tripod
+
+--- اسلاید 7 ---
+The classification system is hierarchic and consists of the following taxa designations:
+
+--- اسلاید 8 ---
+Archaebacteria is used in the bioleaching of minerals and in the production of gobar gas which is used as fuel, such as Methanobacterium
+
+======================================================================
+## دوره 52: جلسه 1 باکتری‌شناسی.pdf (pages=ALL)
+======================================================================
+--- Page 1 ---
+جلسه
+١ 
+باکتری
+شناسی استاد پژند 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+علوم پزشکی سمنا
+ن
+ 
+گروه جزوه
+نویسی دوره 
+ ٢٥
+پزشکی 
+ 
+ فاطمه جوهری فرد/مریم زارعی
+
+--- Page 2 ---
+جلسه
+١ 
+باکتری
+شناسی استاد پژند | گروه جزوه
+نویسی دوره 
+ ٢٥
+پزشکی 
+ 
+ ١
+ 
+طبقه
+بندی باکتری
+ _ا هtaxonomy of bacteria
+ 
+ 
+taxonomy
+ یا علم طبقه
+بندی: 
+ علم
+طبقه
+بندی علمی موجودات به گروه
+هایی با نام 
+های خاص بر اساس ویژگی 
+های مشترک یا 
+بر اساس رو 
+ابط تکاملی
+ 
+است. تاکسونومی و 
+سیله
+ای ثابت برای طبقه
+بندی
+، نام
+گذاری و شناسایی ارگانیسم
+ها فراهم می 
+کند و 
+برای آ 
+سان کردن مطالعه انجام می
+شود.
+ 
+
+ نکته اضافه از جزوه دوره
+: ٩٤
+ارگانیسم
+ها )چه بزرگ جثه
+ها و چه میکروارگانیسم 
+ها( در گروه
+های مشخص بر مبنای 
+خصوصیات مشترک یا ویژگی 
+های تکاملی
+ و 
+یا ارتباط
+ ات
+تکاملی مشترک طبقه
+بندی می
+شوند. بنابراین، معیار ما برای علم 
+taxonomy
+ طبقه
+بندی موجودات براساس یک سری خصوصیات یا ریشه
+های تکاملی مشترک در گروه
+های مشترک می
+باشد
+؛ 
+طبقه بندی باکتری
+ها )در اصل taxonomy
+ 
+ یا معیار طبقه
+بندی باکتری 
+ها( جزء مباحث پایه
+ای در 
+زمینه میکروب
+شناسی و 
+باکتری
+شناسی محسوب می
+شود. 
+برای درک بهتر این موضوع به این مثال توجه کنید. مثلا
+ یک 
+گونه یا 
+ species
+ به نامpanthera pardus
+ که از پلنگ
+سانان 
+می
+باشد را در نظر 
+بگیرید
+؛ 
+این گونه متعلق به genus
+ 
+ یا جنسی به نامpanthera
+ 
+ است. این جنس نیز متعلق به خانواده
+Felidae
+ یا گربه
+سانان می
+باشد. در ادامه، این خانواده هم به order
+ 
+ ٔیا راستەcarnivora
+ یا گوشت
+خواران تعلق دارد
+، carnivora
+ 
+ از نیزclass
+ 
+ یا زیرشاخهmammalia
+ یا پستانداران می
+باشد. این calss
+ 
+ نیز به
+شاخه
+ chordata
+ یا مهره
+داران برمی
+گردد. در آخر
+ 
+ هم
+این 
+شاخه
+ 
+نیز از kingdom
+ 
+ یا سلسلۀ حیوانات یاanimalia
+ است. حیوانات هم ه ̧نطور که می
+دانید، به domain
+ 
+ یا دامنه
+یوکاریوت
+ها برمی
+ د. نگرد
+آنچه در طبقه
+بندی اهمیت دارد قسمت بالایی هرم )که domain
+ های
+یوکاریوت، پروکاریوت و آرکوباکتریال قرار دارد( و سه طبقه 
+پایین )یعنی 
+گونه
+، 
+جنس و خانواده( می
+باشد. 
+ پس با این حساب، معنایtaxonomy
+ این است که ما ارگانیسم
+ها 
+را 
+)چه 
+بزرگ جثه
+ها و چه میکروارگانیسم
+ ها(
+در گروه
+های مشخصی که اسم 
+مشخصی نیز 
+دارند، بر مبنای یک سری خصوصیات ظاهری یا مورفولوژیک، 
+ویژگی
+های فیزیولوژیک و ویژگی
+های ژنتیکی مشترک طبقه
+بندی کنیم. 
+ 
+علم تاکسونومی از سه شاخه یا پایه تشکیل شده است
+: 
+١. 
+طبقه
+بندیClassification 
+ 
+نام .٢
+گذاریnomenclature 
+ 
+٣. 
+تعیین هویت identification
+ 
+ 
+اهمیت علم تاکسونومی این است که وقتی ریشه
+های مشترک موجودات را 
+در گروه
+های مشخص
+ی 
+قرار می
+دهیم، 
+زبان مشترکی برای ایجاد ارتباط میان 
+محققان، میکربیولوژیست
+ها، دانشمندان و جانور
+شناسان برقرار می
+شود. از 
+این جهت که زمانی که درمورد یک گونه جاندار 
+ ان
+بحث می
+کنند، ویژگی 
+های 
+خاصی در ذهن شنونده تداعی می
+شود. در علم میکروب
+شناسیِ 
+ 
+تشخیصی 
+نیز این علم بسیار ارزشمند است.
+
+--- Page 3 ---
+جلسه
+١ 
+باکتری
+شناسی استاد پژند | گروه جزوه
+نویسی دوره 
+ ٢٥
+پزشکی 
+ 
+ ٢
+ 
+هدف علم تاکسونومی:
+ 
+هدف از علم تاکسونومی این اس
+ت که 
+با استفاده از این سه شاخه که نام برده شد، هرچه سریع
+تر، با 
+دقت بیشتر و در یک زمان مشخص ارگانیسم
+ها را مورد بررسی قرار ده
+یم
+. برای مثال برای تشخیص چیستی یک گونه باکتری، 
+ابتدا آن را کشت داده و رنگ
+آمیزی می
+کنیم. برفرض مثال مشخص می
+شود که این باکتری گرم مثبت است )این ویژگی به 
+identification
+ 
+ آن باکتری در علمtaxonomy
+ برمی
+گردد(. دانسنت این ویژگی به ما کمک می
+کند که بفهمیم برای این باکتری 
+از چه آنتی بیوتیک
+هایی باید استفاده کنیم
+. 
+از ویژگی
+های این سیستم این است که باید stable
+ 
+ باشد و دچار تغییرات زیاد و
+متعدد نشود 
+تا مشکلاتی از قبیل تغییر کردن نوع یا نام جاندار، پیش نیاید
+. 
+
+ مثال بالینی
+جزوه 
+دوره 
+ ٩٤
+)ارتباط بین پزشک و آزمایشگاه(:
+ 
+برفرض Èونه
+ای از مایع مغزی نخاعی یا CSF
+ 
+ یک کودک بی ̧ر
+تهیه کردیم و از آنجایی که کار با این Èونه مایع، در شرایط emergency
+ انجام می
+شود )برای مثال ممکن است فرد به مننژیت 
+مبتلا شده باشد و تشخیص و درمان باید فورا صورت بگیرد( و فرصت رنگ 
+آمیزی یا کشت وجود ندارد، از آن یک لام تهیه 
+می
+شود و مشخصا دیده می
+شود که یک سری دیپلوکوک
+ها یا کوکسی
+های دوتایی وجود دارند؛ با مشاهده چنین لامی، پزشک 
+معالج حدس می
+زند که ممکن است باکتری از نوع استرپتوکوک یا پنوموکوک باشد
+. 
+اکنون به بررسی سه پایه علم تاکسونومی می
+پردازیم: 
+ 
+Classification
+ 
+یعنی میکروارگانیسم
+ها را بر 
+اساس مشخصه
+هایی مثل مورفولوژی، فیزیولوژی و 
+ویژگی
+های ژنتیکی مشترک در گروه
+های خاصی قرار دهیم. تصویر مقابل این 
+دسته
+بندی را به صورت یک ساختار هرمی یا 
+ Hierarchial clusteringنشان می-
+د
+هد. از بالا به پایین، به ترتیب مشخصه
+های زیر را داریم )توجه داشته 
+باشید که 
+با پایین رفنت در هرم، اندازه کوچک
+تر و تعداد محدود
+تر می
+شود(
+: 
+Domain
+ ،
+Kingdom
+ ،
+Phylum
+ ،
+Class
+ ،
+Order
+ ،
+Family
+ ،
+Genus
+ وSpecies
+ . 
+ به عنوان مثال، درموردE-choli
+ ا
+ینطور دسته
+بندی می
+کنیم
+: 
+Domain
+: 
+Prokaryote
+ 
+ /
+Kingdom
+: 
+Bacteria
+ 
+ /
+Phylum
+: 
+Gracilicutes
+ 
+Class
+: 
+Scotobacteria
+ /
+Order
+: 
+Eubacteria
+ /
+Family
+ :
+Entrobacteriacea
+ 
+Genus
+: 
+Escherichia
+ /
+Species
+ :
+Coli
+ 
+درضمن باید گفت که هرکدام از مشخصه
+هایی مثل Phylum
+، 
+Order
+ ... و
+از 
+خانواده
+های مشابهی تشکیل 
+می
+شوند
+. مثلا Order
+ از خانواده
+های مشابه یا 
+Phylum
+ از کلاس
+های مشابهی تشکیل شده است
+. 
+ارگانیسم
+ها را بر اساس ساختار و عملکرد سلول
+ها در سه Domain
+ قرار می
+دهند: 
+ 
+پروکاریوت
+ها ، یوکاریوت
+ها و آرکئوباکتری
+ . ها 
+ درDomain
+ پروکاریوت
+ها، باکتری
+ها قرار می
+گیرند. ویژگی این دسته از 
+ارگانیسم-
+ه
+ا این است که بسیار کوچک بوده، به طور معمول غشای هسته ندارند و هسته 
+به 
+طور واضح 
+ 
+قابل رویت نیست، دارای DNA
+ 
+ حلقوی بوده، هاپلوئید هستند و
+دارای ناحیه
+ای به نام نوکلئوئید
+ 
+ nucleoidمی
+نباش
+د که در آن 
+ DNA
+ قرار می
+ .گیرد
+
+--- Page 4 ---
+جلسه
+١ 
+باکتری
+شناسی استاد پژند | گروه جزوه
+نویسی دوره 
+ ٢٥
+پزشکی 
+ 
+ ٣
+ 
+در مقابل یوکاریوت
+ها را 
+داریم، شامل: قارچ
+ ها،algea
+ یا
+جلبک،
+ protozoa
+ )
+ که جمعا به آنهاprotist
+ یا میکروب
+های یوکاریوتی 
+می
+گویند(، سلول
+های گیاهی و جانوری. این دسته از ارگانیسم
+ها بزرگتر از پروکاریوت
+ها با هسته مشخص می
+باشند
+ 
+همچنین 
+دارای یک سری اندامک 
+های داخلی کارآمد و مشخص 
+مثل میکروتوبول و میکروفیلامنت 
+ها نیز هستند 
+. 
+آرکئوباکتری
+ها شباهت بیشتری به یوکاریوت
+ها دارند تا به پروکاریوت
+ها. معمولا هالوفیل
+)Èک 
+دوست(
+ 
+و ترموفیل 
+ 
+)مقاوم به 
+حرارت(
+می 
+باشند. بیشتر در طبیعت یافت می
+شوند. در بحث میکروب
+شناسی بالینی، جایگاه واضح و مشخصی از نظر بی ̧ری-
+زایی ندارند و در اینجا به آن Èی
+پردازیم
+. 
+Classification system
+ 
+پایه
+ای ترین جز در Classification
+ ، گونه یاspecies
+ می
+باشد 
+. 
+تعریف
+: species
+ در بحث باکتری
+شناسی مجموعه
+ای از سویه
+های 
+باکتریایی یا استرِین
+می ها
+باشد 
+ 
+که ویژگی
+های فیزیولوژیکی و ژنتیکی مشترک قابل توجهی دارند. برای مثال، گونه باکتری تحت 
+عنوان coli
+ 
+ را از دو بی ̧ر در دو بی ̧رستان مختلف و یک Èونه از طیور بدست آورده و
+وقتی 
+با هم مقایسه می
+کنیم 
+ 
+به این 
+نتیجه می
+رسیم که همگی گلوکز را تخمیر کرده و یا سیترات و اوره را مصرف Èی 
+کنند
+ 
+همچنین
+ 
+حرکت دارند
+ و 
+اندول مثبت
+اند. 
+پس نتیجه می
+گیریم که باکتری coli
+ 
+ یا هر نوع باکتری دیگر را از هر کجا
+ که 
+بدست 
+بیاوریم
+ 
+و با Èونه 
+های دارای گونه مشابه 
+مقایسه کنیم، به ویژگی
+های مشترک ژنتیکی و فیزیولوژیکی دست می
+یابیم.
+ 
+اما زمان
+هایی نیاز است 
+که 
+از گونه فراتر رفته و 
+جزئی
+تر به Èونه بپردازیم. به این دسته، subspecies
+ یا زیرگونه می
+گوییم. بررسی Èونه
+ها با استفاده از این گروه
+ )Subspecies
+( 
+ در اپیدمی بارزتر است. مثلا در یک منطقه، شیوع بی ̧ری اسهالی را داریم
+می و 
+دانیم که نوع مشخصی از باکتری 
+های گونۀ 
+coli
+ مسئول آن هستند
+، 
+اما می
+خواهیم دقیق
+تر بدانیم که کدام نوع از coli
+ 
+ در این امر دخیل است. پس در اینجاست که
+اهمیت زیرگونه مشخص می
+شود.
+ 
+:در ارتباط با ویروس کرونا
+ 
+این ویروس از چندین سال پیش در جوامع انسانی وجود داشته و حتی در حیوانات )گربه
+ها و 
+طیور( بی ̧ری ایجاد کرده است. به طور ناگهانی، نوعی از این ویروس در جوامع انسانی شیوع پیدا کرده است. در اینجا برای 
+مطالعه دقیق
+تر این 
+ caseصرف اینکه بدانیم عامل، ویروس کرونا می
+باشد کافی نیست و باید زیرگونه و سویۀ آن را مشخص 
+کنیم
+؛ 
+برای مثال اومیکرون 
+، 
+دلتا یا ... است. برای پی بردن به نوع سویه یا زیرگونه، قطعا مطالعه دانشمندان در حد ژنوم و 
+بررسی نوکلئوتید
+ - نوکلئوتید می
+باشد
+. 
+نتیجه:
+ 
+در بحث اپیدمی، تشخیص زیرگونه لازم 
+می
+باشد
+. 
+جنس یا
+ 
+ genus
+)
+ جم
+ع genera
+:( شامل گونه
+های متعدد 
+است 
+که در یک سری ویژگی 
+های اصلی با هم مشترک بوده اما 
+ در
+بسیاری از
+ 
+ویژگی
+ ها
+با هم تفاوت دارند. برای مثال جنوسِ استافیلوکوکوس دارای سه گونه می
+باشد
+: 
+Staphylococcus aureus, Staphylococcus epidermitis, Staphylococcus saprophyticus
+ 
+ متام این باکتری
+ها که استافیلوکوکوس می
+باشند، گرم مثبت و کروی بوده و نسبت به Èک طعام یا NaCl
+ مقاوم
+ 
+هستند
+ 
+و در 
+حضور آن رشد می
+کنند؛ ولی در یک سری ویژگی
+ها خصوصا ویژگی 
+های بیوشیمیایی متفاوت اند. برای مثال، گونۀ اورئوس قند 
+مانیتول را استفاده می
+کند اما گونۀ اپیدرمیتیس و ساپروفیتیکوس نه. یا گونۀ ساپروفیتیکوس نسبت به نوعی آنتی بیوتیک به 
+نام نُوُبیوسین مقاوم است درحالی
+که دو گونۀ دیگر
+ 
+به آن
+ 
+حساس هستند
+. 
+Nomenclature
+ 
+پایه
+ای دیگر از علم تاکسونومی، نام
+گذاری یا nomenclature
+ می
+باشد؛ یعنی بر اساس یک سری ویژگی
+ها و قوانین مشخص، 
+ارگانیسم
+ها را اسم 
+گذاری می 
+کنند. بر اساس توضیحات قبل، نام هر ارگانیسمی از دو قسمت جنس و گونه تشکیل 
+می
+ .شود
+یعنی اینکه حرف اول اسم جنس به صورت capitalized
+ 
+ و اسم گونه به دنبال آن و
+با 
+حرف اول 
+ small
+ نوشته
+می
+ شود
+)در بحث 
+نوشتاری دستی(.
+
+--- Page 5 ---
+جلسه
+١ 
+باکتری
+شناسی استاد پژند | گروه جزوه
+نویسی دوره 
+ ٢٥
+پزشکی 
+ 
+ ٤
+ 
+در بحث نوشتاریِ تایپی مثلا در رفرنس
+ها، 
+اسم ارگانیسم، کپیتالیزه بودن حرف اول و ایتالیک نوشنت
+ 
+کل اسم و داشنت underline
+ 
+ زیرِ گونه در اسم ضروری است )آندرلاین در نوشته
+های علمی باید رعایت شود( خلاصه منظور این
+ 
+است: 
+ 
+Streptococcus
+S. pneumonia
+or 
+ 
+pneumonia
+ 
+Identification
+ 
+ اصل دیگر در این علم، شناخت چیستی یاidentification
+ می
+باشد
+. 
+شناسایی باکتری 
+ها: 
+فرایندی که 
+توسط آن ویژگی
+های 
+کلیدی یک باکتر 
+ی )
+ویژگی 
+های 
+بیوشیمیایی و حتی گاهی ژنتیکی ارگانیسم
+(ها توصیف می
+. دنشو 
+پس از تشخیص، این ویژگی
+ها 
+با مشخصات میکروارگانیسم
+های دیگر مشخص
+قبلی شدهِ 
+ 
+مقایسه می
+ دنشو 
+و بعد ارگانیسم مورد نظر را 
+می
+توان 
+در مناسب
+ترین
+ 
+گونه طبقه
+بندی کرد.
+ 
+Identification method
+ : 
+از دو نوع تست بهره می
+بریم: 
+ 
+١. 
+تست های ژنوتیپی:
+ 
+براساس نوکلوئوتید
+ 
+٢. 
+تست های فنوتیپی: 
+ 
+براساس خصوصیات بیوشیمیایی )که با چشم غیرمسلح نیز می
+توان آن را دید مثلا اینکه در صورت 
+مصرف یک نوع قند
+ 
+رنگش تغییر کرده، حرکت 
+می
+کند 
+، در صورت تولید گاز H٢S
+ 
+ سیاه
+می
+ ...(. و شود
+ 
+در این جدول، معیار تست
+های 
+ژنوتیپی و فنوتیپی آورده شده 
+است. در بحث تست
+های 
+فنوتیپی، اولین تستی که انجام 
+می
+دهیم، شناخت 
+مورفولوژی 
+یا ریخت
+شناسی
+ 
+ماکروسکوپی 
+)یعنی با چشم غیر
+مسلح( 
+است. به عنوان مثال، نوعی 
+باکتری را کشت داده و سپس 
+کلونی ایجاد شده را از این 
+لحاظ که بزرگ است یا کوچک، 
+موکوئید )بلغمی( است یا
+نه، 
+رنگدانه دارد یا ندارد و ... 
+بررسی 
+می
+کنیم
+. 
+در مرحله بعد، از باکتری لام 
+تهیه 
+می
+کنیم
+ 
+و باکتری را از نظر مورفولوژی میکروسکوپی بررسی 
+می
+کنیم
+؛ یعنی بررسی 
+می
+کنیم
+ 
+که آیا باسیلی است یا کروی 
+و ... سپس در مرحلۀ staining characteristics
+ با انجام رنگ
+آمیزی گرم، می
+فهمیم آیا گرم مثبت است یا 
+گرم 
+منفی.
+ 
+در ادامه، 
+یک سری ویژگی 
+های دیگر باکتری را تعیین 
+می
+کنیم
+؛ مثلا در چه دمایی فعالیت دارد یا در صورت قرارگیری در محیط کم اکسیژن، 
+آیا اکتیوتر
+ 
+است و تکثیرش بیشتر 
+می
+یا نه شود
+ 
+(environmental requirements)
+ 
+ سپس به این مسئله می پردازیم که آیا نیاز
+است در محیط کشت باکتری ماده غذایی خاصی قرار دهیم یا nutritional requirement
+ 
+ .را پیاده کنیم
+
+--- Page 6 ---
+جلسه
+١ 
+باکتری
+شناسی استاد پژند | گروه جزوه
+نویسی دوره 
+ ٢٥
+پزشکی 
+ 
+ ٥
+ 
+ 
+در یک مثال
+ 
+دیگر
+، اینطور می
+گوییم که یک باکتری در محیط کشت خود، قبل از اضافه شدن خون به آن، اکتیو نبوده ولی به 
+محض اضافه شدن خون، بسیار اکتیو 
+می
+شود
+. این موضوع، نیاز آن باکتری به هم را اثبات 
+می
+کند
+. پس از این مرحله، مقاومت 
+یا عدم مقاومت ذاتی باکتری را به آنتی بیوتیک 
+می
+سنجیم 
+ 
+(resistance profile)
+ ٔ؛ ه ̧نطور که قبلا عنوان شد، گونە
+ساپروفیتیکوس از استافیلوکوکوس به نُوُبیوسین
+ 
+مقاومت دارد ولی دو نوع دیگر خیر. مرحله بعدی،
+ 
+مرحله
+ antigenic 
+properties
+ می
+باشد 
+. به این شکل که از نظر داشنت یا نداشنت خصوصیات آنتی ژنیک بررسی
+اش کنیم، مثلا با آنتی بادی
+های 
+خاصی وارد واکنش 
+می
+ شود
+یا خیر
+. 
+سپس به بررسی subcellular properties
+ می
+پردازیم
+؛ 
+مثلا اینکه با آنالیز دیواره سلولی و 
+کشف اجزای سازندۀ آن به نوع باکتری برسیم. این مسئله بیشتر در خصوص مایکوباکتری
+ها مطرح است که بر اساس آنالیز 
+دیواره سلولی، به گونه آن پی 
+می
+برند
+تست .
+های بعدی از نوع ژنوتیپی 
+می
+دنباش
+. یعنی به جای بررسی از لحاظ بیوشیمیایی، 
+به ژنوم رجوع کنیم که امروزه در دنیا بسیار کاربردی است. مثلا با سکانس
+( sequence) 
+ کردنDNA، به خیلی از ویژگی
+های 
+آن از جمله گونه، جنس و حتی وجود ژن
+های مقاومت آنتی بیوتیکی یا کاربرد در مطالعات تکاملی
+و 
+شناخت مسیر
+های 
+متابولیکی پی 
+می
+برند 
+ )nucleic acid base sequence analysis
+.( 
+ تفاوت ساختار پروکاریوت و یوکاریوت 
+ با توجه به شکل، سلول یوکاریوتی نسبت به پروکاریوتی بزرگتر بوده
+و دارای اندامک 
+هایی با ساختار مجزا از هم 
+می
+باشد
+ 
+که در سلول 
+باکتریایی وجود ندارد؛ با وجود اینکه ساختار داخلی باکتری در 
+مقایسه با یوکاریوت
+ها بسیار محدود است و تعداد زیادی از ارگانل-
+های درون سلولی را ندارد، اما برخلاف ویروس
+ها متام آنزیم
+ها و پیش 
+سازهای مورد نیاز خود را دارند. این ویژگی درمان عفونت
+های 
+باکتریایی و استفاده از آنتی بیوتیک را بسیار آسان می
+ کند
+چرا که به 
+صورت کلی 
+داروها می
+توانند فقط آنزیم
+ها و ساختارهای باکتریایی را 
+مورد هدف قرار دهند. اما ویروس
+ها برای تکثیر خود به آنزیم
+ها و 
+ارگانل
+های سلول میزبان وابسته هستند و حین درمان سلول
+های خودی نیز آسیب خواهند دید. هسته در سلول یوکاریوتی کاملا 
+مت ̧یز است و غشای خاص خود را دارد اما در پروکاریوت
+ باها 
+اینکه ناحیه میانی دارای ژنوم است 
+ولی 
+غشای هسته وجود 
+ندارد. 
+ 
+در باکتری
+ها دیواره سلولی داریم که در یوکاریوتی
+ها وجود ندارد. یکی 
+از اجزای مهم این دیواره لایه پپتیدوگلیکان است. این دیواره یکی از 
+مهم
+ترین تارگت
+ها برای درمان بی ̧ری
+ها و عفونت
+های باکتریایی 
+می
+باشد
+. طبق شکل، ضربدر 
+های آبی Èاد دیواره سلو 
+لی یا Cell wall
+ 
+می
+باشند
+. 
+در باکتری 
+ها، اندام 
+های سطحی تحت عنوان تاژک و مژک )که 
+اندام
+های حرکتی و اتصالی باکتری
+ 
+هستند( داریم که در یوکاریوت
+ها 
+نیست
+. ند
+در پروکاریوت
+ها، DNA
+ های
+خارج کروموزومی تحت عنوان
+ 
+plasmidداریم که در یوکاریوت
+ها وجود ندارند و اصطلاحا به آنها 
+DNA های
+برهنه یا 
+ naked DNAمی
+گوییم. البته که در ساختارهایی 
+مثل میتوکندری
+ها، DNA
+ 
+ خارج کروموزومی مشاهده
+می
+ شود
+اما ب
+ این ا
+شکلی
+ 
+که در پروکاریوت
+ها هست، 
+متفاوت است
+.
+
+--- Page 7 ---
+جلسه
+١ 
+باکتری
+شناسی استاد پژند | گروه جزوه
+نویسی دوره 
+ ٢٥
+پزشکی 
+ 
+ ٦
+ 
+ 
+طبق جدولی که در اینجا داریم، تفاوت
+های این دو Domain
+ قابل توجه
+تر است. 
+ 
+ 
+ویژگی
+های ساختاری باکتری 
+در این مرحله می
+خواهیم از قسمت داخلی باکتری یعنی از داخل پروتوپلاسم )داخل قسمت مرکزی سلول باکتری( قدم به قدم 
+ جلو
+برویم و ببینیم در هر قسمت چه 
+ساختارهایی وجود دار 
+ن
+د و هر یک چه اهمیتی دار 
+ ند. 
+:مواد و ساختارهای سیتوپلاسم
+ 
+:ماده ژنتیکی
+ 
+در درونی
+ترین قسمت باکتری که سیتوپلاسم یا سیتوزول نیز در 
+آن وجود دار 
+د 
+ماده ژنتیکی قرار گرفته است. ماده ژنتیکی شامل یک 
+مولکول
+ 
+DNA
+ دو
+زنجیره
+ای حلقوی بدون غشای هسته 
+است.
+ 
+:نکته
+ 
+ژنوم باکتری می
+تواند به مزوزوم
+ها متصل باشد. 
+مزوزوم ساختار کیسه 
+مانندی است که به داخل سیتوپلاسم جوانه می
+زند و به تکثیر باکتری
+ها کمک 
+می
+ . کند
+
+ نکته اضافه از جزوه دوره
+: ٩٤
+مزوز 
+م و 
+در باکتری 
+های گرم مثبت وجود 
+دارد و در منفی
+ها نیست؛ اگر هم 
+باشد، خیلی مطلب زیادی راجع به آن 
+وجود ندارد. کار
+آن 
+، کمک به تقسیم باکتری اس
+ ت . 
+ریبوزوم
+ها و اجسام انکلوزیونی:
+ 
+ساختار دیگری که درون سیتوپلاسم وجود دارد ریبوزوم
+های 
+٠٧s
+ 
+ و اجسام انکلوزیونی یا
+inclusion body
+ 
+ هستند. اجسام انکلوزیونی ساختارهایی هستند که همیشه در سلول وجود ندارند و از ذخیره موادی که در
+محیط به فراوانی وجود دارند، در درون باکتری
+های گرم مثبت و گرم منفی به وجود می
+آیند.
+
+--- Page 8 ---
+جلسه
+١ 
+باکتری
+شناسی استاد پژند | گروه جزوه
+نویسی دوره 
+ ٢٥
+پزشکی 
+ 
+ ٧
+ 
+به عنوان مثال یکی از اجسام انکلوزیونی، 
+دانه
+های volutin
+ یا گرانول
+های متاکروماتیک یا متاکروم 
+هستند
+ 
+که در زمان بالا بودن 
+پلی فسفات در باکتری ایجاد شده و درواقع تجمعی از پلی فسفات هستند که بعدا در سنتز ATP
+ مورد استفاده قرار می
+گیرند
+. 
+وقتی میزان قند یا کربن در محیط زیاد باشد، این مقدار اضافی را در اجسام انکلوزیونی تحت عنوان poly -β -
+hydroxybuteric acid
+ )
+PHB
+ (
+ سیو
+می
+کنند
+ که 
+حاوی کربن اضافی 
+می
+باشد
+. 
+
+ نکته اضافه از جزوه دوره
+ : ٩٤
+اجسام انکلوزیونی توسط میکروسکوپ فاز کنتراست دیده 
+می
+شون
+ د. PHB
+ یکی از انکلوزیون-
+میا ه
+باشد
+ 
+و محصول ذخیره
+ای دیگر 
+ی 
+که در زمان وجود کربن اضافه تولید 
+می
+ شود
+گلیکوژن است. 
+ :اسپورها
+اسپور یا اندوسپور
+ 
+(endospore)
+ 
+ ساختاری است که باکتری در هنگام نامساعد بودن شرایط محیطی
+مانند خشکی و 
+کم
+آبی، حرارت بالا یا فقدان اسید آمینه آلانین
+ 
+در پروتوپلاسم خود تولید می
+ کند.
+این 
+ساختار در بعضی از خانواده
+های باکتریایی 
+مثل باسیلوس
+ها
+( bacillus) و کلستریدیوم
+) ها
+(clostridium
+ دیده می
+شود. باکتری
+های دیگری مثل کوکسیلا هم قابلیت تولید 
+اسپور را دارند اما اسپور آنها از نوع تیپیک Èی
+باشد. اسپورها با میکروسکوپ نوری قابل مشاهده 
+هستند
+. در رنگ آمیزی عادی 
+اسپورها بی
+رنگ باقی می
+مانند اما با رنگ
+آمیزی اختصاصی اسپور، این ساختار درون باکتری 
+دیده می
+شود.
+ 
+ :نکته
+بر حسب محل
+قرارگیری اسپور درون باکتری می
+توان نوع برخی باکتری
+ها را تشخیص داد. 
+ 
+:عملکرد اسپور
+ 
+در شرایط نامساعد باکتری وارد فاز خواب یا dormant
+ می
+شود و اسپور تولید می
+کند. اسپورها درون سلول باقی 
+می
+مانند و هنگام مساعد شدن شرایط، دوباره جوانه زده و باکتری را به حالت ابتدایی برمی
+گرداند. 
+ 
+:نکته
+ 
+باکتری
+ها درون بدن انسان، اسپور تشکیل Èی
+دهند. 
+ 
+غشای سیتوپلاسمی
+ 
+ غشا سلولی یاcytoplasmic membrane
+ 
+ نقش مهم نفوذپذیری و انتقال مواد را برعهده
+دارد.
+ 
+این غشا چند کار مهم دارد
+: 
+١. Permeability & Transport
+ :در نقل و انتقال و جابجایی مواد و مولکول
+های 
+غذایی از خارج به داخل و مواد اضافه از داخل به خارج اهمیت دارد. 
+٢. 
+:Electron transport and oxidative phosphorylation
+ 
+ زنجیره انتقال الکترون و
+فسفریلاسیون اکسیداتیو، یعنی جایی که منبع تولید انرژی سلولِ 
+ 
+باکتریایی است. پس 
+مشابه آنچه که در میتوکندری سلول
+های یوکاریوت داریم، در غشای سیتوپلاسمی 
+باکتری
+ها نیز قرار
+ . دارد 
+٣. Excretion of hydrolytic Exoenzyme and pathogenicity proteins
+ :
+ ترشح
+یکسری از اگزوآنزیم
+ها و یا مولکول
+هایی که در بی ̧ریزایی سلول باکتریایی نقش دارند، 
+توسط
+ 
+این غشای سیتوپلاسمی انجام می
+ . گیرد 
+٤. Biosynthetic function
+: 
+ در عملکردهای بیوسنتزی نقش دارد. مثلا در فرایند ساخت دیواره سلولی، مواد اولیه آن در
+غشای سیتوپلاسمی
+ 
+ساخته شده و به بیرون انتقال داد می
+ .شود
+٥. Chemotactic systems
+: در سیستم
+های کموتاکتیک نقش دارد
+؛ 
+یعنی سیستم
+هایی که به محرکات و مولکول
+های موجود 
+در محیط پاسخ
+می 
+دهند. به اصطلاح حسگر سلول باکتریایی در غشای سیتوپلاسمی 
+ .
+
+--- Page 9 ---
+جلسه
+١ 
+باکتری
+شناسی استاد پژند | گروه جزوه
+نویسی دوره 
+ ٢٥
+پزشکی 
+ 
+ ٨
+ 
+نکته:
+ 
+در سلول
+های پروکاریوتی هم غشای سیتوپلاسمی داریم که از فسفولیپیدها و 
+پروتئین تشکیل شده ولی برخلاف یوکاریوت-
+ها ترکیبات استرولی
+ 
+(sterols)
+ ندارد
+. 
+مایکوپلاس¬ها
+(Mycoplasma) 
+ تنها گروهی از باکتری
+ها هستند که ترکیبات استرولی را 
+در غشای سیتوپلاسمی خود دارند )در آینده توضیحات بیشتری داده می
+شود(
+. 
+به طور خلاصه
+ در 
+غشای سیتوپلاسمی این موارد دیده می 
+شوند: کانال
+هایی برای انتقال مواد، ساختار تاژک که اندام حرکتی 
+است، زنجیره انتقال الکترون، فسفریلاسیون اکسیداتیو )برگرداندن پروت
+ ونی
+که به بیرون پمپ شده به فضای داخل(
+. 
+انواع جابجایی مواد
+: 
+ یکی از کارهایی که غشای
+سیتوپلاسمی انجام می
+دهد جابجایی و انتقال مواد است. 
+ 
+ سه نوع
+جابجایی
+ 
+داریم
+: 
+١. 
+انتقال Passive
+ : بدون مصرفATP
+ و سوزاندن هرگونه انرژی صورت می
+گیرد مانند انتقال اکسیژن و دی
+اکسید
+ 
+کربن
+ . 
+٢. 
+انتقال فعال یا Active Transport
+ : همراه با مصرف انرژی وATP
+ 
+ است برای انتقال بعضی از مولکول
+های باارز 
+ش مانند 
+گلایسین یا گالاکتوز. 
+ 
+٣. 
+جابجایی گروهی یا Group Translocation: حالتی است که سلول یک قند مشخص را وارد خودش می
+کند منتهی در 
+حین انتقال آن را فسفریله می
+کند. مثلا گروه فسفات از مولکولی مثل فسفوانول
+ 
+پیرووات برداشته می
+شود و در نهایت 
+می
+رسد به گلوکز یعنی گلوکز وارد شده تبدیل به گلوکز 
+٦ 
+فسفات شده و دیگر گلوکز اولیه نخواهد بود و این گلوکز
+ ٦ 
+فسفات بعدا وارد چرخه گلیکولیز شده و... 
+نکته
+ 
+اضافه از جزوه
+ 
+دوره 
+: ٩٤
+در این 
+ 
+نوع انتقال مولکول
+هایی 
+مانند گلوکز و مانوز در طول پروسه انتقال فسفریله می
+شوند و انرژی 
+استفاده Èی
+شود. به همین دلیل به آن
+ ها 
+سیستم
+های فسفوترنسفراز
+ 
+(Phosphotransferase system)
+ می
+گویند. در این سیستم زمانی که 
+قرار است مولکول منتقل شود یک گروه فسفات به آن اضافه می
+شود 
+و بعد از آن، مولکول تغییر شکل می
+دهد و به داخل سلول وارد 
+شمی
+ود؛ 
+این 
+فرایند یک نوع انتقال فعال است که سلول مولکول
+های 
+مورد نیاز خود را بدون اینکه توانایی بازگشت به خارج سلول را داشته 
+باشند به داخل خود انتقال می
+دهد. 
+ 
+بیوسنتز
+: 
+عمل بیوسنتز یعنی زیرواحدها
+ی 
+ساختار پپتیدوگلیکان
+ 
+اینجا 
+ساخته می
+نشو 
+د و بعد زیرواحدهای آن به بیرون منتقل می
+ د. نشو 
+ یکی از ساختارهای موجود در غشای
+سیتوپلاسمی، ساختارهایی هستند به 
+نام 
+سیستم ترشحی یا Secretion 
+System
+ . این سیستم ترشحی کاملا
+تخصص یافته برای تزریق مولکول به 
+بیرون سلول 
+می
+باشد 
+و معمولا هم 
+این مولکول، مولکول toxin
+ 
+ .است
+
+--- Page 10 ---
+جلسه
+١ 
+باکتری
+شناسی استاد پژند | گروه جزوه
+نویسی دوره 
+ ٢٥
+پزشکی 
+ 
+ ٩
+ 
+مثلا باکتری وقتی می
+خواهد مولکول توکسین را به سیستم میزبان تزریق کند از این سیستم ترشحی استفاده می
+ کند. 
+این سیستم در اغلب باکتری
+ها وجود دارد و تیپ
+بندی هم دارد و 
+٧ 
+نوع سیستم ترشحی مختلف داریم که هرچقدر جلوتر 
+برویم پیشرفته
+تر می
+شود و همچنین هرچقدر جلوتر برو
+یم 
+در 
+باکتری
+های 
+گرم منفی
+ها بیشتر دیده می 
+شود و مشخصا کارش 
+این است که مانند سرنگ، توکسین را به سلول میزبان تزریق کند. 
+ 
+ دیواره سلولی
+ یاCell Wall
+ 
+در باکتری
+ها منظور از دیواره سلولی ساختار پپتیدوگلیکان است
+، 
+این پپتیدوگلیکان ساختار مهمی است که 
+شکل سلول را حفظ 
+می
+کند و از ترکیدن سلول در اثر فشار اسمزی بالای داخل آن جلوگیری می
+و کند
+که ضخامت آن وجه متایز باکتری
+های گرم 
+مثبت و گرم منفی است. 
+ 
+همه باکتری
+ها در دسته
+بندی گرم مثبت و گرم منفی قرار می
+گیرند به جز دو استثناء: 
+ 
+١- مایکوباکتریوم که عامل بی ̧ری سل است
+ 
+و دیواره
+ س
+لولی Acid fast
+ 
+.دارد
+ 
+زیرا ساختارش کاملا
+ از 
+ترکیبات لیپیدی 
+ساخته 
+ شده
+و طبقه
+بندی خاص خودش را دارد. 
+ 
+٢- 
+.مایکوپلاس ̧ که اصلا دیواره سلولی ندارد
+ 
+»گرم« یک نوع رنگ
+آمیزی است که اولین بار هانس کریستین گرم
+ 
+آن را 
+مطرح کرد و وجه نام
+گذاری آن هم اسم اوست. اساس 
+آن تفاوت ضخامت دیواره سلولی و ساختار پپتیدوگلیکان است که تعیین می
+کند باکتری چه نوع رنگی بگیرد. 
+ 
+ .لایه زرد رنگ تصویر غشای سیتوپلاسمی است
+ 
+در باکتری
+های گرم مثبت:
+ 
+بعد از غشای سیتوپلاسمی، یک لایه 
+ضخیم پپتیدوگلیکان دیده می
+شود. این لایه ویژگی
+های خاص
+به ی
+باکتری
+های گرم مثبت می
+دهد. 
+ 
+ :در نقطه مقابل در باکتری گرم منفی
+لایه پپتیدوگلیکان یک لایه 
+ظریف و نازک است که در وسط قرار می
+گیرد و بعد از آن یک 
+لایه اضافی در خارج وجود دارد که »غشای خارجی« یا » Outer 
+Membrane« نامیده می
+شود. 
+ 
+ :سؤال
+گرم مثبت بودن و یا گرم منفی بودن بر فرایندهای داخل 
+سلولی تأثیر دارد؟
+ 
+پاسخ استاد:
+ 
+داشنت دیواره ضخیم پپتیدوگلیکان در گرم مثبت
+ها یا داشنت لایه خارجی در گرم منفی
+ها مزایایی 
+به سلول می
+دهد و مثلا باعث می
+شود برخی مواد و
+ 
+ترکیبات نتوانند از این لایه ضخیم عبور کنند. 
+ 
+ از لحاظ مقاومتی
+نیز 
+می
+تواند مزایایی برای باکتری داشته باشد؛ مثلا برخی از مولکول
+های هیدروفوب Èی
+توانند از این سد 
+پپتیدوگلیکانی بگذرند، بعضی از مولکول
+ها با اندازه بزرگتر از 
+ ٠٠٧
+دالتون از غشای خارجی Èی
+توانند عبور کنند. 
+ 
+:نکته
+ 
+عبور
+ و 
+مرور در باکتری
+های گرم مثبت به وسیله کانال
+ها صورت می
+گیرد. 
+ 
+ش ̧ یک Èونه باکتری از بی ̧ر گرفت
+ها
+ید و آن را کشت داده
+اید. محیط کشت، محیطی است حاوی مواد مغذی که باکتری آنجا 
+رشد می
+کند. روی این محیط کشت، ذراتی ایجاد می
+شود که کُلُنی نامیده می
+شوند. هر یک کلنی نشان
+دهنده یک مدل باکتری 
+هست که خود حاوی تعدادی نزدیک به میلیون
+ها باکتری است.
+
+--- Page 11 ---
+جلسه
+١ 
+باکتری
+شناسی استاد پژند | گروه جزوه
+نویسی دوره 
+ ٢٥
+پزشکی 
+ 
+ ٠١
+ 
+در رنگ
+آمیزی گرم چهار مرحله باید طی شود، 
+که 
+به صورت مخفف می
+شود CLAS
+: 
+C: cristal violet L: Lugol’s iodin A: Alcohol S:Safranin
+ 
+ این چهار ماده را
+به ترتیب 
+اضافه می
+کنیم
+. 
+هر کدام از مواد یک رنگی دارد مثلا 
+لوگول زردرنگ است. البته الکل در این بین رنگ
+بر است
+ و 
+رنگ نیست. 
+ 
+١- باکتری در مرحله اول کاملا بی
+رنگ و شفاف است، چون داخل آن آب است هیچ 
+رنگی 
+دیده Èی
+شود
+، ش ̧ ابتدا لام تهیه می
+کنید و بعد رنگ
+آمیزی را انجام می
+دهید. 
+ 
+رنگ کریستال ویولت را اضافه می
+کنید و کاملا بنفش
+رنگ یا ارغوانی می
+٢ . شود- 
+بعد از آن ش ̧ آبکشی انجام می
+دهید تا رنگ
+های اضافه پاک شود و فقط رنگ سلول 
+باقی مباند.
+٣ - سپس ترکیب رنگی دیگری به نام لوگول استفاده می
+شود که تثبیت-
+ک
+ننده رنگ است و 
+آن را فیکس می
+کند.
+٤ - بعد دوباره آبکشی انجام می
+شود.
+ ٥ - 
+سپس رنگ
+بر یا الکل را اضافه می
+کنید، در این مرحله اگر باکتری بی
+رنگ نشد، گرم 
+مثبت است چرا که رنگ
+بر Èی
+تواند به داخل نفوذ کند و سلول باکتری را خالی از رنگ کند و ه ̧
+ن رنگ ارغوانی یا بنفش کاملا 
+در سلول باقی می
+ماند اما در باکتری گرم منفی چون لایه پپتیدوگلیکان نازک است، رنگ
+بر به داخل سلول رفته و خیلی راحت 
+فرایند رنگ
+بری اتفاق می
+افتد. 
+٦ - در مرحله بعد رنگ متضادی مثل سافرانین استفاده می
+شود، در این مرحله باکتری گرم مثبت 
+چون از قبل حاوی رنگ بوده، به ه ̧ن رنگ سابق می
+ماند و باکتری گرم منفی چون خالی از رنگ بوده، با افزودن سافرانین 
+کاملا قرمز
+رنگ 
+می
+ .شود
+:خلاصه
+ 
+باکتری
+های گرم مثبت آبی یا بنفش رنگ
+اند و باکتری
+های گرم منفی، قرمز رنگ
+اند.
+ 
+)لازم است چشمتان به دیدن با 
+میکروسکوپ عادت کند.( 
+ 
+دلیل اضافه کردن سافرانین این است که باکتری
+های گرم منفی هم که قبلا بی
+رنگ بودند، قابل مشاهده شوند تا بشود باکتری 
+را از زمینه و دیگر باکتری
+ها متایز داد.
+ 
+Fixation
+ :وقتی باکتری را از محیط کشت برمی
+داریم و روی لام می
+گذاریم، به وسیله حرارت آن را تثبیت می
+کنیم تا به لام 
+بچسبد. 
+ 
+ پپتیدوگلیکان 
+از سه قسمت تشکیل شده است
+: 
+١. 
+مولکول
+هایی به نام N_استیل گلوکز
+) ن آمی NAG
+( وN
+ _استیل مورامیک اسید
+)NAM
+ (به عنوان قسمت پایه
+ای دیواره 
+ 
+که در همه گونه
+های باکتریایی )گرم مثبت و
+ 
+گرم منفی( یکسان است. 
+ 
+٢. 
+زنجیره
+های تتراپپتیدی )یعنی چهار آمینواسیدی( که به
+ 
+گروه کرب
+وکسیل
+ N_استیل مورامیک اسید متصل هستند
+ . 
+پل .٣
+های عرضی که این زنجیره
+های تتراپپتیدی را به هم می
+دوزند یا محکم می
+کنند.
+ 
+این زنجیره تتراپپتیدی اهمیت دارد 
+زیرا در باکتری گرم مثبت و گرم منفی متفاوت است.
+ 
+زنجیره تتراپپتیدی تصویر شامل L-alanin
+ ،
+D-glutamic acidd
+ 
+،
+ Diaminopimelic acid
+ وD-alanine
+ 
+ است
+. 
+ :نکته
+زنجیره
+های جانبی تتراپپتیدی
+و پل 
+های متقابل پپتیدی از گونه
+ای به گونه دیگر متفاوت 
+هستند.
+
+--- Page 12 ---
+جلسه
+١ 
+باکتری
+شناسی استاد پژند | گروه جزوه
+نویسی دوره 
+ ٢٥
+پزشکی 
+ 
+ ١١
+ 
+ ز
+نجیره
+های جانبی تتراپپتیدی باید از طریق پل
+های عرضی به هم متصل شوند 
+؛ 
+اسیدآمینه سوم از یک زنجیره 
+به 
+اسیدآمینه چهارم 
+از زنجیره دیگر به هم متصل می
+شوند. اسیدآمینه سوم معمولا در گرم منفی
+ها دی
+آمینوپیملیک اسید است اما در گرم مثبت 
+ ها
+معمولا
+ L-لا
+یزین است.
+ 
+
+ نکته اضافه از جزوه دوره
+ : ٩٤
+در گرم مثبت
+، اسید آمینه
+ 
+سوم،
+می 
+تواند 
+آمینواسیدهای دیگری
+ 
+به جز L-لایزین
+ 
+هم باشد.
+ 
+ موقعیت
+٣ 
+متغیر
+تری
+ن جایگاه است
+. باکتری
+ی ها 
+گرم مثبت و گرم منفی 
+اسید
+آمینه سومشان متفاوت است و پیوند هم بین اسیدآمینه سوم از یک 
+زنجیره و اسیدآمینه چهارم از زنجیره دیگر است. 
+ 
+ :نکته
+اسیدآمینه سوم در بیشتر باکتری 
+های گرم منفی دی آمینوپیملیک اسید 
+)DAP
+ ( است و در گرم مثبت
+ها می
+تواند DAP
+ یاL-lysine
+ 
+ یا هر یک
+از 
+چندین اسید آمینه L 
+.دیگر باشد
+ 
+ 
+ 
+ 
+ 
+ 
+تصویر ساختار دو باکتری را نشان می
+دهد، باکتری E. coli
+ 
+ به عنوان یک
+باکتری گرم منفی و باکتری استافیلوکوک به عنوان یک باکتری گرم مثبت، 
+اگر دقت کنید در E. coli
+ اسید آمینه سوم دی
+آمینوپیملیک اسید است و 
+در باکتری استافیلوکوک اسید آمینه سوم L-لایزین است و پل عرضی
+یا 
+cross peptide
+ 
+ هم متفاوت است، به عنوان مثال در استافیلوکوک یک پل
+پنتاگلایسین داریم، که شامل پنج گلایسین است 
+ اما در باکتری گرم منفی
+هر نوع آمینواسید یا هر نوع پیوند پپتیدی می
+تواند باشد. 
+ 
+ 
+ 
+Teichoic acids
+ 
+در باکتری
+های گرم مثبت، ساختاری
+ 
+اختصاصی 
+ 
+داریم به نام 
+ 
+Teichoic acids
+ . در تصویر مقابل
+رشته
+های قهوه
+ای رنگ 
+Teichoic acids
+ 
+ هستند
+که دو نوع است که یا Teichoic 
+acids
+ 
+ است
+ 
+که به صورت عرضی قرار دا
+ رد
+و یا Lipoteichoic 
+acids
+ که به صورت طولی است و در نهایت انتهای آن می
+رسد 
+به غشای سیتوپلاسم.
+
+--- Page 13 ---
+جلسه
+١ 
+باکتری
+شناسی استاد پژند | گروه جزوه
+نویسی دوره 
+ ٢٥
+پزشکی 
+ 
+ ٢١
+ 
+این ساختار برای باکتری گرم مثبت اهمیت دارد، در نقش
+های زنده
+ماندن، اتصال باکتری به میزبان و اینکه در typing
+ 
+ یا اصطلاحا
+سروتایپینگ هم از این ساختار استفاده می
+شود.
+ 
+در باکتری
+های گرم منفی ساختارهای دیگری وجود دارند که متعدند و اتفاقا 
+کارآمدتر
+ 
+هست
+ ند. 
+ نکات اضافه از جزوه دوره
+ : ٩٤
+
+ 
+ تیکوئیک اسیدها ترکیبات محلول در آب و پلیمری از پلی فسفات هستند و به صور
+ت 
+کوالا 
+ن به پپتیدوگلیکان متصل
+ اند.
+
+ 
+ منظور از
+سروتیپ
+ 
+شناسایی یک گونه باکتری بر مبنای واکنش آنتی ژن
+_ 
+آنتی بادی است؛ یعنی آنتی ژنی که در دیواره 
+سلول وجود دارد و آنتی بادی اختصاصی آن با هم مچ می
+شوند؟ آیا واکنش آگلوتیناسیون اتفاق می
+افتد که ما بتوانیم 
+تعیین سروتیپ کنیم؟ 
+ 
+ تفاوت این دو نوع تیکوئیک اسید، در
+نحوه قرارگیری آن
+ا ها
+ست و رشته
+های طولی لیپوتیکوئیک اسید حاوی اسیدهای چربی 
+است که باعث می
+شود با تیکوئیک اسید
+ 
+)عرضی(
+ 
+متفاوت باشد. 
+ 
+ به
+عنوان آنتی
+ژن سطحی در سطح سلول باکتری می
+توان برای تشخیص از این ساختار استفاده کرد و باعث می
+شود سلول
+ ها
+هم 
+خیلی راحت به 
+یک
+دیگر و هم به رسپتورهای سلول میزبان بچسب
+ د. ن
+ غشای خارجی یاouter membrane
+ 
+ در باکتری گرم منفی تیکوئیک اسید را نداریم، پپتیدوگلیکان هست اما
+ساختار غشای خارجی یا outer membrane
+ 
+ را داریم که ساختار
+اختصاصی باکتری
+های گرم منفی است. تعدادی پروتئین پورین به عنوان 
+منفذ عمل می
+کنند و نقش انتقال مواد را بازی می
+کنند 
+ 
+یعنی موا
+از د
+بیرون به داخل منتقل می
+نشو 
+د و فضای بین غشای سیتوپلاسمی و 
+غشای خارجی فضای پری
+پلاسمی نامیده می
+شود که 
+پپتیدوگلیکان اینجا 
+قرار گرفته و آنزیم
+ها به همراه مواد دیگری در وسط قرار گرفته
+ . ند ا 
+غشای خارجی در بی ̧ری
+زایی حائز اهمیت است. 
+ 
+غشای خارجی ه ̧ن 
+طور که در تصویر مشخص است قرینه نیست و اصطلاحا 
+Asymmetric
+ 
+ است یعنی لایه بیرونی این غشای خارجی با لایه داخلی
+متفاوت است 
+. 
+در قسمت خارجی که برگچه خارجی یا outer Leaflet
+ 
+نامیده می
+ شود
+مولکول
+هایی داریم تحت عنوان لیپوپلی
+ساکارید یا LPS
+ 
+که در بی ̧ری
+زایی باکتری گرم منفی اهمیت زیادی دارند. ه ̧ن 
+مولکول
+هایی هستند که در عفونت سپتیک یا عفونت سیستمی، علائم عمومی
+ 
+همچون
+تب 
+، 
+کاهش قند خون، کاهش آهن و 
+کاهش فشار خون و 
+ 
+... را ناشی از اثرات تحریک
+کنندگی LPS
+ بر سیستم ایمنی می
+دانی 
+ م.
+در تصویر ساختار زنجیره
+ای شکل به 
+همراه ستاره متصل به آن، LPS
+ را نشان می
+دهد
+ 
+که گاهی از آن تحت عنوان اندوتوکسین یا توکسین داخلی نیز نامبرده می
+شود 
+که جزئی از ساختار دیواره سلول باکتری است و وقتی باکتری در حال تکثیر است
+ 
+قسمتی از این مولکول LPS
+ 
+ نیز به محیط آزاد
+می
+شود و روی سلول
+های ایمنی اثر تحریک
+کنندگی می
+گذارد و باعث بروز آبشار سایتوکینی و عوارض عفونت بعد از آلوده 
+شدن با باکتری گرم منفی می
+شود. چون جزئی 
+از ساختار خود باکتری است و باکتری آن را هدفمند تولید Èی
+کند تا به سلول 
+آسیبب بزند، به آن اندوتوکسین،
+ 
+توکسین داخلی یا لیپوپلی
+ساکارید گفته 
+می
+ . شود
+
+--- Page 14 ---
+جلسه
+١ 
+باکتری
+شناسی استاد پژند | گروه جزوه
+نویسی دوره 
+ ٢٥
+پزشکی 
+ 
+ ٣١
+ 
+در قسمت خارجی غشای خارجی مولکول LPS
+ قرار گرفته و در قسمت داخلی مولکول
+هایی مانند لیپوپروتئین و... قرار گرفته 
+و موجب تفاوت 
+این دو برگچه شده 
+ . اند
+کار پورین 
+ایجاد منفذ است و در 
+باکتری 
+های 
+گرم منفی در غشای خارجی قرار دارد و 
+در گرم مثبت
+ها در لایه ضخیم پپتیدوگلیکانی قرار گرفته است. 
+ 
+ در
+باکتری
+های گرم مثبت هم عوارض مشابهی در سطح ضعیف
+تر وجود دارد که تاثیر آن ناشی از تیکوئیک اسید و پپتیدوگلیکان 
+موجود در ساختارش است.
+ 
+بی ̧ری
+زایی باکتری گرم منفی، وابسته به شرایطی
+ 
+است 
+ 
+که دارد مثل ساختار خود باکتری و LPS
+ ،
+ توکسین
+های زیادی که تولید می
+کند و ژن
+های مقاومت دارویی که دارد مجموعا باعث 
+شیوع و بی ̧ری
+زایی بیشتر در باکتری 
+گرم منفی می
+ د. نشو 
+ در مولکولLPS
+ 
+،قسمتی که توکسیک و سمی است
+ 
+یعنی 
+اگر آن را برداریم خاصیت سمی بودن را از دست می 
+دهد
+ 
+ساختاری است که لیپید A نامیده می
+شود، یک دی گلوکز 
+آمین است که اسیدهای
+چرب
+ 
+میریستیک اسید
+ ٤١با 
+کربن 
+به آن متصل شده است. بعد از آن قسمت core
+ 
+ یا هسته
+را داریم.
+ 
+همچنین ما ساختاری داریم تحت عنوان آنتی
+ژن 
+O 
+ که
+بخشی
+ از 
+ساختار
+ LPS
+ است. آنتی
+ژن O ، 
+ گونه به
+گونه متفاوت است
+. 
+در 
+باکتری ویبریوکلرا بیش از 
+٩٣١
+آنتی 
+ژن
+ O مختلف داریم. عامل تعیین
+کننده 
+آنتی
+ژن O
+ 
+ و زنجیره
+پلی
+ساکاریدی است که بخشی از ساختار LPS
+ 
+ به ش ̧ر می
+ن رو 
+د. پس یک عامل مهم برای سروتایپینگ باکتری
+ها آنتی
+ژن O 
+ .است
+ 
+:سؤال
+ 
+بخش تحریک
+کننده LPS، قسمت زنجیره
+ای آن است یا قسمت ستاره
+ای آن؟ 
+پاسخ استاد:
+ 
+وقتی باکتری گرم منفی در حال 
+رشد و تکثیر است قطعاتی از دیواره خارجی آن به شکل وزیکل آزاد می 
+نشو 
+د اما این طور نیست که آنتی
+ژن O
+ ، آزاد شود ولی
+لیپید آزاد نشود، پس قسمت رها شده شامل همه بخش
+های LPS
+ 
+.است
+ 
+یک عارضه
+ای هست به نام DIC
+ 
+ یاDisseminated Intravascular Coagulation
+ 
+ که
+ناشی از اثر توکسیک LPS
+ 
+ بر سیستم
+ایمنی است یعنی باعث می
+شود سایتوکاین 
+های مختلفی مثل اینترلوکین 
+و ٦ ، ١TNF- α
+ 
+ تولید شو
+ن
+د و کاهش قند و آهن خون 
+اتفاق بیفتد. این بی ̧ری مختص عفونت باکتریایی گرم منفی نیست و در موارد دیگر هم می
+تواند رخ دهد.
+ 
+یکی از شرایط بروز 
+DIC
+ 
+ عفونت به وسیلهLPS
+ باکتری
+ 
+گرم منفی است. 
+ 
+ فضایPeriplasmic space
+ 
+ فضای مهمی است در
+باکتری
+های گرم منفی
+ که 
+بین غشای سیتوپلاسمی و 
+غشای خارجی قرار دارد و 
+ 
+آنزیم
+های مختلفی در آن 
+دیده می
+ د. نشو 
+ از آنزیم
+هایی ک
+ ه
+باعث 
+تجزیه مواد می
+شوند تا آنزیم
+هایی که می
+تواند آنتی
+بیوتیک
+ها را حین ورود به باکتری و گذر از این قسمت هیدرولیز کنند در 
+آن وجود دارند.
+ 
+همچن
+ین 
+پروتئ
+ یها نی
+انتقال
+ی 
+و مولکول
+ ییها
+که باعث تنظ
+یم 
+فشار اسمز 
+ی می
+شوند
+ 
+ نی در ا
+فضا وجود دارند.
+
+--- Page 15 ---
+جلسه
+١ 
+باکتری
+شناسی استاد پژند | گروه جزوه
+نویسی دوره 
+ ٢٥
+پزشکی 
+ 
+ ٤١
+ 
+
+ نکته اضافه از جزوه دوره
+ : ٩٤
+در این ساختار ژله
+ای یکسری پروتئین
+هایی هستند که وظیفه اتصال به مواد غذایی را به 
+عهده دارند. یعنی مولکول
+های غذایی زمانی که قرار است از بیرون 
+وارد سلول شوند، به این پروتئین
+های چسبنده در این فضای 
+ژله
+ای می
+چسبند و به داخل می
+روند. یک
+ 
+سری آنزیم
+های هیدرولیز کننده مثل آلکالین فسفاتاز در آنجا قرار دارند و مولکول
+ای ه
+غیرقابل انتقال را می
+شکنند برای اینکه کوچک
+تر شوند و بتوانند انتقال پیدا کنند. از موارد دیگر می
+توان به آنزیم
+هایی اشاره 
+کرد که آنتی بیوتیک
+ها را می 
+شکنند
+. 
+یعنی زمانی که آنتی بیوتیک در محیط اطراف باکتری وجود دارد، این آنتی بیوتیک برای 
+اع ̧ل اثر باید بتواند وارد باکتری شود
+. 
+به همین خاطر باید بتواند از فضای پری
+پلاسمی و غشا سیتوپلاسمی عبور کند. وقتی 
+وارد فضای پری
+پلاسمی می
+شود
+، 
+آنزیم
+هایی که آنتی
+بیوتیک
+ها را غیر فعال می
+کنند )antibiotic inactivating enzyme
+ ( اجازه
+Èی
+دهند که آنتی
+بیوتیک به باکتری برسد و باکتری را غیرفعال کند.
+ 
+آنزیم غیر
+ 
+فعال
+کننده آنتی
+بیوتیک مثل بتالاکتوماز
+ها که 
+بتالاکتان
+ها را می
+شکنند
+ یا 
+مثل آمینوگلیکوزید فسفریلاز
+ها که آنتی
+بیوتیک 
+های آمینوگلیکوزید
+ی 
+را می
+شکنند و به این ترتیب 
+جلوی آنتی بیوتیک را می
+گیرند. 
+از موارد دیگری که در فضای پری
+پلاسمیک داریم، پلیمرهای شاخه
+ا
+ی در غلظت زیاد از دی گلوکز 
+هستند
+ 
+که وظیفه
+ آنها 
+ محافظت از باکتری در برابر فشار اسمزی
+می
+باشد
+ 
+و در واقع نقش اسمورگیولیشن دار 
+د. ن 
+ پس در اینجا چهار نقش کلیدی را برای
+فضای پری
+پلاسمیک داریم. 
+آنزیم
+ها به دیواره
+های سلولی حمله می
+کنند: 
+• 
+:لیزوزیم
+ 
+آنزیمی در ترشحات حیوانات 
+)
+بزاق، اشک، ترشحات بینی
+( 
+و سفیده 
+تخم
+مرغ که پیوند 
+٤به ١بتا 
+ پپتیدوگلیکان
+را هیدرولیز می
+. کند 
+• پروتوپلاست
+ ها:
+باکتری
+ تی ̧ر شده با لیزوزیم در استحکام اسمزی محیط افزایش می+ های گرم
+یابد تا فشار اسمزی داخلی 
+سلول متعادل شود، اجسام کروی آزاد به نام پروتوپلاست آزاد می
+شوند. 
+• 
+ :اسفروپلاست
+باکتری های گرم منفی که با EDTA
+-
+ لیزوزیم در محیط های اسمزی محافظت شده از اسفروپلاست تی ̧ر
+هشد
+اند، هنوز بقایای دیواره، از جمله غشای خارجی را دارند. 
+ :ازفضای دیواره سلولی گذر کنیم و به ساختار بعدی برسیم
+ 
+ کپسول
+ 
+ در باکتری گرم منفی ساختاری داریم
+تحت عنوان کپسول که شبیه یک لباس اضافه 
+می
+ماند که در فضای سرد می
+پوشید، برای زنده ماندن الزامی نیست
+ 
+ولی در شرایط 
+سختی مثل سرما به کار می
+آید.
+ 
+کپسول باعث 
+می
+ شود
+زمانی که باکتری وارد بدن 
+می
+شود، یک لایه اضافی داشته باشد تا هنگام مواجهه با سلول
+های بیگانه
+خوار 
+راحت از بین نرود. در 
+٩٩٪ 
+ موارد پلی
+ساکاریدی است و در یک مورد پروتئینی است 
+که آن هم باسیلوس آنتراسیس است.
+ 
+کار اصلی این کپسول افزایش مقاومت باکتری 
+و محافظت از آن برای بیشتر زنده ماندن است.
+ نقش دیگر آن این است که کمک می
+کند باکتری
+ها خیلی خوب 
+بچسبند. مثلا 
+در دهان، عاملی که باعث 
+می
+ شود
+باکتری
+ها به جرم و پلاک
+های دندان بچسبند، لایه پلی
+ساکاریدی کپسول است
+ و 
+بعد کلسیم 
+به این مجموعه اضافه می
+شود و فیکس می
+شوند. 
+ 
+ نکات بیشتر از جزوه دوره
+ : ٩٤
+گروهی از باکتری ها وجود دارند به نام Streptococcus mutans 
+ 
+ که در دهان قرار دارند. این
+باکتری ها بعد از مسواک زدن درعرض چند دقیقه دوباره سطح مینای دندان را در
+میبر 
+گیرند.
+
+--- Page 16 ---
+جلسه
+١ 
+باکتری
+شناسی استاد پژند | گروه جزوه
+نویسی دوره 
+ ٢٥
+پزشکی 
+ 
+ ٥١
+ 
+ در
+واقع در جرم گیری دندان گروهی از باکتری
+ها که پایه 
+اولیه آن
+ ها
+همینStreptococcus mutans 
+ 
+ هستند برداشته
+می
+شوند
+ . 
+Streptococcus mutans
+ برای اتصال به مینا دندان و اتصال به یکدیگر از کپسول پلی ساکاریدی خود استفاده می
+کنند. این 
+لایه پلی ساکاریدی درStreptococcus mutans 
+ و برخی باکتری
+های دیگر می
+توانند یک biofilm
+ 
+ تشکیل دهد. ساختارbiofilm
+ 
+ هم در دهان و هم در سطح کاتترهای وریدی و ادراری
+می
+باشد
+. این باکتری
+ها به یکدیگر می 
+چسبند و از هم در
+ 
+برابر عوامل 
+محیطی، آنتی بیوتیک
+ها و سلول
+های بیگانه خواری که
+ در 
+محیط وجود دارند، محافظت می
+کنند. مثال آن seudomonas 
+aeruginosa
+ و در پلاک
+های دندانی Streptococcus mutans
+ 
+ می
+باشد. 
+ 
+
+ 
+ کپسول
+همچنین سدی در برابر مولکول
+های آبگریز سمی
+ 
+ایجاد می
+ کند. 
+ تاژک یاFlagella
+ 
+آنتی
+ژن فلاژل یا تاژک اندام حرکتی باکتری است. این ساختار 
+در باکتری گرم منفی بیشتر دیده می
+شود و برخلاف آنتی
+ژن 
+O
+ 
+ در باکتری گرم مثبت نیز وجود دارد. فلاژل ساختار
+پروتئینی دارد
+از و 
+زیرواحد پروتئینی حلقوی به نام 
+فلاژین 
+تشکیل شده است. 
+تاژک از 
+سه قسمت تشکیل شده است
+ : 
+١- 
+ رشته مارپیچ
+_ ٢Hook
+ 
+ یا قلاب
+٣
+_ پای
+ه یا پایانه 
+. 
+قسمت 
+پایه در غشای سیتوپلاسمی قرار دارد و برای عملکردش 
+نیازمند انرژی است پس پایه در جایی قرار دارد که زنجیره 
+الکترونی و پمپ پروتئینی در آن قرار دارند و انرژی تولید 
+می
+شود. این ساختار هم یکی از مواردی است که برای 
+سروتایپینگ از آن استفاده می
+شود.
+آنتی 
+ژن H
+ مربوط به فلاژل است که در سروتایپینگ برای مشخص کردن باکتری
+ها از آن 
+استفاده می
+شود. مثلا
+ 
+گفته می
+شود باکتری 
+ O ٧٥١H٧
+که با دو نوع آنتی
+ژن تعیین هویت شده.
+ 
+پیلی یا مژک
+ 
+ساختاری
+ پ
+روتئینی
+ 
+است که
+ 
+از واحدهای کوچکی به نام pilin
+ تشکیل شده
+ 
+و برخلاف تاژک ساختار 
+مارپیچ ندارد. 
+ 
+تعداد زیادی دارد و باعث می
+شود باکتری خیلی خوب 
+به میزبان 
+بچسبد. مثلا در باکتری 
+E. coli
+ که باعث عفونت مجاری ادراری می
+شود، مژک به چسبندگی باکتری به مجاری ادرای کمک 
+می
+کند. یک پیلی جنسی یا F pili (sex pili)
+ 
+ هم وجود دارد که در انتقال ماده ژنتیکی یاConjugation
+ 
+ایفای نقش می
+ کند. 
+
+ نکته اضافه از جزوه دوره
+ : ٩٤
+کار F pili
+ 
+ این است که عامل اتصال به باکتری دیگر
+می
+شود و یک ساختار لوله
+ای ایجاد کرده که باکتری ب
+ه 
+وسیله آن ماده ژنتیکی خود را به 
+باکتری دیگر انتقال می
+دهد 
+. 
+این نوع از pili
+ 
+ در باکتری
+هایی وجود دارد که نوع خاصی از 
+پلاسمید بنام پلاسمید F 
+ .را دارا هستند 
+ از طریقF pili
+ باکتری می
+تواند به یک باکتریF 
+ منفی
+)که 
+فاقد F pili
+ و پلاسمید است
+( 
+متصل شده و آن را F 
+ .مثبت کند
+
+======================================================================
+## دوره 57: جلسه یک و دو - مقدمات باکتری شناسی.pdf (pages=(1, 15))
+======================================================================
+--- Page 2 ---
+١ 
+ميكرو ب 
+ ميكروب اصطلاحي براي موجودات زنده و
+كوچكي است كه بصورت جداگانه با 
+ چشم غير مسلح.قابل مشاهده نيست 
+ كلمه ميكروب از دو بخش
+)ميكرو( 
+ كه ريشه فرانسوي دارد)به معناي دقيقه( و )بايوس( 
+ كه ريشه يوناني دارد)به معناي زندگي ( 
+ مي 
+ .باشد 
+:ويژگي هاي ميكروب ها 
+
+ ميكروب ها شامل باكتري ها ،جلبك ها ،
+ قارچ ها ،تك ياخته اي ها و ويروس ها مي 
+ .باشند 
+
+ ساختار ساده و كوچكي 
+ .دارند 
+
+ نه گياه هستند و نه حيوان . 
+)علم طبقه بنديTaxonomy
+ :(
+ 
+علم طبقه بندي ارگانيسم ها از جمله حيوانات و گياهان، 
+ مشترك خصوصيات يكسري اساس بر
+و يا بر اساس تكامل در داخل گروه ها يي است 
+ كه
+ساختار هرمي دارند . 
+بر اي مثال
+در برسي 
+taxonomy
+ نوعي پلنگ، ي ك گروهي از پلنگ ها بنام پانترا پاردوس كه
+ از جنس پلنگ
+سانان 
+ و
+خانواده گربه سانان مي 
+ .باشد 
+ اين خانواده متعلق به راسته گوشتخواران
+ است
+و 
+ اين راسته متعلق به كلاس پستانداران مي 
+.باشد پستانداران نيز زير شاخه مهره داران مي 
+باشد .مهره داران هم جز سلسله حيوانات مي 
+ باشند . در نهايت،حيوانات 
+ دامنه يوكاريوت ها قرار
+مي 
+ .گيرند 
+هدف از علم تاكسونومي ، ايجاد يك زبان واحد براي ارتباط دان
+ش ميكروبيولوژيست و مندان ها
+در سراسر جهان است. 
+ بعنوان مثال
+آ.زمايشگاه تشخيصي بايد بتواند از نظر نامگذاري باكتري ها با پزشك ارتباط برقرار بكند به همين خاطر اگر سيستم گيج كننده 
+ باشد 
+و يا 
+ به سرعت در حال تغيير باشد
+، دچار مشكل خواهيم شد و 
+.اين كار غير قابل اجرا خواهد بود 
+:« نكته در ميكروبيولوژي تشخيصي، طبقه بندي، 
+ نامگذاري و شناسايي ميكرو ارگانيسم ها نقش محوري در ارائه تشخيص دقيق و به موقع بيماري
+ . هاي عفوني دارند 
+علم تاكسونومي بطور كلي از 
+ سه پايه يا قسمت :تشكيل شده است 
+١ (طبقه بندي 
+ 
+ 
+ ٢ (نامگذاري 
+ 
+ 
+ ٣
+(شناسايي 
+:« نكته اين سه پايه، روشي منسجم براي طبقه بندي ،نامگذاري و شناسايي موجودات زنده را فراهم مي 
+ كند .
+
+--- Page 3 ---
+٢ 
+١ .
+) طبقه بنديClassification
+:(
+ 
+ سازماندهي ميكرو ارگانيسم ها بر اساس ويژگي هاي فيزيولوژيك )يعني
+از 
+ لحاظ كاركرد انزيمي و
+عملكردي( ،
+ ويژگي هاي ژنتيكي و 
+ مورفولوژي 
+آن ها 
+ در گروه هاي
+زير طبقه بندي مي ن شو د : 
+
+ گونه 
+ ياSpecies
+ 
+ 
+ 
+
+ جنس يا 
+Genus
+ 
+()متشكل از گونه هاي مشابه 
+ 
+
+ 
+ خانواده يا 
+Family
+ 
+ ()متشكل از جنس هاي مشابه 
+
+ 
+ راسته
+يا 
+Order
+ 
+()متشكل از خانواده هاي مشابه 
+
+ 
+ رده
+يا 
+Class
+ 
+()متشكل از راسته هاي مشابه 
+
+ شاخه يا 
+Phylum
+ 
+()متشكل از رده هاي مشابه 
+
+ 
+ فرمانروا ياKingdom
+ 
+ ()متشكل از بخش يا شاخه مشابه 
+
+ 
+ يا سلسلهDomain
+ 
+:« نكته 
+ در درس ميكروب شناسي با سه
+خش ب، گون ،ه جنس و 
+ خانواده .كاربرد دارد 
+:« نكته در اين ساختار هرمي بالاترين قسمت 
+domain
+ 
+ مي 
+ باشد. سلسله، بر اساس نوع سازمان دهي سلول و عملكرد ب
+ه سه حوزه 
+ يوكاريوت
+ها ،پروكاريوت ها واركئوباكتريال ها تقسيم شده است : 
+
+ پروكاريوت ها : قطر نسبتا كوچك
+ي دارند)١ 
+(ميكرومتر و غشاي هسته اي ندارند .
+DNA
+ آنها حلقوي و يك كروموزوم واحد است 
+ مثل
+ باكتري ها 
+
+ 
+:يوكاريوت ها داراي هسته واق
+عي و غشا دار و همچنين داراي اندامك هاي متصل به غشا ، 
+ ميكروتوبول ها و ريز رشته ها و ب طور كلي
+ساختار ها ي پيچيده برخلاف انچه در پروكاريوت ها يافت مي شود ،هستند .مثل قارچ ها ،جلبك 
+ ،ها تك ياخته ها)يوكاريوت هاي ميكروبي –
+ 
+(اغازيان ،
+ .سلول هاي جانوري و گياهان 
+
+ اركئو باكتريال ها: متفاوت از باكتري ها مي باشند و آنزيم هاي مختلفي را توليد مي كنند كه در طبيعت باعث تجزيه مواد الي 
+مي 
+ .شوند 
+ ارتباط نزديكتري با سلول هاي يوكاريوتي دارند و در ميكروبيولوژي باليني با
+نآ ها مواجه نمي ي شو
+د)در بيماري زايي انسان نقش ي 
+ .(ندارند 
+:« نكته تمام باكتري هايي كه در بيماري زايي انسان نقش دارند، 
+ در نقشي هيچ ها باكتريال اركئو و هستند ها پروكاريوت گروه جز همگي بيماري
+زايي 
+ .ندارند
+
+--- Page 4 ---
+٣ 
+
+ گونه)
+Species
+(: 
+گونه ،شام ل مجموعه اي از باكتري هايي است 
+ خصوصيات كه
+فيزيولوژي و ژنتيكي مشتركي دارند ، است و 
+ .اساسي ترين گروه طبقه بندي مي باشد
+ باكتري اگر مثلا)
+E-coli
+ را از منابع مختلفي جدا كنيم ، مي بينيم كه ويژگي هاي مشتركي دارند ؛ 
+ مثلا 
+ ،مشتركا
+سيتوزين و گوانين دارند و 
+ همه شان
+متحرك هستند و از گلو
+ك
+ز استفاده مي 
+ .(كنند 
+:« نكته گاهي در ساختار گونه، جزئي به نام زيرگونه ديده مي شود كه معمول نيست ، همچنين بايد در نظر گرفت
+در شرايط خاصي مثل اپيدمي ، 
+تمايز بين سويه هاي يك گونه مشخص مهم است . اينجاست كه زيرگونه اهميت بيشتري پيدا مي كند )مثل ويروس كرونا 
+ كه قبل از اپيدمي
+٩١٠٢ 
+هم وجود داشت و بيماري زايي مي كرد 
+ ولي
+ناگهان تبديل به يك سويه وحشي شد و پاندمي ايجاد كرد و ك
+ل دنيا را درگير كرد ،
+ چون اين ويروس
+از لحاظ ژنتيكي تغيير كرد .(
+ 
+:« نكته 
+ عامل كه وبا بيماري در آ ن باكتري ويبريوكلرا مي باشد . انواع مختلفي ويبريوكلرا داريم 
+ ،آنها همه از كه نوعO1
+ وO139 
+ مي 
+ توانند باعث
+اي جاد بيماري وبا شوند. )منظور ازO
+ 
+ انتي ژن اين باكتري مي ب (.اشد 
+:« نكته منظور از انتي ژن يعني يك جزئي از يك ارگانيسم كه مي 
+ تواند سيستم ايمني يك موجود را تحريك كند و باعث شود كه سيستم ايمني
+ آن موجود را تشخيص و بر عليه
+آ
+نتي ژن 
+،آن آن .تي بادي توليد بكند 
+
+ جنس)
+Genuis
+( : 
+حد 
+ واسطي است بين گونه و خانواده كه در اين ساختار يكسري ارگانيسم هايي داريم كه ويژگي هاي
+م مشتكر 
+ .كلي تري دارند 
+جنس شامل گونه هاي مختلفي است كه چندين ويژگي مشترك مهم 
+ دارند اما به اندازه كافي متفاوت هستند تا همچنان جايگاه خود را به عنوان
+ .گونه هاي جداگانه حفظ كنند 
+:« نكته 
+ اسم ارگانيسم ها از دو قسمت تشكيل شده اندجنس و گونه كه قسمت اول اسم را جنس وقسمت دوم را گونه ميگويند .مثلا باكتري
+ ساپ استافيلوكوكوس و اپيدرميديس استافيلوكوكوس .روفيتيكوس قسمت اول هر دو جنس و قسمت دوم گونه را تشكيل ميدهند 
+:« نكته 
+ هر چقدر از بالاي هرم به سمت پايين
+بياييم 
+ تمايز بيشتر ميشود.و هر چقدر به سمت بالا ميرويم در يكسري از ويژگي هاي كلي تر شبيه
+.همديگر هستند 
+. ن ٢ امگذاري)
+Nomenclature
+:(
+ 
+نامگذاري ميكرو 
+ ها ارگانيسم
+ط
+بق قوان
+ين و دستور عمل هاي تعيين شده ،برچسب هاي پذيرفته شده اي ارائه مي 
+ كه دهد ميكرو ارگانيسم ها بطور
+ جهاني با آنها شناخته مي 
+.شوند هر ارگانيسم داراي يك برچسب علمي است كه 
+:متشكل از دو بخش است 
+١( نام جنس 
+ كه هميشه با حروف بزرگ شروع
+مي 
+ .شود )نام گونه هرگز با حروف بزرگ نوشته نمي 
+.شود( 
+٢(
+ نام گونه كه به صورت ايتاليك 
+،و يا دست نويس و به صورت آندرلاين شده نوشته مي شود .
+
+--- Page 5 ---
+٤ 
+:« نكته 
+ در نامگذاري باكتري ها گاهي وقت ها از شكل
+باكتري ها نيز استفاده مي كنند ،مثلا
+؛ 
+
+ 
+ (زنجيري حالت با اي باكتري) استروتوكوك 
+
+ استافيلوكوك 
+( )باكتري اي كروي خوشه انگوري 
+
+ ويبريو 
+()حالت خميده 
+ 
+ (.)استاد فقط اين سه مورد را توضيح دادند 
+ 
+ 
+ 
+در كلاس اين ب
+خ
+ش مختصر تدريس شد، به همين دليل، از منابع براي نوشتن اين مبحث استفاده كرديم . 
+ «ب كوكسي يا شكل كروي هاي اكتري
+ها)
+Cocci
+ :(
+ 
+
+ 
+Coccus
+: باكتري كروي منفرد . 
+
+ 
+Diplococci
+: 
+ .دو باكتري كروي كنار هم 
+()كپسول دار ها و بدون كپسول ها . 
+:« نكته يك سرنخ مشخص در شناسايي نايسريا گونوره آ)
+Neisseria gonorrhoeae
+( 
+.آرايش ديپلوكوكي آن است 
+ 
+
+ 
+Staphylococci
+: حالت خوشه اي شكل. 
+
+ 
+Streptococci: حالت زنجير
+ي . 
+
+ 
+Sarcinae: گروهي مكعبي از هشت ب
+ا .كتري كروي 
+
+ 
+Tetrad
+: گروهي از چهار باكتري كروي. 
+ «باكتري هاي ميله اي شكل يا باسيل ها)
+Bacilli
+ :(
+ 
+
+ 
+Coccobacillus
+: تركيبي از كروي و ميله اي )
+ كوتاه و 
+ بيضي شكل(. 
+
+ 
+Bacillus
+: 
+.يك باكتري ميله اي منفرد 
+
+ 
+Diplobacillus
+: 
+ .دو باكتري ميله اي كنار هم 
+
+ 
+Stereptobacillus
+: 
+ .زنجيره اي از باكتري هاي ميله اي 
+
+ 
+Palisades
+: آ
+رايش كنار هم ، مثل حصار چوبي. 
+ «ب
+اكتري هاي داراي زائده)
+Appendaged bacteria
+ :(
+ 
+اين باكتري ها، براي اتصال به سطوح يا حركت، داراي ساقه يا هيف هستند. 
+ «
+ :اشكال ديگر باكتري ها 
+
+ 
+Club rod
+: 
+ ميله اي با انتهاي ضخيم تر)
+ چماق شبيه .(
+ 
+
+ 
+Vibrio
+: حالت خميده يا نيم دايره . 
+
+ 
+Spirillum
+: مارپيچي با ساختار سفت. 
+
+ 
+Spirochete
+: 
+ .مارپيچي با ساختار انعطاف پذير 
+
+ 
+Helical form
+: 
+ .فنر شبيه كامل مارپيچي 
+
+ 
+Filamentous
+: رشته اي و نخي شكل.
+
+--- Page 6 ---
+٥ 
+ 
+٣ .
+ شناسايي)
+Identification
+:(
+ 
+شناسايي باكتري فرايندي است كه در طي ان ويژگي هاي كليدي يك باكتري 
+ توصيف 
+ مي شوند 
+ كه پس از مشخص شدن اين ويژگي ها مشخصات
+آ ن با مشخصات ساير
+ميكروارگانيسم ها يي كه 
+ قبلا مشخص شده مقايسه مي 
+.شود 
+:« نكته 
+ شناسايي توسط يكسري
+آ
+زمايش ها در ازمايشگاه تعيين مي شود 
+ كه از دو
+نوع تست بهره مي بريم :
+ فنوتيپي هاي تست و تست هاي ژنوتيپي. 
+ 
+ تست با رابطه در
+فنوتيپي ،مثل شكل مقابل، در محيط كشت نمونه را كشت مي دهيم 
+و سپس براي تعيين هويت، نياز داريم 
+ روي را ها تست يكسري نمونه 
+. انجام دهيم 
+ مثل
+تست هاي بيوشيميايي كه نتيجه را با جداول معتبر مقايسه مي 
+ كنيم و نتيجه را اعلام
+مي 
+ . كنيم
+به اين تست ها ،تست هاي بيوشيميايي 
+ يا
+فنوتيپي مي گ
+ويند، 
+ يعني نتيجه
+آ
+ن را مي توان با چشم ديد )مثلا تغيير رنگ مي دهند( . 
+ 
+ يكسري تست هاي ديگري تحت عنوان تست هاي
+ژنوتيپي نيز وجود دارند. تست هايي هستند كه بر مبناي ژنوم ارگانيسم تعيين هويت 
+مي 
+ .شوند در اين تست ها هيچ پيش فرضي از ارگانيسم نداريم و 
+ اصلا نمي دانيم
+چه چيزي ا.ست 
+ در اين تست ها ابتداDNA
+ را استخراج و 
+ سپس
+تعيين توالي مي 
+ كنند و سپس اين توالي را با توالي هاي معتبر بوسيله داده هاي ديتابيس هاي كامپيوتري مقايسه 
+ و منتطبق مي كنند تا به هويت
+ .آن پي ببرند
+به اين كار Blast alignment 
+ نيز
+گفته مي شود . 
+:« نكته 
+ ويروس ها بعنوان يك سلول زنده تقسيم بندي نمي شوند ،ب ه همين خاطر نه جز پروكاريوت ها و 
+ نه يوكاريوت ها
+هستند . 
+ ويروس ها مرز
+ بين
+موجودات زنده و غيرزنده هستند
+. از آنجايي كه ويروس ها براي رشد و تكثيرشان به شدت نيازمند سلول هاي زنده هستند 
+ و وارد سلول هاي
+ زنده شده و از انرژي آن ها استفاده مي كند ،درمان بيماري هاي ويروسي مثل كرونا سخت است .
+
+--- Page 7 ---
+٦ 
+در جدول هاي زير.، معيار هاي تست هاي ژنوتيپي و فنوتيپي براي تعيين هويت باكتري عنوان شده است 
+ در تست هاي فنوتيپي، اولين سنجش
+ سنجش ،ما
+مورفولوژي ماكروسكوپي 
+ ،است مسلح غير چشم با باكتري شناسي ريخت يا و،مواردي مثل نوع باكتري كشت داده شده، اندازه كلوني ها 
+ ...رنگدانه داشتن و 
+سپس با تهيه لام از باكتري، سنجش مورفولوژي ميكروسكوپي 
+)شروع مي شود. تعيين شكل باكتري باسيلي و...( و همچنين تعيين گرم مثبت يا
+)منفي بودن باكتريStaining characteristic
+.( كه با رنگ آميزي گرم مشخص مي شود 
+ در ادامه ويژگي هاي ديگري مثل دمايي كه باكتري در
+آن رشد كرده، سطح اكسيژن محيط 
+ .و... را مورد بررسي قرار مي دهيم 
+ 
+ 
+اصول نمونه هايي از معيار هاي فنوتيپي 
+ شامل اندازه، بافت (و رندگدانه هاي كلني ها)با چشم غير مسلح 
+ مورفولوژي ماكروسكوپي 
+،اندازه، شكل اجزاي درون سلولي ، ترتيب و شكل ارگانيسم ها مورفولوژي ميكروسكوپي 
+ (رنگ آميزي گرم براي باكتري ها)معيار مهم 
+ ويژگي هاي رنگ آميزي 
+توانايي رشد در دما هاي مختلف، سطوح مختلف 
+PH
+ ، اكسيژن
+و نمك محيط نياز هاي محيطي 
+ توانايي استفاده از منابع مختلف مثل كربن و يا نيتروژن به عنوان مواد مغذي 
+ نياز هاي تغذيه اي 
+مقاومت ذاتي در برابر آنتي بيوتيك هاي خاص و فلزات سنگين 
+ به مربوط هاي پروفايل مقاومت 
+ هاي مختلف 
+ ايجاد
+پروفايل هاي مختلف ميكروارگانيسم ها با روش هاي مختلف سرولوژيك و ايم ونولوژيك 
+ خواص آنتي ژني 
+ اجزاي ديواره سلولي، اجزاي غشاي سلولي، محتواي آنزيمي
+سلول ميكروبي 
+ خواص سلولي 
+اصول 
+ نمونه هايي از معيار هاي
+ژن
+وتيپي 
+ محتوايG
+ + C
+ 
+ هاي تركيب نسبتDNA
+ 
+ ترتيب باز ها در امتداد يك رشتهDNA
+ ، توالي باز شناخته شده آناليز باز هاي توالي هاي نوكلئيك
+
+--- Page 8 ---
+٧ 
+ اين جدول نشان دهنده
+تفاوت 
+ هاي ساختاري بين سلول هاي يوكاريوتي و پروكاريوتي مي 
+:باشد 
+
+ در سلول هاي يوكاريوتي برخلاف پروكاريوتي غشاي هسته وجود دارد 
+ و علت اينكه بين اين دو نوع سلول
+تفاوت وجود دارد، 
+ همين وجود
+ يا عدم وجود غشاي هسته اي
+است. 
+
+ دناي باكتري ها به صورت آزاد در سيتوپلاسم متصل به مزوزوم واقع در غشاي سلولي هستند 
+ ولي دناي يوكاريوت ها درون يك هسته
+.متصل به غشا در داخل سلول هستند 
+
+ دناي خارج كروموزومي در باكتري ها ، 
+ اكسسور ژنوم) ها پلاسميد (ي
+هستند كه ممكن است در سيتوپلاسم وجود داشته باشد 
+ ولي در سلول
+هاي يوكاريوتي در ميتوكندري مي 
+ .باشد 
+
+ 
+ تكثير باكتري ها به صورت تقسيم دوتايي و تكثير يوكاريوت ها بصورت تقسيم ميتوز و ميوز
+انجام مي شود. 
+
+ 
+ چون است سيتوزول ها باكتري در پروتئين توليد محل فاقد شبكه اندوپلاسمي هستند 
+ ولي در سلول هاي يوكاريوتي در شبكه اندوپلاسمي
+زبر مي 
+ .باشد 
+
+ 
+ ريبوزوم هاي موجود در باكتري ها در سيتوپلاسم آزاد هستند يا متصل به غشاي سلولي هستند ولي در يوكاريوت ها به شبكه اندوپلاسمي
+و 
+ .يا كمپلكس گلژي متصل هستند 
+
+ محل توليد انرژي در باكتري ها ، 
+(در زنجيره ي انتقال الكترون واقع در غشاي سلولي )بدون ميتوكندري 
+ است ولي در يوكاريوت ها درون
+ميتوكندري متصل به غشا مي 
+ .باشد 
+
+ 
+ . ليزوزوم ها در باكتري ها وجود ندارند ولي در سلول هاي يوكاريوتي حاوي آنزيم هاي هيدروليتيك است 
+
+ هم در باكتري ها و هم در سلول هاي يوكاريوتي غشاي سلولي يك نوع غشاي ليپو پروتئيني است كه تنظيم كننده انتقال مي 
+ .باشد 
+
+ 
+ در باكتري ها وجود
+ديواره سلولي موجب سفتي مي شود ولي در يوكاريوت ها معمولا وجود ندارد 
+ ()به جز قارچ ها . 
+
+ در سلول ها
+ي ي
+وكار
+ي وت ي ، اندازه ر
+ي
+بوزوم 
+ هاs٠٨ يم باشد 
+ كه
+تشكيل شده از ريز
+واحد ها يs٠٦ وs٠٤ يم 
+ باشد و در سلول هاي پروكار
+ي وت ي ،
+اندازه ر
+ي
+بوزوم s٠٧ و متشكل از ريز
+واحد ها
+ي s٠٥ وs٠٣ يم 
+ باشد . 
+:ساختار سيتوپلاسم باكتري ها 
+
+ 
+DNA
+ باكتري ها از يك كروموزوم حلقوي كه بصورت نوكلئوتيد هاي پراكنده يا جسم كروماتين هستند ،
+.تشكيل شده است
+
+--- Page 9 ---
+٨ 
+
+ بسياري از باكتري ها گرانول هاي پلي فسفات را جمع مي كنند و مي 
+ توانند در سنتزATP
+ استفاده كنند، 
+ مثل گرانول هاي ولوتين يا
+.متاكروماتيك 
+
+ اجسام انكلوز
+ني يو ، زير واحد هايي هستند كه مواد اضافه
+در آن ذخيره مي شود، به عنوان مثال؛ 
+ كربن اضافي در محيط
+ كشت توسط برخي باكتري ها به پلي 
+ بتا هيدوكسي بوتيريك
+اسيد تبديل مي 
+ شود هك در اجسام انكل
+وزيو ني ذخيره مي 
+.شود 
+اگر در محيط فسفات زياد باشد، در اجسام انكليوژني ذخيره 
+ شده 
+ و به
+آن ها ولوتين يا دانه هاي متاكروماتيك
+گفته مي شود. 
+ كلا
+ هدف از ذخيره مواد در باكتري مثل كربن و فسفات برمي 
+ گردد
+به زمان كمبود اين مواد، 
+ در تا
+شرايط حاد، ب از بتواند اكتري
+ه آن ا
+ .استفاده كند 
+ 
+ «غشاي سيتوپلاسمي در باكتري ها)
+Inner Membrane
+:(
+ 
+
+ 
+ از فسفوليپيد ها و پروتئين ها ساخته شده است اما برخلاف غشاي پلاسماي
+يوكاريوتي )به جز مايكو پلاسما (
+.استرول ندارد 
+ «
+ :سيتوپلاسمي غشاي عملكرد 
+
+ 
+ نفوذ پذيري و انتقال 
+
+ انتقال الكترون و فسفوريلاسيون اكسيداتيو 
+ )به هدف ساختATP
+( 
+
+ 
+ دفع سموم و اگزو انزيم هاي هيدروليتيك و پروتئين هاي بيماري زا 
+
+ 
+ بيوسنتزي هاي عملكرد 
+
+ سيستم هاي كموتاكسيك 
+ ) حسگر محيط كه موجب تشخيص مواد مغذي و جذب
+ آن ها شدن و(همچنين تشخيص مواد مضر و دفعي و دور شدن از آن ها، مي شود 
+ «
+ :پروكاريوتي هاي سلول در ها انتقال انواع 
+
+ انتقال غير فعال)
+Passive Transport
+(: مثل انتقالCO2 
+،
+O2 
+ ،
+ H2O
+ 
+
+ 
+:انتقال تسهيل شده انتقال به وسيله كانال هاي پروتئيني 
+ مصرف بدون كهATP
+ 
+ .صروت مي گيرد 
+
+ انتقال فعال)
+Active Transport
+(: وابسته به انرژ ي و
+نيروي محركه 
+ آن 
+ پروتون يا سديم است 
+)مانند گلايسين ،گالاكتوز(. 
+ 
+:انتقال گروهي 
+ .است فعال انتقال ننوعي گلوكز و مانوز در طول فرايند انتقال فسفريله مي 
+ شوند و 
+ نوعي 
+ انتقال فعال هستند )سيستم هاي
+ فسفو 
+(ترانسفراز . 
+:« نكته انتقال گروهي، 
+ نوع منحصر به فرد انتقال فعال است كه انرژي تركيبات آلي غني از انرژي غير از ATP
+ استفاده مي 
+ .كند 
+:« نكته 
+ مزيت تبديل گلوكز به گلوكز- ٦ - فسفات اين است كه از سلول نشت نمي كند، بنابراين يك شيب غلظت يك طرفه از گلوكز ايجاد 
+مي 
+ .كند
+
+--- Page 10 ---
+٩ 
+:« نكته 
+ يكي از كار هايي كه غشاي سيتوپلاسمي انجام مي دهد ، 
+ سموم يكسري ترشح
+و آنزيم ها ،تحت عنوان 
+ سيستم هاي ترشحي
+است. 
+ كار اين سيستم ها به اين شكل است
+ كه سموم يا توكسين هايي كه باكتري براي سلول ميزبان قرار است
+ت
+رشح كند را ،آزاد مي 
+كنند يا تزريق 
+ مي كنند كه اين فر
+د ين آ 
+ در باكتري هاي گرم منفي و گرم مثبت متفاوت
+.است 
+:« نكته 
+ اصولا شش يا هفت نوع سيستم ترشحي وجود دارد كه از لحاظ ساختاري و
+ نوع از زمانيكه سيستم اين و هستند متفاوت پيچيدگي
+٧ به طرف نوع ١ مي روند پيچيده
+ت ر
+مي 
+ .شوند 
+ «ديواره ي سلولي در باكتري ها)
+Outer membrane
+:(
+ 
+بعد از ديواره ي سلولي يك ساختار ديگري تحت عنوان 
+ پپتيدوگليكان وجود دارد
+كه علت تفاوت باكتري هاي گرم منفي و 
+ گرم مثبت در اين قسمت است كه در
+باكتري هاي گرم مثبت يك ساختار ضخيم مي 
+ باشد و در باكتري هاي گرم منفي
+ . يك ساختار باريك است 
+اهميت ديواره ي سلولي به اين دليل است كه علائم بسياري از عفونت ها، 
+ در اثر
+خاصيت تحريك كنندگي ديواره ي سلولي بر روي سيستم ايمني مي 
+ .باشد 
+ «
+ :تشخيص گرم منفي و مثبت بودن باكتري در ازمايشگاه 
+در ازمايشگاه با يك رنگ آميزي اي ب ه نام رنگ آميزي(گرم )كه اولين بار توسط هانس كريستين گرم ابداع شد ،مي 
+ توان باكتري ها را 
+ بر اساس
+.تفاوت در ديواره متمايز كرد پس مبناي رنگ آميزي گرم، 
+ تفاوت در ديواره ي باكتري ها مي 
+.باشد 
+:اين ازمايش به اين شرح است 
+
+ زمانيكه يك باكتري را از روي يك محيط كشت برمي 
+.داريد كاملا بي رنگ مي باشد چونكه در درونش آب است 
+ در يك پروسه رنگ آميزي
+چهار مرحله اي رنگ آميزي مي شود 
+ :« نكته
+در طي 
+ .اين رنگ اميزي باكتري مي ميرد 
+
+ 
+ باكتري را روي لام قرار مي دهيم و رنگ كريستال ويوله ()رنگي است كه بايد رسوب داده شده است را مي 
+ ريزيم و بعد از آن رنگ لوبول را
+اضافه مي 
+.كنيم تا رنگ ويوله تثبيت شود 
+
+ 
+ بعد از اين مرحله توسط الكل استون يك رنگبري انجام مي 
+ . شود 
+
+ بعد از اين مرحله يك نوع رنگ ديگري تحت عنوان فوشين يا سافرانين اضافه مي 
+ .شود 
+:« نكته 
+ اگر باكتري داراي ديواره ي ضخيم تري
+باشد بعد از بي رنگ كردن با الكل نيز اين ديواره 
+ اجازه پس دادن رنگ ويوله را نمي 
+ دهد ولي در
+ باكتري هايي با ديواره ي گرم منفي
+اين رنگ با بي رنگ كردن از بين مي 
+ . رود 
+
+ پ س در نهايت با اضافه كردن رنگ فوشين يا سافرانين كه قرمز رنگ هستند باكتري گرم منفي به دليل ديواره نازك به رنگ قرمز ديده 
+مي 
+ شود ولي باكتري گرم مثبت به رنگ
+آب
+ي ديده مي 
+ .شود
+
+--- Page 11 ---
+٠١ 
+ «
+:ساختار پپتيدوگليكان 
+ زمانيكه فشار داخل باكتري بيشتر است اين ساختار، نمي گذارد 
+ باكتري ليز
+بشود 
+ و از هم
+بپاش .د پ
+ليمري پي
+چ
+يده شامل سه بخش مي 
+ :باشد 
+
+ 
+:اسكلت 
+ متشكل ازN
+-
+)استيل گلوكز امينNAG
+ ( و 
+N
+-
+ استيل موراميك اسيد 
+)
+NAM
+ .(كه به صورت متناوب و يك در ميان قرار گرفته اند ا ين بخش در تمام گونه هاي
+ .باكتريايي يكسان است 
+
+ 
+:پپتيد هاي كوتاه 
+ متشكل از چهار اسيد امينه متصل به يك گروه كربوكسيل روي
+هر باقيمانده 
+NAM
+ )
+N
+-
+(استيل موراميك اسيد. 
+:« نكته 
+ زنجيره ها از طريق يك پل پپتيدي متصل به تترا پپتيد هاي رويNAM
+ 
+ يك شبكه
+ضخيم تشكيل مي 
+.دهند 
+ زنجيره هاي جانبي تترا پپتيد و پل هاي متقاطع پپتيدي از گونه اي
+.به گونه ي ديگر متفاوت است 
+
+ متغيير ترين موقعيت در باكتري هاي گرم منفي )مثلE.coli
+(
+ كه 
+ مي 
+ توسط تواندDAP
+ )دي امين و پيمليك اسيد(اشغال شود 
+ و در باكتري
+هاي گرم مثبت مثل استافيلوكوكوس اورئوس، L-
+.ليزين ميتواند اين جايگاه را اشغال كند 
+ «
+:تفاوت ساختار ديواره سلولي در باكتري هاي گرم مثبت و گرم منفي 
+
+ 
+:اجزاي ويژه ديواره هاي سلولي گرم مثبت 
+
+ 
+ در اين باكتري ها پپتيدوگليكان ها ضخيم هستند و حاوي يكسري رشته هايي
+.تحت عنوان تيكوئيك اسيد و ليپوتيكوئيك اسيد هستند 
+
+ ليپوتيكوئيك اسيد ها 
+ مشابه تيكوئيك اسيدها هستند اما داراي يك زنجيره اسيد
+چرب هستند و در غشاي سيتوپلاسمي 
+ .لنگر انداخته اند 
+
+ 
+(تيكوئيك اسيد ها پليمر هاي انيوني )بدليل فسفات داراي بار منفي هستند 
+ محلول
+ در آب هستند 
+ و از پلي فسفات ها تشكيل شده اند و به صورت كوالانسي به پپتيدوگليكان
+متصل اند و يون هايي با بار مثبت )مثل Ca و K( جذب اين
+ها شده و باعث مي 
+ شوند ديواره ي سلولي خاصيت انعطاف پذيري داشته باشد و
+.باكتري هنگام رشد كردن دچار مشكل نشود 
+
+ 
+ گاهي وقت ها اين تيكوئيك اسيد 
+ ها 
+ براي سلول ميزبان بعنوان رسپتور عمل مي 
+ كند ،
+ يعني به ليگاند موجود بر روي سلول ميزبان متصل
+مي 
+ شود و باعث بيماري زايي در آ
+ن مي 
+ .شود 
+
+ سرولوژي به معناي واكنش آنتي ژن و آنتي بادي مي ب.اشد .كه با تيكوئيك اسيد ها ميوان تعيين سروتايپ انجام داد 
+
+ آ
+نتي ژن جزئي است كه سيستم ايمني بدن را تحريك مي كند 
+ تا عليه ان آنتي بادي توليد
+كند. 
+ آنتي بادي توليد شده خاصيت كشندگي
+ ندارد بلكه كاري مي 
+.كند كه سلول مدنظر فاگوسيته شود 
+ ژن آنتي منفي گرم هاي باكتري در خاص ژن آنتيO
+ 
+ تيكوئيك مثبت گرم در و است
+.اسيد است 
+
+ تيكوئيك اسيد ها باعث تقويت سلول هاي پستانداران مي 
+ .شوند
+
+--- Page 12 ---
+١١ 
+ «
+ :سروتايپينگ در ازمايشگاه 
+ با استفاده از
+آنتي ژن و آنتي بادي هاي مشخصي اين آ
+زمايش انجام مي 
+ :شود 
+
+ دو لام بر مي 
+ داريم كه بر روي هر كدام از آن
+ها دو قطره سرم فيزيولوژي نرمال سالين مي ريزيم يكي 
+ از آن ب ها
+عنوان كنترل منفي و 
+ يكي
+ .است تست بعنوان هم 
+
+ 
+ باكتري را درون هر دو تا حل مي 
+ كنيم و بعد از ان يك قطره
+آ نتي بادي را روي باكتري قرار مي دهيم و بعد از ان لام را برداشته و آن 
+ را
+تكان مي دهيم
+)اصطلاحا شيك مي 
+(كنيم 
+ اگر
+آن تي ژن
+آ
+نتي بادي به همديگر بخورند ذراتي قابل مشاهده مي شود كه 
+ جامد هستند ،
+ به اين
+ اساس
+آ
+گلوتيناسيون مي 
+ .گويند 
+ «
+:آگلوتيناسيون واكنشي است كه طي آن آنتي 
+ ژن هاي ذره اي()مثل گلبول هاي قرمز و باكتري ها 
+ در حضور آنتي بادي هاي اختصاصي به
+هم مي 
+ چسبند و تشكيل توده هاي قابل مشاهده مي 
+ .دهند 
+ «
+:اجزاي سلولي ديواره هاي باكتري گرم منفي 
+ در باكتري هاي گرم منفي بعد از لايه پپتيدوگليكان يك لايه اي 
+ تحت عنوان
+)
+Outer membrane
+( وجود دارد كه اين لايه در 
+ عفونت ها و بيماري زايي ها
+ .خيلي مهم است 
+پروتئين هاي پور
+ين )
+porin
+( حكم در
+ب را براي سلول دارند و اجازه 
+ ورود به
+هرماده اي را نمي 
+ .دهند 
+ يكسري مولكول ها در سطح خارجي غشاي خارجي قرار دارند كه
+ب ه آن 
+ ها
+ليپوپلي) ساكاريد ياLPS
+ ( 
+ مي گويند 
+.كه ستاره اي شكل هستند 
+ اين در باكتري هاي
+گرم مث
+ب .ت وجود ندارد 
+اسم ديگر ليپوپلي ساكاريد ، اندوتوكسين)توكسين به معناي سم است و اندو به معناي داخل( است. 
+ 
+اندوتوكسين جزئي از ساختار خود باكتري است 
+ و باكتري
+آن را توليد نمي كند تا به سلول ميزبان اسيب برساند 
+ و زمانيكه باكتري در حال تكثير
+است، 
+ تكه هايي از ديواره اش
+آ زاد مي 
+ شود كه
+اندوتوكسين هم در داخل ان مي 
+ باشد و زمانيكه اين اندوتوكسين
+آ زاد مي 
+ شود اثر تحريك كنندگي
+ .بر روي سيستم ايمني مي گذارد 
+عفونت هاي باكتري گرم مثبت خفيف تر از گرم منفي مي 
+ باشد و 
+ در گرم مثبت اين اندوتوكسين ها وجود ندارد و بجاي
+ن اي ها پپتيدوگليكان
+ضخيمي دارد كه مي 
+ .تواند همين عملكرد را براي انها ايجاد كند ودر نهايت باعث بيماري زايي شود 
+ «
+ مولكولLPS
+ 
+:()اندوتوكسين 
+ ساختار:اين مولكول سه قسمت دارد 
+
+ 
+ ليپيدA: 
+ واحد دي ساكاريد گلوكز آمين فسفريله به همراه تعداد اسيد چرب با
+زنجيره بلند است و 
+.در همه باكتري هاي گرم منفي مشابه است 
+ 
+
+ هسته يا 
+Core
+: 
+.براي يك گونه از باكتري هاي گرم منفي ثابت است 
+
+ 
+ ژن آنتيO
+: 
+.براي هرگونه منحصر به فرد است . براي تعيين زير گروه ميتوانيم از آنتي ژن استفاده كنيم 
+:« نكته 
+ ليپيدA
+ باعث سميت اين مولكول مي شود و بخش پلي ساكاريدي )همان انتي ژنO
+( 
+ .نقش انتي ژني دارد 
+:« نكته اندوتوكسين محرك قوي پاسخ ها
+ي 
+ ايمني است كه باعث تب و شوك مي 
+ .شود
+
+--- Page 13 ---
+٢١ 
+
+ 
+) انعقاد منتشر داخل عروقيDIC
+:( بدليل فعال شدن نابجاي ابشار لخته شدن رخ مي 
+ دهد كه منجر به رسوب فيبرين در رگ هاي
+كوچك مي شود همراه با فعال شدن مكانيسم هاي فيبرينوليتيك كه منجر به خونريزي مي 
+ اختلال يك معمولا عروقي منتشرداخل انعقاد.شود
+هموستاتيك نهايي شايع است كه در اثر ساير شرايط مانند سپسيس)
+SEPSIS
+( ،پانكراتيت يا تروما ايجاد مي 
+ .شود 
+سپسيس)
+SEPSIS
+ (
+ 
+ 
+SEPSIS
+ يا عفونت خون حالتي است كه سيستم ايمني بدن پاسخي بسيار قوي را نسبت به يك تحريك نشان مي 
+.دهد اين تحريك مي 
+ تواند هر
+عاملي باشد ولي مشخصا ليپو پروتئين باكتري هاي گرم منفي است. سيستم ايمني سايتوكاين توليد مي 
+ كند كه مدياتور هاي شبيه هورمون هستند
+كه تمام سيستم ايمني وبدن شروع به پاسخ دادن مي 
+ :كنند. مثل 
+
+ S
+ :به معناي لرز ،تب يا سرماي شديد 
+
+ P: 
+ پوست رنگ پريده يا تغيير رنگ داده 
+
+ I: ب ه
+معناي احساس مي كنم ممكن است بمير م 
+ «
+ :فضاي پري پلاسميك 
+ يك فضايي بين غشاي خارجي و غشاي سيتوپلاسمي است كه علاوه بر پپتيدوگليكان يكسري ساختار هاي ديگري
+مانند م حلول هاي ژله
+حاوي مثلا 
+ پروتئين ها .دارند 
+ :پروتئين هاي پري پلاسميك 
+١( 
+ پروتئين هاي اتصال دهنده به سوبستراي خاص 
+٢( 
+) انزيم هاي هيدروليتيك
+آ
+لكالين فسفاتاز(كه سوبسترا هاي غير قابل انتقال را به سوبسترا هاي قابل انتقال تجزيه مي 
+ .كنند 
+٣( 
+ انزيم هاي غير فعال كننده انتي بيوتيك )آلفا–لاكتاماز، آمينوگليكوزيد-
+ (فسفوريلاز 
+
+ E: 
+ به معناي درد شديد يا ناراحتي عمومي 
+
+ S: به معناي خواب آلودگي ،
+ دشوار شدن بيدار 
+
+ S: 
+ تنگي نفس
+
+--- Page 14 ---
+٣١
+٤( غلظت بالاي پليمر هاي بسي
+ا ر شاخه دارD
+-گلوكز ،
+(در تنظيم فشار اسمزي نقش دارند )اين يكم مبهم است 
+ 
+ 
+ 
+ 
+ 
+ «كپسول)
+Capsule & Slime Layer
+(: 
+(برخي از باكتري ها)گرم مثبت با منفي ك ه
+.توسط لايه هاي پلي ساكاريدي يا پروتئيني سستي بنام كپسول احاطه شده اند 
+ اين كپسول بعد از
+ديواره قرار گرفته و از باكتري محافظت مي 
+ .كند اين ساختار باعث مي 
+ شود باكتري با ورود به بدن
+ .نشود فاگوسيته زود 
+
+ براي رشد باكتري ها غير ضروري مي 
+ .باشد 
+
+ 
+.براي بقا در سلول ميزبان ضروري است 
+
+ مانعي در برابر مولكول هاي ابگريز سمي و مواد شوينده مي باشد. 
+
+ باعث افزايش چسبندگي به ساير باكتري ها يا سطوح بافت ميزبان مي 
+.شود 
+:« نكته گليكو كاليكس شامل لايه لزج و كپسول مي ب .اشد 
+ «
+:بيوفيلم هاي پلي ساكاريدي 
+ ايجاد يك جامعه باكتريايي كه آن
+ها را از آنتي بيوتيك ها و دفاع سلول ميزبان محافظت مي كند ،مثلا ؛
+ موتانس استرپتوكوك باكتري توسط دندان پلاك ايجاد 
+ «نكته دكوتي چيكوتي: 
+ اگر سلول ها با جوهر هندي اغشته شوند به راحتي توسط ميكروسكوپ نوري قابل مشاهده هستند چونكه پس زمينه
+را لكه دار مي 
+ كند اما كپسول را لكه دار
+نمي 
+ كند، 
+.همچنين در ميكروسكوپ الكتروني نيز قابل مشاهده هستند 
+ 
+ :« نكته 
+ در ناحيه دندان يكسري باكتري زندگي مي 
+ كنند كه مي ت وانند توسط
+ روي است بزاق درون در كه املاحي و بپوشانند را دندان ميناي سطح خود كپسول
+اين باكتري ها رسوب مي كنند و باعث سفت شدن اين توده باكتريايي مي 
+ شود
+كه همان جرم دندان مي باشد كه توسط دندان پزشكان جرم گيري مي 
+ .شود 
+ 
+ 
+ «
+:نكته دكوتي چيكوتي جويدن قرص هاي اشكار ساز)
+disclosing tablets
+،( 
+ پلاك 
+روي دندان ها را لكه دار مي كند .اين لكه به فرد امكان مي 
+ دهد تا ببيند كه چقدر خوب 
+مسواك مي زند و نخ دندان مي 
+.كشد
+
+--- Page 15 ---
+٤١
+اين شك
+ل چگونگي تشكيل بيو فيلم هاي باكتريايي را نشان 
+ مي 
+.دهد 
+ مثلا زمانيكه فردي
+در بيمارستان بستري است و 
+ براي او كتتر)
+catheter
+( 
+.گذاشته اند 
+ در محل اين كتتر
+باكتري هايي كه در سطح پوست زندگي مي كنند ،مي ت .وانند بيوفيلم تشكيل دهند 
+به جرم تشكيل شده بر روي ميناي دندان آنتي بيوتيك
+ها ، 
+...سيستم ايمني و 
+ نمي 
+ توانند
+تاثير ب
+گذا رند پس 
+ باكتري هاي موجود در اين بيوفيلم يا جرم زنده هستند و شروع به توليد
+يكسري آنزيم هايي مي 
+ كنند كه اين انزيم ها به بافت دندان و بافت هاي مجاور آسيب 
+مي 
+ زند 
+ .و اگر جرم گيري رخ ندهد لثه تحليل رفته و دندان مي افتد 
+ 
+ 
+ 
+ 
+ 
+ «
+bacterial capsules and slime formation
+ : 
+
+ شكلA
+: 
+ يك كلني چسبناك از باكتري لوكونواستوك مزانتروئيد)كه توسط يك
+(حلقه تلقيح برداشته شده است. 
+ (حاوي يك لايه لجن ضخيم دكستران )پليمر گلوكز
+ .است كه توسط سلول ها تشكيل شده است 
+
+ شكلB: 
+ كپسول گونه هاي اسينتوباكتر كه پس از رنگ آميزي منفي با جوهر
+ندي ـه توسط ميكروسكوپ فاز كنتراست ،
+.مشاهده شده اند 
+ جوهر هندي به كپسول
+ نفوذ نمي 
+ كند 
+ و بنابراين كپسول بصورت يك ناحيه روشن در اطراف سلول ظاهر 
+مي شودكه سياه به نظر مي 
+ .رسد 
+
+ شكلC: 
+ ميكروگراف الكتروني عبوري از يك مقطع نازك از سلول هاي رودوباكتر
+ كپسولاتوس كه با فلش ها قابل مشاهده هستند سلول ها حدود
+٩.٠ 
+ ميكرومتر عرض
+دارند. 
+
+ 
+ شكلD
+: 
+ ميكروگراف الكتروني عبوري از ريزوبيوم تريفوني كه با رنگ قرمز
+روتنيم رنگ آميزي شده تا كپسول را نشان دهد .
+ عرض سلول حدود
+٧.٠ 
+ ميكرومتر
+.است 
+ب اكتري ها مي توانند با دور هم جمع شدن ، 
+ يك لايه لزج توسط كپسول هايشان 
+درست كنند كه اين لايه مانع از تاثير آنتي بيوتيك ها بر روي باكتري ها مي 
+ شوند 
+ ولي 
+ باكتري هايي كه اين لايه را ندارند تحت تاثير قرار مي 
+ .گيرند 
+ 
+ «سيستم ايمني توانايي شناسايي باكتري هايي كه كپسول دارند را ندارد.
+
+======================================================================
+## TRANSCRIPT: متن جلسه اول.md
+======================================================================
+# جلسه اول میکروب‌شناسی: مقدمه و تاکسونومی باکتری‌ها
+**مدرس:** دکتر پژند  
+
+---
+
+## ۱. مقدمه و تعریف میکروب (Microbe)
+
+علم میکروب‌شناسی شامل بخش‌های مختلفی از جمله باکتری‌شناسی، ویروس‌شناسی، قارچ‌شناسی و تک‌یاخته‌شناسی است.
+
+### ریشه‌شناسی و تعریف
+کلمه **میکروب (Microbe)** از دو ریشه تشکیل شده است:
+* **Micro** (ریشه فرانسوی/یونانی): به معنای بسیار کوچک (Minute).
+* **Bios** (ریشه یونانی): به معنای زندگی (Life).
+
+بنابراین، میکروب‌ها کوچک‌ترین ارگانیسم‌های زنده‌ای هستند که با چشم غیرمسلح قابل مشاهده نیستند.
+
+### ویژگی‌های کلی میکروب‌ها
+* می‌توانند زندگی آزاد یا انگلی داشته باشند.
+* می‌توانند بیماری‌زا (پاتوژن)، غیربیماری‌زا یا مفید باشند.
+* از لحاظ ساختاری ساده و از نظر اندازه بسیار کوچک هستند.
+* در دسته گیاهان و حیوانات قرار نمی‌گیرند.
+* **شامل ۵ گروه اصلی هستند:** باکتری‌ها، قارچ‌ها، جلبک‌ها، تک‌یاخته‌ها و ویروس‌ها.
+
+> **میکروبیوم (Microbiome):** به جمعیت میکروبی ساکن در بدن انسان (مانند سطح پوست و داخل دستگاه گوارش) که شامل انواع میکروب‌ها می‌شود، میکروبیوم می‌گویند.
+
+---
+
+## ۲. علم تاکسونومی (Taxonomy)
+
+### تعریف
+**تاکسونومی** علمی است که به گروه‌بندی و طبقه‌بندی ارگانیسم‌ها (اعم از پرسلولی یا تک‌سلولی) بر اساس ویژگی‌ها، خصوصیات مشترک و ریشه‌های تکاملی می‌پردازد. هدف اصلی از این کار، تسهیل مطالعه موجودات زنده است.
+
+### اهمیت و کاربرد تاکسونومی
+1. **ایجاد یک زبان مشترک جهانی:** وقتی نام یک ارگانیسم (مثلاً باکتری *E. coli*) مطرح می‌شود، فارغ از زبان و ملیت افراد، یک مفهوم واحد در ذهن پزشک، پرستار یا کارشناس آزمایشگاه شکل می‌گیرد (مثلاً نوع عفونت‌هایی که ایجاد می‌کند و آنتی‌بیوتیک‌های مؤثر بر آن).
+2. **ثبات علمی:** اصول تاکسونومی باید ثابت باشد و به‌طور مداوم تغییر نکند تا همیشه یک معنای مشخص و پایدار را منتقل کند.
+
+### ساختار سلسله‌مراتبی (هرمی) در تاکسونومی
+در تاکسونومی، موجودات در یک ساختار سلسله‌مراتبی از سطوح کلی (بالا) به سطوح جزئی (پایین) قرار می‌گیرند. هرچه از سمت دامنه به سمت گونه حرکت کنیم، تعداد موجودات محدودتر و شباهت آن‌ها بیشتر می‌شود.
+
+**مثال از یک موجود پرسلولی (پلنگ - *Panthera pardus*):**
+* **دامنه (Domain):** یوکاریوت‌ها (*Eukaryota*)
+* **سلسله (Kingdom):** حیوانات (*Animalia*)
+* **شاخه (Phylum):** مهره‌داران (*Chordata*)
+* **رده (Class):** پستانداران (*Mammalia*)
+* **راسته (Order):** گوشت‌خواران (*Carnivora*)
+* **خانواده (Family):** گربه‌سانان (*Felidae*)
+* **جنس (Genus):** پلنگ‌سانان (*Panthera*)
+* **گونه (Species):** *Panthera pardus*
+
+---
+
+## ۳. سه پایه اصلی علم تاکسونومی
+
+علم تاکسونومی بر سه رکن اساسی استوار است:
+1. **طبقه‌بندی یا کلاسه‌بندی (Classification)**
+2. **نام‌گذاری (Nomenclature)**
+3. **تعیین هویت (Identification)**
+
+---
+
+### رکن اول: طبقه‌بندی (Classification)
+به معنای گروه‌بندی ارگانیسم‌ها در ساختار هرمی (سلسله‌مراتبی) بر اساس ویژگی‌های **ریخت‌شناسی (ظاهری)**، **ژنتیکی** و **فیزیولوژیک** است.
+
+**مثال از یک باکتری (*Escherichia coli* یا *E. coli*):**
+* **دامنه (Domain):** پروکاریوت‌ها (*Prokaryota*)
+* **سلسله (Kingdom):** باکتری‌ها (*Bacteria*)
+* **شاخه (Phylum):** گراسیلیکوتس (*Gracilicutes*)
+* **رده (Class):** اسکوتوباکتریا (*Scotobacteria*)
+* **راسته (Order):** یوباکتریا (*Eubacteriales*)
+* **خانواده (Family):** انتروباکتریاسه (*Enterobacteriaceae*) $\leftarrow$ *Entero* به معنای روده است؛ این خانواده شامل باکتری‌های روده‌ای و مشخصاً گرم منفی است.
+* **جنس (Genus):** اشرشیا (*Escherichia*)
+* **گونه (Species):** کلای (*coli*)
+
+> **نکته بالینی:** در میکروب‌شناسی پزشکی و کارهای روتین آزمایشگاهی، شناخت سه سطح پایین یعنی **خانواده (Family)**، **جنس (Genus)** و **گونه (Species)** بیشترین اهمیت را دارد.
+
+#### بررسی دامنه‌ها (Domains)
+به‌طور کلی سه دامنه وجود دارد که بر اساس تفاوت‌های ساختاری از هم جدا می‌شوند:
+
+| دامنه | ویژگی‌های کلیدی | مثال‌ها و اهمیت پزشکی |
+| :--- | :--- | :--- |
+| **پروکاریوت‌ها (Prokaryota)** | اندازه بسیار کوچک، ساختار ساده، **فاقد غشای هسته**، فاقد اندامک‌های غشادار (گلژی، میتوکندری)، ریبوزوم 70S، DNA معمولاً حلقوی | تمامی **باکتری‌ها** (دارای اهمیت اصلی در میکروب‌شناسی پزشکی) |
+| **یوکاریوت‌ها (Eukaryota)** | اندازه بزرگ‌تر، **دارای غشای هسته** و اندامک‌های داخل سلولی، ریبوزوم 80S | سلول‌های انسانی، حیوانی، گیاهی و **پروتیست‌ها (Protists)** شامل قارچ‌ها، جلبک‌ها و تک‌یاخته‌ها |
+| **آرکئا (Archaea / آرکئوباکتریا)** | ساختار مشابه باکتری اما با اندازه بزرگ‌تر، تولیدکننده گاز متان در طبیعت | **جایگاهی در میکروب‌شناسی پزشکی ندارند.** |
+
+> **نکته درباره تولیدمثل باکتری‌ها:** باکتری‌ها تک‌سلولی هستند و تولیدمثل آن‌ها به‌صورت غیرجنسی و از طریق **تقسیم دوتایی (Binary Fission)** انجام می‌شود. آن‌ها تولیدمثل جنسی ندارند، اما نوعی **تبادل ماده ژنتیکی** از طریق ساختاری به نام **پیلی جنسی** بین آن‌ها رخ می‌دهد.
+
+#### بررسی گونه (Species)، زیرگونه (Subspecies) و جنس (Genus)
+* **گونه (Species):** پایه‌ای‌ترین سطح تاکسونومی است و به مجموعه‌ای از ایزوله‌های باکتریایی گفته می‌شود که صرف‌نظر از زمان و محل جداسازی (مثلاً از بیمار، آب یا حیوان)، ویژگی‌های فیزیولوژیک و ژنتیکی بسیار مشابهی دارند.
+  * *مثال:* تمامی ایزوله‌های *E. coli* سیترات منفی، اوره منفی، گلوکز مثبت و متحرک هستند و درصد بازهای G+C در ژنوم آن‌ها حدود ۵۰٪ است.
+* **زیرگونه (Subspecies):** در موارد عادی نیازی به تعیین زیرگونه نیست، اما در شرایط **اپیدمیولوژیک** (همه‌گیری‌ها و پاندمی‌ها)، برای کنترل عفونت، یافتن درمان اختصاصی و طراحی واکسن، نیاز است که ارگانیسم را دقیق‌تر بررسی کنیم.
+  * *مثال ۱ (ویروس):* ویروس کرونا سال‌ها عامل سرماخوردگی ساده بود، اما تغییرات ژنومی و پروتئین‌های سطحی در یک زیرگونه جدید باعث ایجاد پاندمی جهانی شد.
+  * *مثال ۲ (باکتری):* باکتری *Vibrio cholerae* (عامل وبا) در آب وجود دارد، اما همه انواع آن خطرناک نیستند؛ تنها زیرگونه‌های **O1** و **O139** که توکسین تولید می‌کنند، عامل بیماری شدید وبا و مرگ‌ومیر هستند.
+* **جنس (Genus):** مجموعه‌ای از گونه‌ها که در ویژگی‌های پایه‌ای مشترک‌اند، اما در برخی خصوصیات اختصاصی با هم تفاوت دارند.
+  * *مثال:* در جنس استافیلوکوکوس (*Staphylococcus*)، همه گونه‌ها گرم مثبت، کروی (کوکسی)، مصرف‌کننده گلوکز و مقاوم به نمک طعام هستند. اما گونه‌های آن (مانند *S. aureus*، *S. epidermidis* و *S. saprophyticus*) در مواردی مانند مصرف قند مانیتول یا حساسیت به ترکیبات مختلف با هم تفاوت دارند.
+
+---
+
+### رکن دوم: نام‌گذاری (Nomenclature)
+نام‌گذاری ارگانیسم‌ها بر اساس قوانین مشخصی و به‌صورت دوقسمتی (**جنس + گونه**) انجام می‌شود (مانند نام خانوادگی و سپس نام کوچک).
+
+**قوانین نگارش علمی نام باکتری‌ها:**
+1. نام علمی باید به‌صورت **ایتالیک (مورب)** نوشته شود.
+2. حرف اول **جنس** با حرف بزرگ (Capital) و تمامی حروف **گونه** با حروف کوچک نوشته می‌شود.
+3. در اولین اشاره به نام باکتری، نام کامل نوشته می‌شود (مثلاً *Escherichia coli* یا *Staphylococcus aureus*) و در اشاره‌های بعدی می‌توان جنس را مخفف کرد (مثلاً *E. coli* یا *S. aureus*).
+
+**تأثیر ریخت‌شناسی (مورفولوژی) در نام‌گذاری:**
+شکل و آرایش باکتری‌ها اغلب در نام‌گذاری آن‌ها نقش دارد:
+* **کوکوس (Coccus / جمع: Cocci):** باکتری‌های کروی‌شکل.
+* **دیپلوکوکسی (Diplococci):** کوکسی‌های جفتی (دوتایی).
+* **استافیلوکوکوس (*Staphylococcus*):** آرایش خوشه‌ای.
+* **استرپتوکوکوس (*Streptococcus*) / استرپتوباسیل (*Streptobacilli*):** آرایش زنجیره‌ای.
+* **اسپیروکت‌ها (*Spirochetes*):** باکتری‌های فنری و مارپیچی.
+
+---
+
+### رکن سوم: تعیین هویت (Identification)
+تعیین هویت به معنای انجام آزمایش‌های مختلف روی ارگانیسم جداشده (ایزوله) و مقایسه نتایج آن با پنل‌ها و دیتابیس‌های مرجع است. این آزمایش‌ها به دو دسته اصلی تقسیم می‌شوند:
+
+#### ۱. تست‌های فنوتیپی (Phenotypic Tests)
+بر مبنای ویژگی‌های ظاهری و عملکردی قابل مشاهده انجام می‌شوند و شامل موارد زیر هستند:
+* **بررسی ماکروسکوپی:** مشاهده شکل **کلونی (Colony)** باکتری روی پلیت محیط کشت (اندازه، رنگ‌دار یا بی‌رنگ بودن، خشک بودن یا حالت غلیظ و چسبنده/موکوئیدی).
+* **بررسی میکروسکوپی:** تهیه لام و مشاهده زیر میکروسکوپ برای تشخیص شکل (میله‌ای یا کروی)، آرایش (جفتی، زنجیره‌ای و...) و انجام **رنگ‌آمیزی گرم** (گرم مثبت یا گرم منفی).
+* **تست‌های بیوشیمیایی:** بررسی توانایی مصرف قندها (مانند گلوکز)، اوره، سیترات و... که معمولاً با تغییر رنگ محیط مشخص می‌شود.
+* **نیازهای محیطی (Environmental Requirements):** نیاز یا عدم نیاز به اکسیژن ($O_2$) یا دی‌اکسید کربن ($CO_2$).
+* **نیازهای تغذیه‌ای (Nutritional Requirements):** نیاز به افزودنی‌های خاص در محیط کشت (مانند خون، کازئین یا مواد معدنی خاص).
+* **الگوی مقاومت (Resistance Profile):** میزان حساسیت یا مقاومت به آنتی‌بیوتیک‌های مختلف.
+* **خصوصیات آنتی‌ژنیک (Antigenic Properties):** بررسی آنتی‌ژن‌های سطحی باکتری.
+
+#### ۲. تست‌های ژنوتیپی (Genotypic Tests)
+زمانی که باکتری جداشده با هیچ‌یک از الگوهای فنوتیپی شناخته‌شده مطابقت نداشته باشد (یا برای تشخیص دقیق‌تر و شناسایی گونه‌های جدید)، از روش‌های ژنتیکی استفاده می‌شود:
+1. **استخراج DNA:** جدا کردن ژنوم (کروموزوم) باکتری.
+2. **تعیین توالی (Sequencing):** مشخص کردن ترتیب دقیق نوکلئوتیدها (A, T, C, G) در ژنوم.
+3. **مقایسه با دیتابیس (BLAST Alignment):** مقایسه توالی به‌دست‌آمده با بانک‌های اطلاعاتی ژنومی.
+   * اگر توالی با یکی از گونه‌های موجود مطابقت داشت، هویت باکتری مشخص می‌شود.
+   * اگر هیچ مطابقتی وجود نداشت، ارگانیسم به عنوان یک **گونه جدید** شناخته شده و پس از طی مراحل قانونی، نام‌گذاری و در مراجع جهانی ثبت می‌شود.
+
+======================================================================
+## ویس اسلاید — تاکسونومی باکتری‌ها (L412-469)
+======================================================================
+# بخش دوم: تاکسونومی باکتری‌ها (Bacterial Taxonomy)
+
+**[00:00:01]**
+**استاد:** خب، دوستان عزیز سلام. امیدوارم حالتان خوب باشد. با یک بحث دیگر امروز در خدمتتان هستم و الان می‌خواهم در مورد تاکسونومی باکتری‌ها (Taxonomy) یا طبقه‌بندی باکتری‌ها صحبت بکنم که یکی از مطالب پایه و بیسیک میکروب‌شناسی و باکتری‌شناسی است.
+
+**[00:01:10]**
+وقتی از میکروب (Microbe) صحبت می‌کنیم، از دو ریشه تشکیل شده است: ریشه فرانسوی *minute* (کوچک) و ریشه یونانی *bios* (حیات / Life). بنابراین مایکروب به کوچک‌ترین واحد زیستی اشاره دارد که با چشم غیرمسلح دیده نمی‌شود و ساختار ساده‌ای دارد و جزء گیاهان یا حیوانات نیست. خانواده میکروب‌ها شامل باکتری، قارچ، جلبک، تک‌یاخته و ویروس‌ها است.
+
+**[00:03:43]**
+به‌عنوان مثال، یک گونه مثل پلنگ (*Panthera pardus*) در یک سلسله‌مراتب قرار می‌گیرد: گونه (*pardus*) ← جنس (*Panthera*) ← خانواده (گربه‌سانان / Felidae) ← راسته (گوشت‌خواران / Carnivora) ← کلاس (پستانداران / Mammalia) ← شاخه (مهره‌داران / Chordata) ← سلسله (حیوانات / Animalia) ← دامین (یوکاریوت‌ها / Eukaryota). علم **تاکسونومی** به معنای طبقه‌بندی ارگانیسم‌ها در گروه‌های مشخص و نام‌دار بر اساس ویژگی‌های مشترک و ارتباطات تکاملی مشترک است.
+
+**[00:07:51]**
+اهمیت تاکسونومی در چیست؟ ایجاد یک **زبان مشترک علمی** در سراسر دنیا بین محققان و دانشمندان. در میکروب‌شناسی تشخیصی (Diagnostic microbiology) هم کمک می‌کند سریع‌تر و دقیق‌تر ارگانیسم را شناسایی کنیم؛ مثلاً وقتی در نمونه مایع مغزی‌نخاعی (CSF) یک کودک، دیپلوکوک می‌بینیم و به پزشک گزارش می‌دهیم، پزشک سریعاً حدس می‌زند که می‌تواند *Streptococcus pneumoniae* باشد و قبل از آماده شدن نتیجه کشت، درمان اورژانسی مننژیت را شروع می‌کند. همچنین یک سیستم تاکسونومی باید پایدار (Stable) باشد تا گیج‌کننده نباشد.
+
+**[00:16:38]**
+علم تاکسونومی بر سه پایه استوار است:
+1. طبقه‌بندی یا کلاسیفیکیشن (Classification)؛
+2. نام‌گذاری یا نامنکلیچر (Nomenclature)؛
+3. شناسایی یا تعیین هویت یا آیدنتیفیکیشن (Identification).
+
+**[00:17:55]**
+**۱. کلاسیفیکیشن (Classification):** طبقه‌بندی میکروارگانیسم‌ها بر اساس ویژگی‌های ریخت‌شناسی (مورفولوژی)، فیزیولوژی و ژنتیکی مشترک در یک ساختار هرمی (Hierarchical clustering). به‌عنوان مثال، باکتری *Escherichia coli*: دامین (پروکاریوت‌ها)، کینگدم (باکتری‌ها)، شاخه (گراسیلیکوت‌ها / Gracilicutes)، کلاس (اسکوتوباکتریا / Scotobacteria)، راسته (یوباکتریا / Eubacteria)، خانواده (انتروباکتریاسه / Enterobacteriaceae)، جنس (*Escherichia*) و گونه (*coli*).
+
+**[00:22:19]**
+همه ارگانیسم‌ها در سه دامین طبقه‌بندی می‌شوند:
+- **پروکاریوت‌ها (Prokaryotes):** باکتری‌ها در این گروه هستند. غشای هسته ندارند، DNA حلقوی و تک‌کپی در ناحیه نوکلئوئید دارند.
+- **یوکاریوت‌ها (Eukaryotes):** دارای غشای هسته مشخص و اندامک‌های تکامل‌یافته (میکروتوبول‌ها، میکروفیلامنت‌ها و غیره) هستند؛ شامل سلول‌های حیوانی، گیاهی و میکروب‌های یوکاریوتی یا پروتست‌ها (Protists / Protozoa: مثل قارچ‌ها، جلبک‌ها و تک‌یاخته‌ها، مانند انگل مالاریا).
+- **آرکئوباکترها (Archaebacteria):** برخلاف اسمشان، شباهت بیشتری به یوکاریوت‌ها دارند. هالوفیل (نمک‌دوست) و ترموفیل (گرمادوست) هستند و در طبیعت زندگی می‌کنند؛ در بیماری‌زایی انسانی نقشی ندارند. از نظر ساختاری تا حدی شبیه باکتری‌ها هستند ولی در کل درشت‌تر و بزرگ‌ترند.
+
+**[00:34:22]**
+- **گونه (Species):** پایه‌ای‌ترین سطح طبقه‌بندی است؛ مجموعه‌ای از سویه‌ها با ویژگی‌های فیزیولوژیک و ژنتیکی بسیار مشابه (مثلاً *E. coli* جداشده از انسان یا طیور همگی گلوکز را تخمیر می‌کنند و اندول‌مثبت هستند).
+- **زیرگونه (Subspecies):** گاهی در اپیدمی‌ها (مثل اپیدمی‌های اسهالی با *E. coli* یا پاندمی کرونا) لازم است با مطالعه ژنوم و توالی‌یابی، زیرگونه دقیق (مثلاً آلفا، دلتا، اومیکرون در کرونا) را مشخص کنیم.
+- **جنس (Genus / جمع: Genera):** شامل گونه‌های متعددی که در خصوصیات پایه مشترک هستند ولی تفاوت‌هایی دارند؛ مثل جنس *Staphylococcus* (همه کوکسی گرم‌مثبت و مقاوم به نمک هستند) که شامل گونه‌های *S. aureus*، *S. epidermidis* و *S. saprophyticus* است (مانند اعضای مختلف یک خانواده مثل خانواده حسینی).
+
+**[00:55:09]**
+**۲. نام‌گذاری (Nomenclature):** نام هر ارگانیسم دو بخشی است (جنس + گونه). حرف اول جنس بزرگ (Capitalized) و گونه کوچک نوشته می‌شود. در متن تایپی باید ایتالیک (مثال: *Streptococcus pneumoniae* یا *S. pneumoniae*) و در دست‌نوشته باید زیر آن خط کشیده (Underline) شود.
+
+یکی از راه‌های نام‌گذاری بر مبنای ظاهر (مورفولوژی) است:
+- کروی ← کوکوس (Coccus)، دوتایی ← دیپلوکوک (Diplococcus)، خوشه‌انگوری ← استافیلوکوک (Staphylococcus)، زنجیره‌ای ← استرپتوکوک (Streptococcus)، چهار‌تایی ← تتراد (Tetrad)، هشت‌تایی ← سارسینا (Sarcina).
+- میله‌ای ← باسیلوس (Bacillus)، حد واسط کروی و میله‌ای ← کوکوباسیل (Coccobacillus)، دوتایی ← دیپلوباسیل (Diplobacillus)، زنجیره‌ای ← استرپتوباسیل (Streptobacillus).
+- اشکال دیگر مثل چماقی، خمیده یا مارپیچی و زائده‌دار.
+
+**[01:03:56]**
+**۳. شناسایی یا تعیین هویت (Identification):** با انجام تست‌های مختلف و مقایسه آن‌ها با داده‌های رفرنس و کتب مرجع، هویت ارگانیسم مشخص می‌شود. این روش‌ها دو دسته‌اند:
+- **تست‌های فنوتیپی (Phenotypic):** شامل ویژگی‌هایی که با چشم یا زیر میکروسکوپ و آزمایش‌های بیوشیمیایی دیده می‌شوند؛ مثل مورفولوژی ماکروسکوپی کلنی (رنگ، اندازه، موکوئید بودن)، مورفولوژی میکروسکوپی و رنگ‌آمیزی گرم، نیازهای رشدی و غذایی (مثل نیاز به هم/Heme یا دما و اکسیژن خاص)، مقاومت‌های ذاتی آنتی‌بیوتیکی (مثل مقاومت ذاتی *S. saprophyticus* به نووبیوسین)، خواص آنتی‌ژنی، آنالیز ترکیبات دیواره سلولی (مثلاً در مایکوباکتریا) و تست‌های لوله‌ای بیوشیمیایی بر اساس تغییر رنگ (مثل مصرف سیترات که رنگ را از سبز به آبی تغییر می‌دهد، تست اوره‌آز، گلوکز، لاکتوز و تولید گاز $\text{H}_2\text{S}$).
+- **تست‌های ژنوتیپی (Genotypic):** بر پایه توالی نوکلئوتیدی DNA هستند.
+
+**[01:23:37]**
+*(توضیح انگلیسی استاد در مورد اسلاید آخر — Bacterial Genotyping):*
+در این اسلاید، ژنوتایپینگ باکتری‌ها نشان داده شده است. برای مثال، جهت شناسایی یک باکتری ناشناخته بر اساس محتوای ژنومی، می‌توانید DNA آن ارگانیسم را استخراج کنید و ژنومش را توالی‌یابی (Sequence) نمایید. سپس داده‌های به‌دست‌آمده با پایگاه‌های داده (Databases) موجود در اینترنت مقایسه (Align) می‌شوند و پس از انجام Blast alignment، نام ارگانیسم مشخص می‌شود. حتی اگر ژنوم توالی‌یابی‌شده با هیچ ژنومی مطابقت نداشته باشد، به‌عنوان یک گونه باکتریایی جدید (Newly identified bacteria) شناسایی می‌شود. این نیز روش دیگری برای تعیین هویت بر اساس محتوای ژنوم است. از توجه شما بسیار سپاسگزارم!
+
+**[01:25:27]**
+*(پایان جلسه)*
+
+**یادداشت ویرایش فنی:** به دلیل وجود تکرارهای دقیق و هم‌پوشان در متن خام ورودی (ناشی از هم‌پوشانی قطعات صوتی/پیاده‌سازی خودکار)، بخش‌های تکراری کاملاً یکسان ادغام شده‌اند؛ اما تمامی جملات، توضیحات، مثال‌ها، تشبیه‌ها و نکات علمی استاد با وفاداری کامل، بدون خلاصه‌سازی و دقیقاً مطابق ترتیب تدریس حفظ شده‌اند.
+
+---
+
+======================================================================
+## ویس اسلاید — مقدمه و تاریخچه میکروب‌شناسی (L1194-1363)
+======================================================================
+# بخش دوم: مقدمه و تاریخچه میکروب‌شناسی (دکتر امید پجند)
+
+**[00:00:00]**
+خب، دوستان عزیز عرض سلام دارم خدمت شما و امیدوارم حالتون خوب و خوش باشه. من دکتر امید پجند هستم، *PhD* باکتری‌شناسی و عضو هیئت علمی گروه میکروب‌شناسی دانشگاه علوم پزشکی سمنان و این ترم این افتخار رو دارم که درس میکروب‌شناسی رو — چه تئوری و چه قسمت عملی — در خدمتتون باشم. و امیدوارم که یک ترم خوب رو با هم داشته باشیم و بتونیم این ترم رو به‌خوبی با هم به اتمام برسونیم و شما هم از این دوره و از این کورس مطالبی رو بیاموزید و در آینده به کارتون بیاد.
+
+## تعریف میکروب (*Microbe*)
+
+**[00:01:09]**
+خب، ما زمانی که در مورد *Microbe* صحبت می‌کنیم، زمانی که از میکروب حرف می‌زنیم منظورمون چی هست؟ میکروب از دو قسمت تشکیل شده، یعنی کلمه میکروب از دو قسمت تشکیل شده: یک ریشه فرانسوی یا *French* داره به نام *minute* و دوم *bios* که در واقع ریشه یونانی یا *Greek* داره. که *micro* به معنای *minute* یا کوچک هست و *bios* هم به معنای *life* هست. بنابراین کلمه میکروب در واقع اشاره به کوچک‌ترین واحد زیستی داره که آن‌قدر کوچکه که ما با چشم غیرمسلح نمی‌تونیم ببینیمش و بسیار هم کوچکه و می‌تونه زنده باشه و به حیات خودش ادامه بده.
+
+ساختار خیلی ساده‌ای دارن میکروب‌ها و معمولاً از لحاظ اندازه کوچک هستند و جزء حیوانات یا گیاهان قرار نمی‌گیرند. پس خانواده میکروب‌ها و زمانی که ما در مورد میکروب صحبت می‌کنیم، ما اشاره‌مون در واقع به باکتری (*Bacteria*)، قارچ (*Fungi*)، جلبک (*Algae*)، تک‌یاخته (*Protozoa*) و ویروس‌ها (*Viruses*) هست. پس میکروب مجموعه‌ای هست از این ارگانیسم‌هایی که هرکدومش در واقع کورس خودش رو داره و شما حدسم این هستش که الان این کورس‌ها رو دارید می‌گذرونید.
+
+## اهمیت میکروب‌ها و مفهوم میکروبیوم (*Microbiome*)
+
+**[00:03:42]**
+ما در مورد میکروب‌ها اون چیزی که می‌دونیم و اطلاع داریم این هستش که یک قدمت حدود ۲۵۰ میلیون ساله رو دارن؛ یعنی اصلاً قبل از اینکه انسان و بشر اصطلاحاً به روی زمین خلق بشه، ما میکروب‌ها رو داشتیم. و اون چیزی که هست این هستش که — و اون چیزی که مشخصه — در واقع این هست که میکروب‌ها به ما نیاز ندارن، یعنی میکروب‌ها می‌تونن زندگی مستقل خودشون رو داشته باشن و اون چیزی که هست این هستش که ما به میکروب‌ها نیاز داریم؛ یعنی ما برای نفس کشیدن، برای در واقع تغذیه‌مون نیاز به حضور میکروب‌ها داریم. بدون ما اونا می‌تونن زندگیشون رو ادامه بدن ولی بدون اون‌ها ما زندگیمون متوقف میشه و قابل ادامه دادن نیست.
+
+و همه‌جا میکروب‌ها وجود دارن. به‌هرحال حدسم این هستش که شما یک آشنایی مقدماتی رو در مورد میکروب‌ها دارید از درس‌هایی که قبلاً گذروندید. ولی میکروب‌ها همه‌جا هستند؛ توی هوایی که ما استنشاق می‌کنیم، روی زمینی که ما راه میریم و حتی در داخل غذایی که می‌خوریم و حتی در داخل بدن ما. اون چیزی که شما حتماً می‌دونید و یه چیزی که توی مطالعات مختلف نشون داده این هستش که خیلی جالبه، ۹۹ درصد بدن ما میکروب‌ها هستند! یعنی ما بیشتر شبیه یک میکروب گنده هستیم تا اینکه شبیه به یک انسان باشیم و ۱ درصد ما در واقع *Human genome* هست و ۹۹ درصد ما *Microbial genome* هست. پس این نشون میده که بخش عمده‌ای از ما — خیلی جالبه زمانی که وارد بحث میکروبیوم (*Microbiome*) میشید — میگن که خب شما که ۹۹ درصد بدنتون از باکتری‌ها و میکروب‌ها تشکیل شده، خب راحت‌تر می‌تونید این رو تغییر بدید تا اون ۱ درصد *Human genome* که قابل تغییر نیست. به همین خاطر بحث میکروبیوم یکی از مباحث خیلی روز دنیاست؛ ارتباطش رو با بیماری‌های مختلف پیدا کردن و اینکه مثلاً ما بتونیم با تغذیه روی میکروبیوم‌مون و مشخصاً روی *Gut microbiota* بتونیم تأثیر بذاریم و جمعیت اون‌ها رو تغییر بدیم. به همین خاطر یکی از مباحث روز دنیاست که حالا ما در موردش بعداً صحبت می‌کنیم.
+
+ما در واقع به میکروب‌ها نیاز داریم، یعنی میکروب‌ها برای تغذیه ما ضروری هستند و بدون میکروب‌ها گیاهان نمی‌تونن زندگی بکنن؛ حتی زباله‌هایی رو که ما تولید می‌کنیم بدون میکروب‌ها قابلیت تجزیه رو نخواهند داشت. در واقع بدون این اجزای ریز غیرقابل‌مشاهده، جهان ما و این کره خاکی اون چیزی نبود که ما امروزه می‌شناسیمش.
+
+## آنتون ون لیوونهوک (*Antonie van Leeuwenhoek*)
+
+**[00:09:10]**
+میکروب‌ها — در واقع علم میکروب‌شناسی و میکروبیولوژی — در سال ۱۶۷۴ متولد شد؛ زمانی که یک تاجر هلندی (خیلی جالبه ایشون یک تاجر پارچه بود از کشور هلند که توی سال‌های بین ۱۶۳۲ تا ۱۷۲۳ زندگی می‌کرد و یک تاجر پارچه بود) و در واقع یه جورایی تمایل و علاقه خاصی به بحث *science* و علم داشت؛ یه جورایی به‌عنوان یک *amateur scientist* شناخته میشه.
+
+و خیلی علاقه داشت به بحث لنزها و اینکه لنزها رو بتونه بگیره، تراششون بده و از این لنزها استفاده بکنه برای مشاهده ارگانیسم‌های مختلف. و اون چیزی که اون پیدا کرد اون موقع این بود که اومد با استفاده از لنزهایی که خودش در واقع تولید کرده بود و ساخته بود تونست یک قطره آب رو از دریاچه بگیره و این قطره آب رو زیر اون لنزی که خودش درست کرده بود ببینه. و با مشاهده اون قطره آب با اون لنز، یک سری اجسامی رو مشاهده کرد که شکل این اجسام رو کشید. و این شخص یعنی *Antonie van Leeuwenhoek* این گزارشش رو به انجمن سلطنتی انگلستان ارائه داد؛ یعنی نوشت که من این لنز رو تهیه کردم و باهاش یک سری اجرانی رو می‌بینم، یک سری موجوداتی رو می‌بینم که در داخل آب وجود دارن.
+
+و در واقع یه جورایی علم میکروب‌شناسی از کار ایشون مبدأ گرفت و منشأ گرفت. بنیان‌گذارش ایشون هست و اون لنزی که ایشون خودش تهیه کرده بود یه بزرگ‌نمایی حدود ۳۰۰ برابری رو به ایشون می‌داد برای اینکه اجرام رو مشاهده بکنن. و اون اجرامی رو که اون می‌دید با اون لنز — که خب هم شامل باکتری‌ها بودن و هم شامل تک‌یاخته‌ها بودن — اون اسمشون رو گذاشت *Animalcules*. می‌بینید تو این تصویر داره نشون داده میشه که شکلشون رو کشیده و اسمشون رو گذاشت *Animalcules* و این گزارشش رو به انجمن سلطنتی بریتانیا ارائه داد و دست‌خطش الان هست توی اون تاریخچه یا کلکسیون یا موزه بریتانیا؛ و کسی بود که اولین بار میکروارگانیسم‌ها رو مشاهده کرد.
+
+## نظریه به وجود آمدن خودبه‌خودی (*Spontaneous generation*) و فرانچسکو ردی (*Francesco Redi*)
+
+**[00:14:33]**
+بعد از اون، یکی از مباحثی که خیلی داغ بود چون هنوز علم میکروب‌شناسی جا نیفتاده بود و مشخص نشده بود، یه بحثی بود که اصطلاحاً بهش می‌گفتن تئوری به وجود آمدن خودبه‌خودی یا *Spontaneous generation* یا اصطلاحاً آبیوژنز (*Abiogenesis*). جفت اینا یه معنی رو داره؛ یعنی به وجود آمدن خودبه‌خودی یا آبیوژنز.
+
+خب اون موقع هنوز علم میکروب‌شناسی این‌قدر توسعه پیدا نکرده بود و افراد فکر می‌کردن که در واقع اگر مثلاً تو یک ماده غذایی که می‌مونه و فاسد میشه (اصطلاحاً بحث فاسد شدن که بعدها مطرح شد) و در داخلش یک سری کرم‌هایی به وجود میاد، این کرم‌ها به‌صورت خودبه‌خودی به وجود میان؛ یعنی این به وجود اومدن کرم‌ها خودبه‌خودیه و هیچ دلیلی پشتش نیست.
+
+و خب اون زمان توی قرن شونزدهم بین سال‌های ۱۶۲۶ تا ۱۶۹۷ یه محققی که در واقع ریشه ایتالیایی داشت به نام *Francesco Redi* اومد و این تئوری *Spontaneous generation* رو تلاش کرد که بتونه زیر سؤال ببره و بتونه این رو رد بکنه که اگر ما موجود زنده‌ای رو می‌بینیم این‌جور نیستش که خودش به وجود بیاد. به همین خاطر اون تلاش کرد با آزمایش‌های مختلف نشون بده که اگر ما موجود زنده‌ای می‌بینیم حتماً یک مولدی پشتش هست، حتماً حاصل زادوولد یک موجود دیگه هست؛ این‌جور نیستش که خودش به وجود بیاد.
+
+به همین خاطر اومد کاری که انجام داد در واقع این رو تو آزمایشش نشون داد؛ یعنی اومد یک جار شیشه‌ای رو برداشت و در داخلش یه تیکه گوشت گذاشت و گذاشت یه مدت بمونه و درش رو باز گذاشت. و بعد از مدتی مشاهده کرد که یه سری مگس‌هایی دور این گوشت — خب طبیعیه — به وجود میاد، دورشون جمع میشن و بعد از مدتی در داخل این گوشت فاسدشده شروع می‌کنه به ایجاد کرم‌هایی دیده شدن، یعنی کرم‌ها یا اصطلاحاً *maggots* در داخل این گوشت ایجاد شدن. اومد تو کار دیگه‌ای که انجام داد، اومد در این ظرف شیشه‌ای رو با یه گاز — با یه گازی که هوا قابل رد شدن بود — بست و مشاهده کرد که هیچ‌گونه کرمی در داخلش ایجاد نشد. باز اومد این آزمایش رو انجام داد و درش رو *seal* کرد، اومد با درش رو کاملاً بست جوری که هوا ردوبدل نشه، و باز دیدش که هیچ‌گونه کرمی ایجاد نمیشه. و اونجا تو اون آزمایشش نشون دادش که اگر ما کرمی رو در داخل گوشت‌های در حال فساد می‌بینیم، این ماحصل تخم‌گذاری مگس‌هایی هست که میان و از این گوشت استفاده می‌کنن و تخمشون رو در داخل این گوشت می‌ذارن. و این در واقع استارت رد کردن این تئوری خودبه‌خودی یا *Spontaneous generation* با کارهای *Francesco Redi* آغاز شد.
+
+## لویی پاستور (*Louis Pasteur*)
+
+**[00:20:36]**
+بعد از اون در واقع لویی پاستور (*Louis Pasteur*) مطرح شد. لویی پاستور یک دانشمند بسیار مطرح هست؛ اون رو به‌عنوان پدر علم میکروب‌شناسی پزشکی می‌شناسن. خب می‌دونید که آن‌قدر اسمش مطرح هست که ما الان انستیتوهایی تو دنیا داریم که اینا همه‌شون با هم نتورک هستند به نام انستیتو پاستور که خب ما تو ایران هم داریم و تو خیلی از کشورها داریم. اینا با هم لینک هستن و کارشون کلاً کارهای تحقیقاتی هست.
+
+توی سال ۱۸۹۷ — خب خدمات بزرگی رو لویی پاستور به جامعه پزشکی و جامعه علم میکروب‌شناسی پزشکی ارائه داد. مشخصاً تو سال ۱۸۹۷ اون نشون دادش که خب ما اگر بیایم یک ماده غذایی مثل شیر رو حرارت بدیم تا دمای حدود ۶۳ درجه به مدت ۳۰ دقیقه، خیلی از ارگانیسم‌هایی که می‌تونن باعث ایجاد بیماری بشن رو از بین می‌بریم و مشخصاً اون زمان بیماری‌هایی که خیلی مطرح بودن بیماری سل و بیماری بروسلوز (بیماری تب مالت) بود. و نشون داد که ما می‌تونیم این رو تا دمای ۶۳ درجه حرارت بدیم بدون اینکه طعم اون شیر عوض بشه و راحت بتونیم از بیماری جلوگیری بکنیم؛ که این پروسه رو اصطلاحاً تحت عنوان پاستوریزاسیون یا *Pasteurization* نام‌گذاری کرد. همچنین اون با کارهایی که انجام داد بحث میکروب‌های هوازی (*Aerobic*) و میکروب‌های بی‌هوازی (*Anaerobic*) رو مطرح کرد. اون اومد روی بیماری هاری (*Rabies*) کار کرد و تونست واکسنی رو برای بیماری هاری نشون بده و مطرح بکنه.
+
+و اومد توی ادامه روی بحث تئوری زایش خودبه‌خودی یا به وجود آمدن خودبه‌خودی یا همون *Spontaneous generation* شروع کرد کار کردن؛ چون در واقع زمانی که ایشون فعالیت می‌کرد و کارهاش ادامه داشت، بعد از *Francesco Redi* بود. و اومد تلاش کرد با آزمایش‌های دیگه‌ای این *Spontaneous generation* رو رد بکنه.
+
+**[00:24:53]**
+و یکی از کارهایی که انجام داد این بود که اصطلاحاً اومد از یک سری بالن‌هایی استفاده کرد که جنسش از شیشه بود؛ بهش می‌گفتن اصطلاحاً *Swan-neck flask* یا بالن‌های گردن‌قویی. اومد داخل این بالن‌های *swan-neck* یک مایع غذایی که اصطلاحاً امروزه ما تحت عنوان *Broth* می‌شناسیم (یا آبگوشت، یک ماده مغذی هست) ریخت و اون رو اومد حرارت داد. و با حرارت دادن نشون دادش که خب زمانی که این ماده غذایی رو حرارت میده، این می‌تونه بمونه بدون اینکه رنگش عوض بشه یا دچار کدورت بشه.
+
+و این رو گذاشت مدتی موند توی دمای محیط و توی یک فضای اتاق. و خب وقتی که تو معرض هوا باشه یه مقدار از گردوغبار هوا می‌تونن وارد این قسمت گردن این لوله بشن. و بعد از مدتی اومد این ظرف شیشه‌ای رو برداشت یه مقدار خمش کرد به‌صورتی که یک مقدار از این مایع در داخل این قسمت گردنی لوله اومد و دوباره برش گردوند و صافش کرد و دوباره گذاشت موند. و این رو دوباره گذاشت تو دمای محیط و مشاهده کرد که بعد از مدتی یواش‌یواش رنگ این محیط شروع کرد عوض شدن و کدر شدن. و اون با این آزمایش نشون دادش که اتفاقی که می‌افته این هستش که ما در داخل هوا یک سری عواملی داریم که این می‌تونه بیاد و از مواد غذایی این محیط (*broth*) استفاده بکنه اگر در معرض قرار بگیره و رنگ این محیط رو عوض بکنه. پس یکی از کارهایی که اون انجام داد در واقع انجام این آزمایش برای رد کردن فرضیه تئوری خودبه‌خودی بود.
+
+## جان تیندال (*John Tyndall*) و تیندالیزاسیون (*Tyndallization*)
+
+**[00:29:26]**
+تو ادامه کارها — شاید مثلاً تو همون حول‌وحوش سال بین ۱۸۲۰ تا ۱۸۹۳ — دانشمند دیگه‌ای مطرح شد تحت عنوان *John Tyndall*. خیلی جالبه اینا رو می‌بینید؛ شاید بشه این رو از یه جنبه دیگه هم دید و اونم این هستش که شما دانشمندهایی که مطرح هستند و میان هر کدومشون یه گوشه دنیا یه کاری رو انجام میدن و اسمشون مونده، همه این‌ها تو یک برهه زمان و تو یک محدوده زمانی هستند که تا حدود اصطلاحاً *overlap* داره و همدیگه رو کاور می‌کنه کارهاشون. انگاری دستاوردشون با همدیگه ضرب میشه؛ عین آینه که تصاویر تو همدیگه می‌افته و در همدیگه ضرب میشه، کارهای این‌ها روی همدیگه اثر می‌ذاره و دستاورد هر کدوم یه جورایی برمی‌گرده پایه‌ش و مایه‌ش روی دستاورد فرد دیگه‌ای که حالا یه طرف دیگه دنیا داره کار می‌کنه.
+
+ببخشید بحث رو طولانی کردم. جان تیندال یه محقق دیگه‌ای هست که تو فاصله سال‌های ۱۸۲۰ تا ۱۸۹۳ زندگی می‌کرد و اون کاری که انجام داد این بودش که اومد نشون داد ما از ارگانیسم‌ها دو فرم رو بایستی توقع داشته باشیم: یک فرم که می‌تونن فرم بیماری رو ایجاد بکنن و یه فرم دیگه‌ای که یه مقدار مقاوم‌تر هستند نسبت به حرارت و نسبت به کشته شدن مقاوم هستند و می‌تونن زنده بمونن تا زمانی که شرایط براشون مهیا بشه. و در واقع اومد نشون داد ساختارهایی از باکتری‌ها رو داریم که بعداً تحت عنوان اندوسپور (*Endospore*) یا اسپور (*Spore*) نام‌گذاری شد.
+
+و جوشوندن طولانی‌مدت و حرارت دادن با فاصله می‌تونه کمک بکنه به کشته شدن اسپورها؛ چون می‌دونید اون زمان بحث استفاده کردن از حرارت تحت فشار که اصطلاحاً ما امروزه ازش به عنوان اتوکلاو (*Autoclave*) کردن می‌شناسیم به عنوان رایج‌ترین روش برای از بین بردن ارگانیسم‌ها خب اون موقع نبود. به همین خاطر اون نشون دادش که ما اگر بخوایم بیایم ارگانیسم‌هایی که در برابر حرارت مقاوم هستن رو از بین ببریم بایستی بیایم این‌ها رو به‌صورت متناوب حرارت بدیم؛ که این روش رو بعداً تحت عنوان تیندالیزاسیون یا *Tyndallization* نام بردن.
+
+**[00:36:43]**
+در واقع تیندالیزاسیون یا *Tyndallization* روشی هستش که از حرارت دادن برای ۱۵ دقیقه در ۳ روز متوالی استفاده می‌کنه. شما میاید برای ۱۵ دقیقه یک مایعی رو مشخصاً حرارت میدید، می‌ذارید می‌مونه. زمانی که شما حرارت میدید باکتری‌هایی که در حالت زنده هستند از بین میرن اما یه سری باکتری‌هایی که به حالت اسپور بودن چون زنده موندن، الان دوباره شروع می‌کنن به جوانه زدن (*Germination*) تو روز دوم. و شما میاید دوباره تو روز دوم با حرارت دادن باعث میشید باکتری‌هایی که از حالت اسپور دارن در میان و جوانه می‌زنن توی روز دوم از بین برن. و زمانی که شما میاید این کار رو تا روز سوم و روز سوم هم ادامه میدید این کار کمک می‌کنه که حالا اسپورهایی که از روز دوم هم یه تعدادشون باقی موندن و شروع می‌کنن به جوانه زدن توی روز سوم بر اثر حرارت دیدن از بین برن. و مطلب هم در واقع این هست که شما زمانی که یک اسپور رو حرارت میدید — حرارتی که به کشته شدنش منجر نمیشه — اسپور رو تحریک می‌کنه که شروع بکنه وارد فاز جوانه‌زنی یا *germination* بشه. اگرچه این روش صد در صد اسپورها رو از بین نمی‌بره ولی خب یک روش بسیار مؤثر و مفیدی بود که بتونه اسپورهای باکتری‌ها رو از بین ببره.
+
+البته این رو هم عرض کنم، یه دانشمند دیگه‌ای بود که اسم کوچکش رو من فراموش کردم؛ تحت عنوان برنارد کان [تردید استاد؛ احتمالاً *Ferdinand Cohn*] اگر اشتباه نکنم. در واقع تو همون حول‌وحوش زمانی که پاستور و تیندال زندگی می‌کردن توی آلمان، ایشون هم اومد باز بحث کار روی اسپورها و شناسایی اسپورها رو مطرح کرد و اون هم نشون داد که بله مشخصاً یه سری از باکتری‌ها رو ما داریم مثل باسیلوس سرئوس (*Bacillus cereus*) که اسپور تولید می‌کنه و فرم اسپورش می‌تونه مقاوم به حرارت باشه. پس می‌بینید این دانشمندا و بزرگانی که یکیشون مثلاً میاد گل می‌کنه مثل پاستور یا تیندال، روی شونه‌های افراد دیگه اومدن بالا؛ حالا اونا یه مقدار بدشانس بودن مثل همین کان و اسمشون مطرح نشد، مثلاً توی یک سیستم جامعه‌شناسی علم اونی که یک نفر میره بالا و میشه ۱۰۰ و ۹۹ تای دیگه متأسفانه اسمشون شنیده نمیشه.
+
+## رابرت کخ (*Robert Koch*)، فرضیه کخ و کشت خطی
+
+**[00:44:04]**
+دانشمند دیگه‌ای که اسمش مطرح هست، ما از رابرت کخ (*Robert Koch*) می‌تونیم اسم ببریم که می‌دونید یکی از محققین بزرگی هست که باز اون هم تو همون تاریخ‌ها زندگی می‌کرده و دستاوردش مربوط به قرن هجدهم-نوزدهم بوده (سال ۱۸۴۳ تا ۱۹۱۰). اون به‌عنوان یکی از محققین بزرگی هست که تو زمینه میکروب‌شناسی کار کرد و نقش باکتری‌ها رو توی بیماری‌های مختلف نشون داد.
+
+شاید بشه گفت یکی از کارهای جالبی که اون انجام داد و هنوزم که هنوزه ما داریم تو آزمایشگاه استفاده می‌کنیم و ان‌شاءالله شما توی آزمایشگاه میکروب‌شناسی عملی این شانس رو داشته باشید که کووید بره و بتونیم تو آزمایشگاه در خدمتتون باشیم، بحث ایزولاسیون (*Isolation*) یا جدا کردن باکتری‌ها رو مطرح کرد. یعنی اون نشون داد که ما می‌تونیم با استفاده از روشی که اصطلاحاً بهش می‌گیم *streaking* یا کشت خطی، دوتا باکتری یا سه تا باکتری مختلف رو روی محیط کشت از هم جدا بکنیم.
+
+رابرت کخ سال ۱۸۷۷ بحث بیماری سیاه‌زخم (*Anthrax*) رو مطرح کرد و نشون دادش که بیماری سیاه‌زخم یا آنتراکس به وسیله باکتری ایجاد میشه به نام باسیلوس آنتراسیس (*Bacillus anthracis*). این *Bacillus anthracis* یک فرم مقاوم به حرارتی رو داره که بهش می‌گن همون اسپور یا اندوسپور (*Endospore*). چرا بهش می‌گن اندوسپور یعنی همون اسپور داخلی؟ به‌خاطر اینکه ساختار اسپور بعداً خواهیم دید جزئی از ساختار داخلی باکتریه. و این دانشمند بزرگ (اصطلاحاً *high achiever*) سال ۱۸۸۲ بیماری سل رو مورد مطالعه قرار داد و ارگانیسم بیماری سل رو به نام مایکوباکتریوم توبرکلوزیس (*Mycobacterium tuberculosis*) شناسایی کرد. و سال ۱۸۸۴ هم فرضیه‌ای رو مطرح کرد که ما ازش تحت عنوان فرضیه کخ (*Koch's postulates*) می‌تونیم نام ببریم.
+
+**[00:48:03]**
+فرضیه کخ چه فرضیه‌ای هست؟ اگرچه فرضیه کخ الان که ما داریم صحبت می‌کنیم به میزان زیادی به وسیله شناسایی ارگانیسم‌های مختلف زیر سؤال رفته، اما اون زمانی که مطرح شد خیلی سر و صدا به پا کرد و تا سال‌های بسیار زیادی یک فرضیه بسیار مهمی بود در زمینه پاتوژنز یا بیماری‌زایی ارگانیسم‌های مختلف.
+
+این فرضیه چی می‌گفت؟ اگر شما به این عکس نگاه بکنید دو تا موش رو نشون میده و داره میگه که اگر یک موجودی در اثر یک بیماری عفونی از بین رفته باشه (مثلاً مثل یک موش تو آزمایشگاه)، ما اگر از این موش مرده خون بگیریم یا بافتش رو برداریم و بخوایم این رو توی آزمایشگاه کشت بدیم، می‌تونیم ارگانیسم رو از اندام‌های این موش بیماری که در اثر بیماری عفونی از بین رفته جدا بکنیم. پس می‌بینید تو مرحله اول روی محیط بلاد آگار (*Blood agar*) ما ارگانیسم‌ها رو جدا کردیم. اگر این ارگانیسم‌ها رو برداریم دوباره تلقیح بکنیم به یک موش سالم زنده، دوباره اون موش به همون علائم و عوارض مبتلا میشه و می‌میره و دوباره می‌تونیم اگر که ازش خون بگیریم اون‌ها رو جدا بکنیم. در واقع یه جورایی داره نشون میده که اگر یک ارگانیسمی عامل بیماری هست ما می‌تونیم اون رو همیشه جدا بکنیم، ببینیمش و دوباره به یک موش سالم تزریق بکنیم و بیمارش بکنیم.
+
+خب می‌دونید خیلی از ارگانیسم‌ها رو ما داریم که تو این فرضیه کخ قرار نمی‌گیرن؛ یعنی خیلی از اون‌ها رو ما با روش‌های روتین نمی‌تونیم جدا بکنیم و نمی‌تونیم مشاهده‌شون بکنیم. و توی نقطه مقابلش هم مثلاً از یک موش سالم شما هیچ ارگانیسمی جدا نمی‌کنید و وقتی کشت میدید هیچ ارگانیسمی جدا نمیشه، پس مسلماً ارگانیسمی هم نیست که شما بخواید به موش سالم تزریق بکنید و بیماری رو ایجاد بکنید. پس به این در واقع فرضیه اصطلاحاً می‌گن فرضیه کخ یا *Koch's postulates*.
+
+**[00:53:24]**
+یکی از کارهایی که عرض کردم خدمتتون رابرت کخ انجام داد بحث ایزولاسیون یا جدا کردن ارگانیسم‌ها از همدیگه بود. ما این رو تو آزمایشگاه انجام می‌دیم و هنوز که هنوزه متد اصلی جدا کردن باکتری‌ها تو آزمایشگاه‌ست. به این روش می‌گن اصطلاحاً روش کشت خطی یا *Streaking plate*.
+
+تو این روش میگه که شما اگر نگاه بکنید پلیت ۱، ۲، ۳ و ۴: فرض بکنید یه میکسی از باکتری‌ها دارید یا بر فرض یه نمونه استول (*stool* / مدفوع) دارید. اگر شما با استفاده از لوپ (*loop*) بردارید و قسمت بالای محیط کشت به‌صورت زیگزاگ کشت بدید، بعدش این لوپ رو حرارت بدید (می‌بینید از پلیت ۱ تا پلیت ۲ لوپ رو حرارت بدید) جوری که قرمز بشه و استریل بشه و بعد اجازه بدید این لوپ خنک بشه. و بیاید از قسمت ۱ به قسمت ۲ یعنی از قسمت بالای پلیت به قسمت جانبی سمت راست پلیت کشت بدید. و بعد این کار رو دوباره ادامه بدید؛ بیاید دوباره لوپ رو حرارت بدید و از قسمت ۲ یه مقدار بردارید اصطلاحاً و دوباره به‌صورت زیگزاگ در پایین پلیت (پلیت ۳) کشت بدید و دوباره لوپ رو حرارت بدید و قسمت ۴ رو که میشه قسمت سمت چپ پلیت به‌صورت زیگزاگ کشت بدید یعنی از قسمت ۳ بردارید یه مقدار به قسمت کشت‌داده نشده کشت بدید. و این پلیت رو بذارید توی انکوباتور (*Incubator*). بذارید بمونه یک شب تو انکوباتور و بردارید، می‌بینید که اگر ما یک میکسی از باکتری‌ها رو داشته باشیم به این صورت ما میایم باکتری‌ها رو *dilute* (رقیق) می‌کنیم و از هم جداشون می‌کنیم. *Step by step* توی ۴ مرحله میریم جلو تا باکتری‌ها رو به‌صورت تک کلونی از هم جدا بکنیم. خب شما فکر کنید یه باکتری دارید مثل *E. coli*، *Klebsiella* و مثلاً یه باکتری دیگه مثل *Pseudomonas* تو یک نمونه استول. وقتی اینا رو این‌جوری کشت میدید این شانس رو بهش می‌دید که با این کار باکتری‌ها از هم جدا بشن و در نهایت به‌صورت تک کلونی این‌ها رو خواهید دید.
+
+## ادوارد جنر (*Edward Jenner*) و واکسیناسیون آبله
+
+**[00:59:41]**
+ما بحثمون رو ادامه می‌دیم با دانشمند دیگه‌ای تحت عنوان *Edward Jenner*. شاید این *Edward Jenner* رو اسمش رو از درس ایمونولوژی که گذروندید خاطرتون باشه. ادوارد جنر در واقع کسی هست که اولین بار بحث واکسیناسیون در برابر بیماری آبله (*Smallpox*) رو سال ۱۷۹۸ (قرن هجدهم) مطرح کرد و نشون داد که اون افرادی که با دام سروکار دارن، مشخصاً با گاو و کار شیردوشی رو انجام میدن — خب چون اون زمان بیماری آبله شایع بود، هم آبله گاوی داشتیم (*Cowpox*) و هم آبله انسانی داشتیم و یکی از بیماری‌های مهلک بود که جمعیت زیادی از اطفال رو از بین می‌برد — افرادی که با آبله گاوی سروکار دارن یه جورایی بدنشون یک ایمنی پیدا می‌کنه که اگر بعداً در مواجهه با آبله انسانی قرار بگیرن یک فرم خفیفی از بیماری رو نشون میدن.
+
+**[01:02:00]**
+به همین خاطر اومد یه آزمایشی ترتیب داد به این صورت: اومد یه خانمی به نام *Sarah Nelmes* که کار شیردوشی انجام می‌داد و به بیماری آبله گاوی مبتلا بود. خب بیماری آبله گاوی یک فرم خفیف‌تری هست از آبله انسانی و اون فرم شدید رو ایجاد نمی‌کنه، فقط اون اصطلاحاً پوستول‌ها (*Pustules*) رو روی دست افراد داریم. اومد از اون ترشحات چرکی که در پوستول‌های مربوط به دست این خانم بود برداشت و اومد یه پسربچه ۸ ساله به نام *James Phipps* روی دست این پسربچه تلقیح کرد. و دید که این پسربچه یه سری علائم خفیف این بیماری آبله گاوی رو نشون میده ولی فرم شدید آبله انسانی رو توش ندیدیم.
+
+و بعد کاری که انجام داد این بودش که اومد از شخص دیگه‌ای که بیماری آبله انسانی رو داشت ترشحات رو برداشت و تلقیح کرد به این *James Phipps*. و دیدش که این پسر هیچ‌گونه علائمی نشون نداد! و اون نشون دادش که این مواجه شدن با آبله گاوی یک ایمونیزاسیون (*Immunization*) و یک *protection* ایجاد می‌کنه در برابر سویه اصلی آبله انسانی که می‌تونه در واقع مورتالیتی بالایی رو داشته باشه. و ادوارد جنر یه جورایی پدر علم واکسیناسیون هست.
+
+## ایگناز سملوایز (*Ignaz Semmelweis*) و تب نفاسی
+
+**[01:07:51]**
+محقق دیگه‌ای که ما در موردش می‌تونیم صحبت بکنیم، محققی هست به نام ایگناز سملوایز (*Ignaz Semmelweis*) که ایشون پزشک بودن که سال‌های ۱۸۱۸ تا ۱۸۶۵ توی کشور مجارستان در بخش زنان کار می‌کردن. و خیلی جالبه اون زمان خانم‌هایی که وضع حمل می‌کردن یک بیماری تحت عنوان *Puerperal fever* یا تب نفاسی درشون به میزان زیادی اتفاق می‌افتاد و مشخصاً این بیماری عفونت رحم بعد از وضع حمل بود.
+
+و ایشون یه مشاهده‌ای انجام داد و دید که این بیماری *Puerperal fever* مشخصاً تو بخش‌هایی شایع هست که پزشک‌ها اونجا دارن کار وضع حمل و به دنیا آوردن نوزادان رو انجام میدن در مقایسه با بخش‌هایی که ماماها این کار رو انجام میدن. و اومد نگاه کرد که دید بله این ماماها مکرراً دستشون رو می‌شورن (*frequently washing* / *frequently washer*) و بعد از هر عملی که انجام میدن تا برن دوباره سراغ شخص دیگه دستشون رو می‌شورن؛ ولی متأسفانه پزشک‌ها اون زمان این کار رو انجام نمی‌دادن.
+
+و اومد یک توصیه‌ای کرد که شما برای اینکه توی فاصله بین عمل‌های مختلف بیاید دستتون رو با این صابون‌هایی که ترکیب آهکی کلرین هست بشورید. خب مشخصه کلرین و این ترکیبات آب‌ژاول‌مانند محرک هستن و به پوست یه مقدار آسیب می‌زنن، ولی حداقل فایده‌ش این بود که دست رو یه جورایی از ارگانیسم‌های آلوده‌کننده پاک می‌کردن و احتمال اینکه این بیماری تب نفاسی بتونه ادامه پیدا بکنه کم میشد — چون اون زمان هنوز بحث آنتی‌بیوتیک اصلاً مطرح نبود و هر فردی این تب نفاسی رو می‌گرفت قطعاً از بین می‌رفت.
+
+## لرد جوزف لیستر (*Lord Joseph Lister*)
+
+**[01:13:38]**
+محقق دیگه‌ای که اسمش مطرح هست به نام لرد جوزف لیستر (*Lord Joseph Lister*) که یکی از محققینی هست که به‌عنوان پدر جراحی بدون عفونت (*Father of antiseptic surgery*) می‌شناسن. و اونم برمی‌گرده به قرن هجدهم؛ نشون داد که عفونت زخم بعد از عمل جراحی می‌تونه در نتیجه میکروارگانیسم‌ها باشه و اگر ما بیایم در داخل اتاق عمل — جایی که لوازم جراحی وجود داره و بیمار قراره عمل بشه — بیایم یک ترکیب فنولی رو اسپری بکنیم به نام کربولیک اسید (*Carbolic acid*)، به میزان بسیار زیادی بروز عفونت‌های بعد از عمل جراحی کاهش پیدا می‌کنه.
+
+اگرچه این ترکیب فنولی بعداً مشخص شد که یک ترکیب سمی هست که علاوه بر اینکه برای پوست سمیه و می‌تونه باعث التهاب بشه، می‌تونه با بسیاری از ترکیبات، وسایل و تجهیزات اتاق عمل وارد فعل‌وانفعال شیمیایی بشه و اونا رو از بین ببره؛ ولی خب همون زمان نشون داد که بروز عفونت رو میشه کاهش داد. همچنین بعدها ارگانیسم لیستریا (*Listeria*) به افتخار جوزف لیستر به این اسم نام‌گذاری شد.
+
+## فانی هسه (*Fanny Hesse*) و ریچارد پتری (*Richard Petri*)
+
+**[01:17:12]**
+دو محقق دیگه رو داریم (یک *couple*) به نام *Fanny Hesse* تو سال‌های ۱۸۵۰ تا ۱۹۳۴ که خیلی جالبه این *Fanny Hesse* دستیار رابرت کخ بود. باز می‌بینید تو همون زمان و همون دوران، به‌عنوان دستیار رابرت کخ نشون داد که اگر ما بیایم برای کشت دادن ارگانیسم‌ها از یک ترکیبی استفاده بکنیم به نام آگار (*Agar*) به‌جای ژلاتین (*Gelatin*)، بهتر می‌تونیم محیط‌های کشت رو تهیه بکنیم؛ چرا؟ به‌خاطر اینکه دمای ذوبش و دمای سرد شدنش بالاتر هست نسبت به ژلاتینی که قبلاً استفاده می‌کردیم.
+
+تو سال ۱۸۸۷ (اوایل قرن نوزدهم یه جورایی) ریچارد پتری (*Richard Petri*) هم اسمش مطرح شد که خیلی جالبه اومد استفاده از ظروفی رو مطرح کرد که به نام پتری‌دیش (*Petri dish*) ما الان می‌شناسیم یا پلیت (*Plate*). همون ظرف شیشه‌ای دایره‌ای یا کانتینری که ما محیط مایع رو داخلش می‌ریزیم و اجازه میدیم سرد بشه و زمانی که *solidify* میشه می‌بنده و شما می‌تونید بعداً استفاده بکنید. پس اگر اسم پتری‌دیش رو شنیدید تعجب نکنید، برمی‌گرده به ریچارد پتری.
+
+## پل ارلیش (*Paul Ehrlich*) و شروع کموتراپی (*Chemotherapy*)
+
+**[01:21:05]**
+باز محقق بزرگ دیگه‌ای داریم که جایزه نوبل سال ۱۹۰۸ رو گرفته: پل ارلیش (*Paul Ehrlich*). اون زمان زمانی بود که بیماری‌های مقاربتی (*Sexually transmitted disease*) خیلی مطرح شده بودن و مشخصاً بیماری سیفلیس (*Syphilis*) و سوزاک (*Gonorrhea*) خیلی بولد شده بودن. بیماری سیفلیس یک بیماری بود که یه انگی به طرف می‌زد و باعث می‌شد یه جورایی طرف منزوی (*isolate*) بشه و در نهایت یا از جامعه طرد بشه یا فوت بکنه.
+
+سال ۱۹۰۸ پل ارلیش اومد و یک ترکیبی رو به نام سالوارسان (*Salvarsan*) که یک ترکیب سمی آرسنیک هست نشون داد که خیلی خوب می‌تونه برای درمان بیماری سیفلیس مورد استفاده قرار بگیره و روی *Treponema pallidum* (عامل بیماری سیفلیس) مؤثر بود. و اون بحث کموتراپی (*Chemotherapy*) یعنی استفاده از ترکیبات شیمیایی برای درمان بعضی از بیماری‌ها رو مطرح کرد و به‌خاطر همین کارش سال ۱۹۰۸ جایزه نوبل فیزیولوژی یا مدیسین رو دریافت کرد. ایشون سال ۱۸۵۴ تا ۱۹۱۵ زندگی کرد و حدود ۶۰ سال عمر کرد.
+
+## الکساندر فلمینگ (*Alexander Fleming*) و کشف پنی‌سیلین (*Penicillin*)
+
+**[01:26:05]**
+محقق دیگه‌ای که حتماً حتماً می‌شناسید الکساندر فلمینگ (*Alexander Fleming*) هست؛ سال ۱۸۸۱ تا ۱۹۵۵. خیلی جالبه الان بسیاری از طرح‌های تحقیقاتی اروپا به نام همین فلمینگ هست (گرنت‌های پژوهشی *Fleming*).
+
+الکساندر فلمینگ خیلی به‌صورت اتفاقی نشون دادش که ترکیبی رو ما داریم به نام پنی‌سیلین (*Penicillin*) که از یک قارچی به دست میاد به نام *Penicillium notatum* و می‌تونه از رشد باکتری‌هایی که توی محیط کشت وجود دارن جلوگیری بکنه. روی باکتری مثل استافیلوکوک (*Staphylococcus*) کار می‌کرد؛ یک تجربه تصادفی بود، وقتی محیط کشت استافیلوکوک می‌مونه و توش این قارچ رشد می‌کنه، اطراف این *Penicillium notatum* دیگه باکتری استافیلوکوکی رشد نمی‌کنه یعنی کلونی‌ها از این قارچ فاصله می‌گیرن چون یک ماده‌ای تو محیط تولید می‌کنه که از رشد استافیلوکوک‌ها جلوگیری می‌کنه. اون زمان چون باکتری‌ها در معرض آنتی‌بیوتیک قرار نگرفته بودن همه‌شون حساس بودن (امروزه دیگه استافیلوکوکی پیدا نمی‌کنید که به پنی‌سیلین حساس باشه). بعداً با دانشمندهای دیگه این ماده رو استخراج کرد و اسمش رو گذاشت پنی‌سیلین و انقلابی شد برای درمان انواع و اقسام عفونت‌ها، چون روی دیواره سلولی باکتری‌ها اثر می‌ذاره و آنتی‌بیوتیک وسیع‌الطیف بود. به همین خاطر سال ۱۹۴۵ جایزه نوبل رو دریافت کرد.
+
+## گرهارد دوماک (*Gerhard Domagk*) و پرونتوزیل
+
+**[01:31:04]**
+گرهارد دوماک (*Gerhard Domagk*) محقق دیگه‌ای هست که اومد از یک ترکیب شیمیایی کاملاً سنتزی و صناعی به نام پرونتوزیل (*Prontosil*) که سولفانامید (*Sulfonamide*) هست استفاده کرد و نشون داد می‌تونید از این ترکیب برای جلوگیری از خیلی از عفونت‌ها استفاده بکنید. خیلی جالبه اتفاقاً اومد برای درمان دختر خودش استفاده کرد؛ دخترش در معرض عفونت استرپتوکوکی بود که قرار بود دستش رو قطع بکنن و با این ترکیب جون دخترش رو نجات داد. و سال ۱۹۳۹ جایزه نوبل رو به‌خاطر این کار دریافت کرد.
+
+## کشف هلیکوباکتر پیلوری (*Helicobacter pylori*)
+
+**[01:33:05]**
+همه چیز برنمی‌گرده به اون زمان‌های خیلی دور؛ تو سال‌های اخیر هم دانشمندهایی داشتیم که جایزه نوبل گرفتن. مثلاً دو تا دانشمند استرالیایی به نام بری جیمز مارشال (*Barry James Marshall*) و رابرت وارن [در گفتار استاد؛ نام اصلی *Robin Warren*] که جایزه نوبل رو به‌خاطر کار روی شناسایی ارگانیسمی که در داخل معده وجود داشت گرفتن.
+
+خیلی سال بود که مطالعات می‌گفتن شرایط اجتماعی یا *social stress*ها و استفاده از محرک‌ها مثل ادویه‌جات و فلفل می‌تونن باعث ایجاد اولسر یا زخم معده (*Peptic ulcer*) بشن. اما این‌ها نشون دادن توی افرادی که پپتیک اولسر می‌گیرن مشخصاً ارگانیسم‌هایی قابل مشاهده هست که تو عمق بافت معده و دوازدهه نفوذ می‌کنن و به عنوان یک ریسک‌فکتور مهم باعث زخم دوازدهه میشن. البته در آنالیزهای *multifactorial* نشون دادن که استرس‌ها، ترکیبات محرک، سیگار کشیدن، داروهای ضدالتهابی غیراستروئیدی و عفونت با هلیکوباکتر پیلوری (*Helicobacter pylori*) همه‌شون به عنوان ریسک‌فکتورهای مستقل با پپتیک اولسر ارتباط دارن. ولی کار این دو نفر نهایتاً منجر شد که به خاطر کشف *Helicobacter pylori* جایزه نوبل رو دریافت بکنن.
+
+## میکروب‌شناسی روز دنیا: میکروبیوم روده (*Gut microbiome*) و پروبیوتیک‌ها (*Probiotics*)
+
+**[01:38:28]**
+اما اگر که شما از من سؤال بکنید که الان که توی قرن ۲۱ هستیم علم میکروب‌شناسی روز دنیا چی هست و چی فاندهای قوی پشتش هست؟ من عرض می‌کنم بحث میکروبیوتا یا اصطلاحاً *Gut microbiota* و بحث پروبیوتیک‌ها (*Probiotics*). اصطلاحاً یه گرنت بزرگ هست به نام *American Gut Project* یا پروژه روده آمریکایی که مبنای اون مطالعه میکروارگانیسم‌های موجود در روده و ارتباط تنوع یا *biodiversity* اون‌ها با بیماری‌های مختلف هست.
+
+ما وقتی می‌گیم *Gut microbiome* منظورمون کل ارگانیسم‌های میکروبی داخل روده‌ست شامل باکتری، تک‌یاخته، قارچ، ویروس و غیره. وقتی می‌گیم *Gut microbiota* اشاره برمی‌گرده بیشتر به زمانی که ما روی ژنوم تمرکز داریم. اومدن نشون دادن که ارتباطی هست بین حضور گروه خاصی از ارگانیسم‌ها یا *diversity* میکروبیوم روده با بعضی بیماری‌های التهابی و غیرالتهابی، مشخصاً چاقی (*obesity*)، بیماری اوتیسم (*autism*)، مالتیپل اسکلروزیس (*Multiple sclerosis* / MS)، *Inflammatory bowel disease* (*IBD*) و آسم (*asthma*).
+
+در واقع اساس بحث *Gut microbiome* برمی‌گرده به مطالعه پروبیوتیک‌ها؛ یعنی باکتری‌های مفید روده‌ای که خیلی‌هاشون توی جوامع صنعتی با مصرف غذاهای پراسس‌شده (*processed food*) از بین رفتن. نشون دادن شما می‌تونید با این پروبیوتیک‌ها علائم آلرژی‌ها رو به‌خصوص در نوزادانی که حساسیت به شیر گاو یا رفلکس دارن تخفیف بدید و کاهش بدید.
+
+امیدوارم بتونم در آینده بیشتر در موردش صحبت بکنم؛ تا همین جا بحث رو تموم می‌کنم و خیلی ممنونم از توجهتون. فعلاً ازتون خداحافظی می‌کنم. متشکرم.
+
+
+در ادامه، متن پیاده‌سازی‌شده و ویراسته‌شده سخنرانی علمی استاد با حفظ کامل ترتیب مطالب، تمامی توضیحات و مثال‌ها، املای دقیق اصطلاحات تخصصی پزشکی و زمان‌بندی بخش‌ها ارائه شده است.
+
+> **توضیح فنی درباره فایل اصلی:** در فایل متنی ارسالی، تمامی بخش‌های تدریس به‌صورت جفت‌های کاملاً تکراری پشت‌سرهم آمده‌اند (احتمالاً ناشی از تکرار صدای هر اسلاید در فایل ویدئویی یا خروجی نرم‌افزار تبدیل گفتار). برای جلوگیری از دوباره‌خوانی و حفظ نظم علمی، هر بخش به‌طور کامل پیاده‌سازی شده و بازه زمانی تکرار عینی آن در فایل اصلی مشخص شده است. همچنین در چند نقطه، افتادگی‌های انتهایی بخش اول از روی بخش تکراری تکمیل یا با `[نامفهوم]` مشخص شده‌اند.
+
+---
+
+**[00:00:01]**
+خب، دوستان عزیز، عرض سلام دارم خدمت شما و امیدوارم حالتون خوب باشه. با یکی دیگه از بحث‌های جلساتی که در مورد مبانی میکروبیولوژی (Basic microbiology) جا مونده بود، من در خدمت شما هستم با عنوان مکانیسم‌هایی که باکتری‌ها به کمک اون بیماری‌زایی می‌کنن یا اصطلاحاً مکانیسم‌های بیماری‌زایی باکتریایی (Mechanisms of bacterial pathogenesis).

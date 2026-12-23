@@ -1,0 +1,5236 @@
+{
+  "1": [
+    {
+      "src": "figures/lectures/ch01/fig_001.jpg",
+      "w": 250,
+      "h": 296,
+      "topic": "History of microbiology: Luminaries of Microbiology | Microbiology as a science was born in 1674 when Antony van Leeuwenhoek (1632–1723), an"
+    },
+    {
+      "src": "figures/lectures/ch01/fig_002.jpg",
+      "w": 367,
+      "h": 249,
+      "topic": "History of microbiology | Antonie van Leeuwenhoek (1632-1723): Microorganisms first seen & described by the Dutch lens-maker devised simple "
+    },
+    {
+      "src": "figures/lectures/ch01/fig_003.jpg",
+      "w": 900,
+      "h": 481,
+      "topic": "Francesco Redi (1626-1697) Until the second half of the nineteenth century, most scientists believed in the theory of spontaneous generation"
+    },
+    {
+      "src": "figures/lectures/ch01/fig_004.jpg",
+      "w": 614,
+      "h": 222,
+      "topic": "Louis Pasteur: disprove the theory of Spontaneous generation | swan-necked flasks"
+    },
+    {
+      "src": "figures/lectures/ch01/fig_005.jpg",
+      "w": 280,
+      "h": 180,
+      "topic": "Robert Koch | Robert Koch: Developed the ‘streak plate method’: establishment of pure-culture technique Koch demonstration proved: one kind "
+    },
+    {
+      "src": "figures/lectures/ch01/fig_006.jpg",
+      "w": 572,
+      "h": 416,
+      "topic": "History of microbiology | Edward Jenner (1749-1823) In 1798 he developed the first vaccination Milkmaids exposed to cowpox did not succumb t"
+    },
+    {
+      "src": "figures/lectures/ch01/fig_007.jpg",
+      "w": 240,
+      "h": 341,
+      "topic": "History of microbiology | Alexander Fleming (1881-1955) Discovered penicillin from penicillium notatum destroy several pathogenic bacteria A"
+    },
+    {
+      "src": "figures/lectures/ch01/fig_008.jpg",
+      "w": 1200,
+      "h": 675,
+      "topic": "Thank you"
+    },
+    {
+      "src": "figures/lectures/ch01/fig_009.jpg",
+      "w": 450,
+      "h": 692,
+      "topic": "Taxonomy | Taxonomy: scientific classification of organisms into specially named groups based on either shared characteristics or on the evo"
+    },
+    {
+      "src": "figures/lectures/ch01/fig_010.jpg",
+      "w": 1090,
+      "h": 787,
+      "topic": "Taxonomy of microorganisms | Taxonomy: establish a universal language of communication used by scientists and microbiologists around the wor"
+    },
+    {
+      "src": "figures/lectures/ch01/fig_011.jpg",
+      "w": 425,
+      "h": 380,
+      "topic": "Taxonomy: Classification | Organisms fall into three Domains based on type of cell organization & function: Prokaryotes (bacteria): relative"
+    },
+    {
+      "src": "figures/lectures/ch01/fig_012.jpg",
+      "w": 700,
+      "h": 350,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch01/fig_013.jpg",
+      "w": 850,
+      "h": 674,
+      "topic": "Classification system | Species: the most basic taxonomic group Species: Collection of bacterial strains share many common physiologic & gen"
+    },
+    {
+      "src": "figures/lectures/ch01/fig_014.jpg",
+      "w": 850,
+      "h": 805,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch01/fig_015.jpg",
+      "w": 850,
+      "h": 925,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch01/fig_016.jpg",
+      "w": 600,
+      "h": 449,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch01/fig_017.jpg",
+      "w": 1024,
+      "h": 576,
+      "topic": "Phenotypic tests: biochemical tests"
+    },
+    {
+      "src": "figures/lectures/ch01/fig_018.jpg",
+      "w": 1200,
+      "h": 479,
+      "topic": "Bacterial genotyping"
+    }
+  ],
+  "2": [
+    {
+      "src": "figures/lectures/ch02/fig_001.jpg",
+      "w": 960,
+      "h": 720,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch02/fig_002.jpg",
+      "w": 276,
+      "h": 183,
+      "topic": "Pathogenic bacteria: prokaryotic cells infect eukaryotic hosts Antibiotic action: against unique prokaryotic structures & functions inhibits"
+    },
+    {
+      "src": "figures/lectures/ch02/fig_003.jpg",
+      "w": 467,
+      "h": 687,
+      "topic": "Prokaryotic cell structures | Cytoplasm structures: Bacteria do not contain membrane bound nucleus DNA consists of single circular chromosom"
+    },
+    {
+      "src": "figures/lectures/ch02/fig_004.jpg",
+      "w": 500,
+      "h": 417,
+      "topic": "Cytoplasmic membrane function: | Permeability & transport ( 3 transport mechanisms in membrane transport) Passive transport: H2O, CO2, O2 Ac"
+    },
+    {
+      "src": "figures/lectures/ch02/fig_005.jpg",
+      "w": 737,
+      "h": 599,
+      "topic": "Prokaryotic cell structures | Group translocation: glucose & mannose, becoming phosphorylated during transport process, we can tell it’s act"
+    },
+    {
+      "src": "figures/lectures/ch02/fig_006.jpg",
+      "w": 709,
+      "h": 343,
+      "topic": "Bacterial secretion system"
+    },
+    {
+      "src": "figures/lectures/ch02/fig_007.jpg",
+      "w": 804,
+      "h": 424,
+      "topic": "Prokaryotic cell structures | Cell wall: Maintains the shape of the cell & prevents bursting of the cell from the high osmotic pressure insi"
+    },
+    {
+      "src": "figures/lectures/ch02/fig_008.jpg",
+      "w": 250,
+      "h": 202,
+      "topic": "Gram stain | Gram stain: powerful, easy test allows clinicians to distinguish between two major classes of bacteria and to initiate therapy "
+    },
+    {
+      "src": "figures/lectures/ch02/fig_009.jpg",
+      "w": 377,
+      "h": 601,
+      "topic": "Peptidoglycan structure : complex polymer consisting three parts: Backbone : composed of alternating N-acetyl-D-glucosamine (NAG) and N-acet"
+    },
+    {
+      "src": "figures/lectures/ch02/fig_010.jpg",
+      "w": 358,
+      "h": 263,
+      "topic": "Peptidoglycan structure in G+ & G- bacteria | Position 3 is the most variable one: most G- bacteria: diaminopimelic acid (DAP) G+: DAP or L-"
+    },
+    {
+      "src": "figures/lectures/ch02/fig_011.jpg",
+      "w": 418,
+      "h": 512,
+      "topic": "Cell wall structure | Special components of Gram-positive cell walls Teichoic acids: water soluble, anionic polymers of polyolphosphates, co"
+    },
+    {
+      "src": "figures/lectures/ch02/fig_012.jpg",
+      "w": 455,
+      "h": 545,
+      "topic": "Cell wall of Gram-positive bacteria: Teichoic & lipoteichoic acids: | Negatively charged because of phosphate Provide flexibility to cell-wa"
+    },
+    {
+      "src": "figures/lectures/ch02/fig_013.jpg",
+      "w": 1200,
+      "h": 617,
+      "topic": "Serotyping | Serotype or Serovar"
+    },
+    {
+      "src": "figures/lectures/ch02/fig_014.jpg",
+      "w": 590,
+      "h": 422,
+      "topic": "Serotyping | Serotype or Serovar"
+    },
+    {
+      "src": "figures/lectures/ch02/fig_015.jpg",
+      "w": 1200,
+      "h": 954,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch02/fig_016.jpg",
+      "w": 840,
+      "h": 510,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch02/fig_017.jpg",
+      "w": 550,
+      "h": 309,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch02/fig_018.jpg",
+      "w": 1200,
+      "h": 601,
+      "topic": "Cell wall structure of Gram-negative bacteria | Periplasmic space: space between inner & outer membrane, contains peptidoglycan layer & gel "
+    },
+    {
+      "src": "figures/lectures/ch02/fig_019.jpg",
+      "w": 485,
+      "h": 412,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch02/fig_020.jpg",
+      "w": 924,
+      "h": 1195,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch02/fig_021.jpg",
+      "w": 892,
+      "h": 335,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch02/fig_022.jpg",
+      "w": 826,
+      "h": 1275,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch02/fig_023.jpg",
+      "w": 1200,
+      "h": 1280,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch02/fig_024.jpg",
+      "w": 460,
+      "h": 300,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch02/fig_025.jpg",
+      "w": 810,
+      "h": 280,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch02/fig_026.jpg",
+      "w": 495,
+      "h": 1027,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch02/fig_027.jpg",
+      "w": 539,
+      "h": 610,
+      "topic": "S layer | in many organisms S-layers are present in addition to other cell wall components, usually polysaccharides. When an S-layer accompa"
+    },
+    {
+      "src": "figures/lectures/ch02/fig_028.jpg",
+      "w": 674,
+      "h": 481,
+      "topic": "External structures | Flagellum: composed of helically coiled protein subunits (flagellin) anchored in the bacterial membranes through hook "
+    },
+    {
+      "src": "figures/lectures/ch02/fig_029.jpg",
+      "w": 663,
+      "h": 1414,
+      "topic": "The stator surround rotor and function to generate torque. Rotation of the flagellum occurs at the expense of the proton motive force Rotati"
+    },
+    {
+      "src": "figures/lectures/ch02/fig_030.jpg",
+      "w": 815,
+      "h": 393,
+      "topic": "Chemotaxis in a peritrichously flagellated bacterium"
+    },
+    {
+      "src": "figures/lectures/ch02/fig_031.jpg",
+      "w": 865,
+      "h": 413,
+      "topic": "How are chemical gradients sensed?"
+    },
+    {
+      "src": "figures/lectures/ch02/fig_032.jpg",
+      "w": 1019,
+      "h": 747,
+      "topic": "How are chemical gradients sensed?"
+    },
+    {
+      "src": "figures/lectures/ch02/fig_033.jpg",
+      "w": 373,
+      "h": 235,
+      "topic": "External structures: Fimbriae (pili): | hairlike structures on the outside of bacteria, composed of protein subunits (pilin) Fimbriae : smal"
+    },
+    {
+      "src": "figures/lectures/ch02/fig_034.jpg",
+      "w": 705,
+      "h": 388,
+      "topic": "External structures: Fimbriae (pili): | hairlike structures on the outside of bacteria, composed of protein subunits (pilin) Fimbriae : smal"
+    },
+    {
+      "src": "figures/lectures/ch02/fig_035.jpg",
+      "w": 600,
+      "h": 400,
+      "topic": "Sex Pilli | F pili (sex pili): bind to other bacteria & are a tubes for transfer of large segments of bacterial chromosomes between bacteria"
+    },
+    {
+      "src": "figures/lectures/ch02/fig_036.jpg",
+      "w": 299,
+      "h": 309,
+      "topic": "Sex Pilli | F pili (sex pili): bind to other bacteria & are a tubes for transfer of large segments of bacterial chromosomes between bacteria"
+    },
+    {
+      "src": "figures/lectures/ch02/fig_037.jpg",
+      "w": 615,
+      "h": 484,
+      "topic": "Endospore | The life cycle of an endospore-forming bacterium. The phase-contrast photomicrographs are of cells of Clostridium pascui. A cell"
+    },
+    {
+      "src": "figures/lectures/ch02/fig_038.jpg",
+      "w": 326,
+      "h": 363,
+      "topic": "Endospore structure | Properties of endospores Core: contains complete nucleus, energy generating system based on glycolysis, cytochromes ar"
+    },
+    {
+      "src": "figures/lectures/ch02/fig_039.jpg",
+      "w": 623,
+      "h": 511,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch02/fig_040.jpg",
+      "w": 508,
+      "h": 333,
+      "topic": "Staining | Stains combine chemically with the bacterial protoplasm, the staining process itself will kill it Commonly used stains are salts;"
+    },
+    {
+      "src": "figures/lectures/ch02/fig_041.jpg",
+      "w": 841,
+      "h": 381,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch02/fig_042.jpg",
+      "w": 675,
+      "h": 417,
+      "topic": "Staining | Acid fast staining (ziehl Neelsen: Acid-fast bacteria retain carbolfuchsin even when decolorized with hydrochloric acid in alcoho"
+    },
+    {
+      "src": "figures/lectures/ch02/fig_043.jpg",
+      "w": 460,
+      "h": 620,
+      "topic": "Spore staining | Insert picture"
+    },
+    {
+      "src": "figures/lectures/ch02/fig_044.jpg",
+      "w": 251,
+      "h": 201,
+      "topic": "Spore staining | Insert picture"
+    },
+    {
+      "src": "figures/lectures/ch02/fig_045.jpg",
+      "w": 800,
+      "h": 420,
+      "topic": "Schaeffer Fulton Stain for endospore staining"
+    },
+    {
+      "src": "figures/lectures/ch02/fig_046.jpg",
+      "w": 369,
+      "h": 305,
+      "topic": "Morphology of Prokaryotic Cells | Prokaryotes come in a variety of simple shapes and often group together, forming chains or clusters Shapes"
+    },
+    {
+      "src": "figures/lectures/ch02/fig_047.jpg",
+      "w": 582,
+      "h": 239,
+      "topic": "Morphology of Prokaryotic Cells | Groupings Most prokaryotes divide by binary fission, a process in which one cell divides into two cells Ce"
+    },
+    {
+      "src": "figures/lectures/ch02/fig_048.jpg",
+      "w": 420,
+      "h": 562,
+      "topic": "Morphologic changes during growth | Cell division: Bacteria reproduce by binary fission, two equivalent daughter cells are produced Attachme"
+    }
+  ],
+  "3": [
+    {
+      "src": "figures/lectures/ch03/fig_001.jpg",
+      "w": 440,
+      "h": 596,
+      "topic": "Grouping of the bacteria | Gram staining: Gram+ , Gram –"
+    },
+    {
+      "src": "figures/lectures/ch03/fig_002.jpg",
+      "w": 553,
+      "h": 554,
+      "topic": "Grouping of the bacteria | Arrangements of bacteria: Coccus, Bacillus, Coccobacilli"
+    },
+    {
+      "src": "figures/lectures/ch03/fig_003.jpg",
+      "w": 800,
+      "h": 1197,
+      "topic": "Atmospheric requirement of Bacteria | Oxygen requirements,"
+    },
+    {
+      "src": "figures/lectures/ch03/fig_004.jpg",
+      "w": 791,
+      "h": 463,
+      "topic": "Electron transport chain of E.coli | ATP synthase harvest proton motive force to synthesis ATP"
+    },
+    {
+      "src": "figures/lectures/ch03/fig_005.jpg",
+      "w": 750,
+      "h": 478,
+      "topic": "Fermentation"
+    },
+    {
+      "src": "figures/lectures/ch03/fig_006.jpg",
+      "w": 1200,
+      "h": 635,
+      "topic": "Oxygen (O2) Requirements of Prokaryotes"
+    },
+    {
+      "src": "figures/lectures/ch03/fig_007.jpg",
+      "w": 496,
+      "h": 436,
+      "topic": "(a) Obligate aerobe (b) Obligate anaerobe (c) Facultative anaerobe (d) Microaerophile (e ) Aerotolerant anaerobe"
+    },
+    {
+      "src": "figures/lectures/ch03/fig_008.jpg",
+      "w": 758,
+      "h": 264,
+      "topic": "Presence of detoxifying enzymes"
+    },
+    {
+      "src": "figures/lectures/ch03/fig_009.jpg",
+      "w": 1200,
+      "h": 866,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch03/fig_010.jpg",
+      "w": 1100,
+      "h": 414,
+      "topic": "Study of obligate anaerobes requires special equipment"
+    },
+    {
+      "src": "figures/lectures/ch03/fig_011.jpg",
+      "w": 1200,
+      "h": 916,
+      "topic": "Anoxomat supports quality growth of anaerobic organisms, and microaerophilic and capnophilic bacteria."
+    },
+    {
+      "src": "figures/lectures/ch03/fig_012.jpg",
+      "w": 1000,
+      "h": 668,
+      "topic": "Bacterial culture"
+    },
+    {
+      "src": "figures/lectures/ch03/fig_013.jpg",
+      "w": 350,
+      "h": 286,
+      "topic": "Bacterial growth | Generation Time Bacteria replicate by binary fission, with one cell dividing into two cells. Time required for one cell t"
+    },
+    {
+      "src": "figures/lectures/ch03/fig_014.jpg",
+      "w": 785,
+      "h": 346,
+      "topic": "When a culture of bacteria transferred into a different medium, the number of viable cells does not immediately increase. They go through a "
+    },
+    {
+      "src": "figures/lectures/ch03/fig_015.jpg",
+      "w": 547,
+      "h": 308,
+      "topic": "Changes in the composition of cell wall and cytoplasmic membrane As their surrounding environment changes, cells begin synthesizing differen"
+    },
+    {
+      "src": "figures/lectures/ch03/fig_016.jpg",
+      "w": 1200,
+      "h": 793,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch03/fig_017.jpg",
+      "w": 771,
+      "h": 434,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch03/fig_018.jpg",
+      "w": 625,
+      "h": 1000,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch03/fig_019.jpg",
+      "w": 1200,
+      "h": 695,
+      "topic": "Bacterial Growth in Nature | Biofilms Bacteria may attach to surfaces and live in a polysaccharide-encased community called a biofilm Begins"
+    },
+    {
+      "src": "figures/lectures/ch03/fig_020.jpg",
+      "w": 685,
+      "h": 398,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch03/fig_021.jpg",
+      "w": 1000,
+      "h": 562,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch03/fig_022.jpg",
+      "w": 1200,
+      "h": 556,
+      "topic": "بیوفیلم | A model of the stages of bacterial biofilm development. At stage 1, the bacterial cells attach reversibly to the surface. Then, at"
+    },
+    {
+      "src": "figures/lectures/ch03/fig_023.jpg",
+      "w": 663,
+      "h": 898,
+      "topic": ""
+    }
+  ],
+  "4": [
+    {
+      "src": "figures/lectures/ch04/fig_001.jpg",
+      "w": 247,
+      "h": 295,
+      "topic": "Physical sterilant :Burning | Used in microbiology laboratory for sterilization of loops and needles"
+    },
+    {
+      "src": "figures/lectures/ch04/fig_002.jpg",
+      "w": 536,
+      "h": 356,
+      "topic": "Physical sterilant: Dry heat | Mechanism of action: Protein denaturation Materials can be damaged by oxidation process of prolonged heating "
+    },
+    {
+      "src": "figures/lectures/ch04/fig_003.jpg",
+      "w": 817,
+      "h": 1089,
+      "topic": "Autoclave | Please look at the video regarding the check of Autoclave effectiveness by bioindicators https://www.youtube.com/watch?v=wcr21Ue"
+    },
+    {
+      "src": "figures/lectures/ch04/fig_004.jpg",
+      "w": 264,
+      "h": 382,
+      "topic": "Physical sterilization: filtration | Filtration of liquids: acetate or nitrate cellulose Filters with 0.22 μm in diameter Used for Antibioti"
+    },
+    {
+      "src": "figures/lectures/ch04/fig_005.jpg",
+      "w": 750,
+      "h": 500,
+      "topic": "HEPAفيلتر | HEPA filters typically involve a pleated sheet of randomly arranged fiberglass fibers with diameters between 0.5- 2μm • A motori"
+    },
+    {
+      "src": "figures/lectures/ch04/fig_006.jpg",
+      "w": 387,
+      "h": 298,
+      "topic": "Physical sterilant : Radiation | Ultraviolet radiation (UV): The light initiates a reaction between two molecules of thymine, Limitation of "
+    },
+    {
+      "src": "figures/lectures/ch04/fig_007.jpg",
+      "w": 686,
+      "h": 386,
+      "topic": "Physical sterilant : Radiation | Ultraviolet radiation (UV): The light initiates a reaction between two molecules of thymine, Limitation of "
+    },
+    {
+      "src": "figures/lectures/ch04/fig_008.jpg",
+      "w": 850,
+      "h": 1030,
+      "topic": "Physical sterilant : Radiation | Ionizing radiation: Ionizing radiation collides with particles, they produce electrons (e−), hydroxyl radic"
+    },
+    {
+      "src": "figures/lectures/ch04/fig_009.jpg",
+      "w": 1006,
+      "h": 618,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch04/fig_010.jpg",
+      "w": 500,
+      "h": 421,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch04/fig_011.jpg",
+      "w": 475,
+      "h": 278,
+      "topic": "Gamma radiation | Radiation is administered to cells either in the form of photons (x-rays and gamma rays) or particles (protons, neutrons, "
+    },
+    {
+      "src": "figures/lectures/ch04/fig_012.jpg",
+      "w": 450,
+      "h": 337,
+      "topic": "Physical sterilant : radiation | Gamma irradiation: The major method in use for radiation sterilization Disposables elements: Plastic syring"
+    },
+    {
+      "src": "figures/lectures/ch04/fig_013.jpg",
+      "w": 1200,
+      "h": 627,
+      "topic": "Liquid Chemical Sterilization: peracetic acid | Decontamination of Common Healthcare Facility Surfaces Contaminated with SARS-CoV-2 using Pe"
+    },
+    {
+      "src": "figures/lectures/ch04/fig_014.jpg",
+      "w": 294,
+      "h": 171,
+      "topic": "Liquid Chemical Sterilization: peracetic acid | Decontamination of Common Healthcare Facility Surfaces Contaminated with SARS-CoV-2 using Pe"
+    },
+    {
+      "src": "figures/lectures/ch04/fig_015.jpg",
+      "w": 731,
+      "h": 297,
+      "topic": "Glutaraldehyde: (2%) Alkylation of amino acids, sulfhydryl and nitrogen of purine bases burns on the skin and mucus membrane Cold sterilant "
+    },
+    {
+      "src": "figures/lectures/ch04/fig_016.jpg",
+      "w": 372,
+      "h": 341,
+      "topic": "Glutaraldehyde: (2%) Alkylation of amino acids, sulfhydryl and nitrogen of purine bases burns on the skin and mucus membrane Cold sterilant "
+    },
+    {
+      "src": "figures/lectures/ch04/fig_017.jpg",
+      "w": 740,
+      "h": 400,
+      "topic": "3. Gas sterilant | Ethylene oxide The most common vaporizing gas use for sterilizing of heat sensitive items Sterilization process :16 hours"
+    },
+    {
+      "src": "figures/lectures/ch04/fig_018.jpg",
+      "w": 885,
+      "h": 302,
+      "topic": "3. Gas sterilant | Formaldehyde Use for sterilization of HEPA filters Toxic for skin and mucus membranes Process: Low Temperature Steam and "
+    },
+    {
+      "src": "figures/lectures/ch04/fig_019.jpg",
+      "w": 640,
+      "h": 427,
+      "topic": "Reliable and high-capacity steam sterilizer with added functionality of low-temperature formaldehyde sterilization. | LTSF: a low-temperatur"
+    },
+    {
+      "src": "figures/lectures/ch04/fig_020.jpg",
+      "w": 1200,
+      "h": 386,
+      "topic": "Room decontamination | VHP is a relatively rapid sterilization technology. VHP is produced by the vaporization (at 120°C) of liquid hydrogen"
+    },
+    {
+      "src": "figures/lectures/ch04/fig_021.jpg",
+      "w": 437,
+      "h": 330,
+      "topic": "گاز پلاسما | Materials and devices that cannot tolerate high temperatures and humidity, such as some plastics, electrical devices, and corro"
+    },
+    {
+      "src": "figures/lectures/ch04/fig_022.jpg",
+      "w": 1024,
+      "h": 768,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch04/fig_023.jpg",
+      "w": 1200,
+      "h": 1369,
+      "topic": "Intermediate-level disinfectants | Used to clean surfaces/instruments in which contamination with spores or other resilient organisms are un"
+    },
+    {
+      "src": "figures/lectures/ch04/fig_024.jpg",
+      "w": 750,
+      "h": 750,
+      "topic": "Intermediate-level disinfectants | Used to clean surfaces/instruments in which contamination with spores or other resilient organisms are un"
+    },
+    {
+      "src": "figures/lectures/ch04/fig_025.jpg",
+      "w": 288,
+      "h": 216,
+      "topic": "Intermediate-level: phenolic compounds | Rarely used as disinfectants they were used as comparative standard for assessing the activity of o"
+    },
+    {
+      "src": "figures/lectures/ch04/fig_026.jpg",
+      "w": 1200,
+      "h": 1065,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch04/fig_027.jpg",
+      "w": 500,
+      "h": 330,
+      "topic": "Low-level disinfectants: quaternary ammonium compounds (QAC) | QAC: Four organic groups covalently linked to nitrogen Germicidal activity de"
+    },
+    {
+      "src": "figures/lectures/ch04/fig_028.jpg",
+      "w": 452,
+      "h": 545,
+      "topic": "Antiseptics | Reduce the number of microbes on the skin surfaces or inside the living tissue (mouthwashes) Alcohols (inactivated by organic "
+    },
+    {
+      "src": "figures/lectures/ch04/fig_029.jpg",
+      "w": 259,
+      "h": 194,
+      "topic": "Antiseptics | Chloroxylenol (Dettol) Has residual activity Limited primarily against G+ bacteria Non-toxic, used in handwashing products Tri"
+    },
+    {
+      "src": "figures/lectures/ch04/fig_030.jpg",
+      "w": 1200,
+      "h": 675,
+      "topic": ""
+    }
+  ],
+  "5": [
+    {
+      "src": "figures/lectures/ch05/fig_001.jpg",
+      "w": 480,
+      "h": 373,
+      "topic": "Growth and Multiplication of the Bacterial Pathogen | Facultative intracellular pathogens: reside within the cells of the host or in the env"
+    },
+    {
+      "src": "figures/lectures/ch05/fig_002.jpg",
+      "w": 397,
+      "h": 507,
+      "topic": "Regulation of Virulence Factor Expression | Free-living and environment adaptation within a human host in Pathogenic bacteria Signal transdu"
+    },
+    {
+      "src": "figures/lectures/ch05/fig_003.jpg",
+      "w": 1000,
+      "h": 627,
+      "topic": "Cystic fibrosis & pseudomonas aeruginosa infection"
+    },
+    {
+      "src": "figures/lectures/ch05/fig_004.jpg",
+      "w": 720,
+      "h": 281,
+      "topic": "Colonization, adhesion, invasion | Colonization of sites sterile implies: Existence of a defect in a natural defense mechanism, or an new po"
+    },
+    {
+      "src": "figures/lectures/ch05/fig_005.jpg",
+      "w": 1200,
+      "h": 594,
+      "topic": "Pathogenesis of urinary tract infection."
+    },
+    {
+      "src": "figures/lectures/ch05/fig_006.jpg",
+      "w": 655,
+      "h": 750,
+      "topic": "Pathogenesis of urinary tract infections | Uncomplicated UTI"
+    },
+    {
+      "src": "figures/lectures/ch05/fig_007.jpg",
+      "w": 1200,
+      "h": 1179,
+      "topic": "Pathogenicity Islands | PI increase microbial virulence, absent in nonpathogenic species. EPEC possess large DNA fragments, 35 to 170 kiloba"
+    },
+    {
+      "src": "figures/lectures/ch05/fig_008.jpg",
+      "w": 479,
+      "h": 607,
+      "topic": "Pathogenicity Islands (PI) | PI: carry virulence genes PI: acquired by horizontal gene transfer virulence genes carried in a PI: genes invol"
+    },
+    {
+      "src": "figures/lectures/ch05/fig_009.jpg",
+      "w": 491,
+      "h": 690,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch05/fig_010.jpg",
+      "w": 495,
+      "h": 406,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch05/fig_011.jpg",
+      "w": 1100,
+      "h": 432,
+      "topic": "Pathogenic actions of bacteria | By products of bacterial growth like fermentation: acids & gas Degradative enzymes: breakdown tissue, provi"
+    },
+    {
+      "src": "figures/lectures/ch05/fig_012.jpg",
+      "w": 1200,
+      "h": 407,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch05/fig_013.jpg",
+      "w": 765,
+      "h": 517,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch05/fig_014.jpg",
+      "w": 508,
+      "h": 787,
+      "topic": "LOS structurally resemble human cell membrane glycosphingolipids Evade immune recognition"
+    },
+    {
+      "src": "figures/lectures/ch05/fig_015.jpg",
+      "w": 1200,
+      "h": 741,
+      "topic": "LOS structurally resemble human cell membrane glycosphingolipids Evade immune recognition"
+    },
+    {
+      "src": "figures/lectures/ch05/fig_016.jpg",
+      "w": 416,
+      "h": 449,
+      "topic": "تاثیرات LPS برروی سیستم ایمنی"
+    },
+    {
+      "src": "figures/lectures/ch05/fig_017.jpg",
+      "w": 1067,
+      "h": 403,
+      "topic": "Four types of Exotoxins: Based on their structure and physiological activities | AB toxin: B subunit binds to a host cell receptor, separate"
+    },
+    {
+      "src": "figures/lectures/ch05/fig_018.jpg",
+      "w": 895,
+      "h": 853,
+      "topic": "Specific Host Site Exotoxins: enterotoxin | C. diphteria"
+    },
+    {
+      "src": "figures/lectures/ch05/fig_019.jpg",
+      "w": 494,
+      "h": 800,
+      "topic": "2. AB toxin: affect a specific host site (nervous tissue [neurotoxins], the intestines [enterotoxins], general tissues [cytotoxins]) by acti"
+    },
+    {
+      "src": "figures/lectures/ch05/fig_020.jpg",
+      "w": 675,
+      "h": 749,
+      "topic": "3. Does not have separable A and B portions, acts by disorganizing host cell membranes. leukocidins, hemolysins, and phospholipases."
+    },
+    {
+      "src": "figures/lectures/ch05/fig_021.jpg",
+      "w": 960,
+      "h": 360,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch05/fig_022.jpg",
+      "w": 514,
+      "h": 304,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch05/fig_023.jpg",
+      "w": 376,
+      "h": 377,
+      "topic": "Superantigens: | Bacterial and viral proteins, provoke as many as 30% of a person’s T cells to release massive concentrations of cytokines. "
+    },
+    {
+      "src": "figures/lectures/ch05/fig_024.jpg",
+      "w": 611,
+      "h": 620,
+      "topic": "Superantigens: | Bacterial and viral proteins, provoke as many as 30% of a person’s T cells to release massive concentrations of cytokines. "
+    },
+    {
+      "src": "figures/lectures/ch05/fig_025.jpg",
+      "w": 290,
+      "h": 218,
+      "topic": "Mechanisms of immune system evasion | Capsule: one of the most important virulence factors Made of polysaccharide: poor antigen Streptococcu"
+    },
+    {
+      "src": "figures/lectures/ch05/fig_026.jpg",
+      "w": 1200,
+      "h": 340,
+      "topic": "Mechanisms of immune system evasion | Bacteria can evade antibody response by: Intracellular growth: mycobacteria, brucella"
+    },
+    {
+      "src": "figures/lectures/ch05/fig_027.jpg",
+      "w": 760,
+      "h": 683,
+      "topic": "antigenic variation: Neisseria gonorrhoeae"
+    },
+    {
+      "src": "figures/lectures/ch05/fig_028.jpg",
+      "w": 1200,
+      "h": 1044,
+      "topic": "Inactivation of antibody or complement: Streptococcus pyogenes degrade C5a component of complement"
+    },
+    {
+      "src": "figures/lectures/ch05/fig_029.jpg",
+      "w": 640,
+      "h": 483,
+      "topic": "In many cases the symptoms of a bacterial infection are produced by: excessive immune & inflammatory responses triggered by infection Respon"
+    },
+    {
+      "src": "figures/lectures/ch05/fig_030.jpg",
+      "w": 1159,
+      "h": 534,
+      "topic": "Tissue damage: at the site of infection induced by neutrophils, macrophage, and complement Granuloma formation for Mycobacterium tuberculosi"
+    },
+    {
+      "src": "figures/lectures/ch05/fig_031.jpg",
+      "w": 720,
+      "h": 720,
+      "topic": "Antigenic mimicry | 3. The bacterial M protein of S. pyogenes antigenically mimics heart tissue, rheumatic fever"
+    },
+    {
+      "src": "figures/lectures/ch05/fig_032.jpg",
+      "w": 1200,
+      "h": 1696,
+      "topic": "Antigenic mimicry | 3. The bacterial M protein of S. pyogenes antigenically mimics heart tissue, rheumatic fever"
+    },
+    {
+      "src": "figures/lectures/ch05/fig_033.jpg",
+      "w": 484,
+      "h": 340,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch05/fig_034.jpg",
+      "w": 741,
+      "h": 503,
+      "topic": "طرز مطالعه باکتریها:روشهای وابسته به نور: | بزرگنمایی: دو سری لنز: شیئی با قدرت 100 و چشمی با قدرت 10، نمونه 1000 برابر بزرگ می شود. 0.2 میک"
+    },
+    {
+      "src": "figures/lectures/ch05/fig_035.jpg",
+      "w": 308,
+      "h": 346,
+      "topic": "ضریب شکست (refraction index) | جهت بدست آوردن حداکثر قدرت تفکیک در زمان استفاده از لنز 100X (بزرگنمایی 1000X)، روغن امرسیون بین لنز شیئی و ن"
+    },
+    {
+      "src": "figures/lectures/ch05/fig_036.jpg",
+      "w": 760,
+      "h": 273,
+      "topic": "میکروسکوپهای نوری | کنتراست: به معنای تعداد سایه های قابل مشاهده در یک نمونه است، بالاترین کنتراست: شامل دو سایه سفید و سیاه است در میکروسکو"
+    },
+    {
+      "src": "figures/lectures/ch05/fig_037.jpg",
+      "w": 440,
+      "h": 394,
+      "topic": "روشهای وابسته به نور | میکروسکوپ فاز کنتراست(phase contrast microscope) برای بهبود تفاوتهای تمایزی (کنتراست) بین سلولها و محیط اطراف آنها مش"
+    },
+    {
+      "src": "figures/lectures/ch05/fig_038.jpg",
+      "w": 720,
+      "h": 720,
+      "topic": "روشهای وابسته به نور | میکروسکوپ فاز کنتراست(phase contrast microscope) برای بهبود تفاوتهای تمایزی (کنتراست) بین سلولها و محیط اطراف آنها مش"
+    },
+    {
+      "src": "figures/lectures/ch05/fig_039.jpg",
+      "w": 491,
+      "h": 359,
+      "topic": "روشهای وابسته به نور: | میکروسکوپ زمینه تاریک (dark field microscope) میکروسکوپ نوری که نور از لبه ها به نمونه برخورد می کند فقط امواج نوری "
+    },
+    {
+      "src": "figures/lectures/ch05/fig_040.jpg",
+      "w": 300,
+      "h": 199,
+      "topic": "میکروسکوپ فلورسنت | Ecoli stained with immunoflorecense"
+    },
+    {
+      "src": "figures/lectures/ch05/fig_041.jpg",
+      "w": 564,
+      "h": 473,
+      "topic": "میکروسکوپ فلورسنت | Ecoli stained with immunoflorecense"
+    },
+    {
+      "src": "figures/lectures/ch05/fig_042.jpg",
+      "w": 400,
+      "h": 396,
+      "topic": "میکروسکوپ فلورسنت | Ecoli stained with immunoflorecense"
+    },
+    {
+      "src": "figures/lectures/ch05/fig_043.jpg",
+      "w": 1200,
+      "h": 675,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch05/fig_044.jpg",
+      "w": 373,
+      "h": 500,
+      "topic": "میکروسکوپ الکترونی | میکروسکوپ الکترونی وضوح بهتر: الکترونها طول موج کوتاهتری نسبت به فوتونهای نور سفید دارند Transmission electron microsco"
+    },
+    {
+      "src": "figures/lectures/ch05/fig_045.jpg",
+      "w": 499,
+      "h": 580,
+      "topic": "میکروسکوپ الکترونی"
+    },
+    {
+      "src": "figures/lectures/ch05/fig_046.jpg",
+      "w": 273,
+      "h": 386,
+      "topic": "میکروسکوپ الکترونی"
+    },
+    {
+      "src": "figures/lectures/ch05/fig_047.jpg",
+      "w": 595,
+      "h": 558,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch05/fig_048.jpg",
+      "w": 844,
+      "h": 665,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch05/fig_049.jpg",
+      "w": 1200,
+      "h": 675,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch05/fig_050.jpg",
+      "w": 300,
+      "h": 251,
+      "topic": "Electron microscopes | Transmission Electron Microscope (TEM) 1: Electron cannon in the upper part of the column. 2 Electro-magnetic lenses "
+    },
+    {
+      "src": "figures/lectures/ch05/fig_051.jpg",
+      "w": 671,
+      "h": 462,
+      "topic": "Pictures captured by electron microscopy | Dividing Bacteroides fragilis"
+    },
+    {
+      "src": "figures/lectures/ch05/fig_052.jpg",
+      "w": 800,
+      "h": 615,
+      "topic": "Pictures captured by electron microscopy | Dividing Bacteroides fragilis"
+    },
+    {
+      "src": "figures/lectures/ch05/fig_053.jpg",
+      "w": 480,
+      "h": 480,
+      "topic": "Phenotypic tests | رشد بر روی محیط های کشت کشت بسیاری از باکتزیها نیازمند محیط های غنی از مواد غذایی و متابولیکی است محیط های کشت: غیرانتخاب"
+    },
+    {
+      "src": "figures/lectures/ch05/fig_054.jpg",
+      "w": 576,
+      "h": 405,
+      "topic": "Phenotypic tests | تستهای بیوشیمیایی: مثال: اکسیداز، کاتالاز، کواگولاز، سیترات و ..."
+    },
+    {
+      "src": "figures/lectures/ch05/fig_055.jpg",
+      "w": 473,
+      "h": 427,
+      "topic": "Phenotypic tests | ساب تایپینگ: در شرایطی چون بروز اپیدمی افتراق بین سویه های گونه عامل بیماری یا شناسایی یک گونه خاص اهمیت دارد.این عمل ساب"
+    },
+    {
+      "src": "figures/lectures/ch05/fig_056.jpg",
+      "w": 940,
+      "h": 627,
+      "topic": "اتوماتیک شدن تشخیص میکروب در خون | معمولا یک نشانگر حساس به Co2 در ته بطری کشت خون قرار دارد که توسط سیستم پایشی مادون قرمز آنالیز می شود و "
+    },
+    {
+      "src": "figures/lectures/ch05/fig_057.jpg",
+      "w": 400,
+      "h": 401,
+      "topic": "اتوماتیک شدن تشخیص میکروب در خون | معمولا یک نشانگر حساس به Co2 در ته بطری کشت خون قرار دارد که توسط سیستم پایشی مادون قرمز آنالیز می شود و "
+    },
+    {
+      "src": "figures/lectures/ch05/fig_058.jpg",
+      "w": 808,
+      "h": 1024,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch05/fig_059.jpg",
+      "w": 770,
+      "h": 286,
+      "topic": "معایب PCR کیفی 1. صرفا حضور یا عدم حضور ژن را نشان می دهد (+/-) 2. در پایش درمان (به خصوص درمانهای آنتی ویرال) کارایی ندارد 3. در پایش react"
+    },
+    {
+      "src": "figures/lectures/ch05/fig_060.jpg",
+      "w": 450,
+      "h": 268,
+      "topic": "معایب PCR کیفی 1. صرفا حضور یا عدم حضور ژن را نشان می دهد (+/-) 2. در پایش درمان (به خصوص درمانهای آنتی ویرال) کارایی ندارد 3. در پایش react"
+    },
+    {
+      "src": "figures/lectures/ch05/fig_061.jpg",
+      "w": 358,
+      "h": 242,
+      "topic": "Real Time PCR | PCR کمی : مشخص می نماید که در یک حجم مشخص از نمونه (1cc خون یا سرم، یا بیوپسی) چه تعداد کپی از یک ژن خاص (ویروس یا باکتری) و"
+    },
+    {
+      "src": "figures/lectures/ch05/fig_062.jpg",
+      "w": 581,
+      "h": 333,
+      "topic": "Real Time PCR | PCR کمی : مشخص می نماید که در یک حجم مشخص از نمونه (1cc خون یا سرم، یا بیوپسی) چه تعداد کپی از یک ژن خاص (ویروس یا باکتری) و"
+    },
+    {
+      "src": "figures/lectures/ch05/fig_063.jpg",
+      "w": 452,
+      "h": 339,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch05/fig_064.jpg",
+      "w": 452,
+      "h": 339,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch05/fig_065.jpg",
+      "w": 452,
+      "h": 339,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch05/fig_066.jpg",
+      "w": 452,
+      "h": 339,
+      "topic": ""
+    }
+  ],
+  "7": [
+    {
+      "src": "figures/lectures/ch07/fig_001.jpg",
+      "w": 750,
+      "h": 600,
+      "topic": "Antibiotics and mechanisms of resistance | آنتی بیوتیکها و مکانیسمهای مقاومت به آنها"
+    },
+    {
+      "src": "figures/lectures/ch07/fig_002.jpg",
+      "w": 532,
+      "h": 495,
+      "topic": "تاریخچه شیمی درمانی ضدمیکروبی | شیمی درمانی (chemotherapy) ضد میکروبی: با فهم اصول ”سمیت انتخابی“، ارتباط شیمیایی بین دارو و میکروب، گسترش م"
+    },
+    {
+      "src": "figures/lectures/ch07/fig_003.jpg",
+      "w": 583,
+      "h": 436,
+      "topic": "تاریخچه شیمی درمانی ضدمیکروبی | درسال 1940 با تائید اثر درمانی پنی سیلین ادامه پیدا کرد: Alexander Fleming"
+    },
+    {
+      "src": "figures/lectures/ch07/fig_004.jpg",
+      "w": 746,
+      "h": 990,
+      "topic": "تاریخچه شیمی درمانی ضدمیکروبی | درسال 1940 با تائید اثر درمانی پنی سیلین ادامه پیدا کرد: Alexander Fleming"
+    },
+    {
+      "src": "figures/lectures/ch07/fig_005.jpg",
+      "w": 680,
+      "h": 690,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch07/fig_006.jpg",
+      "w": 591,
+      "h": 318,
+      "topic": "آنتی بیوتیکها | یک عامل ضد میکروبی ایده آل: بایستی سمیت انتخابی داشته باشد سمیت انتخابی: مضر برای ارگانیسم بیماریزا، بی ضرر برای میزبان گیرن"
+    },
+    {
+      "src": "figures/lectures/ch07/fig_007.jpg",
+      "w": 299,
+      "h": 269,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch07/fig_008.jpg",
+      "w": 307,
+      "h": 406,
+      "topic": "مکانیسم عمل | هم افزایی ضد میکروبی: Synergistic دو دارومسیرهای متفاوتی را در مسیر متابولیک میکروبی مهار نماید"
+    },
+    {
+      "src": "figures/lectures/ch07/fig_009.jpg",
+      "w": 395,
+      "h": 357,
+      "topic": "Synergistic action | یک دارو از غیر فعال شدن داروی دوم توسط آنزیمهای میکروبی جلوگیری می کند"
+    },
+    {
+      "src": "figures/lectures/ch07/fig_010.jpg",
+      "w": 739,
+      "h": 415,
+      "topic": "Synergistic action | یک دارو از غیر فعال شدن داروی دوم توسط آنزیمهای میکروبی جلوگیری می کند"
+    },
+    {
+      "src": "figures/lectures/ch07/fig_011.jpg",
+      "w": 600,
+      "h": 450,
+      "topic": "هم افزایی ضد میکروبی: | داروی مهار کننده دیواره سلولی میزان ورود یک آمینوگلیکوزید را به داخل سلول زیاد می کند"
+    },
+    {
+      "src": "figures/lectures/ch07/fig_012.jpg",
+      "w": 771,
+      "h": 465,
+      "topic": "هم افزایی ضد میکروبی: | یک دارو روی دیواره سلول اثر کرده و ورود داروی دوم را تسهیل می کند: آمفوتریسین/فلوسیتوزین"
+    },
+    {
+      "src": "figures/lectures/ch07/fig_013.jpg",
+      "w": 1063,
+      "h": 536,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch07/fig_014.jpg",
+      "w": 638,
+      "h": 479,
+      "topic": "طیف عملکردی آنتی بیوتیک | Narrow-spectrum Antibiotics Kill or inhibit either Gram positive or Gram-negative bacteria. , Vancomycin work on G"
+    },
+    {
+      "src": "figures/lectures/ch07/fig_015.jpg",
+      "w": 800,
+      "h": 548,
+      "topic": "در سلولهای باکتریایی: مسیرها و ساختمانهایی که هدف داروهای ضدمیکروبی می باشند: سنتز دیواره سلول (پپتیدوگلیکان) غشا سیتوپلاسمی سنتز پروتئین (ت"
+    },
+    {
+      "src": "figures/lectures/ch07/fig_016.jpg",
+      "w": 634,
+      "h": 333,
+      "topic": "1. آنتی بیوتیکهای مهارکننده سنتز دیواره سلول | این آنتی بیوتیکها روی پپتیدوگلیکان اثر می کنند، باکتریسیدال عدم وجود ساختار مشابه در سلولهای "
+    },
+    {
+      "src": "figures/lectures/ch07/fig_017.jpg",
+      "w": 280,
+      "h": 430,
+      "topic": "آنتی بیوتیکهای موثرروی دیواره سلولی | کلاس بتالاکتام"
+    },
+    {
+      "src": "figures/lectures/ch07/fig_018.jpg",
+      "w": 261,
+      "h": 297,
+      "topic": "آنتی بیوتیکهای موثرروی دیواره سلولی | کلاس بتالاکتام"
+    },
+    {
+      "src": "figures/lectures/ch07/fig_019.jpg",
+      "w": 363,
+      "h": 362,
+      "topic": "ساختمان پپتیدوگلیکان | اثر بتالاکتام ها روی پپتیدوگلیکان"
+    },
+    {
+      "src": "figures/lectures/ch07/fig_020.jpg",
+      "w": 1013,
+      "h": 744,
+      "topic": "ساختمان پپتیدوگلیکان | اثر بتالاکتام ها روی پپتیدوگلیکان"
+    },
+    {
+      "src": "figures/lectures/ch07/fig_021.jpg",
+      "w": 616,
+      "h": 433,
+      "topic": "بتالاکتامها: پنی سیلینها | زنجیره های جانبی مختلف متصل شونده به آمینوپنی سیلانیک اسید ویژگی پنی سیلین ها را تعیین می کنند:"
+    },
+    {
+      "src": "figures/lectures/ch07/fig_022.jpg",
+      "w": 1200,
+      "h": 673,
+      "topic": "بتالاکتامها: سفالوسپورینها | سفالوسپورینهای طبیعی با اتصال به گروههای فرعی R، متنوع می باشند سفالوسپورینها به پنج نسل تقسیم می شوند:"
+    },
+    {
+      "src": "figures/lectures/ch07/fig_023.jpg",
+      "w": 1200,
+      "h": 673,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch07/fig_024.jpg",
+      "w": 1080,
+      "h": 1080,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch07/fig_025.jpg",
+      "w": 850,
+      "h": 684,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch07/fig_026.jpg",
+      "w": 1024,
+      "h": 1024,
+      "topic": "Acquiring antibiotic resistance genes"
+    },
+    {
+      "src": "figures/lectures/ch07/fig_027.jpg",
+      "w": 572,
+      "h": 410,
+      "topic": "مکانیسم مقاومت به بتالاکتامها | Gram positive"
+    },
+    {
+      "src": "figures/lectures/ch07/fig_028.jpg",
+      "w": 573,
+      "h": 407,
+      "topic": "مکانیسم مقاومت به بتالاکتامها | Gram positive"
+    },
+    {
+      "src": "figures/lectures/ch07/fig_029.jpg",
+      "w": 547,
+      "h": 387,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch07/fig_030.jpg",
+      "w": 363,
+      "h": 362,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch07/fig_031.jpg",
+      "w": 720,
+      "h": 405,
+      "topic": "داپتومایسین: آنتی بیوتیک طبیعی که توسط استرپتومایسس تولید می شود آنتی بیوتیک بسیار قوی فقط بر روی باکتریهای گرم مثبت مقاوم به متی سیلین و وا"
+    },
+    {
+      "src": "figures/lectures/ch07/fig_032.jpg",
+      "w": 548,
+      "h": 365,
+      "topic": "2. آنتی بیوتیکهای موثر روی غشا سیتوپلاسمی | پلی میکسین ها( کلیستین و پلی میکسین B): پلی پپتیدهای با بار مثبت، بسیار موثرروی گرم منفی ها موثر"
+    },
+    {
+      "src": "figures/lectures/ch07/fig_033.jpg",
+      "w": 488,
+      "h": 500,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch07/fig_034.jpg",
+      "w": 424,
+      "h": 328,
+      "topic": "آمینوگلیکوزیدها: جنتامایسین آمیکاسین توبرامایسین استرپتومایسین کانامایسین نتیل مایسین طیف وسیعی از باکتریهای گرم مثبت و منفی را پوشش می دهد "
+    },
+    {
+      "src": "figures/lectures/ch07/fig_035.jpg",
+      "w": 424,
+      "h": 288,
+      "topic": "مهار سنتز پروتئین ها | گروه MLS: MLS: بی تاثیرروی اکثرباکتریهای گرم منفی و تاثیر بالا روی گرم مثبت ها اختلال در انتقال آمینوآسیل-tRNA وتشکیل"
+    },
+    {
+      "src": "figures/lectures/ch07/fig_036.jpg",
+      "w": 1200,
+      "h": 600,
+      "topic": "Clindamycin & C. difficile"
+    },
+    {
+      "src": "figures/lectures/ch07/fig_037.jpg",
+      "w": 685,
+      "h": 503,
+      "topic": "مهار سنتز پروتئین ها | کلرامفنیکل: باکتریوستاتیک مهار کننده قوی سنتز پروتئین با اتصال به زیرواحد 50s، و مهار فعالیت پپتیدیل ترانسفرازی، مانع"
+    },
+    {
+      "src": "figures/lectures/ch07/fig_038.jpg",
+      "w": 424,
+      "h": 324,
+      "topic": "مهار سنتز پروتئین ها | تتراسایکلین ها: مهار اتصال آمینوآسیل tRNA به زیرواحد 30s ریبوزومی جذب خوب از دستگاه گوارش نفوذ خوب در بافتها ، ضعیف د"
+    },
+    {
+      "src": "figures/lectures/ch07/fig_039.jpg",
+      "w": 1200,
+      "h": 675,
+      "topic": "حساسیت به نور و ایجاد راش در مناطق بدن که در معرض نور هست، عوارض گوارشی و تب از عوارض جانبی تغییر در میکروبیوتای باکتریایی، رشد زیاد مخمر در"
+    },
+    {
+      "src": "figures/lectures/ch07/fig_040.jpg",
+      "w": 555,
+      "h": 300,
+      "topic": "مهار سنتز پروتئین ها | اگزازولیدینون ها: کلاس جدید مواد ضد میکروبی لینزولید: یک عضو این خانواده، طیف مشابه گلیکوپپتیدها مهار سنتز پروتئین بخ"
+    },
+    {
+      "src": "figures/lectures/ch07/fig_041.jpg",
+      "w": 600,
+      "h": 419,
+      "topic": "مهار سنتز پروتئین ها | موپیروسین: نام تجاری bacteroban موضعی برای درمان عفونتهای جلدی استافیلوکوکی مثل فولیکولیت و زرد زخم مانع ساخت پروتئین"
+    },
+    {
+      "src": "figures/lectures/ch07/fig_042.jpg",
+      "w": 1200,
+      "h": 906,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch07/fig_043.jpg",
+      "w": 1200,
+      "h": 675,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch07/fig_044.jpg",
+      "w": 660,
+      "h": 420,
+      "topic": "آنتی بیوتیکهای مهار کننده سنتز DNA وRNA | ریفامپین: مهار نسخه برداری و تولید mRNA گرم مثبت موثر تر از گرم منفی احتمال بروز مقاومت به این آنت"
+    },
+    {
+      "src": "figures/lectures/ch07/fig_045.jpg",
+      "w": 850,
+      "h": 554,
+      "topic": "داروهای با کاربردهای اختصاصی | مترونیدازول: داروی ضد تک یاخته ای :تریکوموناس،ژیاردیا و آمیبی عفونتهای باکتریایی بی هوازی: باکتروئیدس اسهالها"
+    },
+    {
+      "src": "figures/lectures/ch07/fig_046.jpg",
+      "w": 511,
+      "h": 622,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch07/fig_047.jpg",
+      "w": 562,
+      "h": 282,
+      "topic": "Inhibitors of Protein Synthesis: Ketolides & Oxazolidinones | This group of compounds is made up of chemical derivatives related to erythrom"
+    }
+  ],
+  "8": [
+    {
+      "src": "figures/lectures/ch08/fig_001.jpg",
+      "w": 940,
+      "h": 400,
+      "topic": "Human normal flora | فلور نرمال بدن انسان"
+    },
+    {
+      "src": "figures/lectures/ch08/fig_002.jpg",
+      "w": 780,
+      "h": 684,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch08/fig_003.jpg",
+      "w": 1200,
+      "h": 347,
+      "topic": "فلور پوست و غشاهای مخاطی به دو گروه طبقه بندی می شوند: فلور ساکن پایدار(کومنسال( انواع ثابتی از میکروارگانیسمها، حضور طبیعی در مناطق خاصی از"
+    },
+    {
+      "src": "figures/lectures/ch08/fig_004.jpg",
+      "w": 1024,
+      "h": 768,
+      "topic": "ایجاد بیماری توسط کومنسالها: | ورود از محیط محدود شده خود به جریان خون یا بافتها، مثال: آندوکاردیت عفونی: ورود استرپتوکوکهای ویریدانس در دها"
+    },
+    {
+      "src": "figures/lectures/ch08/fig_005.jpg",
+      "w": 1200,
+      "h": 900,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch08/fig_006.jpg",
+      "w": 320,
+      "h": 240,
+      "topic": "فلور طبیعی پوست | تماس دائمی با محیط اطراف، حاوی میکروارگانیسمهای مختلف فلور ساکن و دائمی مشخص همیشه وجود دارد: کورینه باکتریوم و پروپیونی ب"
+    },
+    {
+      "src": "figures/lectures/ch08/fig_007.jpg",
+      "w": 401,
+      "h": 538,
+      "topic": "فلور دهان و دستگاه تنفسی فوقانی | فلور بینی شامل: کورینه باکتریومها، استافیلوکوک اپیدرمیدیس و اورئوس، و استرپتوکوک می باشد 4-12 ساعت بعد از "
+    },
+    {
+      "src": "figures/lectures/ch08/fig_008.jpg",
+      "w": 382,
+      "h": 225,
+      "topic": "نقش فلور دهان در پوسیدگی دندان | بیوفیلم دندانی (پلاک دندانی): یک رسوب چسبیده به سطح دندان و شامل اغلب باکتریهای فلور نرمال دهان می باشند بی"
+    },
+    {
+      "src": "figures/lectures/ch08/fig_009.jpg",
+      "w": 500,
+      "h": 244,
+      "topic": "نقش فلور دهان در پوسیدگی دندان | بیوفیلم دندانی (پلاک دندانی): یک رسوب چسبیده به سطح دندان و شامل اغلب باکتریهای فلور نرمال دهان می باشند بی"
+    },
+    {
+      "src": "figures/lectures/ch08/fig_010.jpg",
+      "w": 365,
+      "h": 289,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch08/fig_011.jpg",
+      "w": 600,
+      "h": 325,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch08/fig_012.jpg",
+      "w": 744,
+      "h": 494,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch08/fig_013.jpg",
+      "w": 753,
+      "h": 532,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch08/fig_014.jpg",
+      "w": 350,
+      "h": 289,
+      "topic": "پوسیدگی دندان | تشکیل پلاک 4 تا 12 ساعت بعد از مسواک زدن 2 تا 4 روز بعد از تشکیل پلاک، کلونیزه کنندهای بعدی اضافه می شوند که گرم منفی بوده، "
+    },
+    {
+      "src": "figures/lectures/ch08/fig_015.jpg",
+      "w": 1200,
+      "h": 725,
+      "topic": "پوسیدگی دندانی | تخریب دندان : درسطح شروع و پیشروی به داخل دندان باکتریهای درون پلاک در اثر فعالیت گلیکولیتیک و تولید اسیدهای آلی ، هضم مواد"
+    },
+    {
+      "src": "figures/lectures/ch08/fig_016.jpg",
+      "w": 600,
+      "h": 301,
+      "topic": "در بیماری ژنژیویت افزایش تجمع باکتریهای پلاک و محصولات ناشی از متابولیسم آنها سبب بروز پاسخ التهابی توسط سیستم ایمنی : قرمزی، خونریزی و الته"
+    },
+    {
+      "src": "figures/lectures/ch08/fig_017.jpg",
+      "w": 462,
+      "h": 360,
+      "topic": "در بیماری ژنژیویت افزایش تجمع باکتریهای پلاک و محصولات ناشی از متابولیسم آنها سبب بروز پاسخ التهابی توسط سیستم ایمنی : قرمزی، خونریزی و الته"
+    },
+    {
+      "src": "figures/lectures/ch08/fig_018.jpg",
+      "w": 400,
+      "h": 280,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch08/fig_019.jpg",
+      "w": 600,
+      "h": 682,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch08/fig_020.jpg",
+      "w": 800,
+      "h": 530,
+      "topic": "درمان پریودونتیت: توصیه، بدون نیاز به جراحی بوده و شامل پروسه ای به نام scaling and root planing می باشد (جرم گیری دقیق سطوح ریشه و برداشتن "
+    },
+    {
+      "src": "figures/lectures/ch08/fig_021.jpg",
+      "w": 700,
+      "h": 520,
+      "topic": "فلور طبیعی دستگاه گوارش | اسیدیته معده: میکروارگانیسمها را در میزان حداقل نگه می دارد موجب محافظت در برابر بیماریزاهای روده ای می شود افزایش"
+    },
+    {
+      "src": "figures/lectures/ch08/fig_022.jpg",
+      "w": 800,
+      "h": 480,
+      "topic": "Study of Gut microbiota by conventional techniques"
+    },
+    {
+      "src": "figures/lectures/ch08/fig_023.jpg",
+      "w": 635,
+      "h": 456,
+      "topic": "Techniques to Measure the Microbiome: Who Is There and What Are They Doing? | Two main questions: Who are they? What are they doing there?"
+    },
+    {
+      "src": "figures/lectures/ch08/fig_024.jpg",
+      "w": 1200,
+      "h": 445,
+      "topic": "Graphical representation of the overall general workflow for analyzing 16S rRNA gene microbiome data."
+    },
+    {
+      "src": "figures/lectures/ch08/fig_025.jpg",
+      "w": 1162,
+      "h": 734,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch08/fig_026.jpg",
+      "w": 1200,
+      "h": 899,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch08/fig_027.jpg",
+      "w": 1200,
+      "h": 899,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch08/fig_028.jpg",
+      "w": 1200,
+      "h": 675,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch08/fig_029.jpg",
+      "w": 940,
+      "h": 788,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch08/fig_030.jpg",
+      "w": 959,
+      "h": 1034,
+      "topic": "Is obesity a state of gut? | Cohousing of mice harboring cultured bacteria from an (Obch) with mice harboring cultured bacteria from a Lnch "
+    },
+    {
+      "src": "figures/lectures/ch08/fig_031.jpg",
+      "w": 640,
+      "h": 360,
+      "topic": "Fighting Obesity with Bacteria"
+    },
+    {
+      "src": "figures/lectures/ch08/fig_032.jpg",
+      "w": 1200,
+      "h": 720,
+      "topic": "Fecal transplants: beneficially alter the microbiota in a variety of ailments . FMT from lean individuals into obese counterparts improved i"
+    },
+    {
+      "src": "figures/lectures/ch08/fig_033.jpg",
+      "w": 386,
+      "h": 500,
+      "topic": "Probiotics and Psychobiotics | Probiotics: candidate species of live bacteria, when ingested in adequate amounts, confer beneficial health e"
+    },
+    {
+      "src": "figures/lectures/ch08/fig_034.jpg",
+      "w": 749,
+      "h": 422,
+      "topic": "Probiotics and Psychobiotics | Faecalibacterium prausnitzii (ATCC 27766): an anxiolytic and antidepressant- like phenotype in rats probably "
+    },
+    {
+      "src": "figures/lectures/ch08/fig_035.jpg",
+      "w": 627,
+      "h": 452,
+      "topic": "Human lifespan & microbial diversity"
+    },
+    {
+      "src": "figures/lectures/ch08/fig_036.jpg",
+      "w": 1115,
+      "h": 1092,
+      "topic": "Factors influencing Microbiota-Gut-Brain axis"
+    },
+    {
+      "src": "figures/lectures/ch08/fig_037.jpg",
+      "w": 900,
+      "h": 530,
+      "topic": "intriguing study in Drosophila points to a key role for the microbiota in food choice behavior, as when GF flies were given Acetobacter pomo"
+    },
+    {
+      "src": "figures/lectures/ch08/fig_038.jpg",
+      "w": 363,
+      "h": 363,
+      "topic": "Social behavior | Social behavior in animal kingdom Strongly influenced by the microbiota. Studies in GF mice showed they spend less time in"
+    },
+    {
+      "src": "figures/lectures/ch08/fig_039.jpg",
+      "w": 673,
+      "h": 560,
+      "topic": "Fear | in a recent study of adversity-exposed and controll children, variation in Bacteroides and Lachnospiraceae were associated with brain"
+    },
+    {
+      "src": "figures/lectures/ch08/fig_040.jpg",
+      "w": 1050,
+      "h": 549,
+      "topic": "A Mediterranean diet consists mostly of cereals (whole grains), nuts, legumes, vegetables, and fruits with moderate consumption of poultry a"
+    },
+    {
+      "src": "figures/lectures/ch08/fig_041.jpg",
+      "w": 1200,
+      "h": 687,
+      "topic": "Good fence make a good neighbor"
+    },
+    {
+      "src": "figures/lectures/ch08/fig_042.jpg",
+      "w": 1103,
+      "h": 1020,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch08/fig_043.jpg",
+      "w": 655,
+      "h": 500,
+      "topic": "Gut microbes and muscle function: can probiotics make our muscles stronger?"
+    },
+    {
+      "src": "figures/lectures/ch08/fig_044.jpg",
+      "w": 517,
+      "h": 213,
+      "topic": "محیط داخل روده می تواند بواسطه مصرف آنتی بیوتیک، رژیم غذایی تغییر کرده و برروی جمعیت میکروبی نرمال اثر گذاشته و منجر به دیسبیوزیس (dysbiosis"
+    },
+    {
+      "src": "figures/lectures/ch08/fig_045.jpg",
+      "w": 529,
+      "h": 244,
+      "topic": "محیط داخل روده می تواند بواسطه مصرف آنتی بیوتیک، رژیم غذایی تغییر کرده و برروی جمعیت میکروبی نرمال اثر گذاشته و منجر به دیسبیوزیس (dysbiosis"
+    },
+    {
+      "src": "figures/lectures/ch08/fig_046.jpg",
+      "w": 1200,
+      "h": 783,
+      "topic": "فلور طبیعی واژن | پس از تولد لاکتوباسیلها در واژن ظاهر شده و تا زمان وجود pH اسیدی باقی می مانند زمان بلوغ، لاکتوباسیلهای هوازی و بی هوازی د"
+    }
+  ],
+  "9": [
+    {
+      "src": "figures/lectures/ch09/fig_001.jpg",
+      "w": 402,
+      "h": 540,
+      "topic": "Introduction | large, heterogeneous group of gram-negative rods facultative anaerobes or aerobes ferment a wide range of carbohydrates compl"
+    },
+    {
+      "src": "figures/lectures/ch09/fig_002.jpg",
+      "w": 512,
+      "h": 448,
+      "topic": "Antibiotic Resistance | acquisition of R plasmids, or resistance-encoding DNA which may insert into numerous integrons located in the genome"
+    },
+    {
+      "src": "figures/lectures/ch09/fig_003.jpg",
+      "w": 776,
+      "h": 222,
+      "topic": "Antibiotic Resistance | acquisition of R plasmids, or resistance-encoding DNA which may insert into numerous integrons located in the genome"
+    },
+    {
+      "src": "figures/lectures/ch09/fig_004.jpg",
+      "w": 768,
+      "h": 460,
+      "topic": "Antibiotic Resistance | acquisition of R plasmids, or resistance-encoding DNA which may insert into numerous integrons located in the genome"
+    },
+    {
+      "src": "figures/lectures/ch09/fig_005.jpg",
+      "w": 490,
+      "h": 379,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch09/fig_006.jpg",
+      "w": 1200,
+      "h": 1299,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch09/fig_007.jpg",
+      "w": 812,
+      "h": 735,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch09/fig_008.jpg",
+      "w": 272,
+      "h": 185,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch09/fig_009.jpg",
+      "w": 733,
+      "h": 778,
+      "topic": "Classification | Taxonomy: complex and rapidly changing Introduction of techniques that measure evolutionary distance, such as nucleic acid "
+    },
+    {
+      "src": "figures/lectures/ch09/fig_010.jpg",
+      "w": 500,
+      "h": 348,
+      "topic": "Morphology & Identification | Typical Organisms Enterobacteriaceae: short gram-negative rods Typical morphology on solid media in vitro but "
+    },
+    {
+      "src": "figures/lectures/ch09/fig_011.jpg",
+      "w": 480,
+      "h": 480,
+      "topic": "Escherichia | An isolate from urine quickly identified as E coli by hemolysis on blood agar typical colonial morphology with an iridescent \""
+    },
+    {
+      "src": "figures/lectures/ch09/fig_012.jpg",
+      "w": 432,
+      "h": 371,
+      "topic": "Escherichia | An isolate from urine quickly identified as E coli by hemolysis on blood agar typical colonial morphology with an iridescent \""
+    },
+    {
+      "src": "figures/lectures/ch09/fig_013.jpg",
+      "w": 486,
+      "h": 318,
+      "topic": "Klebsiella-Enterobacter-Serratia Group | Klebsiella Exhibit mucoid growth Large polysaccharide capsules Negative motility Positive lysine de"
+    },
+    {
+      "src": "figures/lectures/ch09/fig_014.jpg",
+      "w": 780,
+      "h": 658,
+      "topic": "O antigens | Most external part of the cell wall LPS Serological specificity : defined by the structure of the O-polysaccharide; Great varia"
+    },
+    {
+      "src": "figures/lectures/ch09/fig_015.jpg",
+      "w": 240,
+      "h": 207,
+      "topic": "K antigens | External to O antigens on some Enterobacteriaceae Mostly polysaccharides May interfere with agglutination by O antisera May be "
+    },
+    {
+      "src": "figures/lectures/ch09/fig_016.jpg",
+      "w": 388,
+      "h": 320,
+      "topic": "Klebsiellae: identified by capsular swelling tests with specific antisera Human infections: Respiratory tract: capsular types 1 and 2 Urinar"
+    },
+    {
+      "src": "figures/lectures/ch09/fig_017.jpg",
+      "w": 756,
+      "h": 617,
+      "topic": "Klebsiellae: identified by capsular swelling tests with specific antisera Human infections: Respiratory tract: capsular types 1 and 2 Urinar"
+    },
+    {
+      "src": "figures/lectures/ch09/fig_018.jpg",
+      "w": 604,
+      "h": 499,
+      "topic": "H antigens | Located on flagella Denatured or removed by heat or alcohol Agglutinate with anti-H, mainly IgG Determinants in H function of t"
+    },
+    {
+      "src": "figures/lectures/ch09/fig_019.jpg",
+      "w": 685,
+      "h": 408,
+      "topic": "H antigens | Located on flagella Denatured or removed by heat or alcohol Agglutinate with anti-H, mainly IgG Determinants in H function of t"
+    },
+    {
+      "src": "figures/lectures/ch09/fig_020.jpg",
+      "w": 556,
+      "h": 603,
+      "topic": "Colicins (Bacteriocins) | Many Gram-negative organisms produce bacteriocins Bactericidal substances produced by certain strains of bacteria "
+    },
+    {
+      "src": "figures/lectures/ch09/fig_021.jpg",
+      "w": 400,
+      "h": 355,
+      "topic": "Toxins & Enzymes | Most gram-negative: LPS in cell walls Endotoxins: pathophysiologic effects Exotoxins"
+    },
+    {
+      "src": "figures/lectures/ch09/fig_022.jpg",
+      "w": 659,
+      "h": 454,
+      "topic": "Extraintestinal Pathogenic E.coli"
+    },
+    {
+      "src": "figures/lectures/ch09/fig_023.jpg",
+      "w": 1200,
+      "h": 1200,
+      "topic": "E coli | 1.1. Urinary Tract Infection Most common cause of urinary tract infection 90% of first urinary tract infections in young women urin"
+    },
+    {
+      "src": "figures/lectures/ch09/fig_024.jpg",
+      "w": 739,
+      "h": 568,
+      "topic": "Upper UTls involve the renal parenchyma (pyelonephritis) or the ureters (ureteritis) LLower UTls involve the bladder (cystitis) the urethra "
+    },
+    {
+      "src": "figures/lectures/ch09/fig_025.jpg",
+      "w": 995,
+      "h": 648,
+      "topic": "https://doi.org/10.1038/s41579-020-0324-0"
+    },
+    {
+      "src": "figures/lectures/ch09/fig_026.jpg",
+      "w": 685,
+      "h": 482,
+      "topic": "Virulence factors of UPEC"
+    },
+    {
+      "src": "figures/lectures/ch09/fig_027.jpg",
+      "w": 400,
+      "h": 305,
+      "topic": "Extraintestinal pathogenic E. coli. (ExPEC) | E. coli with ability to invade the gut epithelium and are able to survive outside of the intes"
+    },
+    {
+      "src": "figures/lectures/ch09/fig_028.jpg",
+      "w": 732,
+      "h": 812,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch09/fig_029.jpg",
+      "w": 948,
+      "h": 530,
+      "topic": "EPEC"
+    },
+    {
+      "src": "figures/lectures/ch09/fig_030.jpg",
+      "w": 595,
+      "h": 622,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch09/fig_031.jpg",
+      "w": 388,
+      "h": 443,
+      "topic": "Pathogenesis of ETEC | Intestinal colonization, followed by elaboration of diarrheagenic enterotoxins. Activation of adenylyl and guanylate "
+    },
+    {
+      "src": "figures/lectures/ch09/fig_032.jpg",
+      "w": 364,
+      "h": 290,
+      "topic": "Mechanism of LT"
+    },
+    {
+      "src": "figures/lectures/ch09/fig_033.jpg",
+      "w": 1200,
+      "h": 1011,
+      "topic": "https://doi.org/10.1016/j.radcr.2023.02.035"
+    },
+    {
+      "src": "figures/lectures/ch09/fig_034.jpg",
+      "w": 595,
+      "h": 556,
+      "topic": "distal ischemic necrosis, platelet consumption,"
+    },
+    {
+      "src": "figures/lectures/ch09/fig_035.jpg",
+      "w": 800,
+      "h": 420,
+      "topic": "EHEC O157:H7 | Most common in clinical samples EHEC O157:H7 does not use sorbitol colorless on sorbitol MacConkey agar Specific antisera are"
+    },
+    {
+      "src": "figures/lectures/ch09/fig_036.jpg",
+      "w": 634,
+      "h": 472,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch09/fig_037.jpg",
+      "w": 358,
+      "h": 523,
+      "topic": "Enteroinvasive E coli (EIEC) | Produces a disease very similar to shigellosis Acute bloody diarrhea with malaise, headache, high fever, and "
+    },
+    {
+      "src": "figures/lectures/ch09/fig_038.jpg",
+      "w": 508,
+      "h": 271,
+      "topic": "Enteroaggregative E coli (EAEC) | causes chronic diarrhea (> 14 days in duration) in persons in developing countries and children chronic di"
+    },
+    {
+      "src": "figures/lectures/ch09/fig_039.jpg",
+      "w": 1200,
+      "h": 690,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch09/fig_040.jpg",
+      "w": 800,
+      "h": 600,
+      "topic": "Enteroaggregative E coli (EAEC) | Stacked brick"
+    },
+    {
+      "src": "figures/lectures/ch09/fig_041.jpg",
+      "w": 443,
+      "h": 437,
+      "topic": "Interaction of various pathogenic E.coli with the epithelial cells of the gut | A.ETEC bind loosely via fimbriae, secrete toxins (like Chole"
+    },
+    {
+      "src": "figures/lectures/ch09/fig_042.jpg",
+      "w": 1200,
+      "h": 373,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch09/fig_043.jpg",
+      "w": 1200,
+      "h": 675,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch09/fig_044.jpg",
+      "w": 443,
+      "h": 781,
+      "topic": "E. coli O157:H7 E. coli O121 and O26 | Jack & The Green Sprouts: Alfalfa, E. coli O157"
+    },
+    {
+      "src": "figures/lectures/ch09/fig_045.jpg",
+      "w": 464,
+      "h": 754,
+      "topic": "E. coli O157:H7 E. coli O121 and O26 | Jack & The Green Sprouts: Alfalfa, E. coli O157"
+    },
+    {
+      "src": "figures/lectures/ch09/fig_046.jpg",
+      "w": 462,
+      "h": 844,
+      "topic": "E. coli O157:H7 E. coli O121 and O26 | Jack & The Green Sprouts: Alfalfa, E. coli O157"
+    },
+    {
+      "src": "figures/lectures/ch09/fig_047.jpg",
+      "w": 663,
+      "h": 655,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch09/fig_048.jpg",
+      "w": 1200,
+      "h": 1165,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch09/fig_049.jpg",
+      "w": 1140,
+      "h": 1080,
+      "topic": "Proteus | Produce infections when bacteria leave the intestinal tract UTI, bacteremia, pneumonia, focal lesions in debilitated patients or t"
+    },
+    {
+      "src": "figures/lectures/ch09/fig_050.jpg",
+      "w": 515,
+      "h": 356,
+      "topic": "Proteus | Produce infections when bacteria leave the intestinal tract UTI, bacteremia, pneumonia, focal lesions in debilitated patients or t"
+    },
+    {
+      "src": "figures/lectures/ch09/fig_051.jpg",
+      "w": 500,
+      "h": 367,
+      "topic": "Prevention of traveler's diarrhea: daily ingestion of bismuth subsalicylate suspension (bismuth subsalicylate can inactivate E coli enteroto"
+    },
+    {
+      "src": "figures/lectures/ch09/fig_052.jpg",
+      "w": 1200,
+      "h": 595,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch09/fig_053.jpg",
+      "w": 796,
+      "h": 303,
+      "topic": "SS agar"
+    },
+    {
+      "src": "figures/lectures/ch09/fig_054.jpg",
+      "w": 1200,
+      "h": 534,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch09/fig_055.jpg",
+      "w": 1200,
+      "h": 468,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch09/fig_056.jpg",
+      "w": 1200,
+      "h": 520,
+      "topic": "Shigella pathogenesis"
+    },
+    {
+      "src": "figures/lectures/ch09/fig_057.jpg",
+      "w": 720,
+      "h": 478,
+      "topic": "> 50% adult cases, fever, diarrhea subside spontaneously in 2–5 days In children, elderly, loss of water and electrolytes may lead to dehydr"
+    },
+    {
+      "src": "figures/lectures/ch09/fig_058.jpg",
+      "w": 1200,
+      "h": 675,
+      "topic": "Morphology & Identification | Salmonellae vary in length Peritrichous flagella Grow readily on simple media, but almost never ferment lactos"
+    },
+    {
+      "src": "figures/lectures/ch09/fig_059.jpg",
+      "w": 539,
+      "h": 427,
+      "topic": "Spread of Salmonella enterica in the mouse"
+    },
+    {
+      "src": "figures/lectures/ch09/fig_060.jpg",
+      "w": 650,
+      "h": 350,
+      "topic": "10 to 14 days after ingestion of the bacteria, patients experience gradually increasing fever nonspecific complaints of headache, myalgias, "
+    },
+    {
+      "src": "figures/lectures/ch09/fig_061.jpg",
+      "w": 700,
+      "h": 441,
+      "topic": "2. Bacteremia with Focal Lesions | This is associated commonly with S. choleraesuis but may be caused by any salmonella serotype Following o"
+    },
+    {
+      "src": "figures/lectures/ch09/fig_062.jpg",
+      "w": 600,
+      "h": 423,
+      "topic": "S. Typhimurium vs. Typhi pathogenesis"
+    },
+    {
+      "src": "figures/lectures/ch09/fig_063.jpg",
+      "w": 320,
+      "h": 240,
+      "topic": "Final Identification | Suspect colonies from solid media identified by biochemical reaction patterns agglutination tests with specific sera "
+    },
+    {
+      "src": "figures/lectures/ch09/fig_064.jpg",
+      "w": 850,
+      "h": 472,
+      "topic": "Serologic test for diagnosis of enteric fever | Widal Test The Widal test can be conducted in two ways : agglutination Widal test Tube agglu"
+    },
+    {
+      "src": "figures/lectures/ch09/fig_065.jpg",
+      "w": 600,
+      "h": 335,
+      "topic": "Carriers | Some individuals continue to harbor salmonellae in their tissues for variable lengths of time (convalescent carriers or healthy p"
+    }
+  ],
+  "10": [
+    {
+      "src": "figures/lectures/ch10/fig_001.jpg",
+      "w": 457,
+      "h": 301,
+      "topic": "Specimen Collection and Handling | Stool specimens should be transported to the laboratory quickly after collection, avoiding refrigeration "
+    },
+    {
+      "src": "figures/lectures/ch10/fig_002.jpg",
+      "w": 1200,
+      "h": 675,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch10/fig_003.jpg",
+      "w": 520,
+      "h": 414,
+      "topic": "Campylobacter jejuni | Campylobaeter jejuni grows best at 42° C in an atmosphere of reduced oxygen content (5% to 10%), making them microaer"
+    },
+    {
+      "src": "figures/lectures/ch10/fig_004.jpg",
+      "w": 800,
+      "h": 420,
+      "topic": "Campylobacter jejuni | Campylobaeter jejuni grows best at 42° C in an atmosphere of reduced oxygen content (5% to 10%), making them microaer"
+    },
+    {
+      "src": "figures/lectures/ch10/fig_005.jpg",
+      "w": 450,
+      "h": 339,
+      "topic": "Glove box for anaerobic culture"
+    },
+    {
+      "src": "figures/lectures/ch10/fig_006.jpg",
+      "w": 520,
+      "h": 520,
+      "topic": "Escherichia coli | Diarrheagenic E. coli appear no different on culture media than do their more benign counterparts. A few diagnostic tests"
+    },
+    {
+      "src": "figures/lectures/ch10/fig_007.jpg",
+      "w": 508,
+      "h": 344,
+      "topic": "Vibrio Species | Vibrio species require highly selective media for recovery. initial stool specimen should be transported to the laboratory "
+    },
+    {
+      "src": "figures/lectures/ch10/fig_008.jpg",
+      "w": 700,
+      "h": 468,
+      "topic": "Clostridium difficile | An anaerobe, C. difficile produces yellow, groundglass colonies on Cycloserine-Cefoxitin-Fructose Agar (CCFA). Cultu"
+    },
+    {
+      "src": "figures/lectures/ch10/fig_009.jpg",
+      "w": 640,
+      "h": 512,
+      "topic": "Y.enterocolitica | colonies in detail on MacConkey agar. Cultivation 24 hours, 37°C. \"Bull's eye\"-like colony. Lactose-negative, but ONPG po"
+    },
+    {
+      "src": "figures/lectures/ch10/fig_010.jpg",
+      "w": 640,
+      "h": 351,
+      "topic": "Y.enterocolitica | colonies in detail on MacConkey agar. Cultivation 24 hours, 37°C. \"Bull's eye\"-like colony. Lactose-negative, but ONPG po"
+    },
+    {
+      "src": "figures/lectures/ch10/fig_011.jpg",
+      "w": 775,
+      "h": 404,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch10/fig_012.jpg",
+      "w": 798,
+      "h": 473,
+      "topic": "Lactose, sucrose and salicin are included for optimal differentiation by the color of the colonies and of the medium adjacent to the colonie"
+    },
+    {
+      "src": "figures/lectures/ch10/fig_013.jpg",
+      "w": 751,
+      "h": 334,
+      "topic": "yeast extract sodium chloride (NaCl) xylose lactose sucrose lysine sodium thiosulfate iron ammonium citrate phenol red sodium deoxycholate a"
+    },
+    {
+      "src": "figures/lectures/ch10/fig_014.jpg",
+      "w": 605,
+      "h": 600,
+      "topic": "HE agar-Salmonella | XLD agar- Salmonella"
+    },
+    {
+      "src": "figures/lectures/ch10/fig_015.jpg",
+      "w": 650,
+      "h": 520,
+      "topic": "HE agar-Salmonella | XLD agar- Salmonella"
+    },
+    {
+      "src": "figures/lectures/ch10/fig_016.jpg",
+      "w": 1200,
+      "h": 675,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch10/fig_017.jpg",
+      "w": 500,
+      "h": 500,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch10/fig_018.jpg",
+      "w": 1200,
+      "h": 675,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch10/fig_019.jpg",
+      "w": 650,
+      "h": 380,
+      "topic": ""
+    }
+  ],
+  "11": [
+    {
+      "src": "figures/lectures/ch11/fig_001.jpg",
+      "w": 317,
+      "h": 559,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch11/fig_002.jpg",
+      "w": 1200,
+      "h": 675,
+      "topic": "Gram-Positive cocci | Family Staphylococcaceae included four genera: Staphylococcus"
+    },
+    {
+      "src": "figures/lectures/ch11/fig_003.jpg",
+      "w": 240,
+      "h": 182,
+      "topic": "Morphology & Identification of Staphylococci | Gram-positive cocci Arranged in irregular clusters Nonmotile and do not form spores Colonies "
+    },
+    {
+      "src": "figures/lectures/ch11/fig_004.jpg",
+      "w": 1024,
+      "h": 685,
+      "topic": "Multiclonal human origin and global expansion of an endemic bacterial pathogen of livestock: S. aureus | Contemporary bovine mastitis infect"
+    },
+    {
+      "src": "figures/lectures/ch11/fig_005.jpg",
+      "w": 1081,
+      "h": 452,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch11/fig_006.jpg",
+      "w": 1200,
+      "h": 529,
+      "topic": "Nature | Vol 602 | 3 February 2022 | Methicillin resistant S.aureus and Hedgehogs"
+    },
+    {
+      "src": "figures/lectures/ch11/fig_007.jpg",
+      "w": 1000,
+      "h": 750,
+      "topic": "Nature | Vol 602 | 3 February 2022 | Methicillin resistant S.aureus and Hedgehogs"
+    },
+    {
+      "src": "figures/lectures/ch11/fig_008.jpg",
+      "w": 275,
+      "h": 300,
+      "topic": "Hedgehogs had MRSA superbug long before antibiotics use, research finds"
+    },
+    {
+      "src": "figures/lectures/ch11/fig_009.jpg",
+      "w": 1200,
+      "h": 630,
+      "topic": "Hedgehogs had MRSA superbug long before antibiotics use, research finds"
+    },
+    {
+      "src": "figures/lectures/ch11/fig_010.jpg",
+      "w": 716,
+      "h": 995,
+      "topic": "Emergence of methicillin resistance predates the clinical use of antibiotics | Nature | Vol 602 | 3 February 2022"
+    },
+    {
+      "src": "figures/lectures/ch11/fig_011.jpg",
+      "w": 300,
+      "h": 300,
+      "topic": "S.aureus can lurk deep within nose, study finds | “Not everyone who carries S. aureus gets sick. “When they’re out walking the streets and o"
+    },
+    {
+      "src": "figures/lectures/ch11/fig_012.jpg",
+      "w": 512,
+      "h": 512,
+      "topic": "Physiology and structure | Capsule: Polysaccharide Phagocytosis inhibition Serotypes 5,8: majority of infections Serotypes 1, 2: thick & muc"
+    },
+    {
+      "src": "figures/lectures/ch11/fig_013.jpg",
+      "w": 401,
+      "h": 320,
+      "topic": "3) Peptidoglycan Pentaglycin bridege Abscess formation 4) Teichoic acid Attachment of bacteria to fibronectin (mucosal surfaces) S. aureus: "
+    },
+    {
+      "src": "figures/lectures/ch11/fig_014.jpg",
+      "w": 998,
+      "h": 525,
+      "topic": "Role of protein A in preventing Ab mediated phagocytosis | S. epidermidis"
+    },
+    {
+      "src": "figures/lectures/ch11/fig_015.jpg",
+      "w": 473,
+      "h": 669,
+      "topic": "Virulence factors | Catalase Which converts H2O2 into water and oxygen. The catalase test differentiates the staphylococci, which are positi"
+    },
+    {
+      "src": "figures/lectures/ch11/fig_016.jpg",
+      "w": 459,
+      "h": 664,
+      "topic": "3) Coagulase (free) Enzyme-like protein clots citrated plasma Indirectly, convert fibrinogen to fibrin Formation of a clot Causing bacteria "
+    },
+    {
+      "src": "figures/lectures/ch11/fig_017.jpg",
+      "w": 800,
+      "h": 1014,
+      "topic": "4) Clumping Factor (bound coagulase) Bind to cell wall Directly convert fribrinogen to fibrin When mixed with plasma, S aureus forms clumps "
+    },
+    {
+      "src": "figures/lectures/ch11/fig_018.jpg",
+      "w": 502,
+      "h": 423,
+      "topic": "S. aureus produces many toxins: | 5) Exotoxins α-toxin: Produced by most strains of S. aureus Formation of pore in CM and cell lysis Allows "
+    },
+    {
+      "src": "figures/lectures/ch11/fig_019.jpg",
+      "w": 640,
+      "h": 479,
+      "topic": "δ-toxin: Detergent-like action: nonspecific membrane toxicity, without a receptor, and integrate into the membrane Disrupts biologic membran"
+    },
+    {
+      "src": "figures/lectures/ch11/fig_020.jpg",
+      "w": 1200,
+      "h": 850,
+      "topic": "Atopic dermatitis (eczema) | Atopic dermatitis can cause a very itchy rash. Atopic dermatitis most often occurs where the skin flexes — insi"
+    },
+    {
+      "src": "figures/lectures/ch11/fig_021.jpg",
+      "w": 555,
+      "h": 287,
+      "topic": "6) Leukocidin Panton-Valentine Made by < %5 of S. aureus, Kill WBC of humans and rabbit Important virulence factor among CA-MRSA"
+    },
+    {
+      "src": "figures/lectures/ch11/fig_022.jpg",
+      "w": 563,
+      "h": 371,
+      "topic": "Model for how PVL might mediate tissue necrosis."
+    },
+    {
+      "src": "figures/lectures/ch11/fig_023.jpg",
+      "w": 891,
+      "h": 297,
+      "topic": "7) Exfoliative Toxins Epidermolytic toxins of S aureus (5-10% of S. aureus produce ET) 2 distinct proteins, Superantigens Epidermolytic toxi"
+    },
+    {
+      "src": "figures/lectures/ch11/fig_024.jpg",
+      "w": 800,
+      "h": 652,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch11/fig_025.jpg",
+      "w": 900,
+      "h": 900,
+      "topic": "Clinical diseases of S. aureus | 1) Toxin mediated diseases: 2) Suppurative infections"
+    },
+    {
+      "src": "figures/lectures/ch11/fig_026.jpg",
+      "w": 345,
+      "h": 511,
+      "topic": "Clinical diseases of S. aureus | Staphylococcal scaled skin syndrome (SSSS or Ritter’s disease) Occurs primarily: in newborns & children In "
+    },
+    {
+      "src": "figures/lectures/ch11/fig_027.jpg",
+      "w": 1111,
+      "h": 416,
+      "topic": "Nikolsky signs | Slight pressure displaces the skin (a positive Nikolsky sign), and large bullae or cutaneous blisters form soon thereafter,"
+    },
+    {
+      "src": "figures/lectures/ch11/fig_028.jpg",
+      "w": 560,
+      "h": 278,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch11/fig_029.jpg",
+      "w": 638,
+      "h": 479,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch11/fig_030.jpg",
+      "w": 498,
+      "h": 394,
+      "topic": "Bullous Impetigo: Localized form of SSSS Superficial infection, mostly in children bullous impetigo is exclusively caused by ET small vesicl"
+    },
+    {
+      "src": "figures/lectures/ch11/fig_031.jpg",
+      "w": 733,
+      "h": 678,
+      "topic": "Bullous Impetigo: Localized form of SSSS Superficial infection, mostly in children bullous impetigo is exclusively caused by ET small vesicl"
+    },
+    {
+      "src": "figures/lectures/ch11/fig_032.jpg",
+      "w": 493,
+      "h": 335,
+      "topic": "b. Fulliculitis: superficial infection, c. Furuncles or boils: large, painful, pus-filled cutaneous nodules d. Carbuncles: furuncles with ex"
+    },
+    {
+      "src": "figures/lectures/ch11/fig_033.jpg",
+      "w": 355,
+      "h": 432,
+      "topic": "Postoperative staphylococcal wound infection Infection following trauma: Bacteremia Pneumonia Osteomyelitis: in endocarditic, diabetes Epidu"
+    },
+    {
+      "src": "figures/lectures/ch11/fig_034.jpg",
+      "w": 400,
+      "h": 320,
+      "topic": "Infective Endicarditis | 25%-35% of endocarditis all over the world caused by S. aureus S. aureus endocarditis: Right-side endocarditis acco"
+    },
+    {
+      "src": "figures/lectures/ch11/fig_035.jpg",
+      "w": 638,
+      "h": 479,
+      "topic": "Peripheral manifestations of infective endocarditis | Chest echocardiography: less invasive and mainly detect valve vegetation"
+    },
+    {
+      "src": "figures/lectures/ch11/fig_036.jpg",
+      "w": 638,
+      "h": 479,
+      "topic": "Peripheral manifestations of infective endocarditis | Chest echocardiography: less invasive and mainly detect valve vegetation"
+    },
+    {
+      "src": "figures/lectures/ch11/fig_037.jpg",
+      "w": 571,
+      "h": 371,
+      "topic": "Clinical diseases of other Staphylococci | Coagulase Negative Staphylococci (CoNS): S. epidermidis: Endocarditis: Major cause of artificial "
+    },
+    {
+      "src": "figures/lectures/ch11/fig_038.jpg",
+      "w": 638,
+      "h": 479,
+      "topic": "Clinical diseases of other Staphylococci | Coagulase Negative Staphylococci (CoNS): S. epidermidis: Endocarditis: Major cause of artificial "
+    },
+    {
+      "src": "figures/lectures/ch11/fig_039.jpg",
+      "w": 960,
+      "h": 867,
+      "topic": "Culture Typical colonies in 18 hours at 37 °C, but hemolysis and pigment production may not occur until several days later, optimal at RT S."
+    },
+    {
+      "src": "figures/lectures/ch11/fig_040.jpg",
+      "w": 240,
+      "h": 223,
+      "topic": "Catalase Test A drop of 3% hydrogen peroxide placed on a , added small amount of colony Formation of bubbles (the release of oxygen) Coagula"
+    },
+    {
+      "src": "figures/lectures/ch11/fig_041.jpg",
+      "w": 448,
+      "h": 336,
+      "topic": "Catalase Test A drop of 3% hydrogen peroxide placed on a , added small amount of colony Formation of bubbles (the release of oxygen) Coagula"
+    },
+    {
+      "src": "figures/lectures/ch11/fig_042.jpg",
+      "w": 640,
+      "h": 474,
+      "topic": "Susceptibility testing | Approximately, 90% of S. aureus produce β-lactamase Semi-synthetic penicillinase-resistant penicillins: Nafcillin ("
+    },
+    {
+      "src": "figures/lectures/ch11/fig_043.jpg",
+      "w": 1200,
+      "h": 831,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch11/fig_044.jpg",
+      "w": 620,
+      "h": 623,
+      "topic": "Methicillin Resistance | Have occurred in about 65% S. aureus & 75% S. epidermidis Oxacillin/cefoxitin results can be applied to other penic"
+    },
+    {
+      "src": "figures/lectures/ch11/fig_045.jpg",
+      "w": 548,
+      "h": 400,
+      "topic": "S. aureus endocarditis: acute infection & life threatening, Blood cultures needed. Empirical antimicrobial treatment immediately after blood"
+    }
+  ],
+  "12": [
+    {
+      "src": "figures/lectures/ch12/fig_001.jpg",
+      "w": 729,
+      "h": 546,
+      "topic": "استرپتوکوکها | باکتریهای کروی گرم مثبت، در اشکال دوتایی یا زنجیره ای، کاتالاز منفی بعضی فلور طبیعی و گروهی ایجاد بیماریهای مهم انسانی تولید "
+    },
+    {
+      "src": "figures/lectures/ch12/fig_002.jpg",
+      "w": 640,
+      "h": 426,
+      "topic": "استرپتوکوکها | باکتریهای کروی گرم مثبت، در اشکال دوتایی یا زنجیره ای، کاتالاز منفی بعضی فلور طبیعی و گروهی ایجاد بیماریهای مهم انسانی تولید "
+    },
+    {
+      "src": "figures/lectures/ch12/fig_003.jpg",
+      "w": 1200,
+      "h": 594,
+      "topic": "طبقه بندی لانسفیلد | کربوهیدراتهای دیواره سلولی (کربوهیدرات C) اساس گروه بندی سرولوژیک به گروههای لانسفیلد: A-H و K-U (کربوهیدرات اختصاصی گر"
+    },
+    {
+      "src": "figures/lectures/ch12/fig_004.jpg",
+      "w": 400,
+      "h": 300,
+      "topic": "تعیین سروگروه لانسفیلد | تعیین سروگروه استرپتوکوک با کمک آنتی بادیهای اختصاصی coat شده روی ذرات لاتکس"
+    },
+    {
+      "src": "figures/lectures/ch12/fig_005.jpg",
+      "w": 530,
+      "h": 354,
+      "topic": "تعیین سروگروه لانسفیلد | تعیین سروگروه استرپتوکوک با کمک آنتی بادیهای اختصاصی coat شده روی ذرات لاتکس"
+    },
+    {
+      "src": "figures/lectures/ch12/fig_006.jpg",
+      "w": 638,
+      "h": 479,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch12/fig_007.jpg",
+      "w": 1200,
+      "h": 670,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch12/fig_008.jpg",
+      "w": 376,
+      "h": 286,
+      "topic": "الگوی همولیز استرپتوکوکها | لیز ناقص و تشکیل رنگدانه سبز : α همولیز از هم پاشیدگی کامل گلبولهای قرمز با پاک شدن خون در پیرامون رشد باکتری: β"
+    },
+    {
+      "src": "figures/lectures/ch12/fig_009.jpg",
+      "w": 514,
+      "h": 438,
+      "topic": "الگوی همولیز استرپتوکوکها | لیز ناقص و تشکیل رنگدانه سبز : α همولیز از هم پاشیدگی کامل گلبولهای قرمز با پاک شدن خون در پیرامون رشد باکتری: β"
+    },
+    {
+      "src": "figures/lectures/ch12/fig_010.jpg",
+      "w": 1096,
+      "h": 583,
+      "topic": "استرپتوکوکهای گروه A: استرپتوکوکوس پایوژنز (S. pyogenes) | بیماریزای شاخص انسانی است و گروه A لانسفیلد می باشد رایج ترین بیماری: گلودرد چرکی"
+    },
+    {
+      "src": "figures/lectures/ch12/fig_011.jpg",
+      "w": 512,
+      "h": 512,
+      "topic": "پروتئین M: عامل چسبندگی باکتری به سلول میزبان، سبب مقاومت در برابر فاگوسیتوز شدن باکتری، فاکتور ویرولان و بیماریزای مهم،، بدون آن باکتری بیم"
+    },
+    {
+      "src": "figures/lectures/ch12/fig_012.jpg",
+      "w": 1200,
+      "h": 674,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch12/fig_013.jpg",
+      "w": 359,
+      "h": 236,
+      "topic": "استرپتوکوکوس پایوژنز(S. pyogenes): آنزیمها | استرپتوکیناز(فیبرینولیزین): پلاسمینوژن پلاسمین تجزیه فیبرین= تسهیل گسترش باکتری برای درمان آمبو"
+    },
+    {
+      "src": "figures/lectures/ch12/fig_014.jpg",
+      "w": 462,
+      "h": 350,
+      "topic": "استرپتوکوکوس پایوژنز(S. pyogenes): آنزیمها | استرپتوکیناز(فیبرینولیزین): پلاسمینوژن پلاسمین تجزیه فیبرین= تسهیل گسترش باکتری برای درمان آمبو"
+    },
+    {
+      "src": "figures/lectures/ch12/fig_015.jpg",
+      "w": 1200,
+      "h": 608,
+      "topic": "استرپتودورناز (دئوکسی ریبونوکلئاز): DNA را خرد می کند، 4 کلاس A-D عدم لیزسلول، ولی DNA موجود در چرک را خرد میکند کاهش ویسکوزیته محتویات آبسه"
+    },
+    {
+      "src": "figures/lectures/ch12/fig_016.jpg",
+      "w": 500,
+      "h": 491,
+      "topic": "استرپتوکوک پایوژنز: توکسین ها و آنزیمها | همولیزین ها: استرپتولیزین O و S استرپتولیزین S: مقاوم در برابر O2 سبب لیز گلبولهای قرمز و لکوسیتها"
+    },
+    {
+      "src": "figures/lectures/ch12/fig_017.jpg",
+      "w": 1200,
+      "h": 481,
+      "topic": "استرپتولیزین O: حساس به اکسیژن آنتی استرپتولیزین O: بعد از ابتلا به عفونت تیتر بالای 160-200 غیر طبیعی نشان دهنده عفونت اخیر"
+    },
+    {
+      "src": "figures/lectures/ch12/fig_018.jpg",
+      "w": 700,
+      "h": 700,
+      "topic": "Suppurative Streptococcal Disease | گلودرد استرپتوکوکی (pharyngitis): رایج ترین شکل بیماری ناشی از استرپتوکوک پایوژنز 2-4 روز پس از مواجه شد"
+    },
+    {
+      "src": "figures/lectures/ch12/fig_019.jpg",
+      "w": 340,
+      "h": 340,
+      "topic": "Suppurative Streptococcal Disease | پیودرما: عفونت موضعی و سطحی پوست در کودکان زردزخم (Impetigo) در اثر تماس با افراد یا اشیا آلوده: پوست کل"
+    },
+    {
+      "src": "figures/lectures/ch12/fig_020.jpg",
+      "w": 493,
+      "h": 328,
+      "topic": "Suppurative Streptococcal Disease | راه ورود: عامل اصلی تعیین کننده در علائم بالینی باد سرخ (erysipelas): عفونت پوست و بافتهای زیر جلدی درد "
+    },
+    {
+      "src": "figures/lectures/ch12/fig_021.jpg",
+      "w": 600,
+      "h": 600,
+      "topic": "Suppurative Streptococcal Disease | راه ورود: عامل اصلی تعیین کننده در علائم بالینی باد سرخ (erysipelas): عفونت پوست و بافتهای زیر جلدی درد "
+    },
+    {
+      "src": "figures/lectures/ch12/fig_022.jpg",
+      "w": 768,
+      "h": 512,
+      "topic": "التهاب بافت نرم در محل عفونت، درد، تب، لرز، حالت تهوع، استفراغ، افت فشار خون، معمولا بدون راش جلدی علائم شبیه TSSاستافیلوکوکی، بیماران باکتر"
+    },
+    {
+      "src": "figures/lectures/ch12/fig_023.jpg",
+      "w": 1183,
+      "h": 772,
+      "topic": "The Molecular Basis of Streptococcal Toxic Shock Syndrome"
+    },
+    {
+      "src": "figures/lectures/ch12/fig_024.jpg",
+      "w": 1200,
+      "h": 767,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch12/fig_025.jpg",
+      "w": 800,
+      "h": 400,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch12/fig_026.jpg",
+      "w": 607,
+      "h": 742,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch12/fig_027.jpg",
+      "w": 827,
+      "h": 543,
+      "topic": "گلومرولونفریت حاد استرپتوکوکی"
+    },
+    {
+      "src": "figures/lectures/ch12/fig_028.jpg",
+      "w": 803,
+      "h": 689,
+      "topic": "گلومرولونفریت حاد"
+    },
+    {
+      "src": "figures/lectures/ch12/fig_029.jpg",
+      "w": 1200,
+      "h": 644,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch12/fig_030.jpg",
+      "w": 1200,
+      "h": 673,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch12/fig_031.jpg",
+      "w": 650,
+      "h": 520,
+      "topic": "استرپتوکوک آگالاکتیه | استرپتوکوک آگالاکتیه: گروه B ویرولانس فاکتور: کپسول از جنس اسید سیالیک مفیدترین روش تشخیص: هیدرولیز هیپورات تست CAMP "
+    },
+    {
+      "src": "figures/lectures/ch12/fig_032.jpg",
+      "w": 650,
+      "h": 520,
+      "topic": "استرپتوکوک آگالاکتیه | استرپتوکوک آگالاکتیه: گروه B ویرولانس فاکتور: کپسول از جنس اسید سیالیک مفیدترین روش تشخیص: هیدرولیز هیپورات تست CAMP "
+    },
+    {
+      "src": "figures/lectures/ch12/fig_033.jpg",
+      "w": 300,
+      "h": 225,
+      "topic": "استرپتوکوک آگالاکتیه | استرپتوکوک آگالاکتیه: گروه B ویرولانس فاکتور: کپسول از جنس اسید سیالیک مفیدترین روش تشخیص: هیدرولیز هیپورات تست CAMP "
+    },
+    {
+      "src": "figures/lectures/ch12/fig_034.jpg",
+      "w": 953,
+      "h": 862,
+      "topic": "استرپتوکوکهای گروه Cو G | گروه C:استرپتوکوک دیسگالاکتیه و اکوئی (equi) کلنی های بزرگ با یک ناحیه همولیز وسیع (β همولیزین)روی بلاد آگار همانن"
+    },
+    {
+      "src": "figures/lectures/ch12/fig_035.jpg",
+      "w": 350,
+      "h": 350,
+      "topic": "استرپتوکوکهای گروه D | استرپتوکوک بویس: فلور طبیعی روده انسان همولیز منفی ایجاد آندوکاردیت، عفونتهای دستگاه ادراری، آبسه وعفونت زخم ارتباط م"
+    },
+    {
+      "src": "figures/lectures/ch12/fig_036.jpg",
+      "w": 460,
+      "h": 300,
+      "topic": "استرپتوکوک های ویریدنس | موتانس، میتیس، سالیواریوس، سانگوئیس و آنژینوسوس )گاما یا الفا همولیتیک) شایعترین اعضای فلور طبیعی دهانی-حلقی مهمتری"
+    },
+    {
+      "src": "figures/lectures/ch12/fig_037.jpg",
+      "w": 380,
+      "h": 270,
+      "topic": "استرپتوکوک های ویریدنس | موتانس، میتیس، سالیواریوس، سانگوئیس و آنژینوسوس )گاما یا الفا همولیتیک) شایعترین اعضای فلور طبیعی دهانی-حلقی مهمتری"
+    },
+    {
+      "src": "figures/lectures/ch12/fig_038.jpg",
+      "w": 350,
+      "h": 350,
+      "topic": "استرپتوکوک های ویریدنس | درمان آندوکاردیت باکتریایی: انجام تستهای آنتی بیوتیکی ترکیب آمینوگلیکوزید+ بتالاکتام استرپتوکوک موتانس: تولید پلی س"
+    },
+    {
+      "src": "figures/lectures/ch12/fig_039.jpg",
+      "w": 486,
+      "h": 750,
+      "topic": "The life cycle of Streptococcus pneumoniae and the pathogenesis of pneumococcal disease"
+    },
+    {
+      "src": "figures/lectures/ch12/fig_040.jpg",
+      "w": 400,
+      "h": 320,
+      "topic": "استرپتوکوک پنومونیه (پنوموکوک) | پنومونی: التهاب بافت ریه که ابتدا کیسه های هوایی را درگیر می کند و توسط باکتریها، ویروسها و بعضی داروها ایج"
+    },
+    {
+      "src": "figures/lectures/ch12/fig_041.jpg",
+      "w": 699,
+      "h": 432,
+      "topic": "تشخیص | اصلی ترین روش تشخیص پنومونی : chest X-ray انفیلتراسیون در رادیوگرافی قفسه سینه: تشخیص پنومونی را مطرح می کند علائم بسیار گسترده، عدم"
+    },
+    {
+      "src": "figures/lectures/ch12/fig_042.jpg",
+      "w": 710,
+      "h": 782,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch12/fig_043.jpg",
+      "w": 750,
+      "h": 1060,
+      "topic": "Resolution occurs when specific anti-capsular antibodies develop,Facilitating phagocytosis of organisms"
+    },
+    {
+      "src": "figures/lectures/ch12/fig_044.jpg",
+      "w": 928,
+      "h": 545,
+      "topic": "Resolution occurs when specific anti-capsular antibodies develop,Facilitating phagocytosis of organisms"
+    },
+    {
+      "src": "figures/lectures/ch12/fig_045.jpg",
+      "w": 480,
+      "h": 480,
+      "topic": "تستهای تشخیصی: | کشت از خون، روی بلاد آگاردر حضور CO2 کشت و لام از مایع CSF و خلط. ارسال نمونه در سریعترین زمان: اتولیز سریع باکتری حساسیت ب"
+    },
+    {
+      "src": "figures/lectures/ch12/fig_046.jpg",
+      "w": 800,
+      "h": 502,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch12/fig_047.jpg",
+      "w": 300,
+      "h": 200,
+      "topic": "انتروکوکها | گروه مجزا، کوکسی های گرم مثبت، جفت یا زنجیره ای بخشی از فلور طبیعی روده تحمل شرایط سخت محیطی: 6.5% NaCl، 40% املاح صفراوی (استف"
+    }
+  ],
+  "13": [
+    {
+      "src": "figures/lectures/ch13/fig_001.jpg",
+      "w": 1200,
+      "h": 675,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch13/fig_002.jpg",
+      "w": 650,
+      "h": 477,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch13/fig_003.jpg",
+      "w": 650,
+      "h": 599,
+      "topic": "Introduction: Neisseria | Aerobic Gram-negative diplococci (kidney-shaped) Non-spore-forming Positive oxidase Positive catalase Twitching mo"
+    },
+    {
+      "src": "figures/lectures/ch13/fig_004.jpg",
+      "w": 866,
+      "h": 1390,
+      "topic": "Introduction: Neisseria | Aerobic Gram-negative diplococci (kidney-shaped) Non-spore-forming Positive oxidase Positive catalase Twitching mo"
+    },
+    {
+      "src": "figures/lectures/ch13/fig_005.jpg",
+      "w": 680,
+      "h": 887,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch13/fig_006.jpg",
+      "w": 600,
+      "h": 768,
+      "topic": "History of Gonorrhea | Term gonorrhea can be firstly attributed to Greek physician Galen (Galenus) (131-200 CE) in the 2nd century AD who co"
+    },
+    {
+      "src": "figures/lectures/ch13/fig_007.jpg",
+      "w": 640,
+      "h": 876,
+      "topic": "History of Gonorrhea | Term gonorrhea can be firstly attributed to Greek physician Galen (Galenus) (131-200 CE) in the 2nd century AD who co"
+    },
+    {
+      "src": "figures/lectures/ch13/fig_008.jpg",
+      "w": 1200,
+      "h": 960,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch13/fig_009.jpg",
+      "w": 1200,
+      "h": 491,
+      "topic": "Gonococci ferment only glucose Gonococci(clinical specimens): small colonies, piliated bacteria Opaque and transparent variants of both the "
+    },
+    {
+      "src": "figures/lectures/ch13/fig_010.jpg",
+      "w": 567,
+      "h": 1116,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch13/fig_011.jpg",
+      "w": 1024,
+      "h": 768,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch13/fig_012.jpg",
+      "w": 1200,
+      "h": 1194,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch13/fig_013.jpg",
+      "w": 827,
+      "h": 388,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch13/fig_014.jpg",
+      "w": 699,
+      "h": 618,
+      "topic": "Por protein: outer membrane Trimers to form pores in the surface through which some nutrients enter the cell PorB :protective against the ho"
+    },
+    {
+      "src": "figures/lectures/ch13/fig_015.jpg",
+      "w": 342,
+      "h": 280,
+      "topic": "Fbp (iron-binding protein) IgA1 protease | Antigenic Structure"
+    },
+    {
+      "src": "figures/lectures/ch13/fig_016.jpg",
+      "w": 506,
+      "h": 355,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch13/fig_017.jpg",
+      "w": 240,
+      "h": 201,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch13/fig_018.jpg",
+      "w": 960,
+      "h": 720,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch13/fig_019.jpg",
+      "w": 500,
+      "h": 276,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch13/fig_020.jpg",
+      "w": 640,
+      "h": 266,
+      "topic": "Phase variation"
+    },
+    {
+      "src": "figures/lectures/ch13/fig_021.jpg",
+      "w": 1200,
+      "h": 900,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch13/fig_022.jpg",
+      "w": 1000,
+      "h": 799,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch13/fig_023.jpg",
+      "w": 1000,
+      "h": 840,
+      "topic": "PID: inflammation of the upper genital tract due to an infection in women. Disease affects the uterus, Fallopian tubes, and/or ovaries."
+    },
+    {
+      "src": "figures/lectures/ch13/fig_024.jpg",
+      "w": 800,
+      "h": 829,
+      "topic": "PID: inflammation of the upper genital tract due to an infection in women. Disease affects the uterus, Fallopian tubes, and/or ovaries."
+    },
+    {
+      "src": "figures/lectures/ch13/fig_025.jpg",
+      "w": 1024,
+      "h": 724,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch13/fig_026.jpg",
+      "w": 400,
+      "h": 320,
+      "topic": "Gonococcemia Septicemia Joint and skin infections 1-3% of infected women, less in men Fever, chills, suppurative arthritis, pustular rash Ot"
+    },
+    {
+      "src": "figures/lectures/ch13/fig_027.jpg",
+      "w": 561,
+      "h": 406,
+      "topic": "Fits-Hugh-Curtis syndrome"
+    },
+    {
+      "src": "figures/lectures/ch13/fig_028.jpg",
+      "w": 439,
+      "h": 466,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch13/fig_029.jpg",
+      "w": 424,
+      "h": 374,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch13/fig_030.jpg",
+      "w": 600,
+      "h": 422,
+      "topic": "N. meningitidis : Virulence factors | Capsule: Capsule: 13 serogroups Most important associated with disease in humans: A, B, C, Y, and W-13"
+    },
+    {
+      "src": "figures/lectures/ch13/fig_031.jpg",
+      "w": 500,
+      "h": 281,
+      "topic": "Lipooligosaccharides 12 LOS immunotypes Mimic structural components of glycosphingolipids present on many types of human cells, including th"
+    },
+    {
+      "src": "figures/lectures/ch13/fig_032.jpg",
+      "w": 703,
+      "h": 771,
+      "topic": "N. meningitidis transmission, carriage state, invasion and virulence factors"
+    },
+    {
+      "src": "figures/lectures/ch13/fig_033.jpg",
+      "w": 1196,
+      "h": 574,
+      "topic": "Virulence factors"
+    },
+    {
+      "src": "figures/lectures/ch13/fig_034.jpg",
+      "w": 779,
+      "h": 348,
+      "topic": "Stages in the pathogenesis of N. meningitidis"
+    },
+    {
+      "src": "figures/lectures/ch13/fig_035.jpg",
+      "w": 900,
+      "h": 900,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch13/fig_036.jpg",
+      "w": 423,
+      "h": 278,
+      "topic": "Meningococcemia (life-threatening) Septicemia with or without meningitis Thrombosis of small blood vessels and multiorgan involvement Small,"
+    },
+    {
+      "src": "figures/lectures/ch13/fig_037.jpg",
+      "w": 790,
+      "h": 1030,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch13/fig_038.jpg",
+      "w": 979,
+      "h": 590,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch13/fig_039.jpg",
+      "w": 275,
+      "h": 186,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch13/fig_040.jpg",
+      "w": 446,
+      "h": 424,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch13/fig_041.jpg",
+      "w": 442,
+      "h": 417,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch13/fig_042.jpg",
+      "w": 419,
+      "h": 364,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch13/fig_043.jpg",
+      "w": 640,
+      "h": 474,
+      "topic": "Growth of Neisseria gonorrhoeae on microbiologic culture media. | Blood Agar"
+    },
+    {
+      "src": "figures/lectures/ch13/fig_044.jpg",
+      "w": 1024,
+      "h": 576,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch13/fig_045.jpg",
+      "w": 782,
+      "h": 334,
+      "topic": "Identification"
+    },
+    {
+      "src": "figures/lectures/ch13/fig_046.jpg",
+      "w": 549,
+      "h": 295,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch13/fig_047.jpg",
+      "w": 638,
+      "h": 217,
+      "topic": "Colonies of Neisseria gonorrhoeae on chocolate (A) and blood agar (B)"
+    },
+    {
+      "src": "figures/lectures/ch13/fig_048.jpg",
+      "w": 960,
+      "h": 720,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch13/fig_049.jpg",
+      "w": 600,
+      "h": 315,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch13/fig_050.jpg",
+      "w": 576,
+      "h": 432,
+      "topic": ""
+    }
+  ],
+  "14": [
+    {
+      "src": "figures/lectures/ch14/fig_001.jpg",
+      "w": 1200,
+      "h": 1200,
+      "topic": "B. anthracis | Physiology and structure Large cells: 1 x 3–4 µ Square ends Arranged in long chains Centeral spores Nonmotile Culture Ground "
+    },
+    {
+      "src": "figures/lectures/ch14/fig_002.jpg",
+      "w": 1024,
+      "h": 693,
+      "topic": "The attacks, which involved mailings of five anthrax-laced letters to prominent senators and media outlets, killed five individuals and made"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_003.jpg",
+      "w": 640,
+      "h": 480,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch14/fig_004.jpg",
+      "w": 308,
+      "h": 246,
+      "topic": "Medusa head"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_005.jpg",
+      "w": 638,
+      "h": 479,
+      "topic": "Medusa Head - Medusa Head Versace Logo"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_006.jpg",
+      "w": 900,
+      "h": 920,
+      "topic": "Medusa Head - Medusa Head Versace Logo"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_007.jpg",
+      "w": 728,
+      "h": 546,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch14/fig_008.jpg",
+      "w": 1200,
+      "h": 1358,
+      "topic": "Virulence factors | Factors encoded by plasmid (pXO1) Protective antigen (PA) Edema factor (EF): adenylate cyclase (cAMP) Lethal factor (LF)"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_009.jpg",
+      "w": 616,
+      "h": 500,
+      "topic": "Virulence factors"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_010.jpg",
+      "w": 378,
+      "h": 257,
+      "topic": "Virulence factors"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_011.jpg",
+      "w": 685,
+      "h": 429,
+      "topic": "Clinical findings | Primarily disease of herbivores Humans are accidental host 1) Cutaneous anthrax 95% of anthrax infections Inoculation of"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_012.jpg",
+      "w": 320,
+      "h": 240,
+      "topic": "Cutaneous anthrax | 1–7 d after entry of the organisms or spores through a scratch Painless papule at the site of inoculation Progress to an"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_013.jpg",
+      "w": 982,
+      "h": 408,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch14/fig_014.jpg",
+      "w": 1179,
+      "h": 501,
+      "topic": "The anthrax ulcer and surrounding edema evolve into a black eschar within 7-10 days and last for 7-14 days before separating and leaving a p"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_015.jpg",
+      "w": 1200,
+      "h": 984,
+      "topic": "Inhalation anthrax:Wool sorters’ disease | Non specific symptoms: fever, shortness of breath, cough, headache, vomiting, chills, chest pain "
+    },
+    {
+      "src": "figures/lectures/ch14/fig_016.jpg",
+      "w": 1200,
+      "h": 630,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch14/fig_017.jpg",
+      "w": 400,
+      "h": 400,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch14/fig_018.jpg",
+      "w": 507,
+      "h": 576,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch14/fig_019.jpg",
+      "w": 700,
+      "h": 526,
+      "topic": "hemorrhagic necrosis & edema of lungs"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_020.jpg",
+      "w": 1200,
+      "h": 675,
+      "topic": "Bacillus cereus :Clinical findings | Food poisoning: Emetic (vomiting ) type (fried rice): heat stable Enterotoxin: ? mechanism It begins 1–"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_021.jpg",
+      "w": 645,
+      "h": 610,
+      "topic": "Large gram-positive, motile rods Natural habitat: soil or the intestinal tract of animals and humans, where they live as saprophytes Spores:"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_022.jpg",
+      "w": 1200,
+      "h": 900,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch14/fig_023.jpg",
+      "w": 448,
+      "h": 287,
+      "topic": "Culture Anaerobes, grow under anaerobic conditions Grow well on the blood-enriched media C perfringens multiple zones of hemolysis around co"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_024.jpg",
+      "w": 595,
+      "h": 745,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch14/fig_025.jpg",
+      "w": 617,
+      "h": 485,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch14/fig_026.jpg",
+      "w": 562,
+      "h": 253,
+      "topic": "Excessive sweating: hyperhidrosis | botulinum toxin not only inhibits the release of acetylcholine at neuromuscular junctions, but also from"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_027.jpg",
+      "w": 300,
+      "h": 300,
+      "topic": "Excessive sweating: hyperhidrosis | botulinum toxin not only inhibits the release of acetylcholine at neuromuscular junctions, but also from"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_028.jpg",
+      "w": 760,
+      "h": 500,
+      "topic": "Excessive sweating: hyperhidrosis | botulinum toxin not only inhibits the release of acetylcholine at neuromuscular junctions, but also from"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_029.jpg",
+      "w": 624,
+      "h": 454,
+      "topic": "Clostridium botulinum toxin"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_030.jpg",
+      "w": 362,
+      "h": 331,
+      "topic": "Infant botulism | As common as or more common than the classic botulism in USA Constipation, weak cry Poor feeding, weakness, and signs of p"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_031.jpg",
+      "w": 640,
+      "h": 584,
+      "topic": "Infant botulism | As common as or more common than the classic botulism in USA Constipation, weak cry Poor feeding, weakness, and signs of p"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_032.jpg",
+      "w": 537,
+      "h": 397,
+      "topic": "Infant botulism | As common as or more common than the classic botulism in USA Constipation, weak cry Poor feeding, weakness, and signs of p"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_033.jpg",
+      "w": 290,
+      "h": 178,
+      "topic": "Floppy baby"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_034.jpg",
+      "w": 250,
+      "h": 211,
+      "topic": "Floppy baby"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_035.jpg",
+      "w": 698,
+      "h": 846,
+      "topic": "Treatment, prevention, control | Antitoxin must be promptly administered intravenously Adequate ventilation must be maintained by mechanical"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_036.jpg",
+      "w": 512,
+      "h": 514,
+      "topic": "Clostridium tetani | Worldwide in distribution Soil and feces of animals Several types of flagellar antigens All produce the same antigenic "
+    },
+    {
+      "src": "figures/lectures/ch14/fig_037.jpg",
+      "w": 800,
+      "h": 534,
+      "topic": "Clostridium tetani | Worldwide in distribution Soil and feces of animals Several types of flagellar antigens All produce the same antigenic "
+    },
+    {
+      "src": "figures/lectures/ch14/fig_038.jpg",
+      "w": 960,
+      "h": 720,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch14/fig_039.jpg",
+      "w": 1200,
+      "h": 800,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch14/fig_040.jpg",
+      "w": 399,
+      "h": 259,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch14/fig_041.jpg",
+      "w": 447,
+      "h": 445,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch14/fig_042.jpg",
+      "w": 400,
+      "h": 320,
+      "topic": "Neonatal tetanus: Initial infection of umbilical stump Progress to generalized Mortality rate: 90% Only in developing countries | Clinical d"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_043.jpg",
+      "w": 250,
+      "h": 437,
+      "topic": "Treatment, prevention, control | Metronidazole Passive immunization: tetanus immunoglobulin Vaccination with tetanus toxoid (every 10 years)"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_044.jpg",
+      "w": 800,
+      "h": 300,
+      "topic": "Clostridium perfringens"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_045.jpg",
+      "w": 412,
+      "h": 257,
+      "topic": "Virulence factors | Divide isolates into 5 types (A-E) Type A: most of human infections in USA"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_046.jpg",
+      "w": 439,
+      "h": 409,
+      "topic": "Nagler’s reaction Growth of C. perfringens on egg-yolk agar | Growth Characteristics"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_047.jpg",
+      "w": 432,
+      "h": 450,
+      "topic": "Pseudomembranous colitis"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_048.jpg",
+      "w": 441,
+      "h": 463,
+      "topic": "Pseudomembranous colitis"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_049.jpg",
+      "w": 508,
+      "h": 313,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch14/fig_050.jpg",
+      "w": 1200,
+      "h": 932,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch14/fig_051.jpg",
+      "w": 850,
+      "h": 567,
+      "topic": "Corynebacterium | Aerobic or facultative anaerobe Non motile Catalase positive Clubbed (cylindrical and enlarging gradually toward the end),"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_052.jpg",
+      "w": 1200,
+      "h": 974,
+      "topic": "Corynebacterium | Aerobic or facultative anaerobe Non motile Catalase positive Clubbed (cylindrical and enlarging gradually toward the end),"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_053.jpg",
+      "w": 424,
+      "h": 289,
+      "topic": "Corynebacterium diphtheriae | \"club-shaped\" appearance Irregular staining Methachromatic granules Four biotypes based on: Colony morphology "
+    },
+    {
+      "src": "figures/lectures/ch14/fig_054.jpg",
+      "w": 350,
+      "h": 350,
+      "topic": "Corynebacterium diphtheriae | \"club-shaped\" appearance Irregular staining Methachromatic granules Four biotypes based on: Colony morphology "
+    },
+    {
+      "src": "figures/lectures/ch14/fig_055.jpg",
+      "w": 842,
+      "h": 595,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch14/fig_056.jpg",
+      "w": 402,
+      "h": 254,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch14/fig_057.jpg",
+      "w": 700,
+      "h": 533,
+      "topic": "Irregular staining and club shaped"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_058.jpg",
+      "w": 543,
+      "h": 420,
+      "topic": "Lysogenic conversion"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_059.jpg",
+      "w": 408,
+      "h": 330,
+      "topic": "Mode of Action of Diphtheria Toxin B chain attaches to a specific receptor on the cell membrane of a susceptible cell. The toxin enters the "
+    },
+    {
+      "src": "figures/lectures/ch14/fig_060.jpg",
+      "w": 399,
+      "h": 315,
+      "topic": "Mode of Action of Diphtheria Toxin B chain attaches to a specific receptor on the cell membrane of a susceptible cell. The toxin enters the "
+    },
+    {
+      "src": "figures/lectures/ch14/fig_061.jpg",
+      "w": 411,
+      "h": 197,
+      "topic": "Mode of Action of Diphtheria Toxin B chain attaches to a specific receptor on the cell membrane of a susceptible cell. The toxin enters the "
+    },
+    {
+      "src": "figures/lectures/ch14/fig_062.jpg",
+      "w": 600,
+      "h": 237,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch14/fig_063.jpg",
+      "w": 591,
+      "h": 421,
+      "topic": "Clinical diseases | Respiratory diphtheria 2-6 days incubation period Multiply locally on EP in the pharynx Localized damage due to the toxi"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_064.jpg",
+      "w": 373,
+      "h": 213,
+      "topic": "Difficulties with vision, speech, swallowing, or movement of the arms or legs Pseudomembrane adhere to respiratory tissue Difficult to dislo"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_065.jpg",
+      "w": 648,
+      "h": 364,
+      "topic": "Difficulties with vision, speech, swallowing, or movement of the arms or legs Pseudomembrane adhere to respiratory tissue Difficult to dislo"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_066.jpg",
+      "w": 724,
+      "h": 1024,
+      "topic": "Pseudomembrane"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_067.jpg",
+      "w": 308,
+      "h": 231,
+      "topic": "Chiefly in the tropics Acquired through skin contact with other infected persons Enter through breaks to subcutaneous tissue Papule evolve i"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_068.jpg",
+      "w": 936,
+      "h": 669,
+      "topic": "Specific medium - Cystein-tellurite blood agar (CTBA) Inhibit upper respiratory and G- rods & many non-coryneform bacteria Tellurite: Reduce"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_069.jpg",
+      "w": 261,
+      "h": 303,
+      "topic": "CTBA"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_070.jpg",
+      "w": 397,
+      "h": 342,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch14/fig_071.jpg",
+      "w": 640,
+      "h": 480,
+      "topic": "Loffler medium"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_072.jpg",
+      "w": 300,
+      "h": 225,
+      "topic": "Loffler medium"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_073.jpg",
+      "w": 405,
+      "h": 239,
+      "topic": "Elek method"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_074.jpg",
+      "w": 650,
+      "h": 1102,
+      "topic": "Treatment, prevention and control | Early administration of antitoxin Penicillin or erythromycin A filtrate of broth culture of a toxigenic "
+    },
+    {
+      "src": "figures/lectures/ch14/fig_075.jpg",
+      "w": 645,
+      "h": 645,
+      "topic": "Treatment, prevention and control | Early administration of antitoxin Penicillin or erythromycin A filtrate of broth culture of a toxigenic "
+    },
+    {
+      "src": "figures/lectures/ch14/fig_076.jpg",
+      "w": 365,
+      "h": 345,
+      "topic": "Corynebacterium minutissimum | Erythrasma Reddish-brown macular patches involving the intertriginous areas Intertrigo : inflammation of the "
+    },
+    {
+      "src": "figures/lectures/ch14/fig_077.jpg",
+      "w": 680,
+      "h": 680,
+      "topic": "Diagnosis, epidemiology, treatment | Coral-red fluorescence of scales seen under Wood light: porphyrin Lab tests of scrapings from the skin "
+    },
+    {
+      "src": "figures/lectures/ch14/fig_078.jpg",
+      "w": 345,
+      "h": 276,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch14/fig_079.jpg",
+      "w": 1200,
+      "h": 372,
+      "topic": "Cutibacterium (formerly Propionibacterium) acnes (C. acnes) | Reside in normal skin Participates in acne : producing lipases split free fatt"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_080.jpg",
+      "w": 493,
+      "h": 335,
+      "topic": "Morphology & Identification | Listeriosis: Zoonotic disease Food-borne disease Short, Gram-positive, non-spore-forming rod Tumbling end-over"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_081.jpg",
+      "w": 1200,
+      "h": 900,
+      "topic": "Listeria monocytogenes"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_082.jpg",
+      "w": 1123,
+      "h": 614,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch14/fig_083.jpg",
+      "w": 1024,
+      "h": 768,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch14/fig_084.jpg",
+      "w": 602,
+      "h": 431,
+      "topic": "Culture & Growth Characteristics | Listeria grows on media such as MH agar Enhanced growth : SBA, characteristic small zone of hemolysis col"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_085.jpg",
+      "w": 421,
+      "h": 173,
+      "topic": "Culture & Growth Characteristics | Listeria grows on media such as MH agar Enhanced growth : SBA, characteristic small zone of hemolysis col"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_086.jpg",
+      "w": 1024,
+      "h": 768,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch14/fig_087.jpg",
+      "w": 678,
+      "h": 678,
+      "topic": "Antigenic Classification | Serologic classification is done only in reference laboratories Primarily used for epidemiologic studies Serotype"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_088.jpg",
+      "w": 685,
+      "h": 453,
+      "topic": "Pathogenesis & Immunity | Ingestion of contaminated foods such as cheese or vegetables"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_089.jpg",
+      "w": 1200,
+      "h": 927,
+      "topic": "Pathogenesis"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_090.jpg",
+      "w": 638,
+      "h": 745,
+      "topic": "Pathogenesis"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_091.jpg",
+      "w": 505,
+      "h": 587,
+      "topic": "a | After direct invasion of host cells into a single-membrane vacuole, the secretion of listeriolysin O (LLO) and phosphatidylinositol-phos"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_092.jpg",
+      "w": 640,
+      "h": 480,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch14/fig_093.jpg",
+      "w": 991,
+      "h": 625,
+      "topic": "Innate immune activation by virulent Listeria monocytogenes is a multistep process"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_094.jpg",
+      "w": 275,
+      "h": 376,
+      "topic": "Granulomatosis infantiseptica"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_095.jpg",
+      "w": 650,
+      "h": 350,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch14/fig_096.jpg",
+      "w": 960,
+      "h": 720,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch14/fig_097.jpg",
+      "w": 900,
+      "h": 884,
+      "topic": "Laboratory diagnosis | Culture Grow on conventional media β-hemolysis on sheep blood agar Positive CAMP next to S. aureus Characteristic mot"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_098.jpg",
+      "w": 857,
+      "h": 531,
+      "topic": "Umbrella zone of growth"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_099.jpg",
+      "w": 1107,
+      "h": 660,
+      "topic": "Treatment, prevention & control | Drug of choice: Penicillin or ampicillin People at high risk avoid eating raw or partially cooked food Vac"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_100.jpg",
+      "w": 1200,
+      "h": 830,
+      "topic": "Treatment, prevention & control | Drug of choice: Penicillin or ampicillin People at high risk avoid eating raw or partially cooked food Vac"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_101.jpg",
+      "w": 665,
+      "h": 459,
+      "topic": "Lactobacillus | Lactobacillus spp.:Gram+ Highly pleomorphic bacilli, appear as a coccoid Lactobacilli are widely distributed in nature and f"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_102.jpg",
+      "w": 819,
+      "h": 782,
+      "topic": "Lactobacillus an important role in the health of the female vaginal tract, protect from urogenital infections. Bacterial vaginosis: disrupte"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_103.jpg",
+      "w": 867,
+      "h": 591,
+      "topic": "Strategy on vaginosis treatment with probiotics"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_104.jpg",
+      "w": 1200,
+      "h": 722,
+      "topic": "Two different routes for probiotic lactobacilli administration | vaginal microbiome is a distinct component of the human microbiome that is "
+    },
+    {
+      "src": "figures/lectures/ch14/fig_105.jpg",
+      "w": 850,
+      "h": 1024,
+      "topic": "Two different routes for probiotic lactobacilli administration | vaginal microbiome is a distinct component of the human microbiome that is "
+    },
+    {
+      "src": "figures/lectures/ch14/fig_106.jpg",
+      "w": 811,
+      "h": 716,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch14/fig_107.jpg",
+      "w": 1200,
+      "h": 797,
+      "topic": "Lactobacillus acidophilus: majority of the lactobacilli of the healthy vagina The microorganism is of low virulence, but cases of bacteremia"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_108.jpg",
+      "w": 356,
+      "h": 476,
+      "topic": "Lactobacillus acidophilus: majority of the lactobacilli of the healthy vagina The microorganism is of low virulence, but cases of bacteremia"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_109.jpg",
+      "w": 1200,
+      "h": 675,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch14/fig_110.jpg",
+      "w": 300,
+      "h": 200,
+      "topic": "Erysipelothrix rhusiopathiae | Gram-positive bacillus Zoonotic disease Small, transparent glistening colonies Alpha-hemolytic looks gram-neg"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_111.jpg",
+      "w": 240,
+      "h": 211,
+      "topic": "Distributed in land and sea animals worldwide Disease in domestic swine, turkeys, ducks, sheep Erysipelas in Swine In humans, erysipelas is "
+    },
+    {
+      "src": "figures/lectures/ch14/fig_112.jpg",
+      "w": 500,
+      "h": 302,
+      "topic": "Distributed in land and sea animals worldwide Disease in domestic swine, turkeys, ducks, sheep Erysipelas in Swine In humans, erysipelas is "
+    },
+    {
+      "src": "figures/lectures/ch14/fig_113.jpg",
+      "w": 500,
+      "h": 354,
+      "topic": "Localized form: The most common E rhusiopathiae; erysipeloid. on the fingers by direct inoculation at the site of a cut or abrasion (seal fi"
+    },
+    {
+      "src": "figures/lectures/ch14/fig_114.jpg",
+      "w": 642,
+      "h": 207,
+      "topic": "A,Gram stain of Erysipelothrix rhusiopathiae at 24 hours. B, Gram stain of E. rhusiopathiae at 72 hours showing the tendency to form long fi"
+    }
+  ],
+  "15": [
+    {
+      "src": "figures/lectures/ch15/fig_001.jpg",
+      "w": 718,
+      "h": 892,
+      "topic": "History of cholera"
+    },
+    {
+      "src": "figures/lectures/ch15/fig_002.jpg",
+      "w": 1200,
+      "h": 718,
+      "topic": "History of cholera"
+    },
+    {
+      "src": "figures/lectures/ch15/fig_003.jpg",
+      "w": 740,
+      "h": 788,
+      "topic": "History of cholera"
+    },
+    {
+      "src": "figures/lectures/ch15/fig_004.jpg",
+      "w": 1200,
+      "h": 628,
+      "topic": "When Beer is the Answer"
+    },
+    {
+      "src": "figures/lectures/ch15/fig_005.jpg",
+      "w": 943,
+      "h": 535,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch15/fig_006.jpg",
+      "w": 504,
+      "h": 323,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch15/fig_007.jpg",
+      "w": 303,
+      "h": 321,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch15/fig_008.jpg",
+      "w": 470,
+      "h": 314,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch15/fig_009.jpg",
+      "w": 283,
+      "h": 290,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch15/fig_010.jpg",
+      "w": 700,
+      "h": 458,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch15/fig_011.jpg",
+      "w": 550,
+      "h": 516,
+      "topic": "Immunity | Gastric acid provides some protection against cholera Immunity against reinfection with V. cholera,"
+    },
+    {
+      "src": "figures/lectures/ch15/fig_012.jpg",
+      "w": 947,
+      "h": 861,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch15/fig_013.jpg",
+      "w": 273,
+      "h": 300,
+      "topic": "TCBS"
+    },
+    {
+      "src": "figures/lectures/ch15/fig_014.jpg",
+      "w": 650,
+      "h": 407,
+      "topic": "Physiology | Facultatively anaerobic Curved rods (comma-shaped) Motile with polar flagellum Oxidase positive All species of Vibrio require s"
+    },
+    {
+      "src": "figures/lectures/ch15/fig_015.jpg",
+      "w": 576,
+      "h": 600,
+      "topic": "Physiology | Facultatively anaerobic Curved rods (comma-shaped) Motile with polar flagellum Oxidase positive All species of Vibrio require s"
+    },
+    {
+      "src": "figures/lectures/ch15/fig_016.jpg",
+      "w": 586,
+      "h": 232,
+      "topic": "Vibrios"
+    },
+    {
+      "src": "figures/lectures/ch15/fig_017.jpg",
+      "w": 800,
+      "h": 640,
+      "topic": "Culture | Convex, smooth, round, opaque Grow well at 37 °C on many kinds of media yellow colonies and good grows on thiosulfate-citrate-bile"
+    },
+    {
+      "src": "figures/lectures/ch15/fig_018.jpg",
+      "w": 1200,
+      "h": 651,
+      "topic": "Population Genetics of Vibrio cholerae from Nepal in 2010: Evidence on the Origin of the Haitian Outbreak"
+    },
+    {
+      "src": "figures/lectures/ch15/fig_019.jpg",
+      "w": 433,
+      "h": 597,
+      "topic": "Population Genetics of Vibrio cholerae from Nepal in 2010: Evidence on the Origin of the Haitian Outbreak"
+    },
+    {
+      "src": "figures/lectures/ch15/fig_020.jpg",
+      "w": 510,
+      "h": 287,
+      "topic": "C. jejuni and C. coli | Reservoir host: poultry, pigs, bulls, dogs, cats, rabbits Enteritis, occasionally systemic infection C. jejuni and C"
+    },
+    {
+      "src": "figures/lectures/ch15/fig_021.jpg",
+      "w": 297,
+      "h": 195,
+      "topic": "C. jejuni and C. coli | Reservoir host: poultry, pigs, bulls, dogs, cats, rabbits Enteritis, occasionally systemic infection C. jejuni and C"
+    },
+    {
+      "src": "figures/lectures/ch15/fig_022.jpg",
+      "w": 450,
+      "h": 280,
+      "topic": "Morphology & Identification | Gram-negative rods with comma, S, or \"gull-wing\" shapes Motile, with a single polar flagellum"
+    },
+    {
+      "src": "figures/lectures/ch15/fig_023.jpg",
+      "w": 754,
+      "h": 435,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch15/fig_024.jpg",
+      "w": 800,
+      "h": 545,
+      "topic": "The sources and outcomes of Campylobacter jejuni infection"
+    },
+    {
+      "src": "figures/lectures/ch15/fig_025.jpg",
+      "w": 1200,
+      "h": 766,
+      "topic": "GBS: Guillain-Barre syndrome"
+    },
+    {
+      "src": "figures/lectures/ch15/fig_026.jpg",
+      "w": 1200,
+      "h": 1822,
+      "topic": "Figure 1 Histopathology of GBS. In primary demyelinating form of GBS (AIDP, upper panel) macrophages attack the Schwann cell. Immunoglobulin"
+    },
+    {
+      "src": "figures/lectures/ch15/fig_027.jpg",
+      "w": 587,
+      "h": 293,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch15/fig_028.jpg",
+      "w": 427,
+      "h": 427,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch15/fig_029.jpg",
+      "w": 691,
+      "h": 363,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch15/fig_030.jpg",
+      "w": 1200,
+      "h": 675,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch15/fig_031.jpg",
+      "w": 600,
+      "h": 566,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch15/fig_032.jpg",
+      "w": 800,
+      "h": 640,
+      "topic": "Laboratory diagnosis | Small, gray, watery colonies that tend to flatten on Campylobaeter selective agar Exhibit characteristic' 'S\" -shape "
+    },
+    {
+      "src": "figures/lectures/ch15/fig_033.jpg",
+      "w": 397,
+      "h": 349,
+      "topic": "Helicobacter pylori"
+    },
+    {
+      "src": "figures/lectures/ch15/fig_034.jpg",
+      "w": 480,
+      "h": 310,
+      "topic": "Found on the mucus-secreting epithelial cells of the stomach Causative agent of chronic gastritis Major factor in the pathogenesis of peptic"
+    },
+    {
+      "src": "figures/lectures/ch15/fig_035.jpg",
+      "w": 398,
+      "h": 173,
+      "topic": "Virulence factors | Urease Flagella Mucinase Catalase Vacuolating cytotoxin"
+    },
+    {
+      "src": "figures/lectures/ch15/fig_036.jpg",
+      "w": 850,
+      "h": 1086,
+      "topic": "Pathogenesis & Pathology | Grows optimally at a pH of 6.0–7.0 not grow at the pH within the gastric lumen. Gastric mucus is relatively imper"
+    },
+    {
+      "src": "figures/lectures/ch15/fig_037.jpg",
+      "w": 600,
+      "h": 400,
+      "topic": "Clinical finding | H. pylori infection acquired by: Ingesting contaminated food and water Person to person contact Have few or no symptoms S"
+    },
+    {
+      "src": "figures/lectures/ch15/fig_038.jpg",
+      "w": 551,
+      "h": 355,
+      "topic": "Anoxomat system for anaerobic culturing of bacteria"
+    },
+    {
+      "src": "figures/lectures/ch15/fig_039.jpg",
+      "w": 638,
+      "h": 479,
+      "topic": "Anoxomat system for anaerobic culturing of bacteria"
+    },
+    {
+      "src": "figures/lectures/ch15/fig_040.jpg",
+      "w": 428,
+      "h": 324,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch15/fig_041.jpg",
+      "w": 1160,
+      "h": 799,
+      "topic": "Invasive tests | BIOPSY UREASE TEST (CLO TEST) More rapid Less sensitive Medium containing urea and a pH-sensitive dye inoculate with the mu"
+    },
+    {
+      "src": "figures/lectures/ch15/fig_042.jpg",
+      "w": 700,
+      "h": 453,
+      "topic": "NONINVASIVE: UBT"
+    },
+    {
+      "src": "figures/lectures/ch15/fig_043.jpg",
+      "w": 324,
+      "h": 500,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch15/fig_044.jpg",
+      "w": 806,
+      "h": 825,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch15/fig_045.jpg",
+      "w": 1069,
+      "h": 1344,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch15/fig_046.jpg",
+      "w": 1200,
+      "h": 377,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch15/fig_047.jpg",
+      "w": 1200,
+      "h": 377,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch15/fig_048.jpg",
+      "w": 1200,
+      "h": 377,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch15/fig_049.jpg",
+      "w": 1200,
+      "h": 377,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch15/fig_050.jpg",
+      "w": 360,
+      "h": 414,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch15/fig_051.jpg",
+      "w": 943,
+      "h": 535,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch15/fig_052.jpg",
+      "w": 640,
+      "h": 880,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch15/fig_053.jpg",
+      "w": 1200,
+      "h": 682,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch15/fig_054.jpg",
+      "w": 650,
+      "h": 407,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch15/fig_055.jpg",
+      "w": 680,
+      "h": 583,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch15/fig_056.jpg",
+      "w": 450,
+      "h": 280,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch15/fig_057.jpg",
+      "w": 800,
+      "h": 545,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch15/fig_058.jpg",
+      "w": 1200,
+      "h": 855,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch15/fig_059.jpg",
+      "w": 700,
+      "h": 550,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch15/fig_060.jpg",
+      "w": 600,
+      "h": 566,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch15/fig_061.jpg",
+      "w": 800,
+      "h": 640,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch15/fig_062.jpg",
+      "w": 691,
+      "h": 363,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch15/fig_063.jpg",
+      "w": 397,
+      "h": 349,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch15/fig_064.jpg",
+      "w": 480,
+      "h": 310,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch15/fig_065.jpg",
+      "w": 746,
+      "h": 599,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch15/fig_066.jpg",
+      "w": 1080,
+      "h": 830,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch15/fig_067.jpg",
+      "w": 545,
+      "h": 709,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch15/fig_068.jpg",
+      "w": 1200,
+      "h": 760,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch15/fig_069.jpg",
+      "w": 1177,
+      "h": 980,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch15/fig_070.jpg",
+      "w": 593,
+      "h": 459,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch15/fig_071.jpg",
+      "w": 551,
+      "h": 355,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch15/fig_072.jpg",
+      "w": 902,
+      "h": 451,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch15/fig_073.jpg",
+      "w": 700,
+      "h": 364,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch15/fig_074.jpg",
+      "w": 1200,
+      "h": 623,
+      "topic": ""
+    }
+  ],
+  "16": [
+    {
+      "src": "figures/lectures/ch16/fig_001.jpg",
+      "w": 488,
+      "h": 450,
+      "topic": "پسودوموناس آئروجینوزا: | میله ای شکل و متحرک ، دوتایی یا زنجیره ای جزو non-fermenter ها می باشد: هوازی اجباری ایجاد بویی شبیه شیرینی یا ذرت "
+    },
+    {
+      "src": "figures/lectures/ch16/fig_002.jpg",
+      "w": 478,
+      "h": 440,
+      "topic": "ساختار آنتی ژنی و توکسین ها | فیمبریه: اتصال به سلولهای اپیتلیال اگزوپلی ساکارید آلژینات: مسئول ظاهرموکوئیدی کلنی جداشده از ریه بیماران CF ج"
+    },
+    {
+      "src": "figures/lectures/ch16/fig_003.jpg",
+      "w": 597,
+      "h": 409,
+      "topic": "بیماریزایی | پسودوموناس آئروجینوزا تنها زمانی بیماریزاست که: غشاهای مخاطی و پوستی تخریب شده باشد کاتترهای وریدی یا ادراری استفاده شده باشد ن"
+    },
+    {
+      "src": "figures/lectures/ch16/fig_004.jpg",
+      "w": 350,
+      "h": 480,
+      "topic": "بیماریهای ناشی از پسودوموناس آئروجینوزا | باکتریمی: در بیماران دارای سیستم ایمنی ناتوان یا سرکوب شده اکتیما گانگرنوزوم: ضایعات اریتماتوز پوس"
+    },
+    {
+      "src": "figures/lectures/ch16/fig_005.jpg",
+      "w": 800,
+      "h": 640,
+      "topic": "تشخیص آزمایشگاهی: | لام مستقیم: باسیلهای گرم منفی، اکسیداز مثبت کشت: روی محیط های افتراقی رشد، لاکتوز منفی تولید پیگمان آبی و زرد تولید بوی "
+    },
+    {
+      "src": "figures/lectures/ch16/fig_006.jpg",
+      "w": 800,
+      "h": 600,
+      "topic": "بورخولدریا پسودومالئی | باسیل گرم منفی، متحرک و هوازی عامل ملیوئیدوزیس در انسان به ویژه درآسیای جنوب شرقی و استرالیا عفونت انسانی: خوراکی،اس"
+    },
+    {
+      "src": "figures/lectures/ch16/fig_007.jpg",
+      "w": 638,
+      "h": 479,
+      "topic": "بورخولدریا پسودومالئی | باسیل گرم منفی، متحرک و هوازی عامل ملیوئیدوزیس در انسان به ویژه درآسیای جنوب شرقی و استرالیا عفونت انسانی: خوراکی،اس"
+    },
+    {
+      "src": "figures/lectures/ch16/fig_008.jpg",
+      "w": 405,
+      "h": 345,
+      "topic": "درگیری بیماری میلوئیدوزیس"
+    },
+    {
+      "src": "figures/lectures/ch16/fig_009.jpg",
+      "w": 350,
+      "h": 238,
+      "topic": "آسینتوباکتر | باکتریهای گرم منفی، هوازی، در آب و خاک، non-fermenter محیط بیمارستان و گاهی در کشت پوست و غشاهای مخاطی گونه بومانی شیوع بیشتری"
+    },
+    {
+      "src": "figures/lectures/ch16/fig_010.jpg",
+      "w": 698,
+      "h": 673,
+      "topic": "چرخه انتقال باکتری بین بیماران، پرسنل و محیط اطراف"
+    }
+  ],
+  "17": [
+    {
+      "src": "figures/lectures/ch17/fig_001.jpg",
+      "w": 1200,
+      "h": 675,
+      "topic": "Haemophilus | Gram-negative &Pleomorphic bacteria Haemophilus influenzae type b: important human pathogen Haemophilus ducreyi, a sexually tr"
+    },
+    {
+      "src": "figures/lectures/ch17/fig_002.jpg",
+      "w": 1200,
+      "h": 675,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_003.jpg",
+      "w": 416,
+      "h": 274,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_004.jpg",
+      "w": 650,
+      "h": 520,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_005.jpg",
+      "w": 650,
+      "h": 520,
+      "topic": "Morphology & Identification | Family Pasteurellaceae Gram negative coccoid or coccobacillary Mac-Conkey negative Oxidase variable Very pleom"
+    },
+    {
+      "src": "figures/lectures/ch17/fig_006.jpg",
+      "w": 471,
+      "h": 320,
+      "topic": "Not grow on SBA which contains hemin (factor X) but lacks NAD (factor V). Grow in the hemolytic zone of S. aureus on SBA because of NAD as a"
+    },
+    {
+      "src": "figures/lectures/ch17/fig_007.jpg",
+      "w": 777,
+      "h": 449,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_008.jpg",
+      "w": 323,
+      "h": 239,
+      "topic": "Antigenic Structure | - H influenzae in normal flora of upper respiratory tract non-capsulated: non typeable LOS share many structures with "
+    },
+    {
+      "src": "figures/lectures/ch17/fig_009.jpg",
+      "w": 280,
+      "h": 210,
+      "topic": "Pathogenesis | H influenzae: no exotoxin Carrier rate in upper respiratory tract for H influenzae type b is 2–4% Carrier rate for non-typeab"
+    },
+    {
+      "src": "figures/lectures/ch17/fig_010.jpg",
+      "w": 408,
+      "h": 559,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_011.jpg",
+      "w": 400,
+      "h": 286,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_012.jpg",
+      "w": 450,
+      "h": 418,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_013.jpg",
+      "w": 542,
+      "h": 315,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_014.jpg",
+      "w": 698,
+      "h": 545,
+      "topic": "Pathogenesis of non-typable H. infuenzae | Non-ciliated"
+    },
+    {
+      "src": "figures/lectures/ch17/fig_015.jpg",
+      "w": 400,
+      "h": 320,
+      "topic": "Diagnostic Laboratory Tests | Specimens Nasopharyngeal swabs, blood, spinal fluid for smears & cultures. Direct identification Commercial ki"
+    },
+    {
+      "src": "figures/lectures/ch17/fig_016.jpg",
+      "w": 320,
+      "h": 240,
+      "topic": "Diagnostic Laboratory Tests | Specimens Nasopharyngeal swabs, blood, spinal fluid for smears & cultures. Direct identification Commercial ki"
+    },
+    {
+      "src": "figures/lectures/ch17/fig_017.jpg",
+      "w": 1024,
+      "h": 768,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_018.jpg",
+      "w": 709,
+      "h": 455,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_019.jpg",
+      "w": 555,
+      "h": 696,
+      "topic": "Culture | Specimens grown on chocolate agar Differentiated from related gram-negative bacilli by its requirements for X and V factors Lack o"
+    },
+    {
+      "src": "figures/lectures/ch17/fig_020.jpg",
+      "w": 960,
+      "h": 742,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_021.jpg",
+      "w": 600,
+      "h": 600,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_022.jpg",
+      "w": 793,
+      "h": 699,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_023.jpg",
+      "w": 612,
+      "h": 424,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_024.jpg",
+      "w": 600,
+      "h": 419,
+      "topic": "Epidemiology, Prevention, & Control | H influenzae type b transmitted by the respiratory route. H influenzae type b disease can be prevented"
+    },
+    {
+      "src": "figures/lectures/ch17/fig_025.jpg",
+      "w": 935,
+      "h": 933,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_026.jpg",
+      "w": 1200,
+      "h": 557,
+      "topic": "BCG, Bacille Calmette-Guerin; OPV, Oral Poliovirus Vaccine; HepB, Hepatitis B; DTwP, Diphtheria-Tetanus- Pertussis (whole cell); MMR, Measle"
+    },
+    {
+      "src": "figures/lectures/ch17/fig_027.jpg",
+      "w": 320,
+      "h": 240,
+      "topic": "Haemophilus aegyptius | Formerly called the Koch-Weeks bacillus Communicable form of conjunctivitis: pinkeye Brazilian purpuric fever Childr"
+    },
+    {
+      "src": "figures/lectures/ch17/fig_028.jpg",
+      "w": 600,
+      "h": 600,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_029.jpg",
+      "w": 407,
+      "h": 264,
+      "topic": "Gram-stained morphology of Haemophilus ducreyi. On gram-stained smears prepared from lesions of chancroid or from colonial growth, the organ"
+    },
+    {
+      "src": "figures/lectures/ch17/fig_030.jpg",
+      "w": 650,
+      "h": 650,
+      "topic": "Bordetella pertussis | Morphology & Identification Gram-negative coccobacilli metachromatic granules Capsule Primary isolation of requires e"
+    },
+    {
+      "src": "figures/lectures/ch17/fig_031.jpg",
+      "w": 251,
+      "h": 279,
+      "topic": "Antigenic Structure, Pathogenesis, & Pathology | Filamentous hemagglutinin adhesion to ciliated Ep Pertussis toxin (A/B): ADP-ribosylating a"
+    },
+    {
+      "src": "figures/lectures/ch17/fig_032.jpg",
+      "w": 1200,
+      "h": 971,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_033.jpg",
+      "w": 638,
+      "h": 479,
+      "topic": "There are no vectors Transmission is largely by the respiratory route from early cases and possibly via carriers Adheres to and multiplies r"
+    },
+    {
+      "src": "figures/lectures/ch17/fig_034.jpg",
+      "w": 809,
+      "h": 411,
+      "topic": "Diagnostic Laboratory Tests | Specimens Preferred specimen: A saline nasal wash Nasopharyngeal swabs Cough plate"
+    },
+    {
+      "src": "figures/lectures/ch17/fig_035.jpg",
+      "w": 320,
+      "h": 240,
+      "topic": "Diagnostic Laboratory Tests | Culture Saline nasal wash fluid is cultured on solid medium agar Cephalexin in media tend to inhibit other res"
+    },
+    {
+      "src": "figures/lectures/ch17/fig_036.jpg",
+      "w": 792,
+      "h": 300,
+      "topic": "Relative diagnostic sensitivities of culture (green), PCR (blue), serology (red), and clinical diagnosis (orange) during different stages of"
+    },
+    {
+      "src": "figures/lectures/ch17/fig_037.jpg",
+      "w": 300,
+      "h": 225,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_038.jpg",
+      "w": 1200,
+      "h": 675,
+      "topic": "Prevention | Infant should receive 3 injections of pertusis vaccine during the first year of life Vaccine administered in combination with t"
+    },
+    {
+      "src": "figures/lectures/ch17/fig_039.jpg",
+      "w": 1000,
+      "h": 667,
+      "topic": "Brucellosis (undulant fever, Malta fever) causal relationship between organism and disease established in 1887 by David Bruce Characterized "
+    },
+    {
+      "src": "figures/lectures/ch17/fig_040.jpg",
+      "w": 1024,
+      "h": 768,
+      "topic": "Brucellosis (undulant fever, Malta fever) causal relationship between organism and disease established in 1887 by David Bruce Characterized "
+    },
+    {
+      "src": "figures/lectures/ch17/fig_041.jpg",
+      "w": 666,
+      "h": 500,
+      "topic": "Culture | Aerobic, nonmotile, non-spore-forming Appearance varies from cocci to rods with short coccobacillary forms Gram-negative but often"
+    },
+    {
+      "src": "figures/lectures/ch17/fig_042.jpg",
+      "w": 383,
+      "h": 272,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_043.jpg",
+      "w": 640,
+      "h": 313,
+      "topic": "Pathogenesis & Pathology | Each species: a preferred host, all can infect a wide range of animals, including humans Common routes of infecti"
+    },
+    {
+      "src": "figures/lectures/ch17/fig_044.jpg",
+      "w": 1200,
+      "h": 791,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_045.jpg",
+      "w": 1200,
+      "h": 903,
+      "topic": "Granulomatous nodules develop into abscesses form in lymphatic tissue, liver, spleen, bone marrow, and other parts of the reticuloendothelia"
+    },
+    {
+      "src": "figures/lectures/ch17/fig_046.jpg",
+      "w": 1200,
+      "h": 675,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_047.jpg",
+      "w": 320,
+      "h": 240,
+      "topic": "Culture | Brucella agar was specifically designed to culture Brucella Medium is highly enriched used primarily in cultures for anaerobic bac"
+    },
+    {
+      "src": "figures/lectures/ch17/fig_048.jpg",
+      "w": 960,
+      "h": 720,
+      "topic": "Culture | Grow on commonly used media Trypticase soy agar with 5% sheep blood Brain heart infusion medium Chocolate agar Blood culture media"
+    },
+    {
+      "src": "figures/lectures/ch17/fig_049.jpg",
+      "w": 1024,
+      "h": 768,
+      "topic": "Serology | IgM rise during the first week of acute illness, peak at 3 m and may persist during chronic disease Even with appropriate antibio"
+    },
+    {
+      "src": "figures/lectures/ch17/fig_050.jpg",
+      "w": 1024,
+      "h": 768,
+      "topic": "humans' transmission: accidental contact with infected animal feces, urine, milk, tissues Unpasteurized milk products, occupational contact "
+    },
+    {
+      "src": "figures/lectures/ch17/fig_051.jpg",
+      "w": 424,
+      "h": 352,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_052.jpg",
+      "w": 1200,
+      "h": 377,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_053.jpg",
+      "w": 1200,
+      "h": 377,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_054.jpg",
+      "w": 1200,
+      "h": 377,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_055.jpg",
+      "w": 1200,
+      "h": 377,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_056.jpg",
+      "w": 801,
+      "h": 682,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_057.jpg",
+      "w": 634,
+      "h": 550,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_058.jpg",
+      "w": 416,
+      "h": 274,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_059.jpg",
+      "w": 394,
+      "h": 447,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_060.jpg",
+      "w": 777,
+      "h": 449,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_061.jpg",
+      "w": 408,
+      "h": 559,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_062.jpg",
+      "w": 615,
+      "h": 416,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_063.jpg",
+      "w": 542,
+      "h": 315,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_064.jpg",
+      "w": 698,
+      "h": 545,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_065.jpg",
+      "w": 400,
+      "h": 320,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_066.jpg",
+      "w": 651,
+      "h": 484,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_067.jpg",
+      "w": 475,
+      "h": 494,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_068.jpg",
+      "w": 709,
+      "h": 455,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_069.jpg",
+      "w": 555,
+      "h": 696,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_070.jpg",
+      "w": 845,
+      "h": 721,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_071.jpg",
+      "w": 518,
+      "h": 472,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_072.jpg",
+      "w": 612,
+      "h": 424,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_073.jpg",
+      "w": 788,
+      "h": 538,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_074.jpg",
+      "w": 1200,
+      "h": 723,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_075.jpg",
+      "w": 1200,
+      "h": 421,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_076.jpg",
+      "w": 1200,
+      "h": 421,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_077.jpg",
+      "w": 1200,
+      "h": 800,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_078.jpg",
+      "w": 600,
+      "h": 600,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_079.jpg",
+      "w": 650,
+      "h": 650,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_080.jpg",
+      "w": 692,
+      "h": 893,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_081.jpg",
+      "w": 725,
+      "h": 542,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_082.jpg",
+      "w": 658,
+      "h": 828,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_083.jpg",
+      "w": 1200,
+      "h": 734,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_084.jpg",
+      "w": 468,
+      "h": 422,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_085.jpg",
+      "w": 771,
+      "h": 534,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_086.jpg",
+      "w": 854,
+      "h": 557,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_087.jpg",
+      "w": 792,
+      "h": 300,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_088.jpg",
+      "w": 567,
+      "h": 386,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_089.jpg",
+      "w": 598,
+      "h": 435,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_090.jpg",
+      "w": 401,
+      "h": 370,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_091.jpg",
+      "w": 640,
+      "h": 313,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_092.jpg",
+      "w": 675,
+      "h": 446,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_093.jpg",
+      "w": 475,
+      "h": 505,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_094.jpg",
+      "w": 1052,
+      "h": 663,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_095.jpg",
+      "w": 762,
+      "h": 655,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_096.jpg",
+      "w": 542,
+      "h": 451,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_097.jpg",
+      "w": 772,
+      "h": 423,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch17/fig_098.jpg",
+      "w": 533,
+      "h": 301,
+      "topic": ""
+    }
+  ],
+  "19": [
+    {
+      "src": "figures/lectures/ch19/fig_001.jpg",
+      "w": 686,
+      "h": 522,
+      "topic": "چرخه زندگی کلامیدیا ها | چرخه تولید مثل مشترک بین کلامیدیاها ذره عفونی (EB) تمایل زیادی برای اتصال به سلول میزبان EB در داخل فاگوزوم در سیتو"
+    },
+    {
+      "src": "figures/lectures/ch19/fig_002.jpg",
+      "w": 252,
+      "h": 200,
+      "topic": "کلامیدیا تراکوماتیس | انسان میزبان طبیعی کلامیدیا تراکوماتیس براساس ”پروتئین غشا خارجی اصلی“ (MOMP) به سروتیپهای مختلفی تقسیم می شوند بیماری"
+    },
+    {
+      "src": "figures/lectures/ch19/fig_003.jpg",
+      "w": 500,
+      "h": 217,
+      "topic": "بیماری تراخم (Trachoma) | اندمیک در خاورمیانه، آفریقا وهند در مناطق اندمیک عفونت ابتدایی در اوائل کودکی اتفاق می افتد ریزش اشک، ترشح چرکی-مو"
+    },
+    {
+      "src": "figures/lectures/ch19/fig_004.jpg",
+      "w": 280,
+      "h": 187,
+      "topic": "تشخیص آزمایشگاهی | تراشه های ملتحمه برای رنگ آمیزی گیمسا، ید(به دلیل وجود گلیکوژن در انکلوزیون به رنگ قهوه ای در می آیند) و یا آنتی بادی فلو"
+    },
+    {
+      "src": "figures/lectures/ch19/fig_005.jpg",
+      "w": 638,
+      "h": 479,
+      "topic": "تشخیص آزمایشگاهی | تراشه های ملتحمه برای رنگ آمیزی گیمسا، ید(به دلیل وجود گلیکوژن در انکلوزیون به رنگ قهوه ای در می آیند) و یا آنتی بادی فلو"
+    },
+    {
+      "src": "figures/lectures/ch19/fig_006.jpg",
+      "w": 594,
+      "h": 268,
+      "topic": "اپیدمیولوژی، درمان و کنترل | کنترل تراخم بستگی به سطح بهداشت و اقتصادی-اجتماعی جامعه دارد سولفانامید ها، اریترومایسین و تتراسایکلین ها باکتر"
+    },
+    {
+      "src": "figures/lectures/ch19/fig_007.jpg",
+      "w": 1000,
+      "h": 568,
+      "topic": "کلامیدیا تراکوماتیس ، عفونتهای تناسلی و کنژنکتیویت انکلوزیونی | ایجاد STD توسط سرولوژیک D-K در جوامع پیشرفته 50% اورتریت های غیر گنوکوکی (NG"
+    },
+    {
+      "src": "figures/lectures/ch19/fig_008.jpg",
+      "w": 1024,
+      "h": 951,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch19/fig_009.jpg",
+      "w": 300,
+      "h": 213,
+      "topic": "لنفوگرانولوم ونروم (LGV) | بیماری منتقله از طریق جنسی توسط سرووارهای L1-L3 کلامیدیا تراکوماتیس 1-4 هفته پس از ورود عامل عفونی، یک پاپول یا و"
+    },
+    {
+      "src": "figures/lectures/ch19/fig_010.jpg",
+      "w": 799,
+      "h": 599,
+      "topic": "تشخیص آزمایشگاهی، درمان، اپیدمیولوژی | تست میکروایمونوفلورسانس حساس ترین روش برای تشخیص عفونت کلامیدوفیلا پنومونیه است آزیترومایسین، داکسی س"
+    },
+    {
+      "src": "figures/lectures/ch19/fig_011.jpg",
+      "w": 268,
+      "h": 400,
+      "topic": "کلامیدوفیلا پسی تاسی و پسیتاکوز | واژه پسیتاکوز برای بیماری انسانی ناشی از کلامیدوفیلا پسی تاسی واژه بیماری ”اورنیتوز“ نیز توسط همین باکتری "
+    },
+    {
+      "src": "figures/lectures/ch19/fig_012.jpg",
+      "w": 870,
+      "h": 580,
+      "topic": "کلامیدوفیلا پسی تاسی و پسیتاکوز | واژه پسیتاکوز برای بیماری انسانی ناشی از کلامیدوفیلا پسی تاسی واژه بیماری ”اورنیتوز“ نیز توسط همین باکتری "
+    },
+    {
+      "src": "figures/lectures/ch19/fig_013.jpg",
+      "w": 715,
+      "h": 956,
+      "topic": ""
+    }
+  ],
+  "6": [
+    {
+      "src": "figures/lectures/ch06/fig_001.jpg",
+      "w": 1200,
+      "h": 639,
+      "topic": "ژنتیک باکتری‌ها و انتقال ژن"
+    },
+    {
+      "src": "figures/lectures/ch06/fig_002.jpg",
+      "w": 685,
+      "h": 315,
+      "topic": "ژنتیک باکتری‌ها و انتقال ژن"
+    },
+    {
+      "src": "figures/lectures/ch06/fig_003.jpg",
+      "w": 626,
+      "h": 327,
+      "topic": "ژنتیک باکتری‌ها و انتقال ژن"
+    },
+    {
+      "src": "figures/lectures/ch06/fig_004.jpg",
+      "w": 472,
+      "h": 225,
+      "topic": "ژنتیک باکتری‌ها و انتقال ژن"
+    },
+    {
+      "src": "figures/lectures/ch06/fig_005.jpg",
+      "w": 768,
+      "h": 432,
+      "topic": "ژنتیک باکتری‌ها و انتقال ژن"
+    },
+    {
+      "src": "figures/lectures/ch06/fig_006.jpg",
+      "w": 696,
+      "h": 591,
+      "topic": "ژنتیک باکتری‌ها و انتقال ژن"
+    },
+    {
+      "src": "figures/lectures/ch06/fig_007.jpg",
+      "w": 1200,
+      "h": 553,
+      "topic": "ژنتیک باکتری‌ها و انتقال ژن"
+    },
+    {
+      "src": "figures/lectures/ch06/fig_008.jpg",
+      "w": 684,
+      "h": 434,
+      "topic": "ژنتیک باکتری‌ها و انتقال ژن"
+    },
+    {
+      "src": "figures/lectures/ch06/fig_009.jpg",
+      "w": 558,
+      "h": 659,
+      "topic": "ژنتیک باکتری‌ها و انتقال ژن"
+    },
+    {
+      "src": "figures/lectures/ch06/fig_010.jpg",
+      "w": 1200,
+      "h": 658,
+      "topic": "ژنتیک باکتری‌ها و انتقال ژن"
+    },
+    {
+      "src": "figures/lectures/ch06/fig_011.jpg",
+      "w": 638,
+      "h": 479,
+      "topic": "ژنتیک باکتری‌ها و انتقال ژن"
+    },
+    {
+      "src": "figures/lectures/ch06/fig_012.jpg",
+      "w": 638,
+      "h": 479,
+      "topic": "ژنتیک باکتری‌ها و انتقال ژن"
+    },
+    {
+      "src": "figures/lectures/ch06/fig_013.jpg",
+      "w": 640,
+      "h": 480,
+      "topic": "ژنتیک باکتری‌ها و انتقال ژن"
+    },
+    {
+      "src": "figures/lectures/ch06/fig_014.jpg",
+      "w": 864,
+      "h": 720,
+      "topic": "ژنتیک باکتری‌ها و انتقال ژن"
+    },
+    {
+      "src": "figures/lectures/ch06/fig_015.jpg",
+      "w": 1200,
+      "h": 628,
+      "topic": "ژنتیک باکتری‌ها و انتقال ژن"
+    },
+    {
+      "src": "figures/lectures/ch06/fig_016.jpg",
+      "w": 490,
+      "h": 299,
+      "topic": "ژنتیک باکتری‌ها و انتقال ژن"
+    },
+    {
+      "src": "figures/lectures/ch06/fig_017.jpg",
+      "w": 657,
+      "h": 888,
+      "topic": "ژنتیک باکتری‌ها و انتقال ژن"
+    },
+    {
+      "src": "figures/lectures/ch06/fig_018.jpg",
+      "w": 1200,
+      "h": 1168,
+      "topic": "ژنتیک باکتری‌ها و انتقال ژن"
+    },
+    {
+      "src": "figures/lectures/ch06/fig_019.jpg",
+      "w": 1100,
+      "h": 1336,
+      "topic": "ژنتیک باکتری‌ها و انتقال ژن"
+    },
+    {
+      "src": "figures/lectures/ch06/fig_020.jpg",
+      "w": 410,
+      "h": 235,
+      "topic": "ژنتیک باکتری‌ها و انتقال ژن"
+    },
+    {
+      "src": "figures/lectures/ch06/fig_021.jpg",
+      "w": 728,
+      "h": 546,
+      "topic": "ژنتیک باکتری‌ها و انتقال ژن"
+    },
+    {
+      "src": "figures/lectures/ch06/fig_022.jpg",
+      "w": 1200,
+      "h": 459,
+      "topic": "ژنتیک باکتری‌ها و انتقال ژن"
+    },
+    {
+      "src": "figures/lectures/ch06/fig_023.jpg",
+      "w": 1200,
+      "h": 637,
+      "topic": "ژنتیک باکتری‌ها و انتقال ژن"
+    }
+  ],
+  "18": [
+    {
+      "src": "figures/lectures/ch18/fig_001.jpg",
+      "w": 1200,
+      "h": 377,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch18/fig_002.jpg",
+      "w": 1200,
+      "h": 377,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch18/fig_003.jpg",
+      "w": 363,
+      "h": 229,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch18/fig_004.jpg",
+      "w": 638,
+      "h": 479,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch18/fig_005.jpg",
+      "w": 362,
+      "h": 290,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch18/fig_006.jpg",
+      "w": 1117,
+      "h": 845,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch18/fig_007.jpg",
+      "w": 866,
+      "h": 642,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch18/fig_008.jpg",
+      "w": 1200,
+      "h": 900,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch18/fig_009.jpg",
+      "w": 1200,
+      "h": 658,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch18/fig_010.jpg",
+      "w": 1200,
+      "h": 576,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch18/fig_011.jpg",
+      "w": 1200,
+      "h": 575,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch18/fig_012.jpg",
+      "w": 863,
+      "h": 499,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch18/fig_013.jpg",
+      "w": 864,
+      "h": 800,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch18/fig_014.jpg",
+      "w": 1200,
+      "h": 786,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch18/fig_015.jpg",
+      "w": 1200,
+      "h": 900,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch18/fig_016.jpg",
+      "w": 1200,
+      "h": 756,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch18/fig_017.jpg",
+      "w": 400,
+      "h": 293,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch18/fig_018.jpg",
+      "w": 260,
+      "h": 256,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch18/fig_019.jpg",
+      "w": 790,
+      "h": 716,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch18/fig_020.jpg",
+      "w": 1092,
+      "h": 638,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch18/fig_021.jpg",
+      "w": 260,
+      "h": 260,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch18/fig_022.jpg",
+      "w": 384,
+      "h": 466,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch18/fig_023.jpg",
+      "w": 618,
+      "h": 287,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch18/fig_024.jpg",
+      "w": 464,
+      "h": 345,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch18/fig_025.jpg",
+      "w": 509,
+      "h": 377,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch18/fig_026.jpg",
+      "w": 460,
+      "h": 284,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch18/fig_027.jpg",
+      "w": 257,
+      "h": 376,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch18/fig_028.jpg",
+      "w": 1184,
+      "h": 532,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch18/fig_029.jpg",
+      "w": 815,
+      "h": 514,
+      "topic": ""
+    },
+    {
+      "src": "figures/lectures/ch18/fig_030.jpg",
+      "w": 554,
+      "h": 534,
+      "topic": ""
+    }
+  ]
+}

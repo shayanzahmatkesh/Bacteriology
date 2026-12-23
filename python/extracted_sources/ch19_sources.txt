@@ -1,0 +1,541 @@
+# EXTRACTED SOURCE BUNDLE — CHAPTER 19
+
+
+======================================================================
+## SLIDE SOURCE: Chlamydiaceae.pptx
+======================================================================
+--- Slide 1 ---
+Chlamydiaceae
+باکتریهای خانواده کلامیدیا
+[Notes Slide 1]: کلرامیدیا به طور مستقل قادر به تولید ATP نیستند و به جای آن، ATP را از سلول‌های میزبان جذب می‌کنند. این باکتری‌ها بخشی از متابولیسم تنفسی فعال دارند که به ترکیب آن با سنتز ATP وابسته است، اما ATP به طور عمده از طریق میزبان تأمین می‌شود.
+
+--- Slide 2 ---
+خانواده کلامیدیاسه
+خانواده کلامیدیاسه دارای دوجنس: کلامیدیا و کلامیدوفیلا
+کلامیدیا تراکوماتیس، کلامیدوفیلا پنومونیه (pneumoniae) و کلامیدوفیلا پسی تاسی (psittaci)
+اندازه بسیار کوچک، عبور از فیلترهای با قطر 0.45 میکرومتر
+عدم توانایی تولید ATP ، انگلهای داخل سلولی اجباری هستند
+پپتیدوگلیکان ندارد، ولی بدلایل زیر جزء باکتریها می باشد:
+شبیه گرم منفی ها غشا خارجی دارد
+همزمان DNA و RNA دارد
+ریبوزوم پروکاریوتی 70S دارد
+پروتئین، اسید نوکلئیک و لیپید خود را دارا می باشد
+به آنتی بیوتیکها حساس است
+[Notes Slide 2]: مقدار و تعداد دفعات تجویز دارو برحسب منطقه جغرافیایی و شدت تراخم متغیر است
+
+--- Slide 3 ---
+چرخه زندگی کلامیدیا ها
+چرخه تولید مثل مشترک بین کلامیدیاها
+ذره عفونی (EB) تمایل زیادی برای اتصال به سلول میزبان
+EB در داخل فاگوزوم در سیتوپلاسم باقی می ماند
+6-8 ساعت پس از ورود از لحاظ متابولیکی فعال شده و به اجسام شبکه ای (RB)تبدیل می شود و آنها از طریق تقسیم دوتایی تکثیر می یابند
+RB ها با رنگ آمیزی در داخل این واکوئل ها قابل مشاهده هستند که به آنها انکلوزیون (Inclusion) گفته می شود
+18-24 ساعت بعد RB به EB تبدیل و با پاره کردن سلول این EB های عفونی آزاد می شوند
+[Notes Slide 3]: If a woman contracts chlamydia, a build-up of scarring can block the fallopian tube and prevent fertilization.
+And since there are often no symptoms, it is highly transmittable. Most women are not aware that they have it, so it’s very important to get regularly tested
+Among women who have chlamydia, 1 in 10 will develop pelvic inflammatory disease (PID), which is the leading cause of infertility. While chlamydia alone does not always cause infertility, if can lead to fertility issues if not treated.
+
+--- Slide 4 ---
+کلامیدیا تراکوماتیس
+انسان میزبان طبیعی کلامیدیا تراکوماتیس
+براساس ”پروتئین غشا خارجی اصلی“ (MOMP) به سروتیپهای مختلفی تقسیم می شوند
+بیماری تراخم(trachoma) با سرووارهای A, B, B1و C در ارتباط است
+بیماری لنفوگرانولوم ونوروم (LGV) با سرووارهای L1-L3 ارتباط دارد
+بیماریهای منتقله از طریق تماس جنسی: سرووارهای D-K
+تعادل بین میزبان و انگل که منجر به طولانی شدن مدت زمان عفونت می شود
+
+--- Slide 5 ---
+بیماری تراخم (Trachoma)
+اندمیک در خاورمیانه، آفریقا وهند
+در مناطق اندمیک عفونت ابتدایی در اوائل کودکی اتفاق می افتد
+ریزش اشک، ترشح چرکی-موکوسی،پرخونی ملتحمه،
+بافت ملتحمه نرمال
+پیدایش فولیکول که رنگ پریده تر از بافتهای اطراف می باشد
+ضخیم شدن التهابی بافت ملتحمه که سبب مسدود شدن عروق موجود در ملتحمه می شود
+1
+2
+3
+[Notes Slide 5]: parrot fever) in birds.
+
+--- Slide 6 ---
+بیماری تراخم
+پیدایش اسکار در بخش داخلی ملتحمه
+مژه ها به سمت داخل چشم برمی گردند و کشیده شدن مژه روی قرنیه سبب آسیب می شود
+کدورت قرنیه روی مردمک
+هیچ علامت و نشانه ای از بیماری سیستمیک وجود ندارد
+[Notes Slide 6]: Fig. 3. Pulmonary lesions (A–D) and model of local immune response to Chlamydiae (E). Pulmonary lesions 4 days after experimental inoculation of a calf (A and B) and a mouse (C and D) with C. psittaci. Lesions in the calf (A) are characterized by fibrinopurulent exudate and foci of necrosis (N), whereas neutrophilic infiltrates predominate in the mouse (C). Numerous chlamydial inclusions (brown) are present in intra-lesional neutrophils and macrophages of calf (B) and mouse (D). A, C bars = 100 μm. B, D bars = 200 μm. In the model of local immune response to chlamydiae (E), infected alveolar epithelial cells secrete interleukin-8 (IL-8), which is a potent pro-inflammatory cytokine playing a key role in recruitment and activation of neutrophils. Neutrophils produce enzymes and reactive oxygen species to kill bacteria and provide the first line of defense against chlamydiae together with macrophages and dendritic cells (DCs). Binding of conserved pathogen-derived molecules by specific receptors on the cell surface of macrophages and DCs activates the production of pro-inflammatory cytokines and chemokines, which help to attract other effector cells to the site of infection. Chlamydia-activated DCs present bacteria-derived antigens to T cells and promote the differentiation of naive T cells to various subtypes of effector CD4+ and CD8+ T cells. CD4+ T helper 1 (Th1) cells secrete IFN-γ, which activates the anti-microbial activity of macrophages and helps B-cell production of chlamydia-specific antibodies, whereas Th2 cells provide help for B-cell production of antibodies.
+
+--- Slide 7 ---
+تشخیص آزمایشگاهی
+تراشه های ملتحمه برای رنگ آمیزی گیمسا، ید(به دلیل وجود گلیکوژن در انکلوزیون به رنگ قهوه ای در می آیند) و یا آنتی بادی فلوئورسنت استفاده می شوند و انکلوزیونهای سیتوپلاسمی مشاهده می شوند
+تراش ملتحمه به کشت سلول (McCoy) اضافه می گردد
+آنتی بادی اختصاصی هم در سرم و در ترشحات چشمی
+روش ایمونوفلورسانس حساس ترین روش برای نشان دادن این آنتی بادیها
+بدلیل داخل سلولی بودن ارگانیسم آنتی بادی نقشی در محافظت و ایمنی ندارد
+[Notes Slide 7]: The epidemiology of psittacosis and its manifestations in infected persons. Psittacosis is a zoonotic disease, and birds are the major source of infection. The pathogen, Chlamydophila psittaci, can infect multiple organs of the body and cause pneumonia, septic shock, and multiple-organ failure. The typical clinical symptoms include fever, headache, cough, and myalgia.
+
+--- Slide 8 ---
+اپیدمیولوژی، درمان و کنترل
+کنترل تراخم بستگی به سطح بهداشت و اقتصادی-اجتماعی جامعه دارد
+سولفانامید ها، اریترومایسین و تتراسایکلین ها
+باکتری می تواند در هنگام درمان و بعد از آن باقی بماند و بازگشت فعالیت داشته باشد
+واکسنهای آزمایشی نتایج رضایت بخشی نداشته اند
+
+--- Slide 9 ---
+کلامیدیا تراکوماتیس ، عفونتهای تناسلی و کنژنکتیویت انکلوزیونی
+ایجاد STD توسط سرولوژیک D-K در جوامع پیشرفته
+50% اورتریت های غیر گنوکوکی (NGU) در مردان یا سندرم اورتریت در زنان
+ایجاد نازایی در زنان
+می تواند علارغم بدون علامت بودن به شریک جنسی منتقل شود
+20%-50% نوزادان مادران آلوده، به عفونت مبتلا می شوند، از آنها 15-20% علائم چشمی (کونژنکتیویت انکلوزیونی نوزادان) ، 10-15% درگیری تنفسی
+بعلاوه کنژنکتیویت انکلوزیونی نیز ایجاد می نماید
+
+--- Slide 10 ---
+Causative agents of non-gonococcal urethritis
+
+--- Slide 12 ---
+تشخیص آزمایشگاهی
+کشت از ترشحات سرویکس (دهانه رحم)، بیوپسی لوله های رحمی،
+کشت در سلولهای McCoy
+پس از کشت ،بوسیله روش ایمونوفلورسانس مستقیم برای مشاهده انکلوزیونهای سیتوپلاسمی مورد بررسی قرار می گیرند
+کشتهای کلامیدیایی حساسیت 80% دارند
+سرولوژی:
+درعفونتهای مجاری تناسلی به دلیل میزان بالای آنتی ژن کلامیدیایی، آنتی بادیهای سرمی شایعتر از تراخم
+ایراد این روش، تیتر بالای آنتی بادی های ضد کلامیدیایی در جوامع با شیوع بالای این نوع عفونتها
+روشهای تکثیر اسید نوکلئیک
+
+--- Slide 13 ---
+درمان، اپیدمیولوژی و کنترل
+درمان هردو شریک جنسی و فرزندان آنها
+تتراسایکلین ها و اریترومایسین به صورت سیستمیک
+عفونتهای کلامیدیایی مجاری تناسلی و کنژنکتیویت انکلوزیونی بیماریهای منتقله از طریق جنسی
+کنترل بیماریهای STD وابسته به مقاربت های جنسی مطمئن و تشخیص و درمان زودهنگام افراد آلوده
+
+--- Slide 14 ---
+لنفوگرانولوم ونروم (LGV)
+بیماری منتقله از طریق جنسی
+توسط سرووارهای L1-L3 کلامیدیا تراکوماتیس
+1-4 هفته پس از ورود عامل عفونی، یک پاپول یا وزیکول کوچک در دستگاه تناسلی خارجی ظاهر می شود
+ممکن است زخم شده یا حتی بهبود یابد
+مدت کوتاهی پس از آن غدد لنفاوی ناحیه متورم و دردناک
+در مردان غدد اینگوینال بسیار شایع است، چرکی شده، تغییر رنگ پوست و تخلیه چرک
+در زنان غدد موجود در دهانه رحم بیشتر درگیر می شود
+انسداد مجاری لنفاوی می تواند سبب الفنتیازیس در آلت تناسلی مردانه یا آلت تناسلی زنانه شود
+
+--- Slide 15 ---
+تشخیص، درمان، کنترل
+تثبیت کمپلمان (CF) شایعترین روش شناسایی آنتی بادیها
+این تست 2-4 هفته پس از شروع بیماری مثبت می شود
+عفونتهای درمان نشده به فرم مزمن تبدیل شده و تا سالها در بدن باقی می ماند
+تجویز سولفانامیدها و تتراسایکلین ها نتایج خوبی دارد
+شیوع بالای LGV در مناطق گرمسیری
+دستگاه تناسلی و رکتوم افراد فاقد علائم بالینی بعنوان مخزن عمل می کند
+
+--- Slide 16 ---
+کلامیدوفیلا پنومونیه و عفونتهای تنفسی
+این باکتری نتها یک سرووار دارد
+عفونتهای ناشی از آن غالبا بدون علائم یا خفیف هستند
+نشانه یا علائم خاصی وجود ندارد که بتوان آن را از سایر عفونتهای ایجاد شده تمایز داد
+”پنومونی آتیپیک“ مشابه آنچه در مورد مایکوپلاسما پنومونیه ایجاد می شود، تشخیص اولیه بیماریست
+5-15% پنومونی های جوامع در افراد جوان ناشی از این باکتری است
+
+--- Slide 17 ---
+تشخیص آزمایشگاهی، درمان، اپیدمیولوژی
+تست میکروایمونوفلورسانس حساس ترین روش برای تشخیص عفونت کلامیدوفیلا پنومونیه است
+آزیترومایسین، داکسی سایکلین یا کلاریترومایسین به طور چشمگیری در درمان این عفونتها سودمند است
+باکتری از فرد به فرد از راه هوا منتقل می شود
+مطالعات صورت گرفته ارتباط بین عفونت با این باکتری و آترواسکلروز عروق کرونر ارتباط دارد
+
+--- Slide 18 ---
+کلامیدوفیلا پسی تاسی و پسیتاکوز
+واژه پسیتاکوز برای بیماری انسانی ناشی از کلامیدوفیلا پسی تاسی
+واژه بیماری ”اورنیتوز“ نیز توسط همین باکتری و در پرندگان ایجاد می شود
+باکتری از راه تنفسی وارد و در 2 هفته اول بیماری در خون قابل رد یابی است
+سبب ایجاد التهاب در ریه ها و
+ضایعات مشابه پنومونی های ویروسی و مایکوپلاسمایی
+
+--- Slide 20 ---
+علائم بالینی
+شروع ناگهانی، بیماری ای شبیه آنفولانزا یا پنومونی غیرباکتریال در فردی که با پرندگان در تماس بوده
+تب، بی حالی، بی اشتهایی، گلودرد و سردرد شدید
+ممکن است بیماری از این جلو تر نرود و بهبود یابد
+علائم اغلب مشابه آنفولانزا، پنومونی غیرباکتریال می باشد
+میزان مرگ و میر در موارد درمان نشده 20%
+
+--- Slide 22 ---
+تشخیص آزمایشگاهی، درمان
+تست سرولوژی میکروایمونوفلورسانس تست مناسبی برای نشان دادن افزایش تیتر آنتی بادی می باشد
+وجود علائم بالینی همراه با افزایش تیتر آنتی بادی دال بر تائید بیماریست
+روش های ملکولی چون PCR در نمونه های مختلف قابل انجام است
+ماکرولیدها و داکسی سایکلین سبب ریشه کنی عفونت های تنفسی در اغلب موارد می شوند
+بیشتر پرندگان در اوائل تولد به این باکتری آلوده می شوند
+باکتری به میزان زیاد در مدفوع پرنده دفع می شود و تنفس آن شایعترین راه انتقال به انسان
+کبوتر و طوطی از مهمترین منابع عفونت می باشند
+
+--- Slide 23 ---
+In general, birds with chlamydophilosis exhibit a decreased appetite, weight loss, lethargy, diarrhea, nasal or ocular discharge, a fluffed-up appearance, and breathing difficulties. C. psittaci may affect some or all of a bird's organ systems, most commonly the liver, spleen, respiratory tract, and digestive tract. Commonly, chlamydophilosis causes chronic respiratory (sneezing, coughing, runny eyes or nose) or gastrointestinal signs (diarrhea).
+
+======================================================================
+## SLIDE NOTES (all_slides_notes.txt): Chlamydiaceae.pptx
+======================================================================
+--- اسلاید 2 ---
+کلرامیدیا به طور مستقل قادر به تولید ATP نیستند و به جای آن، ATP را از سلول‌های میزبان جذب می‌کنند. این باکتری‌ها بخشی از متابولیسم تنفسی فعال دارند که به ترکیب آن با سنتز ATP وابسته است، اما ATP به طور عمده از طریق میزبان تأمین می‌شود.
+
+--- اسلاید 8 ---
+مقدار و تعداد دفعات تجویز دارو برحسب منطقه جغرافیایی و شدت تراخم متغیر است
+
+--- اسلاید 9 ---
+If a woman contracts chlamydia, a build-up of scarring can block the fallopian tube and prevent fertilization.
+And since there are often no symptoms, it is highly transmittable. Most women are not aware that they have it, so it’s very important to get regularly tested
+Among women who have chlamydia, 1 in 10 will develop pelvic inflammatory disease (PID), which is the leading cause of infertility. While chlamydia alone does not always cause infertility, if can lead to fertility issues if not treated.
+
+--- اسلاید 18 ---
+parrot fever) in birds.
+
+--- اسلاید 19 ---
+Fig. 3. Pulmonary lesions (A–D) and model of local immune response to Chlamydiae (E). Pulmonary lesions 4 days after experimental inoculation of a calf (A and B) and a mouse (C and D) with C. psittaci. Lesions in the calf (A) are characterized by fibrinopurulent exudate and foci of necrosis (N), whereas neutrophilic infiltrates predominate in the mouse (C). Numerous chlamydial inclusions (brown) are present in intra-lesional neutrophils and macrophages of calf (B) and mouse (D). A, C bars = 100 μm. B, D bars = 200 μm. In the model of local immune response to chlamydiae (E), infected alveolar epithelial cells secrete interleukin-8 (IL-8), which is a potent pro-inflammatory cytokine playing a key role in recruitment and activation of neutrophils. Neutrophils produce enzymes and reactive oxygen species to kill bacteria and provide the first line of defense against chlamydiae together with macrophages and dendritic cells (DCs). Binding of conserved pathogen-derived molecules by specific receptors on the cell surface of macrophages and DCs activates the production of pro-inflammatory cytokines and chemokines, which help to attract other effector cells to the site of infection. Chlamydia-activated DCs present bacteria-derived antigens to T cells and promote the differentiation of naive T cells to various subtypes of effector CD4+ and CD8+ T cells. CD4+ T helper 1 (Th1) cells secrete IFN-γ, which activates the anti-microbial activity of macrophages and helps B-cell production of chlamydia-specific antibodies, whereas Th2 cells provide help for B-cell production of antibodies.
+
+--- اسلاید 21 ---
+The epidemiology of psittacosis and its manifestations in infected persons. Psittacosis is a zoonotic disease, and birds are the major source of infection. The pathogen, Chlamydophila psittaci, can infect multiple organs of the body and cause pneumonia, septic shock, and multiple-organ failure. The typical clinical symptoms include fever, headache, cough, and myalgia.
+
+======================================================================
+## دوره 52: جلسه 13 باکتری‌شناسی.pdf (pages=(8, 10))
+======================================================================
+--- Page 8 ---
+جلسه
+ ٣١
+باکتری
+شناسی استاد پژند | گروه جزوه
+نو
+یسی دوره 
+ ٢٥
+پزشکی
+ 
+٧ 
+ 
+ کلامیدیاسه(chlamydiaceae)
+ 
+ما خانواده
+ای تحت عنوان کلامیدیاسه داریم که دو جنس دارد: کلامیدیا و کلامیدوفیلا.
+ 
+که از این دو جنس ما سه گونه 
+بالینی 
+با 
+نام
+های کلامیدیا تراکوماتیس، کلامیدوفیلا پنومونیه، کلامیدوفیلا پسی تاسی
+ 
+داریم. هنند مایکوپلاس
+ها توانایی عبور از فیلتر 
+۴۵۰
+ 
+ نانومتر را دارند. این باکتری به صورت انگل اجباری داخل سلولی می
+باشد. این باکتری پپتیدوگلیکان ندارد اما هنند 
+باکتر 
+ی
+های گرم منفی دارای غشای خارجی می
+باشد. 
+ 
+چرخه زندگی کلامیدیا
+ : 
+چرخه زندگی کلامیدیا نسبت به باکتری
+های دیگر متفاوت است. در ابتدا 
+ذره عفونی باکتری که نام آن EB
+ 
+ یاelementary body
+ می
+باشد
+ 
+اتصال 
+می
+یابد.
+ 
+در واقع EB
+ 
+ ذره آلوده
+کننده سلول می
+باشد
+ 
+و فرم غیرفعال باکتری 
+است.
+ 
+این ذره دارای متابولیسم حداقل می
+باشد
+ ، 
+سپس زمانی که از طریق 
+اندوسیتوز وارد سلول 
+و شمی
+د در واکوئل
+به RB
+ 
+ یاReticular body
+ 
+تبدیل می
+شود و وظیفه این جسم تکثیر می
+باشد. در واقع فرم فعال 
+باکتری RB
+ می
+باشد و با تکثیر خود اجسام انکلوزیونی را تشکیل می
+دهد. 
+سپس اجسام RB
+ به
+حدی از تکثیر خود که رسیدند تبدیل به EB
+ می
+شوند 
+و در نهایت EB
+ سلول را پاره کرده و خارج می
+شود. روند این چرخه کند است. 
+ 
+ کلامیدیا تراکوماتیس 
+) این گونه به علت متفاوت بودن پروتئین غشای خارجیmomp
+ ( یاmajor outer 
+membrane protein
+ 
+ دارای سروتایپ
+های مختلف می
+باشد. سروتایپ
+های A,B,B,١C
+ 
+در ارتباط با بیری تراخم می
+باشند. 
+ 
+سروتایپ 
+های Lتا ١L ٣
+در ارتباط با بیری لنفوگرانولوم ونوروم )LGV
+ ( می
+نباش
+د و جزو 
+STDها قرار می
+گیرد. در کنار آن سروتایپ
+های D تاK 
+ هم از طریق جنسی انتقال پیدا
+می
+کنند. چون مدت زمان تکثیر این باکتری طولانی است
+ ، 
+باعث تعادل بین میزبان و 
+باکتری شده و فرد خودش نسبت به وجود باکتری آگاه نیست و می
+تواند به صورت ناقل 
+عمل کند به همین علت این باکتری
+ها مخصوصا سروتایپ 
+های STD
+ ن آ
+قدرت آلودگی 
+بالایی دارند. سروتایپ
+های STD
+ چون عفونت
+های جدی ایجاد ی کنند
+ 
+مراجعه ک
+می 
+ .دن دار 
+ تراخم یاtrachoma
+ 
+این بیری در خاورمیانه، آفریقا و هند به صورت اندمیک می
+باشد. این بیری در 
+داخل چشم
+های افرادی که فقر بهداشتی دارند ایجاد می
+شود و راه انتقال آن 
+فیزیکی 
+ 
+می
+باشد.
+ 
+عفونت ابتدایی خود را در ملتحمه نشان می
+دهد و به صورت ریزش اشک، 
+ترشح چرکی موکوزی و پرخونی ملتحمه می
+باشد. سپس ملتحمه
+ 
+فولیکول 
+ 
+ایجاد می-
+ کند
+و در آخر ضخیم می
+شود و ملتحمه بر می
+گردد و با هر بار پلک زدن بیر، 
+مژه
+ها قرنیه را زخمی می
+کنند و بیر به سمت کوری می
+رود. 
+برای تشخیص این 
+بیری از تراشه
+های ملتحمه استفاده می
+کنیم.
+
+--- Page 9 ---
+جلسه
+ ٣١
+باکتری
+شناسی استاد پژند | گروه جزوه
+نو
+یسی دوره 
+ ٢٥
+پزشکی
+ 
+٨ 
+ 
+از 
+ونه
+ها 
+جهت 
+ 
+رنگ آم
+ ی زی گی
+مسا،
+ ی د 
+)به خاطر وجود گل 
+ی
+کوژن 
+ 
+در انکلوز
+ین 
+به رنگ قهوه
+ای 
+در م
+ یباد ی آنت ای ( ندیآی
+فلوروسنت 
+استفاده م
+ میکنی
+تا انکلوز
+ین
+ها مشخص بشوند. برا
+ی 
+کشت باکتر 
+ ی 
+از کشت سلول استفاده م
+ میکنی
+و چون ا
+ین 
+باکتر 
+ی 
+فقط در ملتحمه 
+ یباد ی آنت شودیم جادیا
+هم ضد آن ساخته 
+ . شودی
+برای درمان
+ 
+سولفانامید
+ها، اریترومایسین و تتراسایکلین را تجویز 
+می
+کنیم اما چون آنتی بیوتیک
+ها نفوذ خوبی به ملتحمه چشم 
+ندارند مگر با استفاده از قطره چشمی
+، 
+این بیری می
+تواند به 
+طور کامل ریشه کن نشود و فرد را دوباره مبتلا کند. را انتقال به 
+صورت فیزیکی 
+)دست، مگس( است.
+ 
+ 
+ 
+سروتایپ
+های D تاK : 
+این سویه
+ها در STD
+ نقش دارند
+ و 
+به طور معمول اورتریت می
+دهند. نحوه انتقال از طریق 
+متاس جنسی صورت می
+گیرد. اگر ترشحات جنسی به چشم برخورد کند می
+تواند کونژنکتیویت 
+ایجاد کند. )کنژنکتیویت انکلوزیونی(
+ 
+این عفونت
+ها از طریق تولید زخم در لوله 
+فالوپ زنان می 
+نتوان
+د نازایی 
+ایجاد کن
+ن
+د اما به صورت برگشت پذیر می
+نباش
+د یعنی با درمان عفونت، 
+فرد دوباره توانایی بارداری را دارد. از نظر تشخیصی هنند بیری
+ 
+تراخم 
+است با این تفاوت که آنتی بادی در ترشحات دیده می
+شود.
+ 
+یکی از 
+راه
+های خوب تشخیصی PCR
+ 
+ است زیرا بین این باکتری و نایسریا گونوره
+نیز افتراق ایجاد می
+کند. دلیل افتراق به خاطر این است که کسانی که 
+دچار سوزاک می
+شوند به طور عمده دچار عفونت کلامیدیایی نیز می-
+ .شوند. خود فرد، شریک جنسی و حتی فرزندان نیز، نیازمند درمان هستند
+ 
+ 
+ 
+) لنفوگرانولوم ونورومLGV
+( : 
+این حالت نسبت به حالت
+های دیگر جدی
+تر می باشد. یک تا چهار هفته بعد از 
+متاس جنسی با فرد آلوده
+، باکتری از طریق مجاری تناسلی وارد
+ 
+گره بافت پوست 
+شده و یک سری وزیکول تناسلی ایجاد می
+کند و سپس زخم می
+شوند. و در آخر 
+غدد لنفاوی اینگوینال را متورم
+ و 
+چرکی
+می 
+ کند
+و تغییر رنگ در سطح پوست 
+می
+دهد. در آقایون علائم به صورت تیپیک ولی در خانم
+ها به 
+خاطر 
+درگیری غدد 
+اطراف 
+دهانه رحم به صورت آتیپیک می
+باشد. این عفونت در صورت درمان 
+نشدن می
+تواند به صورت مزمن در بیاید.
+
+--- Page 10 ---
+جلسه
+ ٣١
+باکتری
+شناسی استاد پژند | گروه جزوه
+نو
+یسی دوره 
+ ٢٥
+پزشکی
+ 
+٩ 
+ 
+کلامیدوفیلا پنومونیه
+ : 
+عامل پنومونی آتیپیک می
+باشد و علائم خاصی ندارد. افرادی که 
+ت
+ست سرولوژیک مثبت
+ د دارن 
+آترواسکلروز عروق کرونر دارند. 
+این باکتری 
+به صورت تنفسی انتقال پیدا می
+ کند. 
+کلامیدوفیلا پسی تاسی
+ : 
+به صورت زئونوز بوده و افرادی که پرنده مخصوصا طوطی پرورش می
+دهند درگیر می
+شوند. عامل بیری پسیتاکوز بوده و در 
+پرندگان خود را به صورت درگیری تنفسی نشان می
+دهد. نحوه انتقال به این صورت است که پرنده زمانی که گرد و غبار ایجاد 
+می
+کند باکتری که در مدفوع پرنده بوده در هوا پخش شده و در صورت استنشاق باعث پنومونی
+های مشابه ویروسی و 
+مایکوپلاسیی می
+شود. 
+ 
+از طریق PCR
+ بیری
+ 
+را می
+توان تشخیص داد.

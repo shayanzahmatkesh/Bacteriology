@@ -1,0 +1,758 @@
+[
+  {
+    "id": "m15-op-1",
+    "source": "olumpaye",
+    "sectionId": "ch15-s2",
+    "stemFa": "کدام محیط کشت اختصاصی برای جداسازی Vibrio cholerae از نمونه مدفوع اسهالی (با نمای آب برنجی / Rice-water stool*) به کار می‌رود و کلونی آن چه رنگی است؟ (پزشکی اسفند ۹۳، ۹۵، ۹۸؛ دندانپزشکی اسفند ۹۹ و شهریور ۹۸)",
+    "stemEn": "Which selective medium is used to isolate Vibrio cholerae from rice-water stool, and what is the colony color?",
+    "options": [
+      {
+        "fa": "محیط تایر–مارتین — بی‌رنگ",
+        "en": "Thayer-Martin; colorless"
+      },
+      {
+        "fa": "محیط TCBS (تیوسولفات–سیترات–بایل سالت–ساکارز آگار) — کلونی زرد",
+        "en": "TCBS agar; yellow colonies"
+      },
+      {
+        "fa": "محیط اسکیرو — خاکستری",
+        "en": "Skirrow; gray"
+      },
+      {
+        "fa": "محیط BCYE — سفید",
+        "en": "BCYE; white"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «محیط TCBS (تیوسولفات–سیترات–بایل سالت–ساکارز آگار) — کلونی زرد»\nتحلیل علمی: آگار TCBS محیط انتخابی و افتراقی استاندارد ویبریوها است؛ نمک‌های صفراوی رشد گرم‌مثبت‌ها و بسیاری از انتروباکتریاسه‌ها را مهار می‌کنند و تخمیر ساکارز با تغییر رنگ شناساگر، کلونی را زرد می‌کند. ویبریو کلرا ساکارز را تخمیر می‌کند و پس از حدود ۱۸ ساعت در $37^\\circ\\mathrm{C}$ کلونی‌های زرد، گرد، صاف و محدب می‌سازد، در حالی که V. parahaemolyticus و V. vulnificus با ساکارز منفی کلونی سبز می‌دهند. مدفوع آب‌برنجی بیمار سرشار از ویبریو است و پیش از کشت می‌تواند ۶ تا ۸ ساعت در آب پپتونه قلیایی با $pH$ حدود ۸٫۶ غنی‌سازی شود.\nرد سایر گزینه‌ها:\nالف) «محیط تایر–مارتین — بی‌رنگ» — تایر–مارتین محیط انتخابی نایسریا (گونوکوک و مننگوکوک) است و برای ویبریو کاربرد ندارد.\nج) «محیط اسکیرو — خاکستری» — اسکیرو محیط انتخابی کمپیلوباکتر با آنتی‌بیوتیک‌های وانکومایسین، پلی‌میکسین B و تری‌متوپریم است که در اتمسفر میکروآئروفیل و دمای $42^\\circ\\mathrm{C}$ انکوبه می‌شود.\nد) «محیط BCYE — سفید» — BCYE (آگار مخمری زغالی بافرشده) محیط اختصاصی لژیونلا با نیاز به سیستئین و آهن است و نه ویبریو.",
+    "rationaleEn": "TCBS is the selective differential medium for vibrios: sucrose-fermenting V. cholerae forms yellow colonies, whereas sucrose-negative V. parahaemolyticus and V. vulnificus appear green. Thayer-Martin is for Neisseria, Skirrow for Campylobacter, and BCYE for Legionella."
+  },
+  {
+    "id": "m15-op-2",
+    "source": "olumpaye",
+    "sectionId": "ch15-s2",
+    "stemFa": "پاتوژنز Vibrio cholerae توسط اگزوتوکسینی اعمال می‌شود که با اتصال به گیرنده $GM_1$ موجب افزایش کدام آنزیم و پیام‌رسان ثانویه در سلول‌های مخاطی روده می‌گردد؟ (علوم پایه پزشکی اسفند ۹۹ و شهریور ۱۴۰۰ – کشوری)",
+    "stemEn": "Cholera toxin binds $GM_1$ ganglioside receptors and activates which enzyme and second messenger?",
+    "options": [
+      {
+        "fa": "گوانیلات سیکلاز — cGMP",
+        "en": "Guanylate cyclase; cGMP"
+      },
+      {
+        "fa": "آدنیلات سیکلاز — cAMP",
+        "en": "Adenylate cyclase; cAMP"
+      },
+      {
+        "fa": "پروتئین کیناز C — IP3",
+        "en": "PKC; IP3"
+      },
+      {
+        "fa": "فاکتور طویل‌کننده EF-2 — مهار پروتئین‌سازی",
+        "en": "EF-2; protein synthesis inhibition"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «آدنیلات سیکلاز — cAMP»\nتحلیل علمی: توکسین وبا از زیرواحد A و پنتامر $B_5$ ساخته می‌شود؛ زیرواحدهای B به گانگلیوزید $GM_1$ غشای رأسی انتروسیت‌ها متصل می‌شوند و زیرواحد $A_1$ پس از ورود، $ADP$-ریبوزیلاسیون $G_{s\\alpha}$ را انجام می‌دهد. این تغییر فعالیت ذاتی $GTPase$ را مهار می‌کند، $G_{s\\alpha}$ را در حالت فعال دائمی قفل کرده و آدنیلات سیکلاز را مداوم تحریک می‌کند تا $ATP$ به $cAMP$ تبدیل شود. افزایش $cAMP$ پروتئین کیناز A را فعال می‌کند، کانال $CFTR$ را فسفریله می‌کند و سبب ترشح عظیم $Cl^-$ به لومن و مهار جذب $NaCl$ و در نتیجه اسهال ترشحی آبکی می‌شود.\nرد سایر گزینه‌ها:\nالف) «گوانیلات سیکلاز — cGMP» — مسیر $cGMP$ مربوط به توکسین حساس به حرارت (STa) اشریشیاکلی انتروتوکسیژنیک است که گوانیلات سیکلاز را فعال می‌کند، نه توکسین وبا.\nج) «پروتئین کیناز C — IP3» — $IP_3$ از شکست $PIP_2$ توسط فسفولیپاز C پدید می‌آید و $PKC$ را فعال می‌کند؛ توکسین وبا این مسیر را فعال نمی‌کند.\nد) «فاکتور طویل‌کننده EF-2 — مهار پروتئین‌سازی» — این مکانیسم توکسین دیفتری است که $EF-2$ را $ADP$-ریبوزیله می‌کند و سنتز پروتئین را مهار می‌کند.",
+    "rationaleEn": "Cholera toxin binds GM1 via its B subunits; A1 ADP-ribosylates Gs-alpha, locking it active, so adenylate cyclase is permanently stimulated and cAMP rises, driving CFTR-mediated chloride secretion and watery diarrhea. The STa/guanylate cyclase, IP3/PKC and diphtheria toxin EF-2 pathways belong to other toxins."
+  },
+  {
+    "id": "m15-op-3",
+    "source": "olumpaye",
+    "sectionId": "ch15-s2",
+    "stemFa": "فقدان قند KDO (Ketodeoxyoctanoic acid) در ساختمان دیواره سلولی کدام جنس باکتریایی مشاهده می‌شود؟ (علوم پایه دندانپزشکی شهریور ۱۴۰۰ – کشوری)",
+    "stemEn": "Absence of KDO (ketodeoxyoctanoic acid) in the outer membrane LPS is characteristic of which genus?",
+    "options": [
+      {
+        "fa": "ویبریو (Vibrio)",
+        "en": "Vibrio"
+      },
+      {
+        "fa": "شیگلا",
+        "en": "Shigella"
+      },
+      {
+        "fa": "سالمونلا",
+        "en": "Salmonella"
+      },
+      {
+        "fa": "کلبسیلا",
+        "en": "Klebsiella"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «ویبریو (Vibrio)»\nتحلیل علمی: کتودئوکسی‌اکتونوئیک اسید ($KDO$) قند هشت‌کربنه کلیدی هسته لیپوپلی‌ساکارید در اغلب باکتری‌های گرم‌منفی است و در اتصال LPS به غشای خارجی نقش دارد. در ویبریوها LPS فاقد $KDO$ است و این ویژگی ساختاری، همراه با اکسیداز مثبت و حساسیت به $O/129$، آن را از انتروباکتریاسه‌ها متمایز می‌کند. شیگلا، سالمونلا و کلبسیلا همگی از راسته Enterobacterales هستند و LPS آن‌ها هسته متعارف حاوی $KDO$ دارد. بنابراین تنها جنس ویبریو است که فقدان $KDO$ در آن مطرح می‌شود.\nرد سایر گزینه‌ها:\nب) «شیگلا» — شیگلا باسیل گرم‌منفی غیرمتحرک از انتروباکتریاسه است و هسته LPS آن حاوی $KDO$ است.\nج) «سالمونلا» — سالمونلا نیز انتروباکتریاسه و دارای LPS استاندارد با $KDO$ است.\nد) «کلبسیلا» — کلبسیلا با کپسول پلی‌ساکاریدی بزرگ شناخته می‌شود و LPS آن $KDO$ دارد.",
+    "rationaleEn": "Vibrio LPS lacks KDO, a core sugar otherwise typical of Gram-negative LPS; Shigella, Salmonella and Klebsiella are Enterobacterales whose LPS contains KDO."
+  },
+  {
+    "id": "m15-op-4",
+    "source": "olumpaye",
+    "sectionId": "ch15-s3",
+    "stemFa": "مهم‌ترین اقدام اولیه در بیماران مبتلا به وبا کدام است؟ و کدام باکتری عامل عفونت پیشرونده زخم با تاول، سلولیت و میوزیت نکروزان پس از تماس با آب دریاست؟ (پزشکی شهریور ۹۸ و ۹۷ – زنجان، اهواز، شهید بهشتی)",
+    "stemEn": "What is the #1 initial priority in cholera, and which Vibrio causes rapidly progressive bullous wound infection/myositis after seawater exposure?",
+    "options": [
+      {
+        "fa": "تجویز آنتی‌بیوتیک — V. cholerae O1",
+        "en": "Antibiotics; V. cholerae O1"
+      },
+      {
+        "fa": "جبران آب و الکترولیت‌ها — Vibrio vulnificus*",
+        "en": "Fluid and electrolyte replacement; Vibrio vulnificus*"
+      },
+      {
+        "fa": "تجویز آنتی‌توکسین — V. parahaemolyticus",
+        "en": "Antitoxin; V. parahaemolyticus"
+      },
+      {
+        "fa": "واکسیناسیون — V. mimicus",
+        "en": "Vaccination; V. mimicus"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «جبران آب و الکترولیت‌ها — Vibrio vulnificus*»\nتحلیل علمی: در وبا اسهال ترشحی حجیم می‌تواند تا ۱ لیتر در ساعت آب و الکترولیت دفع کند؛ بنابراین نخستین اقدام، جبران فوری مایع با ORS یا رینگر لاکتات وریدی است که به‌تنهایی مرگ‌ومیر را از ۲۵ تا ۵۰ درصد به کمتر از ۱ درصد می‌رساند. Vibrio vulnificus خطرناک‌ترین ویبریوی غیر وبایی است و پس از تماس زخم با آب دریا (یا صدف خام در بیمار سیروتیک) تاول‌های هموراژیک، سلولیت، فاشئیت و میوزیت نکروزان پیشرونده ایجاد می‌کند و درمان فوری آن داکسی‌سایکلین با سفتازیدیم به‌همراه دبریدمان جراحی است. شوک در وبا هیپوولمیک است و نه سپتیک، زیرا باکتری و توکسین آن وارد جریان خون نمی‌شوند.\nرد سایر گزینه‌ها:\nالف) «تجویز آنتی‌بیوتیک — V. cholerae O1» — آنتی‌بیوتیک فقط کمکی است و جایگزین مایع‌درمانی نیست؛ O1 هم عامل وبا با اسهال آبکی است، نه عامل عفونت زخم نکروزان.\nج) «تجویز آنتی‌توکسین — V. parahaemolyticus» — آنتی‌توکسین در درمان وبا به کار نمی‌رود؛ V. parahaemolyticus پس از غذای دریایی گاستروانتریت خودمحدودشونده می‌دهد و عامل عفونت زخم پیشرونده نیست.\nد) «واکسیناسیون — V. mimicus» — واکسن اقدام پیشگیرانه است و نه درمان حاد؛ V. mimicus هم عامل کلاسیک عفونت زخم نکروزان نیست.",
+    "rationaleEn": "Fluid and electrolyte replacement is the life-saving first step in cholera; V. vulnificus causes progressive wound infection with hemorrhagic bullae, cellulitis and necrotizing myositis after seawater contact. Antibiotics are adjunctive, antitoxin is not used, and vaccination is preventive."
+  },
+  {
+    "id": "m15-op-5",
+    "source": "olumpaye",
+    "sectionId": "ch15-s4",
+    "stemFa": "کدام باکتری گرم منفی و میکروآئروفیل در لام مستقیم با نمای بال مرغ دریایی (Gull-wing) دیده شده، در دمای ۴۲°C (محیط ۵٪ $O_2$ و ۱۰٪ $CO_2$) رشد می‌کند و مهم‌ترین عامل عفونی سندرم گیلن–باره (GBS) است؟ (پزشکی و دندانپزشکی شهریور ۹۴ تا ۹۷ – کشوری، تهران، مشهد، شیراز، کرمان، اهواز)",
+    "stemEn": "Which microaerophilic Gram-negative rod shows gull-wing morphology, grows at 42°C (5% $O_2$, 10% $CO_2$), and is linked to Guillain-Barré syndrome (GBS)?",
+    "options": [
+      {
+        "fa": "هلیکوباکتر پیلوری",
+        "en": "H. pylori"
+      },
+      {
+        "fa": "کمپیلوباکتر ژژونی (Campylobacter jejuni)",
+        "en": "Campylobacter jejuni"
+      },
+      {
+        "fa": "ویبریو کلرا",
+        "en": "V. cholerae"
+      },
+      {
+        "fa": "سالمونلا تیفی",
+        "en": "S. typhi"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «کمپیلوباکتر ژژونی (Campylobacter jejuni)»\nتحلیل علمی: کمپیلوباکتر ژژونی باسیل گرم‌منفی باریک و خمیده با نمای بال مرغ دریایی، تک تاژک قطبی، میکروآئروفیل ($5\\%\\ O_2$، $10\\%\\ CO_2$، $85\\%\\ N_2$) و گرمادوست با رشد بهینه در $42^\\circ\\mathrm{C}$ است؛ اکسیداز و کاتالاز مثبت، اوره‌آز منفی و هیپورات مثبت دارد. این باکتری مهم‌ترین عامل عفونی شناخته‌شده سندرم گیلن–باره است، به‌گونه‌ای که ۲۰ تا ۴۰ درصد بیماران GBS سابقه عفونت در ۱ تا ۳ هفته پیش دارند و مکانیسم آن تشابه مولکولی اپی‌توپ‌های LOS با گانگلیوزید $GM_1$ غلاف میلین و آکسولم اعصاب محیطی است. کشت آن روی محیط اسکیرو در اتمسفر میکروآئروفیل و دمای $42^\\circ\\mathrm{C}$ انجام می‌شود و اسهال خونی التهابی حاوی PMN و RBC می‌دهد.\nرد سایر گزینه‌ها:\nالف) «هلیکوباکتر پیلوری» — مارپیچی با دسته تاژک‌های قطبی غلاف‌دار، اوره‌آز بسیار قوی مثبت، رشد در $37^\\circ\\mathrm{C}$ و بدون رشد در $42^\\circ\\mathrm{C}$ است و به گاستریت، زخم و لنفوم MALT مرتبط است، نه GBS.\nج) «ویبریو کلرا» — بی‌هوازی اختیاری قلیادوست با تک تاژک قطبی غلاف‌دار و فاقد $KDO$ است و عامل وبا است، نه گیلن–باره.\nد) «سالمونلا تیفی» — باسیل راست انتروباکتریاسه‌ای با تاژک‌های پریتریش و بی‌هوازی اختیاری است که تب روده‌ای می‌دهد و نه GBS.",
+    "rationaleEn": "C. jejuni is the microaerophilic, 42 °C-growing, gull-wing-shaped organism and the leading infectious trigger of Guillain-Barre syndrome via LOS/GM1 molecular mimicry. H. pylori, V. cholerae and S. Typhi do not match these features."
+  },
+  {
+    "id": "m15-op-6",
+    "source": "olumpaye",
+    "sectionId": "ch15-s4",
+    "stemFa": "کدام گونه کمپیلوباکتر دارای پروتئین (کپسول) S است، علائم شبه آپاندیسیت ایجاد نمی‌کند و در افراد دچار نقص ایمنی عامل اصلی باکتریمی، سپتی‌سمی و عفونت‌های داخل عروقی است؟ (پزشکی اسفند ۹۳، ۹۶، ۹۷ و دندانپزشکی شهریور ۹۸ و ۱۴۰۰ – اصفهان، تبریز، کرمان، مشهد)",
+    "stemEn": "Which Campylobacter species possesses an S-layer protein, does NOT cause pseudoappendicitis, and causes bacteremia and endovascular infections in immunocompromised hosts?",
+    "options": [
+      {
+        "fa": "Campylobacter jejuni",
+        "en": "C. jejuni"
+      },
+      {
+        "fa": "Campylobacter coli",
+        "en": "C. coli"
+      },
+      {
+        "fa": "Campylobacter fetus",
+        "en": "C. fetus"
+      },
+      {
+        "fa": "Campylobacter lari",
+        "en": "C. lari"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «Campylobacter fetus»\nتحلیل علمی: کمپیلوباکتر فتوس لایه پروتئین سطحی S دارد که ساختاری شبه‌کپسولی، ضدفاگوسیتی و مقاوم به باکتریکشی سرم و کمپلمان ایجاد می‌کند و عبور از جدار عروق را ممکن می‌سازد. این گونه در ۲۵ تا ۳۷ درجه سلسیوس رشد می‌کند و در $42^\\circ\\mathrm{C}$ رشد نمی‌کند، توسط سفالوتین محیط‌های انتخابی مهار می‌شود و برخلاف C. jejuni آپاندیسیت کاذب ایجاد نمی‌کند. در سالمندان، نقص ایمنی و سیروز، عامل باکتریمی، سپتیسمی، ترومبوفلبیت عفونی، عفونت گرافت عروقی، اندوکاردیت و سقط عفونی است.\nرد سایر گزینه‌ها:\nالف) «Campylobacter jejuni» — هیپورات مثبت است، در $42^\\circ\\mathrm{C}$ رشد می‌کند، آپاندیسیت کاذب و GBS می‌دهد و پروتئین S ندارد.\nب) «Campylobacter coli» — بالینی شبیه C. jejuni است، هیپورات منفی دارد و عفونت داخل عروقی مزمن نمی‌سازد.\nد) «Campylobacter lari» — گونه‌ای پرنده‌مرتبط و مقاوم به نالیدیکسیک اسید است و پروتئین S و الگوی تهاجم عروقی C. fetus را ندارد.",
+    "rationaleEn": "C. fetus is the species with an S-layer capsule-like protein, growth at 25-37 °C but not 42 °C, no pseudoappendicitis, and a propensity for bacteremia, septic thrombophlebitis and vascular graft infection in immunocompromised hosts."
+  },
+  {
+    "id": "m15-op-7",
+    "source": "olumpaye",
+    "sectionId": "ch15-s5",
+    "stemFa": "عفونت مزمن با Helicobacter pylori عامل ایجاد زخم دئودنوم و گاستریت مزمن بوده و خطر بروز کدام دو بدخیمی را افزایش می‌دهد؟ (و با کدام بیماری ارتباطی ندارد؟) (پزشکی و دندانپزشکی شهریور ۹۴ و ۹۵ – همدان، تهران، مشهد)",
+    "stemEn": "Chronic H. pylori infection causes duodenal ulcers and increases the risk of which malignancies (while having NO link to lung infection or food poisoning)?",
+    "options": [
+      {
+        "fa": "آدنوکارسینومای معده و لنفومای MALT — ارتباطی با عفونت ریوی و مسمومیت غذایی ندارد",
+        "en": "Gastric adenocarcinoma and MALT lymphoma"
+      },
+      {
+        "fa": "کارسینوم سلول سنگفرشی ریه — ارتباطی با زخم معده ندارد",
+        "en": "Lung SCC"
+      },
+      {
+        "fa": "لوسمی حاد میلوئیدی — ارتباطی با گاستریت ندارد",
+        "en": "AML"
+      },
+      {
+        "fa": "هپاتوسلولار کارسینوما — ارتباطی با زخم دوازدهه ندارد",
+        "en": "HCC"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «آدنوکارسینومای معده و لنفومای MALT — ارتباطی با عفونت ریوی و مسمومیت غذایی ندارد»\nتحلیل علمی: H. pylori کارسینوژن گروه I است و عامل گاستریت مزمن فعال، حدود ۹۰ درصد زخم‌های دوازدهه و ۵۰ تا ۸۰ درصد زخم‌های معده است و با آدنوکارسینومای معده و لنفومای MALT سلول B مرتبط است که در مراحل اولیه می‌تواند با ریشه‌کنی آنتی‌بیوتیکی پسرفت کند. این باکتری عامل مسمومیت غذایی یا عفونت ریوی نیست و بیماری آن محدود به معده و بافت لنفوئیدی مخاطی است. بنابراین گزینه A هم بدخیمی‌های درست را ذکر کرده و هم رابطه منفی درست را.\nرد سایر گزینه‌ها:\nب) «کارسینوم سلول سنگفرشی ریه — ارتباطی با زخم معده ندارد» — بخش دوم نادرست است، چون H. pylori به‌طور وثیق با زخم پپتیک همراه است؛ کارسینوم سنگفرشی ریه نیز بدخیمی مرتبط با H. pylori نیست.\nج) «لوسمی حاد میلوئیدی — ارتباطی با گاستریت ندارد» — H. pylori عامل گاستریت مزمن است، پس ادعای عدم ارتباط غلط است؛ AML هم عارضه شناخته‌شده آن نیست.\nد) «هپاتوسلولار کارسینوما — ارتباطی با زخم دوازدهه ندارد» — H. pylori در ۹۰ درصد زخم‌های دوازدهه حضور دارد و HCC سرطان کبد است و نه عارضه H. pylori.",
+    "rationaleEn": "H. pylori causes chronic gastritis, duodenal and gastric ulcer, gastric adenocarcinoma and MALT lymphoma, but not food poisoning or lung infection. Options B-D each pair an unrelated malignancy with a false claim of no association."
+  },
+  {
+    "id": "m15-op-8",
+    "source": "olumpaye",
+    "sectionId": "ch15-s5",
+    "stemFa": "در مورد فاکتورهای ویرولانس و بقا در Helicobacter pylori، کدام گزینه نادرست است؟ (پزشکی و دندانپزشکی شهریور ۹۸ و ۱۴۰۰ – اصفهان، همدان، اهواز، کشوری)",
+    "stemEn": "Which statement about H. pylori virulence and survival is FALSE?",
+    "options": [
+      {
+        "fa": "آنزیم اوره‌آز با تولید آمونیاک محیط اطراف باکتری را قلیایی می‌کند",
+        "en": "Urease neutralizes local acid"
+      },
+      {
+        "fa": "ژن‌های CagA و VacA در آسیب اپی‌تلیال و سرطان‌زایی نقش دارند",
+        "en": "CagA and VacA drive epithelial damage"
+      },
+      {
+        "fa": "حساس به pH اسیدی خالص معده است (به کمک اوره‌آز و موسیناز زنده می‌ماند)",
+        "en": "Sensitive to pure gastric acid (protected by urease & mucinase)"
+      },
+      {
+        "fa": "دارای کپسول پلی‌ساکاریدی ضخیم است",
+        "en": "Possesses a thick polysaccharide capsule"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «دارای کپسول پلی‌ساکاریدی ضخیم است»\nتحلیل علمی: H. pylori فاقد کپسول است و ساختار سطحی آن LPS، تاژک و پروتئین‌های چسبان است؛ بنابراین جمله «کپسول پلی‌ساکاریدی ضخیم» نادرست است و پاسخ سؤال محسوب می‌شود. اوره‌آز اوره را به آمونیاک و $CO_2$ می‌شکند و با ابر قلیایی موضعی اسید را خنثی می‌کند. CagA (تزریق‌شده با T4SS) و VacA (سایتوتوکسین واکوئل‌ساز) در آسیب اپیتلیال، التهاب مزمن و سرطان‌زایی نقش دارند. باکتری اسیدوفیل نیست ($pH$ بهینه ۶ تا ۷) و در اسید خالص معده دوام نمی‌آورد، بلکه با اوره‌آز و موسیناز در عمق موکوس زنده می‌ماند.\nرد سایر گزینه‌ها:\nالف) «آنزیم اوره‌آز با تولید آمونیاک محیط اطراف باکتری را قلیایی می‌کند» — جمله درست است و نمی‌تواند پاسخ «نادرست» باشد.\nب) «ژن‌های CagA و VacA در آسیب اپی‌تلیال و سرطان‌زایی نقش دارند» — درست است؛ CagA با T4SS وارد سلول می‌شود و IL-8 را تحریک می‌کند و VacA واکوئل و آپوپتوز ایجاد می‌کند.\nج) «حساس به pH اسیدی خالص معده است (به کمک اوره‌آز و موسیناز زنده می‌ماند)» — درست است؛ باکتری در $pH$ بسیار پایین رشد نمی‌کند و در عمق موکوس با $pH$ نزدیک خنثی مستقر می‌شود.",
+    "rationaleEn": "H. pylori is non-capsulated, so D is the false statement. Urease neutralizes acid via ammonia, CagA/VacA drive epithelial injury and carcinogenesis, and the organism is not acidophilic but survives in mucus using urease and mucinase."
+  },
+  {
+    "id": "m15-op-9",
+    "source": "olumpaye",
+    "sectionId": "ch15-s5",
+    "stemFa": "برای تشخیص ضایعات پاتولوژیک Helicobacter pylori کدام نمونه تهاجمی و کدام تست غیرتهاجمی کاربرد دارند، و کدام گزینه در تشخیص جایگاهی ندارد؟ (پزشکی و دندانپزشکی شهریور ۹۸ و ۱۴۰۰ – آزاد، کشوری)",
+    "stemEn": "Which invasive and non-invasive samples/tests diagnose H. pylori, and which is NOT used?",
+    "options": [
+      {
+        "fa": "بیوپسی مخاط معده و تست تنفسی اوره ($^{13}C$) — بیوپسی غدد لنفاوی برای بررسی گرانولوم",
+        "en": "Gastric mucosal biopsy & Urea Breath Test — lymph node biopsy for granulomas is NOT used"
+      },
+      {
+        "fa": "کشت خون — تست آنتی‌ژن مدفوعی",
+        "en": "Blood culture; stool antigen"
+      },
+      {
+        "fa": "کشت ادرار — سرولوژی",
+        "en": "Urine culture; serology"
+      },
+      {
+        "fa": "اسمیر خلط — تست CLO",
+        "en": "Sputum smear; CLO test"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «بیوپسی مخاط معده و تست تنفسی اوره ($^{13}C$) — بیوپسی غدد لنفاوی برای بررسی گرانولوم»\nتحلیل علمی: تشخیص H. pylori یا تهاجمی است (آندوسکوپی و بیوپسی مخاط معده برای هیستوپاتولوژی به‌عنوان گلد استاندارد، تست سریع اوره‌آز CLO و کشت ۳ تا ۵ روزه میکروآئروفیل) یا غیرتهاجمی (تست تنفسی اوره $^{13}C$، آنتی‌ژن مدفوعی و سرولوژی IgG). در گزینه A، بیوپسی مخاط معده نمونه تهاجمی و تست تنفسی اوره $^{13}C$ روش غیرتهاجمی صحیحی است، اما بیوپسی غدد لنفاوی برای بررسی گرانولوم هیچ جایگاهی در تشخیص این عفونت ندارد و به سارکوئیدوز یا سل گره‌های لنفاوی تعلق دارد. H. pylori در مخاط معده مستقر است و درگیری گرانولوماتوز غدد لنفاوی از ویژگی‌های آن نیست.\nرد سایر گزینه‌ها:\nب) «کشت خون — تست آنتی‌ژن مدفوعی» — آنتی‌ژن مدفوعی معتبر است، اما کشت خون روش تشخیصی H. pylori نیست، چون عفونت موضعی مخاط معده است و باکتریمی روتین ندارد.\nج) «کشت ادرار — سرولوژی» — کشت ادرار جایگاهی ندارد؛ سرولوژی IgG غیرتهاجمی است ولی فقط کاربرد اپیدمیولوژیک دارد و عفونت فعال را از گذشته افتراق نمی‌دهد.\nد) «اسمیر خلط — تست CLO» — اسمیر خلط بی‌ارزش است چون باکتری ساکن معده است؛ CLO در عوض روی بیوپسی معده انجام می‌شود.",
+    "rationaleEn": "Invasive diagnosis uses gastric mucosal biopsy (histology, CLO, culture); non-invasive tests are 13C-urea breath test, stool antigen and serology. Lymph node biopsy for granulomas has no role, while blood culture, urine culture and sputum smear are also invalid samples paired with valid tests."
+  },
+  {
+    "id": "m15-mb-10",
+    "source": "olumpaye",
+    "sectionId": "ch15-s5",
+    "stemFa": "کدام‌یک از مجموعه دو آنتی بیوتیک زیر اثرات آنتاگونیسم دارند؟ ( پزشکی اسفند۹۷ - قطب آزاد / پزشکی ریفرم شهریور۹۸ - قطب آزاد)",
+    "stemEn": "Which pair of antibiotics below has antagonistic effects? (Medicine, Esfand 97 - Azad region / Medicine, Shahrivar 98 - Azad region)",
+    "options": [
+      {
+        "fa": "پنی‌سیلین- کلرامفنیکل",
+        "en": "Penicillin - chloramphenicol"
+      },
+      {
+        "fa": "آمپی سیلین - سولباکتام",
+        "en": "Ampicillin - sulbactam"
+      },
+      {
+        "fa": "پنی‌سیلین- توبرامایسین",
+        "en": "Penicillin - tobramycin"
+      },
+      {
+        "fa": "تریمتوپریم- سولفونامید",
+        "en": "Trimethoprim - sulfonamide"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «پنی‌سیلین- کلرامفنیکل»\nتحلیل علمی: آنتاگونیسم آنتی‌بیوتیکی وقتی رخ می‌دهد که داروی باکتریواستاتیک (کلرامفنیکل با اتصال به زیرواحد 50S ریبوزوم، سنتز پروتئین را مهار می‌کند) اثر باکتریسیدال داروی دیگر را کاهش دهد؛ زیرا کشتن باکتری توسط پنی‌سیلین به سنتز فعال پپتیدوگلیکان و رشد وابسته است و توقف پروتئین‌سازی کارایی آن را کم می‌کند. نمونه کلاسیک این آنتاگونیسم، ترکیب پنی‌سیلین با کلرامفنیکل یا تتراسایکلین در مننژیت پنوموکوکی است. به همین دلیل انتخاب هم‌زمان داروهای باکتریسیدال و باکتریواستاتیک می‌تواند نتیجه درمان را تضعیف کند.\nرد سایر گزینه‌ها:\nب) «آمپی سیلین - سولباکتام» — سینرژی است: سولباکتام بتالاکتاماز را مهار می‌کند و آمپی‌سیلین پایدارتر اثر می‌کند.\nج) «پنی‌سیلین- توبرامایسین» — هم‌افزایی دارد: آسیب دیواره سلولی ورود آمینوگلیکوزید را افزایش می‌دهد (نمونه کلاسیک اندوکاردیت انتروکوکی).\nد) «تریمتوپریم- سولفونامید» — سینرژی است، چون دو مرحله متوالی مسیر فولات (دی‌هیدروپتروات سینتاز و دی‌هیدروفولات ردوکتاز) مهار می‌شوند.",
+    "rationaleEn": "Bactericidal penicillin combined with bacteriostatic chloramphenicol is the classic antagonistic pair, since growth arrest blunts cell-wall killing. Ampicillin-sulbactam, penicillin-tobramycin and trimethoprim-sulfonamide are synergistic combinations."
+  },
+  {
+    "id": "m15-mb-11",
+    "source": "olumpaye",
+    "sectionId": "ch15-s2",
+    "stemFa": "کدام‌یک از نواحی آناتومیک زیر در حالت عادی فاقد فلورمیکروبی پایدار است؟ (دندانپزشکی اسفند۹۷ - قطب تبریز)",
+    "stemEn": "Which of the following anatomical regions is normally devoid of a stable microbial flora? (Dentistry, Esfand 97 - Tabriz region)",
+    "options": [
+      {
+        "fa": "حفره ی دهان",
+        "en": "Oral cavity"
+      },
+      {
+        "fa": "قسمت قدامی پیشابراه",
+        "en": "Anterior part of the urethra"
+      },
+      {
+        "fa": "آلوئول های ریوی",
+        "en": "Pulmonary alveoli"
+      },
+      {
+        "fa": "ملتحمه ی چشم",
+        "en": "Eye conjunctiva"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «آلوئول های ریوی»\nتحلیل علمی: در فرد سالم آلوئول‌های ریوی فاقد فلور پایدار و عملاً استریل‌اند و پاکسازی موکوسیلیاری، سرفه و ماکروفاژهای آلوئولی از استقرار میکروب‌ها جلوگیری می‌کنند. در مقابل، حفره دهان یکی از غنی‌ترین اکوسیستم‌های میکروبی بدن است، قسمت قدامی پیشابراه فلور پوستی و مخاطی مقیم دارد و ملتحمه چشم نیز فلور مقیم کم ولی پایدار (عمدتاً استافیلوکوک‌های کوآگولاز منفی و دیفتروئیدها) دارد. بنابراین تنها گزینه‌ای که در حالت عادی فاقد فلور پایدار است، آلوئول ریوی است.\nرد سایر گزینه‌ها:\nالف) «حفره ی دهان» — دهان فلور پایدار و بسیار متنوعی دارد (استرپتوکوک‌های میتیس و سالیواریوس، ویسیلونلا، لاکتوباسیل‌ها و دیگران).\nب) «قسمت قدامی پیشابراه» — در بخش قدامی پیشابراه فلور مقیم پوستی و مخاطی وجود دارد.\nد) «ملتحمه ی چشم» — ملتحمه به‌طور طبیعی فلور مقیم کم ولی پایداری دارد.",
+    "rationaleEn": "Healthy pulmonary alveoli are normally free of stable microbiota thanks to mucociliary clearance and alveolar macrophages, whereas the mouth, anterior urethra and conjunctiva harbor resident flora."
+  },
+  {
+    "id": "m15-mb-12",
+    "source": "olumpaye",
+    "sectionId": "ch15-s1",
+    "stemFa": "تمام گزینه های زیر در تشکیل پلاک دندان در دهان نقش دارند به‌جز: (دندانپزشکی اسفند ۹۷ - قطب مشهد)",
+    "stemEn": "All of the following options play a role in dental plaque formation in the mouth except: (Dentistry, Esfand 97 - Mashhad region)",
+    "options": [
+      {
+        "fa": "اکتینوباسیلوس اکتینوماسیتوما کومیتنس",
+        "en": "Actinobacillus actinomycetemcomitans"
+      },
+      {
+        "fa": "فوزوباکتریوم نوکلئاتوم",
+        "en": "Fusobacterium nucleatum"
+      },
+      {
+        "fa": "پورفیروموناس ژنژیوالیس",
+        "en": "Porphyromonas gingivalis"
+      },
+      {
+        "fa": "کورینه باکتریوم جیکئوم",
+        "en": "Corynebacterium jeikeium"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «کورینه باکتریوم جیکئوم»\nتحلیل علمی: پلاک دندانی یک بیوفیلم تکاملی‌یافته است که با استرپتوکوک‌های چسبنده آغاز می‌شود و سپس اکتینومایسس‌ها، اکتینوباسیلوس اکتینومایستیتوکومیتانس (سابقاً Actinobacillus actinomycetemcomitans و امروز Aggregatibacter) به‌عنوان پاتوژن پریودنتال، فوزوباکتریوم نوکلئاتوم به‌عنوان پل میانجی و پورفیروموناس ژنژیوالیس به‌عنوان پاتوژن کلیدی پریودنتیت در آن حضور دارند. کورینه‌باکتریوم جیکئوم در مقابل فلور پوست (زیر بغل و کشاله ران) است و در بیماران نوتروپنیک با عفونت‌های وابسته به کاتتر و وسایل مصنوعی باکتریمی می‌دهد. بنابراین تنها گزینه‌ای که در تشکیل پلاک نقش ندارد، همین باکتری پوستی است.\nرد سایر گزینه‌ها:\nالف) «اکتینوباسیلوس اکتینوماسیتوما کومیتنس» (همان Aggregatibacter actinomycetemcomitans) — پاتوژن پریودنتال و جزو فلور پلاک است.\nب) «فوزوباکتریوم نوکلئاتوم» — چسب اصلی و پل ارتباطی باکتری‌های پلاک است.\nج) «پورفیروموناس ژنژیوالیس» — پاتوژن پریودنتیت مزمن و جزء کلیدی ماتریکس پلاک است.",
+    "rationaleEn": "A, B and C are classic plaque biofilm organisms (Aggregatibacter actinomycetemcomitans, F. nucleatum, P. gingivalis), whereas Corynebacterium jeikeium is a skin commensal linked to device-related bacteremia in neutropenic patients, not dental plaque."
+  },
+  {
+    "id": "m15-mb-13",
+    "source": "olumpaye",
+    "sectionId": "ch15-s4",
+    "stemFa": "(جمعیت غالب باکتری‌ها در کودکانی که از پستان مادر شیر می خورند، کدام است؟ دندانپزشکی شهریور۹۹ - کشوری)",
+    "stemEn": "What is the dominant bacterial population in children who are breastfed from the mother's breast? (Dentistry, Shahrivar 99 - National)",
+    "options": [
+      {
+        "fa": "انتروباکتریاسه",
+        "en": "Enterobacteriaceae"
+      },
+      {
+        "fa": "فوزوباکترها",
+        "en": "Fusobacteria"
+      },
+      {
+        "fa": "باکتروئیدس",
+        "en": "Bacteroides"
+      },
+      {
+        "fa": "لاکتوباسیل ها",
+        "en": "Lactobacilli"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «لاکتوباسیل ها»\nتحلیل علمی: شیر مادر سرشار از الیگوساکاریدهای غیرقابل هضم، لاکتوز و باکتری‌های اسید لاکتیک است و فلور شیرخوار شیر مادرهوار را به سمت باکتری‌های اسید لاکتیک (بیفیدوباکتریوم و لاکتوباسیل‌ها) می‌برد که لاکتوز را تخمیر می‌کنند. لاکتوباسیل‌ها در میان گزینه‌های حاضر تنها نماینده این گروه‌اند و از فلور شیرخوار شیر مادر به‌شمار می‌روند. در مقابل، شیرخواران مصنوعی (شیر خشک) فلور غنی‌تر از انتروباکتریاسه و باکتروئیدس دارند. فوزوباکترها نیز فلور دهانی و پریودنتال بزرگسالان‌اند و در شیرخوار غالب نیستند.\nرد سایر گزینه‌ها:\nالف) «انتروباکتریاسه» — بیشتر در شیرخواران شیر خشکی یا در روده بزرگسالان دیده می‌شود، نه غالب شیر مادر.\nب) «فوزوباکترها» — جزء فلور دهانی و پلاک بزرگسالان‌اند.\nج) «باکتروئیدس» — فلور غالب کولون بزرگسالان و شیرخواران شیر خشکی است.",
+    "rationaleEn": "Breast milk favors lactic-acid bacteria; among the options Lactobacillus represents this group. Enterobacteriaceae and Bacteroides are typical of formula-fed infants or the adult colon, and Fusobacterium is oral/periodontal flora."
+  },
+  {
+    "id": "m15-mb-14",
+    "source": "olumpaye",
+    "sectionId": "ch15-s1",
+    "stemFa": "کدام گزینه در مورد اعضای خانواده آنتروباکتریاسه صحیح می‌باشد؟ (علوم پایه دندان پزش کی اسفند۹۹ - کشوری)",
+    "stemEn": "Which option about members of the Enterobacteriaceae family is correct? (Basic Dental Sciences, Esfand 99 - National)",
+    "options": [
+      {
+        "fa": "هوازی",
+        "en": "Aerobic"
+      },
+      {
+        "fa": "بی هوازی اختیاری",
+        "en": "Facultative anaerobic"
+      },
+      {
+        "fa": "بی هوازی",
+        "en": "Anaerobic"
+      },
+      {
+        "fa": "میکروآئروفیلیک",
+        "en": "Microaerophilic"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «بی هوازی اختیاری»\nتحلیل علمی: اعضای خانواده انتروباکتریاسه (اشریشیا، سالمونلا، شیگلا، کلبسیلا، انتروباکتر و پروتئوس) باسیل‌های گرم‌منفی اکسیداز منفی، کاتالاز مثبت، تخمیرکننده گلوکز و بی‌هوازی اختیاری هستند؛ یعنی هم با اکسیژن تنفس می‌کنند و هم در غیاب آن با تخمیر رشد می‌کنند. به همین دلیل در محیط‌های معمولی هوازی و در محیط‌های بی‌هوازی رشد می‌کنند و نیاز خاصی به اتمسفر کاهش‌یافته ندارند.\nرد سایر گزینه‌ها:\nالف) «هوازی» (متن گزینه در منبع مخدوش شده است) — هوازی اکید نیستند؛ همه انتروباکتریاسه‌ها در نبود اکسیژن هم رشد می‌کنند.\nج) «بیهوازی» — بی‌هوازی اکید نیستند و در مجاورت هوا به‌خوبی رشد می‌کنند.\nد) «میکروآئروفیلیک» — میکروآئروفیل نیستند؛ میکروآئروفیل‌ها (مانند کمپیلوباکتر) به اکسیژن کم نیاز دارند، اما انتروباکتریاسه در هوای معمولی رشد می‌کند.",
+    "rationaleEn": "Enterobacteriaceae are facultative anaerobes: they ferment glucose and grow both with and without oxygen. They are neither strict aerobes nor strict anaerobes nor microaerophiles."
+  },
+  {
+    "id": "m15-mb-15",
+    "source": "olumpaye",
+    "sectionId": "ch15-s2",
+    "stemFa": "تمام باکتری های زیر از طریق غذا منتقل می‌شوند به‌جز: (دندانپزشکی اسفند۹۷ - قطب تبریز)",
+    "stemEn": "All of the following bacteria are transmitted through food except: (Dentistry, Esfand 97 - Tabriz region)",
+    "options": [
+      {
+        "fa": "یرسینیا پستیس",
+        "en": "Yersinia pestis"
+      },
+      {
+        "fa": "کمپیلوباکتر ژژونی",
+        "en": "Campylobacter jejuni"
+      },
+      {
+        "fa": "استافیلوکوکوس اورئوس",
+        "en": "Staphylococcus aureus"
+      },
+      {
+        "fa": "ویبریوکلرا",
+        "en": "Vibrio cholerae"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «یرسینیا پستیس»\nتحلیل علمی: یرسینیا پستیس عامل طاعون است و انتقال آن عمدتاً با نیش کک جوندگان ناقل، تماس با بافت حیوان آلوده یا ذرات تنفسی (طاعون ریوی) رخ می‌دهد و نه از راه غذا. در مقابل، کمپیلوباکتر ژژونی با گوشت مرغ نیم‌پز و شیر غیرپاستوریزه، استافیلوکوکوس اورئوس با توکسین مقاوم به حرارت در غذاهای آلوده و ویبریو کلرا با آب و غذای آلوده منتقل می‌شوند. بنابراین هر سه گزینه دیگر مسیر غذایی شناخته‌شده‌ای دارند.\nرد سایر گزینه‌ها:\nب) «کمپیلوباکتر ژژونی» — از راه مرغ خام یا نیم‌پز و شیر غیرپاستوریزه منتقل می‌شود، یعنی غذازاد است.\nج) «استافیلوکوکوس اورئوس» — مسمومیت غذایی با توکسین مقاوم به حرارت ایجاد می‌کند.\nد) «ویبریوکلرا» — انتقال مدفوعی–دهانی با آب و غذای آلوده دارد.",
+    "rationaleEn": "Yersinia pestis spreads by flea bites, animal contact or respiratory droplets, not food. Campylobacter, S. aureus and V. cholerae all have well-known foodborne transmission."
+  },
+  {
+    "id": "m15-mb-16",
+    "source": "olumpaye",
+    "sectionId": "ch15-s2",
+    "stemFa": "در درمان انتریت ناشی از کدام باکتری پیوند مدفوع (Feacal transplant) کاربرد دارد؟ (دندانپزشکی اسفند۹۷ - قطب همدان)",
+    "stemEn": "Fecal transplant is used in the treatment of enteritis caused by which bacterium? (Dentistry, Esfand 97 - Hamadan region)",
+    "options": [
+      {
+        "fa": "کلستریدیوم دیفیسیل",
+        "en": "Clostridium difficile"
+      },
+      {
+        "fa": "سالمونلا انتریتیدیس",
+        "en": "Salmonella enteritidis"
+      },
+      {
+        "fa": "شیگلا دیسانتری",
+        "en": "Shigella dysenteriae"
+      },
+      {
+        "fa": "ویبریو کلرا",
+        "en": "Vibrio cholerae"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «کلستریدیوم دیفیسیل»\nتحلیل علمی: پیوند میکروبیوتای مدفوعی (FMT) برای کولیت پسودوممبران وابسته به آنتی‌بیوتیک و به‌ویژه موارد عودکننده کلستریدیوم دیفیسیل کاربرد دارد؛ این روش با بازگرداندن مقاومت کلونیزاسیون میکروبیوتای طبیعی، رشد و توکسین‌زایی C. difficile را مهار می‌کند. C. difficile باسیل گرم‌مثبت بی‌هوازی اختصاصی و اسپورساز است که توکسین‌های A و B را تولید می‌کند و پس از مصرف آنتی‌بیوتیک‌های وسیع‌الطیف ایجاد بیماری می‌کند.\nرد سایر گزینه‌ها:\nب) «سالمونلا انتریتیدیس» — انتریت خودمحدودشونده است و در موارد شدید مایع‌درمانی یا آنتی‌بیوتیک به کار می‌رود و FMT جایی ندارد.\nج) «شیگلا دیسانتری» — دیسانتری با مایع‌درمانی و آنتی‌بیوتیک درمان می‌شود و نه FMT.\nد) «ویبریو کلرا» — درمان اصلی جبران آب و الکترولیت است.",
+    "rationaleEn": "Fecal microbiota transplantation is established therapy for recurrent C. difficile colitis, restoring colonization resistance. It has no role in Salmonella enteritis, shigellosis or cholera, which are managed with rehydration and antibiotics."
+  },
+  {
+    "id": "m15-mb-17",
+    "source": "olumpaye",
+    "sectionId": "ch15-s2",
+    "stemFa": "کدام‌یک از گزینه های زیر در ارتباط با بیماری وبا صحیح نمی‌باشد؟ (علوم پایه پزشکی آبان۱۴۰۰ - کشوری)",
+    "stemEn": "Which of the following options about cholera is NOT correct? (Basic Medical Sciences, Aban 1400 - National)",
+    "options": [
+      {
+        "fa": "با اسهال و استفراغ شدید و ناگهانی شروع می‌شود.",
+        "en": "It begins with severe and sudden diarrhea and vomiting."
+      },
+      {
+        "fa": "دوره کمون بیماری یک تا دو هفته می‌باشد.",
+        "en": "The incubation period of the disease is one to two weeks."
+      },
+      {
+        "fa": "از طریق آب و غذای آلوده به انسان منتقل می‌گردد.",
+        "en": "It is transmitted to humans through contaminated water and food."
+      },
+      {
+        "fa": "مکان یسم ایجاد اسهال، افزایش cAMP می‌باشد.",
+        "en": "The mechanism of diarrhea is an increase in cAMP."
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «دوره کمون بیماری یک تا دو هفته می‌باشد.»\nتحلیل علمی: دوره نهفتگی وبا معمولاً ۱ تا ۴ روز است (بسته به دوز بلعیده‌شده، گاهی کمتر از ۲۴ ساعت) و نه یک تا دو هفته؛ بنابراین گزینه B تنها عبارت نادرست است. شروع ناگهانی اسهال آبکی حجیم و استفراغ، انتقال مدفوعی–دهانی از راه آب و غذای آلوده و مکانیسم اسهال با افزایش $cAMP$ در انتروسیت‌ها (توکسین وبا آدنیلات سیکلاز را فعال می‌کند) از ویژگی‌های شناخته‌شده وبا هستند.\nرد سایر گزینه‌ها:\nالف) «با اسهال و استفراغ شدید و ناگهانی شروع می‌شود.» (متن منبع مخدوش است) — با تظاهرات کلاسیک وبا سازگار و درست است.\nج) «از طریق آب و غذای آلوده به انسان منتقل می‌گردد.» — انتقال مدفوعی–دهانی، درست است.\nد) «مکان یسم ایجاد اسهال، افزایش cAMP میباشد.» (متن منبع مخدوش است) — مکانیسم توکسین وبا افزایش $cAMP$ است و درست است.",
+    "rationaleEn": "Cholera incubation is 1-4 days, not one to two weeks, so B is the incorrect statement. Sudden watery diarrhea and vomiting, water/food-borne transmission and cAMP-mediated secretion are all correct."
+  },
+  {
+    "id": "m15-mb-18",
+    "source": "olumpaye",
+    "sectionId": "ch15-s4",
+    "stemFa": "کدام‌یک از باکتری های زیر در طول مدت کشت، باید در محیط5 اکسیژن و% ۱۰ % دی اکسید کربن انکوبه گردد؟ (دندانپزشکی شهریور۹۸ - مشترک کشوری)",
+    "stemEn": "Which of the following bacteria must be incubated during culture in an atmosphere of 5% oxygen and 10% carbon dioxide? (Dentistry, Shahrivar 98 - National joint)",
+    "options": [
+      {
+        "fa": "شیگلا دیسانتریه",
+        "en": "Shigella dysenteriae"
+      },
+      {
+        "fa": "باکتروئیدس فراژیلیس",
+        "en": "Bacteroides fragilis"
+      },
+      {
+        "fa": "کمپیلوباکتر ژژونی",
+        "en": "Campylobacter jejuni"
+      },
+      {
+        "fa": "انتروباکتر آئروژنوزا",
+        "en": "Enterobacter aerogenes"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «کمپیلوباکتر ژژونی»\nتحلیل علمی: کمپیلوباکتر ژژونی میکروآئروفیل است و برای رشد به اتمسفر $5\\%\\ O_2$، $10\\%\\ CO_2$ و $85\\%\\ N_2$ نیاز دارد؛ این شرایط همراه دمای $42^\\circ\\mathrm{C}$ جداسازی آن را از فلور روده تسهیل می‌کند. در مقابل، شیگلا و انتروباکتر بی‌هوازی اختیاری‌اند و باکتروئیدس فراژیلیس بی‌هوازی اکید است. بنابراین تنها گزینه‌ای که به انکوباسیون میکروآئروفیل نیاز دارد، کمپیلوباکتر ژژونی است.\nرد سایر گزینه‌ها:\nالف) «شیگلا دیسانتریه» — بی‌هوازی اختیاری است و در هوای معمولی رشد می‌کند.\nب) «باکتروئیدس فراژیلیس» — بی‌هوازی اکید است و اکسیژن برای آن سمی است؛ انکوباسیون با ۵ درصد اکسیژن مناسب آن نیست.\nد) «انتروباکتر آئروژنوزا» — بی‌هوازی اختیاری با رشد خوب در هوای معمولی است.",
+    "rationaleEn": "C. jejuni requires a microaerophilic atmosphere (5% O2, 10% CO2, 85% N2) at 42 °C. Shigella and Enterobacter are facultative anaerobes and B. fragilis is a strict anaerobe."
+  },
+  {
+    "id": "m15-mb-19",
+    "source": "olumpaye",
+    "sectionId": "ch15-s4",
+    "stemFa": "شایع ترین جنس باکتریایی مولد گاستروانتریت در اغلب مناطق جهان کدام باکتری زیر است؟ (دندانپزشکی شهریور۹۸ - قطب کرمان)",
+    "stemEn": "Which of the following bacteria is the most common bacterial genus causing gastroenteritis in most regions of the world? (Dentistry, Shahrivar 98 - Kerman region)",
+    "options": [
+      {
+        "fa": "شیگلا",
+        "en": "Shigella"
+      },
+      {
+        "fa": "سالمونلا",
+        "en": "Salmonella"
+      },
+      {
+        "fa": "اشرشیا",
+        "en": "Escherichia"
+      },
+      {
+        "fa": "کامپیلوباکتر",
+        "en": "Campylobacter"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «کامپیلوباکتر»\nتحلیل علمی: کمپیلوباکتر (به‌ویژه C. jejuni) شایع‌ترین عامل باکتریایی گاستروانتریت التهابی در اغلب کشورهای توسعه‌یافته است و شمار سالانه موارد آن با سالمونلا و شیگلا برابر یا بیشتر است. مخزن اصلی آن مرغ است و انتقال با گوشت نیم‌پز و شیر غیرپاستوریزه رخ می‌دهد. بنابراین در میان گزینه‌ها، کمپیلوباکتر پاسخ درست است.\nرد سایر گزینه‌ها:\nالف) «شیگلا» (متن منبع مخدوش است) — شیگلا عامل دیسانتری باسیلی است، اما شیوع آن کمتر از کمپیلوباکتر است.\nب) «سالمونلا» — عامل مهم گاستروانتریت است اما در اغلب مناطق موارد کمتری از کمپیلوباکتر دارد.\nج) «اشرشیا» — اشریشیا کلی به‌جز پاتوتیپ‌های اسهال‌زا (ETEC، EHEC و دیگران) بخش عمده گاستروانتریت باکتریایی را نمی‌سازد.",
+    "rationaleEn": "Campylobacter (mainly C. jejuni) is the most common bacterial cause of gastroenteritis in developed countries, outnumbering Salmonella and Shigella. E. coli is only relevant through specific diarrheagenic pathotypes."
+  },
+  {
+    "id": "m15-mb-20",
+    "source": "olumpaye",
+    "sectionId": "ch15-s4",
+    "stemFa": "کدام گونه کمپیلوباکتر، عامل مهم عفونت های داخل عروقی می‌باشد؟ (علوم پایه دندانپزشکی خرداد ۱۴۰۰ - میان دوره کشوری)",
+    "stemEn": "Which Campylobacter species is an important cause of intravascular infections? (Basic Dental Sciences, Khordad 1400 - National midterm)",
+    "options": [
+      {
+        "fa": "C. upsaliensis",
+        "en": "C. upsaliensis"
+      },
+      {
+        "fa": "C. coli",
+        "en": "C. coli"
+      },
+      {
+        "fa": "C. fetus",
+        "en": "C. fetus"
+      },
+      {
+        "fa": "C. lari",
+        "en": "C. lari"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «C. fetus»\nتحلیل علمی: کمپیلوباکتر فتوس به‌لطف لایه پروتئین S مقاوم به سرم و فاگوسیتوز است، از جدار عروق عبور می‌کند و در سالمندان، سیروز و نقص ایمنی موجب باکتریمی، سپتیسمی، ترومبوفلبیت عفونی، عفونت گرافت عروقی و اندوکاردیت می‌شود. در مقابل، سایر گونه‌های ذکرشده عمدتاً عامل انتریت بوده و این الگوی تهاجم عروقی را ندارند.\nرد سایر گزینه‌ها:\nالف) «C. upsaliensis» — عمدتاً از سگ و گربه جدا می‌شود و عامل انتریت است و نه عفونت داخل عروقی.\nب) «C. coli» — عامل انتریت شبیه C. jejuni است و عفونت داخل عروقی نمی‌دهد.\nد) «C. lari» — گونه‌ای پرنده‌مرتبط با انتریت است و نه عامل اصلی عفونت داخل عروقی.",
+    "rationaleEn": "C. fetus, protected by its S-layer, is the Campylobacter species classically causing bacteremia, septic thrombophlebitis and vascular graft infection in elderly or immunocompromised patients, unlike C. upsaliensis, C. coli or C. lari."
+  },
+  {
+    "id": "m15-mb-21",
+    "source": "olumpaye",
+    "sectionId": "ch15-s5",
+    "stemFa": "کدام‌یک از موارد زیر در ارتباط با هلیکوباکتر پیلوری غلط است؟( پزشکی اسفند۹۷ - قطب آزاد)",
+    "stemEn": "Which of the following is incorrect about Helicobacter pylori? (Medicine, Esfand 97 - Azad region)",
+    "options": [
+      {
+        "fa": "با بروز سندروم گیلن - باره ارتباط دارد.",
+        "en": "It is associated with the occurrence of Guillain-Barré syndrome."
+      },
+      {
+        "fa": "در محیط میکروآئروفیل رشد می‌کند و اوره‌آز مثبت است.",
+        "en": "It grows in a microaerophilic environment and is urease-positive."
+      },
+      {
+        "fa": "با گاستریت، زخم دوازدهه و آدنوکارسینوم معده همراهی دارد.",
+        "en": "It is associated with gastritis, duodenal ulcer, and gastric adenocarcinoma."
+      },
+      {
+        "fa": "برای تشخیص عفونت آن از تست اوره تنفسی و شناسایی آنتی ژن در مدفوع استفاده می‌شود.",
+        "en": "Urea breath test and antigen detection in stool are used to diagnose its infection."
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «با بروز سندروم گیلن - باره ارتباط دارد.»\nتحلیل علمی: H. pylori در گاستریت مزمن فعال، زخم معده و دوازدهه، آدنوکارسینوم معده و لنفومای MALT نقش دارد، اما ارتباط علّی با سندرم گیلن–باره ندارد؛ مهم‌ترین عامل عفونی GBS کمپیلوباکتر ژژونی است که با تشابه مولکولی LOS و گانگلیوزید $GM_1$ اعصاب محیطی پاسخ خودایمنی ایجاد می‌کند. بنابراین جمله «با بروز سندروم گیلن-باره ارتباط دارد» درباره H. pylori نادرست است و پاسخ سؤال «کدام غلط است» محسوب می‌شود.\nرد سایر گزینه‌ها:\nب) «با بروز سندروم گیلن- باره ارتباط دارد.» — متن این گزینه عملاً تکرار گزینه A است (خطای گردآوری منبع)؛ از نظر علمی هم H. pylori عامل GBS نیست، اما چون تکراری است کلید روی گزینه A قرار گرفته است.\nج) «با گاستریت، زخم دوازدهه و آدنوکارسینوم معده همراهی دارد.» — درست است و در فصل تأیید شده است.\nد) «برای تشخیص عفونت آن از تست اوره تنفسی و شناسایی آنتی ژن در مدفوع استفاده می‌شود.» — درست است؛ UBT با $^{13}C$ و آنتی‌ژن مدفوعی روش‌های غیرتهاجمی معتبرند.",
+    "rationaleEn": "H. pylori is linked to gastritis, peptic ulcer, gastric adenocarcinoma and MALT lymphoma, but not to Guillain-Barre syndrome, which is triggered chiefly by C. jejuni. Option A states a GBS association, so it is the false statement; B duplicates A textually."
+  },
+  {
+    "id": "m15-mb-22",
+    "source": "olumpaye",
+    "sectionId": "ch15-s5",
+    "stemFa": "کدام‌یک از موارد زیر از روش های تشخیص عفونت هلیکوباکتر پیلوری در معده ذکر نشده است؟ (پزشکی ریفرم شهریور۹۸ – قطب آزاد)",
+    "stemEn": "Which of the following is NOT mentioned among the methods for diagnosing Helicobacter pylori infection in the stomach? (Medicine, Shahrivar 98 - Azad region)",
+    "options": [
+      {
+        "fa": "تست اوره تنفسی",
+        "en": "Urea breath test"
+      },
+      {
+        "fa": "بیوپسی از غده های لنفاوی و بررسی وجود گرانولوم",
+        "en": "Biopsy of lymph nodes and examination for granuloma"
+      },
+      {
+        "fa": "اندازه گیری آنتی بادی Anti H.Pylori در سرم بیمار",
+        "en": "Measurement of anti-H. pylori antibody in the patient's serum"
+      },
+      {
+        "fa": "اندازه گیری آنتی ژن هلیکوباکتر پیلوری در مدفوع",
+        "en": "Measurement of Helicobacter pylori antigen in stool"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «بیوپسی از غده های لنفاوی و بررسی وجود گرانولوم»\nتحلیل علمی: H. pylori در مخاط معده است و تشخیص آن بر اساس نمونه‌های معده (تهاجمی: هیستوپاتولوژی، CLO، کشت) یا نمونه‌های غیرتهاجمی (تست تنفسی اوره، آنتی‌ژن مدفوعی، سرولوژی IgG) است. بیوپسی غدد لنفاوی و بررسی گرانولوم به سارکوئیدوز یا سل گره‌های لنفاوی مربوط است و در H. pylori هیچ جایگاهی ندارد. سایر گزینه‌ها روش‌های شناخته‌شده با ارزش تشخیصی متفاوت‌اند.\nرد سایر گزینه‌ها:\nالف) «تست اوره تنفسی» — روش غیرتهاجمی استاندارد برای عفونت فعال و تأیید ریشه‌کنی است.\nج) «اندازه گیری آنتی بادی Anti H.Pylori در سرم بیمار» (متن منبع مخدوش است) — سرولوژی IgG روش غیرتهاجمی شناخته‌شده‌ای است، هرچند عفونت فعال و گذشته را افتراق نمی‌دهد.\nد) «اندازه گیری آنتی ژن هلیکوباکتر پیلوری در مدفوع» — آنتی‌ژن مدفوعی روش معتبر تشخیص عفونت فعال و پیگیری درمان است.",
+    "rationaleEn": "Lymph node biopsy with granuloma evaluation is not a diagnostic method for H. pylori, a gastric mucosal organism. Urea breath test, serum anti-H. pylori IgG and stool antigen are all recognized methods with different clinical value."
+  },
+  {
+    "id": "m15-mb-23",
+    "source": "olumpaye",
+    "sectionId": "ch15-s5",
+    "stemFa": "کدام مورد زیر قادر نیست pylori Helicobacter را از اثر اسید معده محفوظ نماید؟ (علوم پایه دندانپزشکی خرداد۱۴۰۰ - میان دو ره کشوری)",
+    "stemEn": "Which of the following cannot protect Helicobacter pylori from the effect of gastric acid? (Basic Dental Sciences, Khordad 1400 - National midterm)",
+    "options": [
+      {
+        "fa": "Urease",
+        "en": "Urease"
+      },
+      {
+        "fa": "Oxidase",
+        "en": "Oxidase"
+      },
+      {
+        "fa": "Mucus",
+        "en": "Mucus"
+      },
+      {
+        "fa": "Protease",
+        "en": "Protease"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «Oxidase»\nتحلیل علمی: بقای H. pylori در معده به اوره‌آز بسیار قوی (تولید آمونیاک و ابر قلیایی موضعی)، لایه موکوس (با ظرفیت بافری بالا؛ $pH$ نزدیک اپی‌تلیوم حدود ۷٫۴ در برابر $pH$ ۱ تا ۲ لومن) و آنزیم‌های تجزیه‌کننده موکوس مانند موسیناز و پروتئاز وابسته است. اکسیداز آنزیم زنجیره تنفسی (سیتوکروم اکسیداز) و صرفاً نشانگر بیوشیمیایی شناسایی باکتری است و هیچ نقشی در خنثی‌سازی اسید یا حفاظت از باکتری ندارد؛ بنابراین تنها گزینه‌ای است که «قادر نیست محفوظ نماید».\nرد سایر گزینه‌ها:\nالف) «Urease» — مهم‌ترین عامل خنثی‌سازی اسید با تولید آمونیاک است.\nج) «Mucus» — لایه فیزیکی با ظرفیت بافری بالا است که باکتری در عمق آن در $pH$ نزدیک خنثی قرار می‌گیرد.\nد) «Protease» — پروتئازها همراه موسیناز در بازآرایی لایه موکوسی و دسترسی به ناحیه فیزیولوژیک مخاط نقش دارند و بخشی از مجموعه بقای مخاطی‌اند.",
+    "rationaleEn": "Urease (ammonia), mucus (physical buffer) and mucolytic proteases support gastric survival, whereas oxidase is merely a respiratory-chain marker enzyme with no acid-protective role, so B is the answer."
+  },
+  {
+    "id": "m15-mb-24",
+    "source": "olumpaye",
+    "sectionId": "ch15-s2",
+    "stemFa": "کدام سرو گروپ های ویبریوکلرا توکسین زا می‌باشند؟ (دندانپزشکی شهریور۹۸ - قطب اهواز)",
+    "stemEn": "Which Vibrio cholerae serogroups are toxigenic? (Dentistry, Shahrivar 98 - Ahvaz region)",
+    "options": [
+      {
+        "fa": "O157+O1",
+        "en": "O157+O1"
+      },
+      {
+        "fa": "O139+O1",
+        "en": "O139+O1"
+      },
+      {
+        "fa": "O157+O139",
+        "en": "O157+O139"
+      },
+      {
+        "fa": "K1H1+O139",
+        "en": "K1H1+O139"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «O139+O1»\nتحلیل علمی: از بیش از ۲۰۰ سروگروپ O ویبریو کلرا، تنها O1 (اوگاوا با اپی‌توپ‌های $A,B$؛ اینابا با $A,C$؛ هیکوجیما با $A,B,C$) و O139 بنگال توکسین‌زا هستند و وبای اپیدمیک را می‌سازند. O139 کپسول دارد و از نظر ژن‌های ویرولانس تقریباً مشابه O1 است، در حالی که سروگروپ‌های غیر O1 و غیر O139 اغلب توکسین منفی‌اند و بیماری شبه‌وبا یا عفونت خارج روده‌ای می‌دهند.\nرد سایر گزینه‌ها:\nالف) «O157+O1» — O157 آنتی‌ژن سوماتیک اشریشیاکلی انتروهموراژیک است و به ویبریو کلرا مربوط نیست.\nج) «O157+O139» — O157 دوباره سروگروپ EHEC است و ترکیب آن با O139 نادرست است.\nد) «K1H1+O139» — K1 آنتی‌ژن کپسولی اشریشیاکلی مننژیت‌زا و H1 آنتی‌ژن تاژکی است و ارتباطی با توکسین‌زایی ویبریو ندارد.",
+    "rationaleEn": "Only O1 and O139 Bengal are toxigenic and epidemic V. cholerae serogroups. O157 is an E. coli serogroup, and K1H1 refers to E. coli capsule/flagellar antigens, so A, C and D are wrong."
+  },
+  {
+    "id": "m15-mb-25",
+    "source": "olumpaye",
+    "sectionId": "ch15-s2",
+    "stemFa": "مهم ترین اقدام اولیه در بیماران مبتلا به وبا کدام است؟ (پزشکی ریفرم شهریور ۹۸ – قطب زنجان)",
+    "stemEn": "What is the most important initial measure in patients with cholera? (Medicine, Shahrivar 98 - Zanjan region)",
+    "options": [
+      {
+        "fa": "تجویز آنتی بیوتیک",
+        "en": "Administration of antibiotics"
+      },
+      {
+        "fa": "تجویز آنتی توکسین",
+        "en": "Administration of antitoxin"
+      },
+      {
+        "fa": "جبران آب و الکترولیت ها",
+        "en": "Fluid and electrolyte replacement"
+      },
+      {
+        "fa": "واکسیناسیون",
+        "en": "Vaccination"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «جبران آب و الکترولیت ها»\nتحلیل علمی: در وبا جبران آب و الکترولیت‌ها (ORS یا رینگر لاکتات وریدی در شوک) مهم‌ترین اقدام اولیه و نجات‌بخش است؛ اسهال ترشحی می‌تواند تا ۱ لیتر در ساعت مایع دفع کند و بدون درمان مرگ‌ومیر ۲۵ تا ۵۰ درصد است. هم‌انتقالی سدیم–گلوکز (SGLT-1) در انتروسیت‌ها تحت تأثیر $cAMP$ مهار نمی‌شود، بنابراین ORS حتی در اسهال توکسینی مؤثر است. آنتی‌بیوتیک فقط کمکی است و واکسن پیشگیرانه.\nرد سایر گزینه‌ها:\nالف) «تجویز آنتی بیوتیک» — فقط کمکی است و جایگزین مایع‌درمانی نیست.\nب) «تجویز آنتی توکسین» — آنتی‌توکسین در درمان وبا به کار نمی‌رود.\nد) «واکسیناسیون» — پیشگیری است و نه درمان بیمار مبتلا.",
+    "rationaleEn": "Fluid and electrolyte replacement is the primary life-saving measure in cholera; oral rehydration exploits SGLT-1, which is not inhibited by cAMP. Antibiotics are adjunctive, antitoxin is not used and vaccination is preventive."
+  },
+  {
+    "id": "m15-mb-26",
+    "source": "olumpaye",
+    "sectionId": "ch15-s2",
+    "stemFa": "کدام‌یک از موارد زیر یک عامل سورفاکتانت است که به عنوان دهان شویه استفاده می‌شود؟ (دندانپزشکی شهریور۹۷ - قطب آزاد)",
+    "stemEn": "Which of the following is a surfactant agent used as a mouthwash? (Dentistry, Shahrivar 97 - Azad region)",
+    "options": [
+      {
+        "fa": "اسید پراستیک اسید",
+        "en": "Peracetic acid"
+      },
+      {
+        "fa": "ستیل پپریدینیوم کلراید",
+        "en": "Cetylpyridinium chloride"
+      },
+      {
+        "fa": "گلوتارآلدئید",
+        "en": "Glutaraldehyde"
+      },
+      {
+        "fa": "سیلور سولفادیازین",
+        "en": "Silver sulfadiazine"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «ستیل پپریدینیوم کلراید»\nتحلیل علمی: ستیل‌پیریدینیوم کلراید یک سورفاکتانت و ترکیب آمونیوم چهارتایی کاتیونی است که در دهانشویه‌ها، خمیردندان و اسپری گلو به کار می‌رود و با تخریب غشای باکتری و اتصال به سطوح دهانی بار پلاک را کاهش می‌دهد. اسید پراستیک، گلوتارآلدهید و سیلور سولفادیازین در مقابل ضدعفونی‌کننده‌های سطوح، ابزار یا موضعی‌اند و کاربرد دهانشویه معمول ندارند.\nرد سایر گزینه‌ها:\nالف) «اسید پراستیک اسید» (متن منبع مخدوش است) — پراستیک اسید اکسیدکننده قوی برای ضدعفونی تجهیزات و محیط است و دهانشویه نیست.\nج) «گلوتارآلدئید» — ضدعفونی‌کننده سطح بالا برای ابزار پزشکی و برای مخاط دهان سمی و تحریک‌کننده است.\nد) «سیلور سولفادیازین» — کرم موضعی ضدباکتری برای سوختگی است و نه دهانشویه.",
+    "rationaleEn": "Cetylpyridinium chloride is a cationic quaternary-ammonium surfactant used in mouthrinses, where it disrupts bacterial membranes. Peracetic acid, glutaraldehyde and silver sulfadiazine are surface/instrument/topical disinfectants, not routine mouthwashes."
+  },
+  {
+    "id": "m15-moved-m16-mb-19",
+    "source": "olumpaye",
+    "sectionId": "ch16-s2",
+    "stemFa": "آنتروتوکسین وبا از نظر آنتی‌ژنتیک با کدام توکسین میکروبی زیر مشابه است؟ (پزشکی شهریور۹۴ – قطب کرمان)",
+    "stemEn": "Vibrio cholerae enterotoxin is antigenically similar to which of the following microbial toxins? (Medicine, Shahrivar 94 - Kerman region)",
+    "options": [
+      {
+        "fa": "اگزوتوکسین A در سودوموناس",
+        "en": "Exotoxin A in Pseudomonas"
+      },
+      {
+        "fa": "وروتوکسین در اشرشیا کلای (",
+        "en": "Verotoxin in E. coli"
+      },
+      {
+        "fa": "توکسین LT در اشرشیا کلای",
+        "en": "LT toxin in E. coli"
+      },
+      {
+        "fa": "آنتروتوکسین B در استافیلوکوک طلایی",
+        "en": "Enterotoxin B in Staphylococcus aureus"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «توکسین LT در اشرشیا کلای»\nتحلیل علمی: آنتروتوکسین وبا (CT) و توکسین LT اشرشیا کلای گرم‌احساس هر دو از خانوادهٔ سموم A–B با زیرواحد B متصل‌شونده به گانگلیوزید GM1 هستند و زیرواحد A آن‌ها ADP-ریبوز را به $G_s\\alpha$ منتقل کرده و cAMP را بالا می‌برد؛ به همین دلیل از نظر آنتی‌ژنی و ساختاری واکنش متقاطع دارند.\nرد سایر گزینه‌ها:\nالف) «اگزوتوکسین A در سودوموناس» — EF-2 را ADP-ریبوزیله می‌کند و از نظر ایمونولوژیک با توکسین وبا واکنش متقاطع ندارد.\nب) «وروتوکسین در اشرشیا کلای» — توکسین شیگامانند است که rRNA را تخریب می‌کند و مکانیسم و آنتی‌ژنیسیتهٔ آن با توکسین وبا متفاوت است.\nد) «آنتروتوکسین B در استافیلوکوک طلایی» — سوپرآنتی‌ژن است که لنفوسیت‌های T را فعال می‌کند و از نظر ساختاری به توکسین وبا شباهت ندارد.",
+    "rationaleEn": "Cholera toxin is antigenically and structurally related to E. coli heat-labile toxin (LT); both ADP-ribosylate Gs-alpha."
+  }
+]

@@ -1,0 +1,702 @@
+[
+  {
+    "id": "m20-op-1",
+    "source": "olumpaye",
+    "sectionId": "ch20-s1",
+    "stemFa": "روش رایج و کاربردی برای مشاهده اسپیروکت ظریفی مانند Treponema pallidum در نمونه زخم شانکر مرحله اول کدام است؟ (دندانپزشکی شهریور ۹۴ و اسفند ۹۵ – قطب شمال و تبریز)",
+    "stemEn": "What is the common and practical method for visualizing a delicate spirochete such as Treponema pallidum in a primary chancre ulcer specimen? (Dentistry, Shahrivar 94 and Esfand 95 - North and Tabriz Regions)",
+    "options": [
+      {
+        "fa": "رنگ‌آمیزی گرم و میکروسکوپ نوری",
+        "en": "Gram staining and light microscopy"
+      },
+      {
+        "fa": "میکروسکوپ زمینه تاریک (Dark-field)",
+        "en": "Dark-field microscopy"
+      },
+      {
+        "fa": "کشت در محیط فلچر",
+        "en": "Culture in Fletcher medium"
+      },
+      {
+        "fa": "رنگ‌آمیزی اسیدفست",
+        "en": "Acid-fast staining"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «میکروسکوپ زمینه تاریک (Dark-field)»\nتحلیل علمی: ترپونما پالیدوم اسپیروکت بسیار نازک است و با میکروسکوپ زمینه تاریک (یا فلورسانس مستقیم) در ترشح شانکر اولیه به‌خوبی دیده می‌شود.\nرد سایر گزینه‌ها:\nالف) «رنگ‌آمیزی گرم و میکروسکوپ نوری» — رنگ‌آمیزی گرم آن را نمی‌بیند و بی‌حساس است.\nج) «کشت در محیط فلچر» — در محیط مصنوعی کشت نمی‌شود (کشت فلچر در عمل برای تشخیص روزمره کافی نیست).\nد) «رنگ‌آمیزی اسیدفست» — اسیدفست نیست و این رنگ‌آمیزی برای مایکوباکتریوم است.",
+    "rationaleEn": "Primary syphilis: dark-field microscopy of the chancre."
+  },
+  {
+    "id": "m20-op-2",
+    "source": "olumpaye",
+    "sectionId": "ch20-s2",
+    "stemFa": "کدام‌یک از تست‌های زیر برای غربالگری سیفلیس (با آنتی‌ژن کاردیولیپین) و کدام‌یک به عنوان تست اختصاصی‌تر (ترپونمایی) به کار می‌روند؟ (پزشکی اسفند ۹۵، دندانپزشکی شهریور ۹۴، ۹۵ و ۱۴۰۰ – مشهد، شمال، کشوری)",
+    "stemEn": "Which of the following tests is used for screening of syphilis (with cardiolipin antigen) and which as the more specific (treponemal) test? (Medicine, Esfand 95; Dentistry, Shahrivar 94, 95 and 1400 - Mashhad, North, National)",
+    "options": [
+      {
+        "fa": "غربالگری: VDRL / RPR / TRUST — اختصاصی: FTA-ABS",
+        "en": "Screening: VDRL / RPR / TRUST - Specific: FTA-ABS"
+      },
+      {
+        "fa": "غربالگری: FTA-ABS — اختصاصی: VDRL",
+        "en": "Screening: FTA-ABS - Specific: VDRL"
+      },
+      {
+        "fa": "غربالگری: Widal — اختصاصی: RPR",
+        "en": "Screening: Widal - Specific: RPR"
+      },
+      {
+        "fa": "غربالگری: کشت خون — اختصاصی: Wright",
+        "en": "Screening: blood culture - Specific: Wright"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «غربالگری: VDRL / RPR / TRUST — اختصاصی: FTA-ABS»\nتحلیل علمی: VDRL، RPR و TRUST تست‌های غیرترپونمایی (کاردیولیپین) برای غربالگری‌اند و FTA-ABS تست ترپونمایی اختصاصی‌تر است.\nرد سایر گزینه‌ها:\nب) «غربالگری: FTA-ABS — اختصاصی: VDRL» — ترتیب معکوس است؛ FTA-ABS غربالگری روتین نیست و VDRL اختصاصی‌تر نیست.\nج) «غربالگری: Widal — اختصاصی: RPR» — ویدال برای سالمونلا و RPR غیرترپونمایی است، نه اختصاصی.\nد) «غربالگری: کشت خون — اختصاصی: Wright» — کشت خون و رایت (ول-) تست ترپونمایی سیفلیس نیستند.",
+    "rationaleEn": "Nontreponemal tests screen; FTA-ABS is more specific."
+  },
+  {
+    "id": "m20-op-3",
+    "source": "olumpaye",
+    "sectionId": "ch20-s2",
+    "stemFa": "درباره مراحل بالینی سیفلیس، کدام مورد صحیح است؟ (پزشکی و دندانپزشکی اسفند ۹۳، ۹۴ و خرداد ۱۴۰۰ – اهواز، آزاد، کشوری)",
+    "stemEn": "Regarding the clinical stages of syphilis, which statement is correct? (Medicine and Dentistry, Esfand 93, 94 and Khordad 1400 - Ahvaz, Azad, National)",
+    "options": [
+      {
+        "fa": "بیشترین تعداد ترپونم در شانکر سخت مرحله اول است و مرحله سوم (همراه با ضایعات گرانولومایی گوما و تابس دورسالیس) فاقد واگیری جنسی است",
+        "en": "The highest number of treponemes is in the primary hard chancre, and the tertiary stage (with gummatous lesions and tabes dorsalis) is not sexually contagious"
+      },
+      {
+        "fa": "گوما در مرحله اول دیده می‌شود",
+        "en": "Gumma is seen in the primary stage"
+      },
+      {
+        "fa": "کوندیلوما لاتا نشانه مرحله سوم است",
+        "en": "Condyloma lata is a sign of the tertiary stage"
+      },
+      {
+        "fa": "مرحله سوم بیشترین واگیری جنسی را دارد",
+        "en": "The tertiary stage is the most sexually contagious"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «بیشترین تعداد ترپونم در شانکر سخت مرحله اول است و مرحله سوم (همراه با ضایعات گرانولومایی گوما و تابس دورسالیس) فاقد واگیری جنسی است»\nتحلیل علمی: بیشترین بار ترپونما در شانکر اولیه است؛ مرحله سوم با گوما، آئورتیت و درگیری اعصاب (تابس دورسالیس) مشخص می‌شود و کمترین واگیری را دارد.\nرد سایر گزینه‌ها:\nب) «گوما در مرحله اول دیده می‌شود» — گوما از ضایعات مرحله سوم است، نه اول.\nج) «کوندیلوما لاتا نشانه مرحله سوم است» — کوندیلوما لاتا نشانهٔ مرحله دوم است.\nد) «مرحله سوم بیشترین واگیری جنسی را دارد» — واگیری جنسی در مراحل اول و دوم حداکثر است و مرحله سوم تقریباً غیرواگیر است.",
+    "rationaleEn": "Primary chancre has the highest treponeme load; tertiary disease is least infectious."
+  },
+  {
+    "id": "m20-op-4",
+    "source": "olumpaye",
+    "sectionId": "ch20-s2",
+    "stemFa": "دندان‌های هاچینسون و کراتیت بین‌نسجی از عوارض تأخیری عفونت مادرزادی با کدام باکتری است؟ (دندانپزشکی شهریور ۹۴، اسفند ۹۴ و ۹۷ – تهران، شیراز، شمال)",
+    "stemEn": "Hutchinson's teeth and interstitial keratitis are late complications of congenital infection with which bacterium? (Dentistry, Shahrivar 94, Esfand 94 and 97 - Tehran, Shiraz, North)",
+    "options": [
+      {
+        "fa": "Rickettsia prowazekii",
+        "en": "Rickettsia prowazekii"
+      },
+      {
+        "fa": "Bordetella pertussis",
+        "en": "Bordetella pertussis"
+      },
+      {
+        "fa": "Yersinia enterocolitica",
+        "en": "Yersinia enterocolitica"
+      },
+      {
+        "fa": "Treponema pallidum",
+        "en": "Treponema pallidum"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «Treponema pallidum»\nتحلیل علمی: دندان‌های هاچینسون، کراتیت بینابینی و کری هشت‌گانه (سه‌گانهٔ هاچینسون) از عوارض تأخیری سیفلیس مادرزادی از ترپونما پالیدوم هستند.\nرد سایر گزینه‌ها:\nالف) «Rickettsia prowazekii» — ریکتزیا پرووازکی تیفوس اپیدمیک می‌دهد.\nب) «Bordetella pertussis» — بوردتلا پرتوسیس سیاه‌سرفه می‌دهد.\nج) «Yersinia enterocolitica» — یرسینیا انتروکولیتیکا گاستروانتریت و تب تیفوئیدمانند می‌دهد.",
+    "rationaleEn": "Hutchinson teeth and interstitial keratitis indicate congenital syphilis."
+  },
+  {
+    "id": "m20-op-5",
+    "source": "olumpaye",
+    "sectionId": "ch20-s2",
+    "stemFa": "زیرگونه Treponema pallidum subsp. endemicum عامل کدام بیماری است و کدام‌یک از ویژگی‌های اسپیروکت‌ها به شمار می‌رود؟ (پزشکی اسفند ۹۹ و دندانپزشکی ۱۴۰۰ – کشوری)",
+    "stemEn": "Treponema pallidum subsp. endemicum is the causative agent of which disease, and which of the following is a characteristic of spirochetes? (Medicine, Esfand 99 and Dentistry, 1400 - National)",
+    "options": [
+      {
+        "fa": "یاز (Yaws) — پیلی جنسی",
+        "en": "Yaws - sex pili"
+      },
+      {
+        "fa": "بجل (Bejel) — رشته محوری (Axial filament)",
+        "en": "Bejel - axial filament"
+      },
+      {
+        "fa": "پینتا — کپسول پلی‌پپتیدی",
+        "en": "Pinta - polypeptide capsule"
+      },
+      {
+        "fa": "بیماری ویل — اندوسپور",
+        "en": "Weil's disease - endospore"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «بجل (Bejel) — رشته محوری (Axial filament)»\nتحلیل علمی: زیرگونهٔ اندمیکوم عامل بجل (bejel) است و رشتهٔ محوری (axil filament) از ویژگی‌های اسپیروکت‌هاست.\nرد سایر گزینه‌ها:\nالف) «یاز (Yaws) — پیلی جنسی» — یاز از زیرگونهٔ پرتنو (T. pallidum subsp. pertenue) است و پیلی جنسی ویژگی مطرح در این سؤال نیست.\nج) «پینتا — کپسول پلی‌پپتیدی» — پینتا از کاراته‌ئوم است و کپسول پلی‌پپتیدی ندارد.\nد) «بیماری ویل — اندوسپور» — بیماری ویل از لپتوسپیرا است و اندوسپور از ویژگی‌های اسپیروکت نیست.",
+    "rationaleEn": "T. pallidum subsp. endemicum causes bejel; axial filaments are spirochetal."
+  },
+  {
+    "id": "m20-op-6",
+    "source": "olumpaye",
+    "sectionId": "ch20-s4",
+    "stemFa": "آنژین ونسان از سمبیوز (همزیستی) بین کدام باکتری‌ها ایجاد می‌شود؟ (دندانپزشکی اسفند ۹۵ – مشترک کشوری)",
+    "stemEn": "Vincent's angina results from symbiosis between which bacteria? (Dentistry, Esfand 95 - Joint National)",
+    "options": [
+      {
+        "fa": "اسپیروکت – فوزوباکتریوم",
+        "en": "Spirochete - Fusobacterium"
+      },
+      {
+        "fa": "استرپتوکوک – اسپیروکت",
+        "en": "Streptococcus - Spirochete"
+      },
+      {
+        "fa": "استرپتوکوک – فوزوباکتریوم",
+        "en": "Streptococcus - Fusobacterium"
+      },
+      {
+        "fa": "لاکتوباسیل – استرپتوکوک",
+        "en": "Lactobacillus - Streptococcus"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «اسپیروکت – فوزوباکتریوم»\nتحلیل علمی: آنژین ونسان به‌دنبال همزیستی اسپیروکت‌های دهانی (ترپونما ونسنتی) و فوزوباکتریوم نوکلئاتوم رخ می‌دهد.\nرد سایر گزینه‌ها:\nب) «استرپتوکوک – اسپیروکت» — استرپتوکوک عضو این همزیستی کلاسیک نیست.\nج) «استرپتوکوک – فوزوباکتریوم» — ترکیب استرپتوکوک-فوزوباکتریوم آنژین ونسان نمی‌سازد.\nد) «لاکتوباسیل – استرپتوکوک» — لاکتوباسیل و استرپتوکوک فلور طبیعی‌اند اما این بیماری را ایجاد نمی‌کنند.",
+    "rationaleEn": "Vincent angina arises from spirochete-Fusobacterium symbiosis."
+  },
+  {
+    "id": "m20-op-7",
+    "source": "olumpaye",
+    "sectionId": "ch20-s3",
+    "stemFa": "درباره بیماری لایم و تب راجعه کدام گزینه صحیح است؟ (پزشکی و دندانپزشکی اسفند ۹۴، ۹۶، ۹۸ و ۱۴۰۰ – زنجان، کرمان، مشهد، کشوری)",
+    "stemEn": "Which statement is correct about Lyme disease and relapsing fever? (Medicine and Dentistry, Esfand 94, 96, 98 and 1400 - Zanjan, Kerman, Mashhad, National)",
+    "options": [
+      {
+        "fa": "Borrelia burgdorferi دارای کروموزوم خطی است، از طریق کنه Ixodes منتقل می‌شود و با اریتم مهاجر، فلج عصب فاسیال و آرتریت تظاهر می‌یابد؛ Borrelia recurrentis عامل تب راجعه اپیدمیک است که مختص انسان بوده، توسط شپش منتقل می‌شود و در لام خون محیطی دیده می‌شود",
+        "en": "Borrelia burgdorferi has a linear chromosome, is transmitted by Ixodes ticks, and presents with erythema migrans, facial nerve palsy and arthritis; Borrelia recurrentis causes epidemic relapsing fever, is human-specific, is transmitted by lice, and is seen on peripheral blood smear"
+      },
+      {
+        "fa": "لایم توسط شپش منتقل می‌شود",
+        "en": "Lyme is transmitted by lice"
+      },
+      {
+        "fa": "تب راجعه اپیدمیک توسط کنه سخت منتقل می‌شود",
+        "en": "Epidemic relapsing fever is transmitted by hard ticks"
+      },
+      {
+        "fa": "B. burgdorferi دارای کروموزوم حلقوی است",
+        "en": "B. burgdorferi has a circular chromosome"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «Borrelia burgdorferi دارای کروموزوم خطی است، از طریق کنه Ixodes منتقل می‌شود و با اریتم مهاجر، فلج عصب فاسیال و آرتریت تظاهر می‌یابد؛ Borrelia recurrentis عامل تب راجعه اپیدمیک است که مختص انسان بوده، توسط شپش منتقل می‌شود و در لام خون محیطی دیده می‌شود»\nتحلیل علمی: بورلیا بورگدورفری کروموزوم خطی دارد، با کنهٔ Ixodes منتقل می‌شود و بیماری لایم با اریتم مهاجر و فلج فاسیال تظاهر می‌یابد.\nرد سایر گزینه‌ها:\nب) «لایم توسط شپش منتقل می‌شود» — لایم از کنهٔ سخت (Ixodes) منتقل می‌شود، نه شپش.\nج) «تب راجعه اپیدمیک توسط کنه سخت منتقل می‌شود» — تب راجعهٔ اپیدمیک از شپش بدن است (تب راجعهٔ اندمیک از کنهٔ نرم).\nد) «B. burgdorferi دارای کروموزوم حلقوی است» — کروموزوم بورلیا خطی است، نه حلقوی.",
+    "rationaleEn": "Lyme: Ixodes tick, linear chromosome, erythema migrans and facial palsy."
+  },
+  {
+    "id": "m20-op-8",
+    "source": "olumpaye",
+    "sectionId": "ch20-s4",
+    "stemFa": "درباره لپتوسپیروز (بیماری ویل / تب شالیزار) کدام گزینه صحیح است؟ (پزشکی و دندانپزشکی ۹۴، ۹۵، ۹۶، ۹۷، ۹۸ و ۱۴۰۰ – تهران، تبریز، شمال، کشوری)",
+    "stemEn": "Which statement is correct about leptospirosis (Weil's disease / rice-field fever)? (Medicine and Dentistry, 94, 95, 96, 97, 98 and 1400 - Tehran, Tabriz, North, National)",
+    "options": [
+      {
+        "fa": "بیماری مشترک انسان و دام (زئونوز) ناشی از Leptospira interrogans / icterohaemorrhagiae است که از راه خراش پوستی یا آب/غذای آلوده به ادرار حیوانات منتقل شده، با یرقان، نارسایی کلیوی و دفع باکتری از ادرار همراه است و نمونه مناسب در مراحل ابتدایی خون، CSF و ادرار است",
+        "en": "It is a zoonotic disease caused by Leptospira interrogans / icterohaemorrhagiae, transmitted through skin abrasions or water/food contaminated with animal urine, accompanied by jaundice, renal failure and bacterial shedding in urine; suitable specimens in the early stages are blood, CSF and urine"
+      },
+      {
+        "fa": "از راه تماس جنسی منتقل می‌شود",
+        "en": "It is transmitted through sexual contact"
+      },
+      {
+        "fa": "فقط در انسان دیده می‌شود",
+        "en": "It is seen only in humans"
+      },
+      {
+        "fa": "با تست FTA-ABS تشخیص داده می‌شود",
+        "en": "It is diagnosed by the FTA-ABS test"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «بیماری مشترک انسان و دام (زئونوز) ناشی از Leptospira interrogans / icterohaemorrhagiae است که از راه خراش پوستی یا آب/غذای آلوده به ادرار حیوانات منتقل شده، با یرقان، نارسایی کلیوی و دفع باکتری از ادرار همراه است و نمونه مناسب در مراحل ابتدایی خون، CSF و ادرار است»\nتحلیل علمی: لپتوسپیروز زئونوز است و از تماس با آب/خاک یا ادرار آلوده (شغل کشاورزی، شنا) منتقل می‌شود؛ دو فاز دارد و ممکن است به بیماری ویل با یرقان و نارسایی کلیه برسد.\nرد سایر گزینه‌ها:\nب) «از راه تماس جنسی منتقل می‌شود» — انتقال جنسی راه اصلی لپتوسپیروز نیست.\nج) «فقط در انسان دیده می‌شود» — مخازن حیوانی (جوندگان، سگ، دام) دارد و فقط انسان‌محدود نیست.\nد) «با تست FTA-ABS تشخیص داده می‌شود» — FTA-ABS برای سیفلیس است، نه لپتوسپیروز (MAT یا ELISA کاربرد دارد).",
+    "rationaleEn": "Leptospirosis is a zoonosis acquired from contaminated water or animal urine."
+  },
+  {
+    "id": "m20-mb-9",
+    "source": "olumpaye",
+    "sectionId": "ch20-s4",
+    "stemFa": "سندرم Waterhouse - Frederickson مرتبط با عفونت ناشی از کدام میکروارگانیسم زیر است؟ (علوم پایه دندانپزشکی دی۹۹ -میان دوره کشوری)",
+    "stemEn": "Waterhouse-Friderichsen syndrome is associated with infection caused by which of the following microorganisms? (Basic Dental Sciences, Dey 99 - National Midterm)",
+    "options": [
+      {
+        "fa": "نیسریا مننژیتیدیس",
+        "en": "Neisseria meningitidis"
+      },
+      {
+        "fa": "لیستریا مونوسیتوژنز",
+        "en": "Listeria monocytogenes"
+      },
+      {
+        "fa": "بورخولدریا سپاسیا",
+        "en": "Burkholderia cepacia"
+      },
+      {
+        "fa": "ترپونما پالیدوم",
+        "en": "Treponema pallidum"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «نیسریا مننژیتیدیس»\nتحلیل علمی: سندرم واترهوس-فریدریکسن (نارسایی آدرنال هموراژیک + شوک) از عوارض مننگوکوکسمی نایسریا مننژیتیدیس است.\nرد سایر گزینه‌ها:\nب) «لیستریا مونوسیتوژنز» — لیستریوز در نوزاد و نقص ایمنی مننژیت می‌دهد اما این سندرم کلاسیک از مننگوکوک است.\nج) «بورخولدریا سپاسیا» — بورخولدریا سپاسیا عفونت تنفسی در CF و زخم می‌دهد.\nد) «ترپونما پالیدوم» — ترپونما پالیدوم سیفلیس می‌دهد، نه این سندرم حاد.",
+    "rationaleEn": "Waterhouse-Friderichsen syndrome is classically caused by meningococcemia."
+  },
+  {
+    "id": "m20-mb-10",
+    "source": "olumpaye",
+    "sectionId": "ch20-s4",
+    "stemFa": "ژن های Cag A و Vac A مرتبط با بیماری زایی کدام گونه باکتریایی است؟ (علوم پایه دندانپزشکی دی۹۹ -میان دوره کشوری)",
+    "stemEn": "The CagA and VacA genes are associated with the pathogenicity of which bacterial species? (Basic Dental Sciences, Dey 99 - National Midterm)",
+    "options": [
+      {
+        "fa": "هلیکوباکتر پیلوری",
+        "en": "Helicobacter pylori"
+      },
+      {
+        "fa": "کمپیلوباکتر آپسالینیس",
+        "en": "Campylobacter upsaliensis"
+      },
+      {
+        "fa": "لپتوسپیرا اینتروگانس",
+        "en": "Leptospira interrogans"
+      },
+      {
+        "fa": "بورلیا بورگدورفری",
+        "en": "Borrelia burgdorferi"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «هلیکوباکتر پیلوری»\nتحلیل علمی: CagA و VacA از فاکتورهای ویرولانس اصلی هلیکوباکتر پیلوری‌اند (جزیرهٔ cag و توکسین واکوئولاسیون).\nرد سایر گزینه‌ها:\nب) «کمپیلوباکتر آپسالینیس» — کمپیلوباکتر آپسالینیس فاکتورهای CagA/VacA شاخص ندارد.\nج) «لپتوسپیرا اینتروگانس» — لپتوسپیرا ژنوم متفاوتی دارد و CagA/VacA از آن نیست.\nد) «بورلیا بورگدورفری» — بورلیا بورگدورفری از CagA/VacA بهره نمی‌برد.",
+    "rationaleEn": "CagA and VacA are H. pylori virulence factors."
+  },
+  {
+    "id": "m20-mb-11",
+    "source": "olumpaye",
+    "sectionId": "ch20-s4",
+    "stemFa": "هر یک از باکتری های زیر در فلور میکروبی دهان ذکر می‌شود، به غیر از: (دندانپزشکی شهریور۹۸ - قطب آزاد)",
+    "stemEn": "Each of the following bacteria is mentioned in the oral microbial flora, except: (Dentistry, Shahrivar 98 - Azad Region)",
+    "options": [
+      {
+        "fa": "موراکسلا",
+        "en": "Moraxella"
+      },
+      {
+        "fa": "آکتینومیسس",
+        "en": "Actinomyces"
+      },
+      {
+        "fa": "استرپتوکوک سالیواریوس",
+        "en": "Streptococcus salivarius"
+      },
+      {
+        "fa": "هموفیلوس دوکره ای",
+        "en": "Haemophilus ducreyi"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «هموفیلوس دوکره ای»\nتحلیل علمی: سؤال «به‌جز» است: هموفیلوس دوکره‌ای عامل شانکر نرم است و از فلور دهان نیست؛ موراکسلا، اکتینومایسس و استرپتوکوک سالیواریوس از فلور دهان‌اند.\nرد سایر گزینه‌ها:\nالف) «موراکسلا» — موراکسلا از فلور تنفسی/دهان است.\nب) «آکتینومیسس» — اکتینومایسس از فلور دهان و پلاک است.\nج) «استرپتوکوک سالیواریوس» — استرپتوکوک سالیواریوس از فلور بزاق است.",
+    "rationaleEn": "H. ducreyi is not oral flora; it causes chancroid."
+  },
+  {
+    "id": "m20-mb-12",
+    "source": "olumpaye",
+    "sectionId": "ch20-s2",
+    "stemFa": "بینی زین اسبی (saddle nose) در کدام بیماری زیر دیده می‌شود؟ (دندانپزشکی اسفند ۹۳ - قطب شمال)",
+    "stemEn": "Saddle nose is seen in which of the following diseases? (Dentistry, Esfand 93 - North Region)",
+    "options": [
+      {
+        "fa": "بروسلوز",
+        "en": "Brucellosis"
+      },
+      {
+        "fa": "لیستریوز",
+        "en": "Listeriosis"
+      },
+      {
+        "fa": "سیفلیس مادرزادی",
+        "en": "Congenital syphilis"
+      },
+      {
+        "fa": "تب راجعه ی اندمیک",
+        "en": "Endemic relapsing fever"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «سیفلیس مادرزادی»\nتحلیل علمی: بینی زین‌اسبی از تخریب غضروف بینی در سیفلیس مادرزادی (مرحله تأخیری) رخ می‌دهد.\nرد سایر گزینه‌ها:\nالف) «بروسلوز» — بروسلوز عوارض استخوانی-مفصلی و تب مواج دارد اما زین‌اسبینی کلاسیک نیست.\nب) «لیستریوز» — لیستریوز مننژیت/سپسیس نوزادی و گاستروانتریت می‌دهد.\nد) «تب راجعه ی اندمیک» — تب راجعهٔ اندمیک عود تب دارد و این بدشکلی را نمی‌سازد.",
+    "rationaleEn": "Saddle nose deformity is typical of congenital syphilis."
+  },
+  {
+    "id": "m20-mb-13",
+    "source": "olumpaye",
+    "sectionId": "ch20-s2",
+    "stemFa": "تست VDRL در تشخیص آزمایشگاهی کدام‌یک از بیماری های ذیل بکار می رود؟ (پزشکی کلاسیک شهریور۹۸ – قطب مشهد)",
+    "stemEn": "The VDRL test is used in the laboratory diagnosis of which of the following diseases? (Classic Medicine, Shahrivar 98 - Mashhad Region)",
+    "options": [
+      {
+        "fa": "سوزاک",
+        "en": "Gonorrhea"
+      },
+      {
+        "fa": "سیفیلیس",
+        "en": "Syphilis"
+      },
+      {
+        "fa": "لنفوگرانولوما ونرئوم",
+        "en": "Lymphogranuloma venereum"
+      },
+      {
+        "fa": "شانکروئید",
+        "en": "Chancroid"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «سیفیلیس»\nتحلیل علمی: VDRL تست غیرترپونمایی غربالگری سیفلیس است.\nرد سایر گزینه‌ها:\nالف) «سوزاک» — سوزاک با کشت/NAAT گونوکوک تشخیص داده می‌شود.\nج) «لنفوگرانولوما ونرئوم» — LGV با NAAT کلامیدیا و بالین، نه VDRL.\nد) «شانکروئید» — شانکروئید با کشت هموفیلوس دوکره‌ای تشخیص داده می‌شود.",
+    "rationaleEn": "VDRL is a screening test for syphilis."
+  },
+  {
+    "id": "m20-mb-14",
+    "source": "olumpaye",
+    "sectionId": "ch20-s2",
+    "stemFa": "کدام گزینه در خصوص ویژگی های شانکر سیفلیسی صحیح است؟ ( پزشکی شهریور ۹۹ – کشوری)",
+    "stemEn": "Which option is correct regarding the characteristics of the syphilitic chancre? (Medicine, Shahrivar 99 - National)",
+    "options": [
+      {
+        "fa": "زخم سطحی- همراه با التهاب و درد – بدون خونریزی",
+        "en": "Superficial ulcer - with inflammation and pain - without bleeding"
+      },
+      {
+        "fa": "زخم عمیق و ملتهب- همراه با درد و خونریزی",
+        "en": "Deep and inflamed ulcer - with pain and bleeding"
+      },
+      {
+        "fa": "زخم عمیق و ملتهب- همراه با ترشح چک- بدون خونریزی",
+        "en": "Deep and inflamed ulcer - with purulent discharge - without bleeding"
+      },
+      {
+        "fa": "زخم سطحی- بدون درد- همراه با قاعده سفت",
+        "en": "Superficial ulcer - painless - with a firm base"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «زخم سطحی- بدون درد- همراه با قاعده سفت»\nتحلیل علمی: شانکر سیفلیسی زخم سطحی، بی‌درد و با قاعدهٔ سفت و اندوراسیون است و بدون التهاب چرکی مشخص.\nرد سایر گزینه‌ها:\nالف) «زخم سطحی- همراه با التهاب و درد – بدون خونریزی» — درد و التهاب و فقدان اندوراسیون با شانکر سیفلیسی نمی‌خواند.\nب) «زخم عمیق و ملتهب- همراه با درد و خونریزی» — شانکر سیفلیسی عمیق و دردناک نیست.\nج) «زخم عمیق و ملتهب- همراه با ترشح چک- بدون خونریزی» — ترشح چرکی و عمق بیشتر به شانکروئید شباهت دارد.",
+    "rationaleEn": "The syphilitic chancre is painless and indurated."
+  },
+  {
+    "id": "m20-mb-15",
+    "source": "olumpaye",
+    "sectionId": "ch20-s2",
+    "stemFa": "تشکیل توده هایی به نام گوم (Gumma) در کدام یک از مراحل بیماری سیفیلیس دیده می‌شود؟ (علوم پایه پزشکی خرداد۱۴۰۰ - میان دوره کشوری)",
+    "stemEn": "The formation of masses called gumma is seen in which stage of syphilis? (Basic Medical Sciences, Khordad 1400 - National Midterm)",
+    "options": [
+      {
+        "fa": "اول",
+        "en": "Primary"
+      },
+      {
+        "fa": "دوم",
+        "en": "Secondary"
+      },
+      {
+        "fa": "سوم",
+        "en": "Tertiary"
+      },
+      {
+        "fa": "مادرزادی",
+        "en": "Congenital"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «سوم»\nتحلیل علمی: گوما ضایعهٔ گرانولوماتوز نکروزان مرحله سوم سیفلیس است.\nرد سایر گزینه‌ها:\nالف) «اول» — مرحله اول شانکر است، نه گوما.\nب) «دوم» — مرحله دوم راش، کوندیلوما لاتا و درگیری مخاطی دارد.\nد) «مادرزادی» — سیفلیس مادرزادی طیف جداگانه‌ای دارد و گوما مشخصهٔ مرحله سوم اکتسابی است.",
+    "rationaleEn": "Gummas are seen in tertiary syphilis."
+  },
+  {
+    "id": "m20-mb-16",
+    "source": "olumpaye",
+    "sectionId": "ch20-s2",
+    "stemFa": "گزینه مناسب در آزمایش VDRL کدام مورد زیر است؟(علوم پایه پزشکی اسفند۱۴۰۰ - کشوری)",
+    "stemEn": "Which of the following is the appropriate option regarding the VDRL test? (Basic Medical Sciences, Esfand 1400 - National)",
+    "options": [
+      {
+        "fa": "حساسیت آن با آزمایش FTA-ABS یکسان است.",
+        "en": "Its sensitivity is the same as the FTA-ABS test."
+      },
+      {
+        "fa": "در آن از آنتی ژن های اختصاصی ترپونمایی استفاده می‌شود.",
+        "en": "It uses specific treponemal antigens."
+      },
+      {
+        "fa": "برای ردیابی آنتی بادی های اختصاصی بر علیه ترپونما پالیدوم به کار می رود.",
+        "en": "It is used to detect specific antibodies against Treponema pallidum."
+      },
+      {
+        "fa": "در آن از آنتی ژن های غیر ترپونمایی جهت تشخیص استفاده می‌شود.",
+        "en": "It uses non-treponemal antigens for diagnosis."
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «در آن از آنتی ژن های غیر ترپونمایی جهت تشخیص استفاده می‌شود.»\nتحلیل علمی: VDRL از آنتی‌ژن غیرترپونمایی کاردیولیپین-لسیتین استفاده می‌کند و بنابراین غیراختصاصی است.\nرد سایر گزینه‌ها:\nالف) «حساسیت آن با آزمایش FTA-ABS یکسان است.» — حساسیت/ویژگی VDRL با FTA-ABS یکسان نیست؛ VDRL غیراختصاصی‌تر است.\nب) «در آن از آنتی ژن های اختصاصی ترپونمایی استفاده می‌شود.» — آنتی‌ژن ترپونمایی مربوط به FTA-ABS/TP-PA است.\nج) «برای ردیابی آنتی بادی های اختصاصی بر علیه ترپونما پالیدوم به کار می رود.» — VDRL آنتی‌بادی ضد کاردیولیپین را می‌سنجد، نه آنتی‌بادی اختصاصی ضد ترپونما.",
+    "rationaleEn": "VDRL uses a nontreponemal cardiolipin antigen."
+  },
+  {
+    "id": "m20-mb-17",
+    "source": "olumpaye",
+    "sectionId": "ch20-s3",
+    "stemFa": "کدام یک از بیماری های زیر از طریق نابودی حشرات بندپا قابل پیشگیری می باشد؟ (علوم پایه پزشکی دی۹۹ -میان دوره کشوری)",
+    "stemEn": "Which of the following diseases can be prevented by destroying arthropod insects? (Basic Medical Sciences, Dey 99 - National Midterm)",
+    "options": [
+      {
+        "fa": "تب پونتیاک",
+        "en": "Pontiac fever"
+      },
+      {
+        "fa": "بروسلوز",
+        "en": "Brucellosis"
+      },
+      {
+        "fa": "تب راجعه",
+        "en": "Relapsing fever"
+      },
+      {
+        "fa": "پسیتاکوز",
+        "en": "Psittacosis"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «تب راجعه»\nتحلیل علمی: تب راجعه از طریق شپش یا کنه منتقل می‌شود و کنترل بندپایان ناقل از راه‌های پیشگیری است.\nرد سایر گزینه‌ها:\nالف) «تب پونتیاک» — تب پونتیاک از آئروسل آب (لژیونلا) است و حشره در آن نقش ندارد.\nب) «بروسلوز» — بروسلوز از دام/فرآوردهٔ لبنی و تماس شغلی است.\nد) «پسیتاکوز» — پسیتاکوز از پرندگان و گردوغبار مدفوع آن است.",
+    "rationaleEn": "Relapsing fever is arthropod-borne and preventable by vector control."
+  },
+  {
+    "id": "m20-mb-18",
+    "source": "olumpaye",
+    "sectionId": "ch20-s3",
+    "stemFa": "راش جلدی اریتم مهاجر از علائم اصلی کدام‌یک از بیماری های زیر است؟(علوم پایه پزشکی شهریور۱۴۰۰ - کشوری)",
+    "stemEn": "Erythema migrans skin rash is a main symptom of which of the following diseases? (Basic Medical Sciences, Shahrivar 1400 - National)",
+    "options": [
+      {
+        "fa": "لپتوسپیروزیس",
+        "en": "Leptospirosis"
+      },
+      {
+        "fa": "تب راجعه اندمیک",
+        "en": "Endemic relapsing fever"
+      },
+      {
+        "fa": "بیماری لایم",
+        "en": "Lyme disease"
+      },
+      {
+        "fa": "تب راجعه اپیدمیک",
+        "en": "Epidemic relapsing fever"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «بیماری لایم»\nتحلیل علمی: اریتم مهاجر (اریتم ماژوس) نشانهٔ اولیهٔ بیماری لایم است.\nرد سایر گزینه‌ها:\nالف) «لپتوسپیروزیس» — لپتوسپیروز اریتم مهاجر ندارد.\nب) «تب راجعه اندمیک» — تب راجعهٔ اندمیک اریتم مهاجر ندارد.\nد) «تب راجعه اپیدمیک» — تب راجعهٔ اپیدمیک اریتم مهاجر ندارد.",
+    "rationaleEn": "Erythema migrans is the hallmark of Lyme disease."
+  },
+  {
+    "id": "m20-mb-19",
+    "source": "olumpaye",
+    "sectionId": "ch20-s2",
+    "stemFa": "فاکتور بیماری زایی Plasminogen activator در ایجاد کدام‌یک از بیماری های عفونی زیر دخالت دارد؟ (پزشکی شهریور۹۴ – قطب مشهد)",
+    "stemEn": "The virulence factor plasminogen activator is involved in causing which of the following infectious diseases? (Medicine, Shahrivar 94 - Mashhad Region)",
+    "options": [
+      {
+        "fa": "شانکروئید",
+        "en": "Chancroid"
+      },
+      {
+        "fa": "تیفوئید",
+        "en": "Typhoid"
+      },
+      {
+        "fa": "شاربن",
+        "en": "Anthrax"
+      },
+      {
+        "fa": "طاعون",
+        "en": "Plague"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «طاعون»\nتحلیل علمی: فعال‌کنندهٔ پلاسمینوژن (Pla) از فاکتورهای ویرولانس یرسینیا پستیس در طاعون است.\nرد سایر گزینه‌ها:\nالف) «شانکروئید» — شانکروئید از هموفیلوس دوکره‌ای است.\nب) «تیفوئید» — تیفوئید از سالمونلا است و Pla شاخص آن نیست.\nج) «شاربن» — شاربن از باسیلوس آنتراسیس است و Pla ندارد.",
+    "rationaleEn": "Plasminogen activator is a Yersinia pestis virulence factor."
+  },
+  {
+    "id": "m20-mb-20",
+    "source": "olumpaye",
+    "sectionId": "ch20-s3",
+    "stemFa": "پروتئین Opa به عنوان یک فاکتور بیماری زا مربوط به کدام‌یک از باکتری های زیر است؟ (پزشکی شهریور۹۴ – قطب شیراز)",
+    "stemEn": "The Opa protein as a virulence factor belongs to which of the following bacteria? (Medicine, Shahrivar 94 - Shiraz Region)",
+    "options": [
+      {
+        "fa": "نایسریا",
+        "en": "Neisseria"
+      },
+      {
+        "fa": "مایکوباکتریوم",
+        "en": "Mycobacterium"
+      },
+      {
+        "fa": "کورینه باکتریم",
+        "en": "Corynebacterium"
+      },
+      {
+        "fa": "اسپیروکت",
+        "en": "Spirochete"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «نایسریا»\nتحلیل علمی: پروتئین‌های Opa از فاکتورهای ویرولانس نایسریا (گونوکوک/مننگوکوک) در اتصال و تهاجم هستند.\nرد سایر گزینه‌ها:\nب) «مایکوباکتریوم» — مایکوباکتریوم Opa ندارد.\nج) «کورینه باکتریم» — کورینه‌باکتریوم Opa ندارد.\nد) «اسپیروکت» — اسپیروکت‌ها Opa ندارند.",
+    "rationaleEn": "Opa proteins belong to Neisseria."
+  },
+  {
+    "id": "m20-mb-21",
+    "source": "olumpaye",
+    "sectionId": "ch20-s4",
+    "stemFa": "اصول کخ در مورد کدام یک از میکروارگانیسم های زیر صادق است؟ (پزشکی شهریور ۹۴ – قطب اصفهان)",
+    "stemEn": "Koch's postulates apply to which of the following microorganisms? (Medicine, Shahrivar 94 - Isfahan Region)",
+    "options": [
+      {
+        "fa": "ترپونما پالیدوم",
+        "en": "Treponema pallidum"
+      },
+      {
+        "fa": "مننگوکوک",
+        "en": "Meningococcus"
+      },
+      {
+        "fa": "مایکوباکتریوم لپره",
+        "en": "Mycobacterium leprae"
+      },
+      {
+        "fa": "باسیلوس آنتراسیس",
+        "en": "Bacillus anthracis"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «باسیلوس آنتراسیس»\nتحلیل علمی: اصول کخ نیازمند کشت خالص عامل و بازتولید بیماری‌اند؛ باسیلوس آنتراسیس قابل کشت است و این اصول در آن صدق می‌کند.\nرد سایر گزینه‌ها:\nالف) «ترپونما پالیدوم» — ترپونما پالیدوم کشت‌نشدنی است و اصول کخ را نمی‌توان کامل اجرا کرد.\nب) «مننگوکوک\nج) «مایکوباکتریوم لپره» — مایکوباکتریوم لپره کشت‌نشدنی است.",
+    "rationaleEn": "Koch postulates are satisfied for Bacillus anthracis."
+  },
+  {
+    "id": "m20-mb-22",
+    "source": "olumpaye",
+    "sectionId": "ch20-s4",
+    "stemFa": "کدام‌یک از بیماری های زیر زئونوز است؟ (دندانپزشکی اسفند۹۴ - قطب شمال)",
+    "stemEn": "Which of the following diseases is a zoonosis? (Dentistry, Esfand 94 - North Region)",
+    "options": [
+      {
+        "fa": "سیاه سرفه",
+        "en": "Whooping cough"
+      },
+      {
+        "fa": "سیاه زخم",
+        "en": "Anthrax"
+      },
+      {
+        "fa": "تراخم",
+        "en": "Trachoma"
+      },
+      {
+        "fa": "شانکروئید",
+        "en": "Chancroid"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «سیاه زخم»\nتحلیل علمی: سیاه‌زخم (شاربن) زئونوز است که از دام به انسان منتقل می‌شود.\nرد سایر گزینه‌ها:\nالف) «سیاه سرفه» — سیاه‌سرفه انسان-به-انسان است و زئونوز محسوب نمی‌شود.\nج) «تراخم» — تراخم انسان-به-انسان است.\nد) «شانکروئید» — شانکروئید انسان-به-انسان است.",
+    "rationaleEn": "Anthrax is a zoonosis."
+  },
+  {
+    "id": "m20-mb-23",
+    "source": "olumpaye",
+    "sectionId": "ch20-s2",
+    "stemFa": "در شناسایی عفونت ناشی از کدام‌یک از باکتری های زیر آزمون های سرولوژیک ارزش کم تری دارد؟ (دندانپزشکی شهریور۹۷ - قطب تبریز)",
+    "stemEn": "In identifying the infection caused by which of the following bacteria are serological tests of less value? (Dentistry, Shahrivar 97 - Tabriz Region)",
+    "options": [
+      {
+        "fa": "بروسلا آبورتوس",
+        "en": "Brucella abortus"
+      },
+      {
+        "fa": "ترپونما پالیدوم",
+        "en": "Treponema pallidum"
+      },
+      {
+        "fa": "کلامیدیا تراکوماتیس",
+        "en": "Chlamydia trachomatis"
+      },
+      {
+        "fa": "کورینه باکتریوم دیفتریه",
+        "en": "Corynebacterium diphtheriae"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «کورینه باکتریوم دیفتریه»\nتحلیل علمی: دیفتری با کشت و آزمون توکسین (الک) تشخیص داده می‌شود و سرولوژی ارزش تشخیصی کمی دارد، در حالی که برای بروسلا، ترپونما و کلامیدیا سرولوژی مهم است.\nرد سایر گزینه‌ها:\nالف) «بروسلا آبورتوس» — بروسلا با سرولوژی (رایت/الیزا) و کشت تشخیص داده می‌شود.\nب) «ترپونما پالیدوم» — سیفلیس با سرولوژی VDRL/FTA-ABS تشخیص داده می‌شود.\nج) «کلامیدیا تراکوماتیس» — کلامیدیا با NAAT و سرولوژی (پسیتاکوز/MIF) تشخیص داده می‌شود.",
+    "rationaleEn": "Serology is of little value for diphtheria, which is diagnosed by culture and toxigenicity testing."
+  },
+  {
+    "id": "m20-mb-24",
+    "source": "olumpaye",
+    "sectionId": "ch20-s2",
+    "stemFa": "کدام‌یک از باکتری های زیر عامل سببی شانکر نرم است؟ (پزشکی شهریور۹۳ - قطب )تبریز",
+    "stemEn": "Which of the following bacteria is the causative agent of soft chancre (chancroid)? (Medicine, Shahrivar 93 - Tabriz Region)",
+    "options": [
+      {
+        "fa": "نایسریا گنوره آ",
+        "en": "Neisseria gonorrhoeae"
+      },
+      {
+        "fa": "هموفیلوس دوکره ای",
+        "en": "Haemophilus ducreyi"
+      },
+      {
+        "fa": "تروپونما پالیدوم",
+        "en": "Treponema pallidum"
+      },
+      {
+        "fa": "کلامیدیا تراکوماتیس",
+        "en": "Chlamydia trachomatis"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «هموفیلوس دوکره ای»\nتحلیل علمی: شانکر نرم از هموفیلوس دوکره‌ای است.\nرد سایر گزینه‌ها:\nالف) «نایسریا گنوره آ» — گونوکوک اورتریت و PID می‌دهد، نه شانکر نرم.\nج) «تروپونما پالیدوم» — ترپونما پالیدوم شانکر سخت سیفلیسی می‌دهد.\nد) «کلامیدیا تراکوماتیس» — کلامیدیا LGV و کونژنکتیویت می‌دهد، نه شانکر نرم.",
+    "rationaleEn": "Chancroid is caused by H. ducreyi."
+  },
+  {
+    "id": "m20-mb-25",
+    "source": "olumpaye",
+    "sectionId": "ch20-s2",
+    "stemFa": "تمام بیماری های عفونی زیر در تشخیص افتراقی شانکروئید مطرح می‌باشند:، به‌جز (پزشکی اسفند۹۴ – قطب مشهد)",
+    "stemEn": "All of the following infectious diseases are considered in the differential diagnosis of chancroid, except: (Medicine, Esfand 94 - Mashhad Region)",
+    "options": [
+      {
+        "fa": "سوزاک",
+        "en": "Gonorrhea"
+      },
+      {
+        "fa": "سیفیلیس",
+        "en": "Syphilis"
+      },
+      {
+        "fa": "لنفوگرانولوماونرئوم",
+        "en": "Lymphogranuloma venereum"
+      },
+      {
+        "fa": "عفونت هرپس سیمپلکس",
+        "en": "Herpes simplex infection"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «سوزاک»\nتحلیل علمی: سؤال «به‌جز» است: شانکروئید زخم تناسلی دردناک است و در تشخیص افتراقی آن سیفلیس (شانکر سخت)، LGV و HSV مطرح‌اند؛ سوزاک اورتریت چرکی است و زخم نمی‌سازد.\nرد سایر گزینه‌ها:\nب) «سیفیلیس» — سیفلیس با شانکر بی‌درد در افتراق شانکروئید قرار می‌گیرد.\nج) «لنفوگرانولوماونرئوم» — LGV با آدنوپاتی و زخم در افتراق مطرح است.\nد) «عفونت هرپس سیمپلکس",
+    "rationaleEn": "Gonorrhea causes urethritis, not an ulcer, so it is not in the chancroid differential."
+  }
+]

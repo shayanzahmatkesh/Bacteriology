@@ -1,0 +1,11 @@
+{
+  "name": "اطلس جامع باکتری‌شناسی پزشکی | Medical Bacteriology Atlas",
+  "short_name": "اطلس باکتری‌شناسی",
+  "description": "پورتال مرجع و دوزبانه باکتری‌شناسی پزشکی ویژه آزمون علوم پایه — ۲۴ فصل، گالری تصاویر علمی، انیمیشن‌های آموزشی، مایندمپ و بانک ۶۶۸ سؤال تشریحی",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f7fafa",
+  "theme_color": "#0b7a75",
+  "dir": "rtl",
+  "lang": "fa"
+}

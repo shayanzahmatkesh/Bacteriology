@@ -1,0 +1,730 @@
+[
+  {
+    "id": "m13-op-1",
+    "source": "olumpaye",
+    "sectionId": "ch13-s2",
+    "stemFa": "مهم‌ترین منبع انتشار بیماری سوزاک کدام‌یک از گزینه‌های زیر است؟ (پزشکی اسفند ۹۴ – قطب همدان)",
+    "stemEn": "What is the most important reservoir for transmission of gonorrhea?",
+    "options": [
+      {
+        "fa": "زنان مبتلا به بیماری بدون علامت (Asymptomatic women)",
+        "en": "Asymptomatic infected women"
+      },
+      {
+        "fa": "زنان مبتلا به بیماری دارای علامت",
+        "en": "Symptomatic women"
+      },
+      {
+        "fa": "مردان مبتلا به بیماری بدون علامت",
+        "en": "Asymptomatic men"
+      },
+      {
+        "fa": "مردان مبتلا به بیماری دارای علامت",
+        "en": "Symptomatic men"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «زنان مبتلا به بیماری بدون علامت (Asymptomatic women)»\nتحلیل علمی: سوزاک از راه تماس جنسی (واژینال، مقعدی یا دهانی) و به‌طور عمودی هنگام زایمان منتقل می‌شود؛ حدود نیمی از زنان مبتلا هیچ علامتی ندارند و در نتیجه بدون درمان باقی می‌مانند. این زنان بی‌علامت ماه‌ها عفونت فعال خود را به شرکای جنسی منتقل می‌کنند و مهم‌ترین مخزن و منبع انتشار بیماری در جامعه به شمار می‌روند. در مقابل، اکثر مردان ظرف ۲ تا ۵ روز دچار سوزش ادرار و ترشح چرکی می‌شوند و زودتر برای درمان مراجعه می‌کنند. از این‌رو کنترل سوزاک مستلزم غربالگری و درمان زنان بی‌علامت و شریک‌های جنسی آنان است.\nرد سایر گزینه‌ها:\nب) «زنان مبتلا به بیماری دارای علامت» — این زنان به دلیل علامت‌دار بودن مراجعه و درمان می‌شوند و درمان، زنجیرهٔ انتقال را قطع می‌کند؛ در نتیجه سهم کمتری در انتشار پایدار بیماری دارند.\nج) «مردان مبتلا به بیماری بدون علامت» — عفونت بی‌علامت در مردان نیز دیده می‌شود، اما در اقلیت است و اکثر مردان به‌سرعت علامت‌دار می‌شوند؛ بنابراین مخزن اصلی نیستند.\nد) «مردان مبتلا به بیماری دارای علامت» — این افراد به علت اورتریت چرکی و دیزوری سریع به پزشک مراجعه می‌کنند و با تشخیص و درمان از چرخهٔ انتقال خارج می‌شوند.",
+    "rationaleEn": "Asymptomatic infected women are the main reservoir of gonorrhea: about half of infected women have no symptoms, remain untreated, and transmit the infection to partners over months. Symptomatic patients and men usually seek care and are treated, so they contribute less to sustained transmission."
+  },
+  {
+    "id": "m13-op-2",
+    "source": "olumpaye",
+    "sectionId": "ch13-s1",
+    "stemFa": "کدام محیط کشت زیر جهت جداسازی و کشت Neisseria gonorrhoeae از ترشحات تناسلی (حاوی فلور نرمال) مناسب است؟ (دندانپزشکی اردیبهشت ۹۷ – میان‌دوره کشوری)",
+    "stemEn": "Which selective medium is most appropriate for isolating N. gonorrhoeae from genital secretions?",
+    "options": [
+      {
+        "fa": "محیط فلچر",
+        "en": "Fletcher medium"
+      },
+      {
+        "fa": "محیط تایر–مارتین (Thayer-Martin / MTM)",
+        "en": "Modified Thayer-Martin (MTM) medium"
+      },
+      {
+        "fa": "محیط شکلات آگار ساده",
+        "en": "Plain chocolate agar"
+      },
+      {
+        "fa": "محیط اسکیرو",
+        "en": "Skirrow medium"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «محیط تایر–مارتین (Thayer-Martin / MTM)»\nتحلیل علمی: برای جداسازی N. gonorrhoeae از ترشحات تناسلی که آلوده به فلور طبیعی هستند، محیط انتخابی تایر–مارتین تغییریافته (MTM) مناسب است. این محیط بر پایهٔ شکلات آگار است و آنتی‌بیوتیک‌های وانکومایسین (مهار گرم‌مثبت‌ها)، کولیستین (مهار گرم‌منفی‌ها)، نیستاتین (مهار قارچ‌ها) و تری‌متوپریم (مهار خزندهٔ پروتئوس) را در خود دارد. گونوکوک در $37^\\circ\\text{C}$ و اتمسفر $5\\%\\ \\mathrm{CO}_2$ ظرف $24\\text{–}48$ ساعت کلنی‌های محدب، براق و بدون همولیز ایجاد می‌کند.\nرد سایر گزینه‌ها:\nالف) «محیط فلچر» — محیط فلچر محیط پایهٔ لپتوسپیرا (پپتون و سرم خرگوش) است و برای جداسازی لپتوسپیرا به کار می‌رود، نه نایسریا.\nج) «محیط شکلات آگار ساده» — شکلات آگار ساده رشد گونوکوک را ممکن می‌کند اما فاقد آنتی‌بیوتیک است؛ بنابراین فلور طبیعی همراه نمونه بر آن رشد کرده و جداسازی گونوکوک را مخدوش می‌کند.\nد) «محیط اسکیرو» — محیط اسکیرو محیط انتخابی کمپیلوباکتر با ونکومایسین، پلی‌میکسین B و تری‌متوپریم است و برای نایسریا طراحی نشده است.",
+    "rationaleEn": "Modified Thayer-Martin (MTM) is the selective medium of choice for N. gonorrhoeae from genital secretions because its VCNT antibiotics suppress normal flora. Fletcher medium is for Leptospira, plain chocolate agar is non-selective, and Skirrow medium is for Campylobacter."
+  },
+  {
+    "id": "m13-op-3",
+    "source": "olumpaye",
+    "sectionId": "ch13-s2",
+    "stemFa": "تمامی گزینه‌های زیر از فاکتورهای بیماری‌زایی Neisseria gonorrhoeae محسوب می‌شوند، به‌جز: (دندانپزشکی شهریور ۹۷ – قطب شمال؛ دی ۹۹ – میان‌دوره کشوری)",
+    "stemEn": "All of the following are virulence factors of N. gonorrhoeae, EXCEPT:",
+    "options": [
+      {
+        "fa": "پیلی تیپ IV",
+        "en": "Type IV pili"
+      },
+      {
+        "fa": "لیپواولیگوساکارید (LOS)",
+        "en": "Lipooligosaccharide (LOS)"
+      },
+      {
+        "fa": "پروتئاز IgA",
+        "en": "IgA protease"
+      },
+      {
+        "fa": "هیالورونیداز و کپسول پلی‌ساکاریدی",
+        "en": "Hyaluronidase and polysaccharide capsule"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «هیالورونیداز و کپسول پلی‌ساکاریدی»\nتحلیل علمی: گونوکوک فاقد کپسول پلی‌ساکاریدی و فاقد هیالورونیداز است و همین دو ویژگی، تفاوت ساختاری مهم آن با مننگوکوک محسوب می‌شوند. فاکتورهای ویرولانس واقعی آن شامل پیلی تیپ IV (چسبندگی اولیه و تنوع آنتی‌ژنی)، پروتئین‌های Opa و Por و Rmp، لیپواولیگوساکارید (LOS)، پروتئاز IgA1، پروتئین‌های جذب آهن و پمپ‌های افلاکس است. LOS با سیالیله‌شدن، تبدیل C3b به iC3b را موجب شده و به لیز کمپلمان مقاومت می‌کند.\nرد سایر گزینه‌ها:\nالف) «پیلی تیپ IV» — پیلی تیپ IV از فاکتورهای واقعی است؛ فقط سویه‌های پیلی‌دار بیماری‌زا هستند و پیلی در چسبندگی، حرکت تکان‌خوردن و مقاومت به فاگوسیتوز نقش دارد.\nب) «لیپواولیگوساکارید (LOS)» — لیپواولیگوساکارید اندوتوکسین گونوکوک است و از فاکتورهای واقعی بیماری‌زایی به شمار می‌رود.\nج) «پروتئاز IgA» — پروتئاز IgA آنزیم ترشحی است که IgA1 مخاطی را در ناحیهٔ لولا می‌شکند و از فاکتورهای واقعی است.",
+    "rationaleEn": "N. gonorrhoeae lacks a polysaccharide capsule and hyaluronidase. Type IV pili, LOS, and IgA1 protease are genuine virulence factors, so the capsule/hyaluronidase option is the exception."
+  },
+  {
+    "id": "m13-op-4",
+    "source": "olumpaye",
+    "sectionId": "ch13-s2",
+    "stemFa": "خانم ۳۰ ساله‌ای دو هفته پس از رابطه جنسی حفاظت‌نشده دچار تب و درد ربع تحتانی چپ شکم (همزمان با قاعدگی) می‌شود. در رنگ‌آمیزی گرم سواب گردن رحم، دیپلوکوک‌های گرم منفی داخل لوکوسیت‌های چند‌هسته‌ای (PMN) دیده می‌شود. تشخیص اولیه کدام است؟ (دندانپزشکی شهریور ۹۷ – قطب مشهد)",
+    "stemEn": "A 30-year-old woman presents with fever and lower abdominal pain during menses after unprotected sex. Cervical Gram stain shows intracellular Gram-negative diplococci inside PMNs. What is the likely pathogen?",
+    "options": [
+      {
+        "fa": "استرپتوکوکوس آگالاکتیه",
+        "en": "S. agalactiae"
+      },
+      {
+        "fa": "نایسریا گونوره‌آ (Neisseria gonorrhoeae)",
+        "en": "Neisseria gonorrhoeae"
+      },
+      {
+        "fa": "کلامیدیا تراکوماتیس",
+        "en": "Chlamydia trachomatis"
+      },
+      {
+        "fa": "ترپونما پالیدوم",
+        "en": "Treponema pallidum"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «نایسریا گونوره‌آ (Neisseria gonorrhoeae)»\nتحلیل علمی: در یک زن جوان با تب و درد لگنی که هم‌زمان با قاعدگی شروع شده، مشاهدهٔ دیپلوکوک‌های گرم‌منفی لوبیایی داخل نوتروفیل‌های سواب اندوسرویکس به‌شدت مطرح‌کنندهٔ N. gonorrhoeae است. عفونت صعودی گونوکوکی می‌تواند به اندومتریت و سالپنژیت (بیماری التهابی لگن) منجر شود و درد زیر شکم و تب ایجاد کند. تشخیص با کشت روی شکلات آگار یا MTM یا با NAAT تأیید می‌شود و درمان تجربی تک‌دوز سفتریاکسون عضلانی است.\nرد سایر گزینه‌ها:\nالف) «استرپتوکوکوس آگالاکتیه» — استرپتوکوکوس آگالاکتیه کوکسی گرم‌مثبت زنجیره‌ای است و به شکل دیپلوکوک گرم‌منفی داخل PMN دیده نمی‌شود؛ بیشتر عامل سپسیس و مننژیت نوزادی است.\nج) «کلامیدیا تراکوماتیس» — کلامیدیا تراکوماتیس می‌تواند هم‌زمان باعث PID شود، اما اجباری داخل سلولی است و در رنگ‌آمیزی گرم به‌صورت دیپلوکوک گرم‌منفی درون نوتروفیل نشان داده نمی‌شود؛ شناسایی آن با NAAT یا اجسام انکلوزیونی است.\nد) «ترپونما پالیدوم» — ترپونما پالیدوم اسپیروکت است، در رنگ‌آمیزی گرم قابل مشاهده نیست و عامل سیفلیس با شانکر تناسلی است، نه PID حاد با دیپلوکوک درون PMN.",
+    "rationaleEn": "Intracellular Gram-negative diplococci in cervical PMNs during menses with fever and pelvic pain indicate N. gonorrhoeae and ascending PID. S. agalactiae is a Gram-positive coccus, C. trachomatis is obligately intracellular and not seen as diplococci, and T. pallidum is a spirochete."
+  },
+  {
+    "id": "m13-op-5",
+    "source": "olumpaye",
+    "sectionId": "ch13-s2",
+    "stemFa": "همه عفونت‌های زیر توسط Neisseria gonorrhoeae ایجاد می‌شوند، به‌جز: (علوم پایه پزشکی شهریور ۱۴۰۰ – کشوری)",
+    "stemEn": "N. gonorrhoeae causes all of the following infections, EXCEPT:",
+    "options": [
+      {
+        "fa": "عفونت مجاری تناسلی زنان",
+        "en": "Female genital tract infections"
+      },
+      {
+        "fa": "بیماری التهابی لگن در مردان (Male pelvic inflammatory disease)",
+        "en": "Male pelvic inflammatory disease"
+      },
+      {
+        "fa": "کونژنکتیویت نوزادی (افتالمی نوزادان)",
+        "en": "Neonatal conjunctivitis"
+      },
+      {
+        "fa": "فارنژیت",
+        "en": "Pharyngitis"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «بیماری التهابی لگن در مردان (Male pelvic inflammatory disease)»\nتحلیل علمی: گونوکوک در مردان اورتریت چرکی حاد، اپیدیدیمیت، پروستاتیت و تنگی پیشابراه ایجاد می‌کند، اما بیماری التهابی لگن (PID) با اندومتریت، سالپنژیت و آبسهٔ لوله‌ای–تخمدانی یک سندرم دستگاه تناسلی فوقانی زنانه است و در مردان رخ نمی‌دهد. عفونت زنان شامل سرویسیت، اورتریت، PID و عوارض آن است و فارنژیت و پروکتیت نیز در هر دو جنس دیده می‌شوند. افتالمی نوزادی از دیگر تظاهرات مهم است.\nرد سایر گزینه‌ها:\nالف) «عفونت مجاری تناسلی زنان» — گونوکوک واقعاً عامل سرویسیت، اورتریت و PID در زنان است.\nج) «کونژنکتیویت نوزادی (افتالمی نوزادان)» — عفونت چرکی ملتحمه در روز ۲ تا ۵ پس از زایمان از مادر آلوده رخ می‌دهد و می‌تواند به کوری بینجامد.\nد) «فارنژیت» — گونوکوک از راه تماس دهانی–جنسی می‌تواند فارنژیت (اغلب بی‌علامت) ایجاد کند.",
+    "rationaleEn": "Pelvic inflammatory disease is a female syndrome (endometritis, salpingitis, tubo-ovarian abscess) and does not occur in men. Gonorrhea can cause female genital infection, neonatal conjunctivitis, and pharyngitis, so male PID is the exception."
+  },
+  {
+    "id": "m13-op-6",
+    "source": "olumpaye",
+    "sectionId": "ch13-s3",
+    "stemFa": "افراد دچار نقص در کمپلکس حمله به غشا کمپلمان (C5–C9 / MAC) به کدام‌یک از باکتری‌های زیر حساسیت بسیار بیشتری دارند؟ (پزشکی شهریور ۹۵ – قطب زنجان)",
+    "stemEn": "Individuals with terminal complement (MAC, C5–C9) deficiency have markedly increased susceptibility to:",
+    "options": [
+      {
+        "fa": "نایسریا مننژیتیدیس (Neisseria meningitidis)",
+        "en": "Neisseria meningitidis"
+      },
+      {
+        "fa": "لیستریا مونوسیتوژنز",
+        "en": "Listeria monocytogenes"
+      },
+      {
+        "fa": "بروسلا آبورتوس",
+        "en": "Brucella abortus"
+      },
+      {
+        "fa": "استافیلوکوکوس اورئوس",
+        "en": "Staphylococcus aureus"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «نایسریا مننژیتیدیس (Neisseria meningitidis)»\nتحلیل علمی: کلیرانس نایسریاها از خون به‌شدت به کمپلکس حمله به غشا (MAC؛ $C5b\\text{–}C9$) و لیز مستقیم باکتری وابسته است. افراد با نقص ارثی اجزای انتهایی کمپلمان $C5\\text{–}C9$ (یا مصرف مهارکنندهٔ C5 مانند اکولیزوماب) صدها تا هزاران برابر مستعد مننگوکوکسمی راجعه، مننژیت و DGI هستند. به همین دلیل در هر بیمار با بیش از یک نوبت عفونت تهاجمی نایسریایی، بررسی $\\mathrm{CH}_{50}$ و کامل‌کردن واکسیناسیون مننگوکوکی لازم است.\nرد سایر گزینه‌ها:\nب) «لیستریا مونوسیتوژنز» — ایمنی علیه لیستریا به ایمنی سلولی (لنفوسیت T و ماکروفاژ) وابسته است و اهمیت نقص در آن مربوط به بارداری، نوزادی، سالمندان و نقص ایمنی سلولی است، نه نقص MAC.\nج) «بروسلا آبورتوس» — بروسلا پاتوژن داخل سلولی ماکروفاژ است و خطر آن با تماس شغلی و مصرف لبنیات غیرپاستوریزه مرتبط است؛ نقص انتهایی کمپلمان مستعدی خاص آن نیست.\nد) «استافیلوکوکوس اورئوس» — استافیلوکوکوس اورئوس عفونت‌های چرکی پوست و خون ایجاد می‌کند و دفاع علیه آن بیشتر به نوتروفیل و آنتی‌بادی وابسته است؛ حساسیت ویژه به نقص $C5\\text{–}C9$ برای آن کلاسیک نیست.",
+    "rationaleEn": "Terminal complement (MAC, C5-C9) deficiency specifically predisposes to recurrent meningococcal and gonococcal invasive disease, so CH50 testing and meningococcal vaccination are indicated. Listeria, Brucella, and S. aureus are not the classic MAC-deficiency pathogens."
+  },
+  {
+    "id": "m13-op-7",
+    "source": "olumpaye",
+    "sectionId": "ch13-s3",
+    "stemFa": "در حال حاضر واکسن پلی‌ساکاریدی کپسولی علیه کدام‌یک از سروگروپ‌های Neisseria meningitidis وجود ندارد؟ (پزشکی و دندانپزشکی اسفند ۹۵ – همدان؛ شهریور ۹۶ – آزاد؛ شهریور ۹۷ – اهواز؛ شهریور ۹۸)",
+    "stemEn": "A capsular polysaccharide vaccine is currently NOT available against which serogroup of N. meningitidis?",
+    "options": [
+      {
+        "fa": "سروگروپ B",
+        "en": "Serogroup B"
+      },
+      {
+        "fa": "سروگروپ A",
+        "en": "Serogroup A"
+      },
+      {
+        "fa": "سروگروپ W-135",
+        "en": "Serogroup W-135"
+      },
+      {
+        "fa": "سروگروپ Y",
+        "en": "Serogroup Y"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «سروگروپ B»\nتحلیل علمی: کپسول سروگروپ B مننگوکوک از جنس پلی-آلفا-۲،۸-سیالیک اسید است که از نظر ساختاری با اسید سیالیک چسبندگی سلول‌های عصبی انسان (NCAM) و کپسول K1 اشرشیا کلی یکسان است. این شباهت مولکولی موجب تحمل ایمنی و ایمنی‌زایی بسیار ضعیف کپسول B شده و به همین دلیل واکسن کپسولی پلی‌ساکاریدی علیه این سروگروپ وجود ندارد. واکسن‌های ضد B مننگوکوک از نوع پروتئینی (4CMenB بر پایهٔ fHbp، NadA، NHBA و وزیکول غشای خارجی و MenB-FHbp) هستند. در مقابل، برای سروگروپ‌های A، C، Y و W-135 واکسن چهارظرفیتی پلی‌ساکاریدی و کونژوگه در دسترس است.\nرد سایر گزینه‌ها:\nب) «سروگروپ A» — برای سروگروپ A واکسن کپسولی موجود است و در واکسن چهارظرفیتی MenACWY پوشش داده می‌شود.\nج) «سروگروپ W-135» — سروگروپ W-135 در واکسن چهارظرفیتی پلی‌ساکاریدی و کونژوگه پوشش داده می‌شود.\nد) «سروگروپ Y» — سروگروپ Y نیز جزء واکسن چهارظرفیتی است.",
+    "rationaleEn": "Serogroup B capsular polysaccharide is poly-α-2,8-sialic acid, identical to human NCAM, so it is poorly immunogenic and no capsular vaccine exists; MenB vaccines are protein-based. A, C, Y, and W-135 are covered by the quadrivalent polysaccharide/conjugate vaccines."
+  },
+  {
+    "id": "m13-op-8",
+    "source": "olumpaye",
+    "sectionId": "ch13-s3",
+    "stemFa": "کدام باکتری عامل شایع مننژیت در اردوگاه‌های نظامی، خوابگاه‌ها و زائرین مذهبی است که در رنگ‌آمیزی گرم مایع مغزی–نخاعی (CSF) به صورت دیپلوکوک گرم منفی دیده می‌شود؟ (پزشکی و دندانپزشکی شهریور ۹۵ – شیراز؛ شهریور ۹۶ – مشهد)",
+    "stemEn": "Which organism causes outbreaks of meningitis in military barracks and religious pilgrims, appearing as Gram-negative diplococci in CSF?",
+    "options": [
+      {
+        "fa": "هموفیلوس آنفولانزا",
+        "en": "H. influenzae"
+      },
+      {
+        "fa": "استرپتوکوکوس پنومونیه",
+        "en": "S. pneumoniae"
+      },
+      {
+        "fa": "نایسریا مننژیتیدیس (Neisseria meningitidis)",
+        "en": "Neisseria meningitidis"
+      },
+      {
+        "fa": "لیستریا مونوسیتوژنز",
+        "en": "L. monocytogenes"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «نایسریا مننژیتیدیس (Neisseria meningitidis)»\nتحلیل علمی: مننگوکوک از طریق قطرات تنفسی منتقل می‌شود و در محیط‌های پرازدحام نظیر اردوگاه‌های نظامی، خوابگاه‌های دانشجویی و مراسم حج نرخ ناقلی به‌شدت بالا می‌رود (۷۰ تا ۸۰ درصد در اپیدمی‌ها). در CSF، دیپلوکوک‌های گرم‌منفی لوبیایی درون و بیرون PMN همراه با افزایش پروتئین و کاهش گلوکز دیده می‌شوند. کپسول پلی‌ساکاریدی مهم‌ترین فاکتور ویرولانس و اساس سروگروه‌بندی آن است.\nرد سایر گزینه‌ها:\nالف) «هموفیلوس آنفولانزا» — هموفیلوس آنفولانزا کوکوباسیل گرم‌منفی پلئومورفیک نیازمند فاکتور X و V است، نه دیپلوکوک منظم لوبیایی.\nب) «استرپتوکوکوس پنومونیه» — استرپتوکوکوس پنومونیه دیپلوکوک گرم‌مثبت نیزه‌شکل است، نه گرم‌منفی.\nد) «لیستریا مونوسیتوژنز» — لیستریا مونوسیتوژنز باسیل گرم‌مثبت کوچک با حرکت واژگونی در $25^\\circ\\text{C}$ است که بیشتر در نوزادان، سالمندان و افراد با نقص ایمنی دیده می‌شود.",
+    "rationaleEn": "N. meningitidis causes outbreaks in military camps, dormitories, and pilgrim gatherings; CSF shows PMN-predominant pleocytosis and Gram-negative diplococci. H. influenzae is a coccobacillus needing X/V factors, S. pneumoniae is Gram-positive, and Listeria is a small Gram-positive rod."
+  },
+  {
+    "id": "m13-op-9",
+    "source": "olumpaye",
+    "sectionId": "ch13-s3",
+    "stemFa": "کدام گزینه در مورد سندرم واترهاوس–فریدریشسن (Waterhouse-Friderichsen) و پروفیلاکسی اطرافیان بیمار مبتلا به مننژیت مننگوکوکی صحیح است؟ (علوم پایه – سندرم واترهاوس–فریدریشسن و پروفیلاکسی مننگوکوک)",
+    "stemEn": "Which correctly describes Waterhouse-Friderichsen syndrome and meningococcal contact prophylaxis?",
+    "options": [
+      {
+        "fa": "خونریزی یک‌طرفه طحال — پروفیلاکسی با ونکومایسین",
+        "en": "Splenic rupture; vancomycin"
+      },
+      {
+        "fa": "خونریزی دوطرفه غدد فوق کلیوی (آدرنال) در اثر مننگوکسمی — پروفیلاکسی با ریفامپین، سیپروفلوکساسین یا سفتریاکسون",
+        "en": "Bilateral adrenal hemorrhage from meningococcemia; rifampin, ciprofloxacin, or ceftriaxone"
+      },
+      {
+        "fa": "التهاب کپسول کبد — پروفیلاکسی با آمپی‌سیلین",
+        "en": "Perihepatitis; ampicillin"
+      },
+      {
+        "fa": "نکروز توبولی کلیه — پروفیلاکسی با جنتامایسین",
+        "en": "Renal tubular necrosis; gentamicin"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «خونریزی دوطرفه غدد فوق کلیوی (آدرنال) در اثر مننگوکسمی — پروفیلاکسی با ریفامپین، سیپروفلوکساسین یا سفتریاکسون»\nتحلیل علمی: سندرم واترهاوس–فریدریشسن شکل برق‌آسای مننگوکوکسمی است که غالباً بدون مننژیت بروز می‌کند و با خونریزی گسترده و دوطرفهٔ آدرنال، نارسایی حاد قشر آدرنال (هیپوگلیسمی، هیپوناترمی، هیپرکالمی و شوک) و DIC شدید مشخص می‌شود. مرگ‌ومیر آن ۳۰ تا ۵۰ درصد گزارش شده و درمان آن آنتی‌بیوتیک فوری و احیای همودینامیک است. کموپروفیلاکسی تماس‌های نزدیک با ریفامپین ($600\\ \\text{mg}$ دو بار در روز به مدت دو روز)، تک‌دوز سیپروفلوکساسین یا تک‌دوز سفتریاکسون عضلانی انجام می‌شود.\nرد سایر گزینه‌ها:\nالف) «خونریزی یک‌طرفه طحال — پروفیلاکسی با ونکومایسین» — ضایعهٔ واترهاوس–فریدریشسن در آدرنال است نه طحال، و ونکومایسین داروی پروفیلاکسی مننگوکوک نیست.\nج) «التهاب کپسول کبد — پروفیلاکسی با آمپی‌سیلین» — این توصیف سندرم فیتز–هیو–کرتیس در PID است و آمپی‌سیلین پروفیلاکسی تماس مننگوکوکی محسوب نمی‌شود.\nد) «نکروز توبولی کلیه — پروفیلاکسی با جنتامایسین» — نکروز توبولی کلیه ناشی از شوک و ایسکمی است نه ضایعهٔ مشخص‌کنندهٔ این سندرم، و جنتامایسین پروفیلاکسی مننگوکوک نیست و خود می‌تواند نفروتوکسیک باشد.",
+    "rationaleEn": "Waterhouse-Friderichsen syndrome is fulminant meningococcemia with bilateral adrenal hemorrhage, acute adrenal insufficiency, DIC, and shock. Close-contact prophylaxis is rifampin, single-dose ciprofloxacin, or ceftriaxone. Splenic rupture, perihepatitis, and renal tubular necrosis are not the defining lesion, and vancomycin, ampicillin, and gentamicin are not standard prophylaxis."
+  },
+  {
+    "id": "m13-op-10",
+    "source": "olumpaye",
+    "sectionId": "ch13-s4",
+    "stemFa": "در بررسی یک دیپلوکوک گرم منفی اکسیداز مثبت جداشده از خلط بیمار مبتلا به تشدید COPD، باکتری هیچ‌یک از قندهای گلوکز، مالتوز، لاکتوز و ساکارز را تخمیر نکرد ولی تست DNase آن مثبت بود و بتالاکتاماز تولید کرد. کدام گزینه صحیح است؟ (علوم پایه – افتراق بیوشیمیایی نایسریاها و موراکسلا کاتارالیس)",
+    "stemEn": "An oxidase-positive Gram-negative diplococcus from a COPD exacerbation fails to ferment glucose, maltose, lactose, or sucrose, is DNase (+), and produces $\\beta$-lactamase. Identify the organism:",
+    "options": [
+      {
+        "fa": "Neisseria gonorrhoeae (تخمیر گلوکز +)",
+        "en": "N. gonorrhoeae"
+      },
+      {
+        "fa": "Neisseria meningitidis (تخمیر گلوکز و مالتوز +)",
+        "en": "N. meningitidis"
+      },
+      {
+        "fa": "Neisseria lactamica (تخمیر گلوکز، مالتوز و لاکتوز +)",
+        "en": "N. lactamica"
+      },
+      {
+        "fa": "Moraxella catarrhalis",
+        "en": "Moraxella catarrhalis"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «Moraxella catarrhalis»\nتحلیل علمی: دیپلوکوک گرم‌منفی اکسیداز مثبت، کاتالاز مثبت، آساکارولیتیک، DNase مثبت و بتالاکتاماز مثبت از خلط بیمار COPD، موراکسلا کاتارالیس است. نشانهٔ قرص هاکی روی بلاد آگار و تست بوتیرات استراز مثبت نیز آن را از نایسریاها افتراق می‌دهد. بیش از ۹۰ درصد سویه‌ها بتالاکتاماز BRO-1/BRO-2 دارند و به پنی‌سیلین و آمپی‌سیلین مقاوم‌اند، بنابراین کوآموکسی‌کلاو یا سفالوسپورین نسل دوم/سوم یا ماکرولید انتخاب می‌شود. این باکتری سومین علت شایع اوتیت میانی و سینوزیت کودکان و عامل مهم تشدید COPD است.\nرد سایر گزینه‌ها:\nالف) «Neisseria gonorrhoeae (تخمیر گلوکز +)» — گونوکوک گلوکز را مصرف می‌کند، DNase منفی است و در COPD و خلط مطرح نیست.\nب) «Neisseria meningitidis (تخمیر گلوکز و مالتوز +)» — مننگوکوک گلوکز و مالتوز را مصرف می‌کند، DNase منفی است و معمولاً بتالاکتاماز تولید نمی‌کند.\nج) «Neisseria lactamica (تخمیر گلوکز، مالتوز و لاکتوز +)» — این همزیست لاکتوز (ONPG) را مصرف می‌کند، DNase منفی است و پیگمان زرد دارد.",
+    "rationaleEn": "An asaccharolytic, DNase-positive, β-lactamase-producing oxidase-positive diplococcus from a COPD exacerbation is M. catarrhalis; butyrate esterase positivity and hockey-puck colonies support it. Gonococcus, meningococcus, and N. lactamica oxidize glucose, are DNase negative, and do not fit this picture."
+  },
+  {
+    "id": "m13-op-11",
+    "source": "olumpaye",
+    "sectionId": "ch13-s3",
+    "stemFa": "سه باکتری اصلی عامل مننژیت باکتریال (هموفیلوس آنفولانزا، نایسریا مننژیتیدیس و استرپتوکوکوس پنومونیه) در کدام دو فاکتور پاتوژنی و ویرولانس با یکدیگر مشترک هستند؟ (پزشکی و دندانپزشکی شهریور ۹۳، اسفند ۹۴ و اسفند ۹۶ – تهران و کرمان)",
+    "stemEn": "The three leading causes of bacterial meningitis (H. influenzae, N. meningitidis, and S. pneumoniae) share which two key virulence factors?",
+    "options": [
+      {
+        "fa": "اندوتوکسین و اگزوتوکسین",
+        "en": "Endotoxin and exotoxin"
+      },
+      {
+        "fa": "کپسول پلی‌ساکاریدی و آنزیم پروتئاز IgA1",
+        "en": "Polysaccharide capsule and IgA1 protease"
+      },
+      {
+        "fa": "پروتئین M و کواگولاز",
+        "en": "M protein and coagulase"
+      },
+      {
+        "fa": "اسپوره و پیلی تیپ IV",
+        "en": "Spores and type IV pili"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «کپسول پلی‌ساکاریدی و آنزیم پروتئاز IgA1»\nتحلیل علمی: سه پاتوژن اصلی مننژیت باکتریایی، یعنی H. influenzae، N. meningitidis و S. pneumoniae، هر سه دارای کپسول پلی‌ساکاریدی (مهم‌ترین فاکتور ویرولانس و پایهٔ واکسن) هستند و هر سه آنزیم پروتئاز IgA1 ترشح می‌کنند. پروتئاز IgA1 با برش ناحیهٔ لولا، IgA1 ترشحی را تخریب کرده و از سد ایمنی مخاطی می‌کاهد. کپسول نیز مانع فاگوسیتوز و لیز با واسطهٔ کمپلمان می‌شود.\nرد سایر گزینه‌ها:\nالف) «اندوتوکسین و اگزوتوکسین» — پنوموکوک اندوتوکسین کلاسیک ندارد و اگزوتوکسین مشترک بین هر سه باکتری وجود ندارد.\nج) «پروتئین M و کواگولاز» — پروتئین M مربوط به استرپتوکوکوس پیوژنز است و کواگولاز در استافیلوکوک دیده می‌شود؛ پنوموکوک هیچ‌یک را ندارد.\nد) «اسپوره و پیلی تیپ IV» — هیچ‌یک از این سه باکتری اسپور تولید نمی‌کند و پنوموکوک پیلی تیپ IV ندارد.",
+    "rationaleEn": "H. influenzae, N. meningitidis, and S. pneumoniae all possess a polysaccharide capsule and secrete IgA1 protease. They share no classic exotoxin, none is a spore-former, and M protein/coagulase are not pneumococcal factors."
+  },
+  {
+    "id": "m13-op-12",
+    "source": "olumpaye",
+    "sectionId": "ch13-s1",
+    "stemFa": "کدام‌یک از باکتری‌های زیر پاتوژن اختصاصی انسان بوده و هیچ مخزن حیوانی ندارد؟ (پزشکی و دندانپزشکی شهریور ۹۵، اسفند ۹۶ و شهریور ۹۷ – مشهد، تهران، تبریز و کرمان)",
+    "stemEn": "Which organism is a strict human pathogen with no animal reservoir?",
+    "options": [
+      {
+        "fa": "کمپیلوباکتر ژژونی",
+        "en": "Campylobacter jejuni"
+      },
+      {
+        "fa": "بروسلا ملی‌تنسیس",
+        "en": "Brucella melitensis"
+      },
+      {
+        "fa": "نایسریا گونوره‌آ (Neisseria gonorrhoeae)",
+        "en": "Neisseria gonorrhoeae"
+      },
+      {
+        "fa": "لیستریا مونوسیتوژنز",
+        "en": "Listeria monocytogenes"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «نایسریا گونوره‌آ (Neisseria gonorrhoeae)»\nتحلیل علمی: انسان تنها میزبان طبیعی N. gonorrhoeae و N. meningitidis است و هیچ مخزن حیوانی برای این دو نایسریا وجود ندارد. گونوکوک فقط از راه تماس جنسی و انتقال عمودی هنگام زایمان منتقل می‌شود و مننگوکوک از طریق قطرات تنفسی. بنابراین برای گونوکوک هیچ مخزن حیوانی یا زیست‌محیطی مطرح نیست.\nرد سایر گزینه‌ها:\nالف) «کمپیلوباکتر ژژونی» — کمپیلوباکتر ژژونی زئونوز است؛ پرندگان، گاو و حیوانات همراه مخزن آن‌اند و انتقال عمدتاً غذایی است.\nب) «بروسلا ملی‌تنسیس» — بروسلا ملی‌تنسیس در گوسفند و بز مخزن طبیعی دارد و انسان از طریق لبنیات غیرپاستوریزه و تماس شغلی آلوده می‌شود.\nد) «لیستریا مونوسیتوژنز» — لیستریا مونوسیتوژنز در محیط و حیوانات گسترده است و انسان از طریق غذای آلوده مبتلا می‌شود.",
+    "rationaleEn": "N. gonorrhoeae is a strict human pathogen with no animal reservoir, as is N. meningitidis. C. jejuni, B. melitensis, and L. monocytogenes all have zoonotic or environmental reservoirs."
+  },
+  {
+    "id": "m13-mb-13",
+    "source": "olumpaye",
+    "sectionId": "ch13-s3",
+    "stemFa": "در ابتلا به کدام‌یک از بیماری های عفونی ذیل احتمال این که بیمار پس از بهبودی تبدیل،به حامل مزمن بدون علامت بیماری گردد بیش تر است؟ (پزشکی کلاسیک شهریور۹۸ – قطب مشهد)",
+    "stemEn": "In which of the following infectious diseases is the patient most likely to become an asymptomatic chronic carrier after recovery? (Medicine classic, Shahrivar 98 - Mashhad region)",
+    "options": [
+      {
+        "fa": "شیگلوز",
+        "en": "Shigellosis"
+      },
+      {
+        "fa": "دونو وانوز",
+        "en": "Donovanosis"
+      },
+      {
+        "fa": "سوزاک",
+        "en": "Gonorrhea"
+      },
+      {
+        "fa": "تیفوئید",
+        "en": "Typhoid fever"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «تیفوئید»\nتحلیل علمی: در میان بیماری‌های ذکرشده، تب حصبه (تیفوئید) با ناقل مزمن بدون علامت شناخته می‌شود: حدود ۱ تا ۴ درصد بیماران پس از بهبودی، به‌ویژه در کیسهٔ صفرا، ناقل پایدار می‌شوند و ماه‌ها یا سال‌ها باکتری را دفع می‌کنند. این حالت در سنگ صفرا و در زنان بیشتر دیده می‌شود و نمونهٔ کلاسیک آن «مری تیفوئید» است. در مقابل، شیگلوز معمولاً خودمحدود است و دفع مزمن پایدار ندارد و در سوزاک نیز حالت ناقلی کلاسیک پس از بهبودی تعریف نشده است. یافتن و درمان ناقلان مزمن برای قطع انتقال ضروری است.\nرد سایر گزینه‌ها:\nالف) «شیگلوز» — شیگلوز کولیت حاد است، معمولاً خودمحدود یا با دفع کوتاه‌مدت بهبود می‌یابد و ناقل مزمن شناخته‌شده ندارد.\nب) «دونو وانوز» — دونووانوز بیماری زخمی مزمن ناحیهٔ تناسلی (گرانولوم اینگوینال) است و حالت ناقل مزمن بدون علامت پس از بهبودی برای آن مطرح نیست.\nج) «سوزاک» — اگرچه عفونت بی‌علامت گونوکوکی در زنان شایع است، این به معنای عفونت فعال تشخیص‌داده‌نشده است نه حالت ناقلی مزمن پس از بهبودی؛ در نایسریاها ناقل مزمن کلاسیک پس از پاکسازی عفونت وجود ندارد.",
+    "rationaleEn": "Chronic asymptomatic carriage after recovery is classically seen in typhoid fever, where 1-4% become gallbladder carriers and shed S. Typhi for months to years. Shigellosis is self-limited, donovanosis is a chronic ulcerative disease without a carrier state, and gonorrhea has no classic post-recovery carrier state."
+  },
+  {
+    "id": "m13-mb-14",
+    "source": "olumpaye",
+    "sectionId": "ch13-s4",
+    "stemFa": "کودک۱۰ ساله ای را به دلیل گاز گرفتن سک به اورژانس می آورند، باسیل گرم منفی کوتاه در زخم دست راست مشاهده می‌شود، محتمل( ترین باکتری کدام است؟ پزشکی اسفند۹۶ – قطب تبریز)",
+    "stemEn": "A 10-year-old child is brought to the emergency department because of a dog bite; short Gram-negative bacilli are seen in the wound of the right hand. What is the most likely bacterium? (Medicine, Esfand 96 - Tabriz region)",
+    "options": [
+      {
+        "fa": "h.influenzae",
+        "en": "h.influenzae"
+      },
+      {
+        "fa": "pasteurella multocida",
+        "en": "pasteurella multocida"
+      },
+      {
+        "fa": "brucella canis",
+        "en": "brucella canis"
+      },
+      {
+        "fa": "klebsiella rhinoscleromatis",
+        "en": "klebsiella rhinoscleromatis"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «pasteurella multocida»\nتحلیل علمی: در زخم گازگرفتگی سگ، شایع‌ترین باکتری Pasteurella multocida است: کوکوباسیل گرم‌منفی کوچک، اکسیداز و کاتالاز مثبت و غیرمتحرک که فلور طبیعی دهان سگ و گربه است. عفونت ظرف چند ساعت تا یک روز پس از گزش با التهاب حاد، ترشح چرکی و درد ظاهر می‌شود. درمان انتخابی پنی‌سیلین یا آموکسی‌سیلین–کلاولانات است و برای زخم گزیدگی، شست‌وشو و دبریدمان نیز ضروری است.\nرد سایر گزینه‌ها:\nالف) «h.influenzae» — هموفیلوس آنفولانزا پاتوژن تنفسی انسان است و نیازمند فاکتور X و V است؛ در دهان سگ وجود ندارد و زخم گزیدگی را توضیح نمی‌دهد.\nج) «brucella canis» — بروسلا کنیس از سگ قابل انتقال است ولی بروسلوز با تب، لنفادنوپاتی و درگیری کبد و طحال ایجاد می‌کند، نه عفونت حاد چرکی زخم؛ رشد آن کند و داخل سلولی است.\nد) «klebsiella rhinoscleromatis» — کلبسیلا رینواسکلروماتیس عامل رینواسکلروما با گرانولوم مزمن مخاط بینی است و ارتباطی با زخم گازگرفتگی ندارد.",
+    "rationaleEn": "Pasteurella multocida, a small oxidase-positive Gram-negative coccobacillus from canine oral flora, is the most likely organism in an infected dog bite. H. influenzae is human-specific, B. canis causes brucellosis rather than acute wound infection, and K. rhinoscleromatis causes rhinoscleroma."
+  },
+  {
+    "id": "m13-mb-15",
+    "source": "olumpaye",
+    "sectionId": "ch13-s2",
+    "stemFa": "کدام‌یک از گزینه های زیر در لام بیمار مبتلا به گنوره دیده می‌شود؟ (دندانپزشکی اسفند ۹۷ - قطب اهواز)",
+    "stemEn": "Which of the following is seen on the smear of a patient with gonorrhea? (Dentistry, Esfand 97 - Ahvaz region)",
+    "options": [
+      {
+        "fa": "باسیل های گرم مثبت و WBC",
+        "en": "Gram-positive bacilli and WBC"
+      },
+      {
+        "fa": "دیپلوکوکوس های گرم منفی داخل و خارج نوتروفیل ها",
+        "en": "Gram-negative diplococci inside and outside neutrophils"
+      },
+      {
+        "fa": "باسیل های گرم منفی داخل و خارج WBC",
+        "en": "Gram-negative bacilli inside and outside WBC"
+      },
+      {
+        "fa": "مقدار زیادی WBC و کوکسی های گرم مثبت داخل سلولی",
+        "en": "Large amounts of WBC and intracellular Gram-positive cocci"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «دیپلوکوکوس های گرم منفی داخل و خارج نوتروفیل ها»\nتحلیل علمی: در سوزاک، نمونهٔ ترشح پیشابراه یا سرویکس در رنگ‌آمیزی گرم دیپلوکوک‌های گرم‌منفی لوبیایی‌شکل را نشان می‌دهد که به‌طور شاخص درون نوتروفیل‌ها (PMN) و همچنین به‌صورت خارج‌سلولی دیده می‌شوند. در مردان علامت‌دار، این یافته حساسیت ۹۰ تا ۹۵ درصد و ویژگی ۹۹ درصد دارد، اما در زنان و افراد بی‌علامت حساسیت آن حدود ۵۰ درصد است و کشت یا NAAT لازم است.\nرد سایر گزینه‌ها:\nالف) «باسیل های گرم مثبت و WBC» — باسیل گرم‌مثبت مانند لاکتوباسیل یا دیفتروئید، فلور طبیعی است و با گونوکوک همخوانی ندارد.\nج) «باسیل های گرم منفی داخل و خارج WBC» — گونوکوک دیپلوکوک است نه باسیل گرم‌منفی؛ باسیل‌های گرم‌منفی مانند انتروباکتریاسه‌ها مطرح‌اند.\nد) «مقدار زیادی WBC و کوکسی های گرم مثبت داخل سلولی» — کوکسی گرم‌مثبت درون‌سلولی (مانند استافیلوکوک) با سوزاک سازگار نیست.",
+    "rationaleEn": "In gonorrhea, Gram stain shows Gram-negative kidney-shaped diplococci both intracellularly within neutrophils and extracellularly. Gram-positive bacilli or cocci, or Gram-negative bacilli, do not fit N. gonorrhoeae."
+  },
+  {
+    "id": "m13-mb-16",
+    "source": "olumpaye",
+    "sectionId": "ch13-s2",
+    "stemFa": "بیماری Perihepatitis یا سندرم Fitz-Hugh-Curtis با کدام گونه نایسریا مرتبط است؟ (دندانپزشکی شهریور۹۹ - کشوری)",
+    "stemEn": "Perihepatitis or Fitz-Hugh-Curtis syndrome is associated with which Neisseria species? (Dentistry, Shahrivar 99 - National)",
+    "options": [
+      {
+        "fa": "سیکا",
+        "en": "N. sicca"
+      },
+      {
+        "fa": "گونوره آ",
+        "en": "N. gonorrhoeae"
+      },
+      {
+        "fa": "مننژیتیدیس",
+        "en": "N. meningitidis"
+      },
+      {
+        "fa": "لاکتامیکا",
+        "en": "N. lactamica"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «گونوره آ»\nتحلیل علمی: سندرم فیتز–هیو–کرتیس پری‌هپاتیت است: التهاب کپسول سروزی کبد بدون درگیری پارانشیم، همراه با چسبندگی‌های رشته‌ای «سیم ویولن» و درد تیز ربع فوقانی راست شکم که پس از PID گونوکوکی یا کلامیدیایی رخ می‌دهد. عامل آن گسترش صفاقی عفونت از لگن به سطح کبد است. گونوکوک مهم‌ترین نایسریای مرتبط با این سندرم است.\nرد سایر گزینه‌ها:\nالف) «سیکا» — سیکا همزیست حلق با کلنی چروکیده و ساکارز مثبت است و به‌ندرت اندوکاردیت یا مننژیت می‌دهد، نه پری‌هپاتیت.\nج) «مننژیتیدیس» — مننگوکوک عامل مننژیت و مننگوکوکسمی است و با پری‌هپاتیت پس از PID همراه نیست.\nد) «لاکتامیکا» — لاکتامیکا همزیست نازوفارنکس با لاکتوز مثبت و پیگمان زرد است و بیماری تهاجمی نایسریایی معمول ایجاد نمی‌کند.",
+    "rationaleEn": "Fitz-Hugh-Curtis syndrome (perihepatitis with violin-string adhesions and RUQ pain) follows gonococcal or chlamydial PID, so N. gonorrhoeae is the relevant Neisseria. Commensal N. sicca, N. meningitidis, and N. lactamica are not associated with it."
+  },
+  {
+    "id": "m13-mb-17",
+    "source": "olumpaye",
+    "sectionId": "ch13-s1",
+    "stemFa": "محیط کشت انتخابی جهت جداسازی نایسریامننژیتیدیس کدام گزینه زیر است؟ (علوم پایه دندانپزشکی شهریور۱۴۰۰ - کشوری)",
+    "stemEn": "Which of the following is the selective culture medium for isolating N. meningitidis? (Basic Sciences, Dentistry, Shahrivar 1400 - National)",
+    "options": [
+      {
+        "fa": "تایر مارتین",
+        "en": "Thayer-Martin"
+      },
+      {
+        "fa": "لونشتین جانسون",
+        "en": "Lowenstein-Jensen"
+      },
+      {
+        "fa": "بورده ژانگو",
+        "en": "Bordet-Gengou"
+      },
+      {
+        "fa": "تینسدال",
+        "en": "Tinsdale"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «تایر مارتین»\nتحلیل علمی: محیط انتخابی تایر–مارتین (MTM) برای جداسازی N. meningitidis از نمونه‌های نازوفارنکس یا CSF آلوده به فلور طبیعی به کار می‌رود. این محیط با آنتی‌بیوتیک‌های وانکومایسین، کولیستین، نیستاتین و تری‌متوپریم طراحی شده است. مننگوکوک برخلاف گونوکوک روی بلاد آگار هم رشد می‌کند، ولی برای نمونه‌های دارای فلور، MTM انتخاب می‌شود.\nرد سایر گزینه‌ها:\nب) «لونشتین جانسون» — لونشتین–جانسون محیط تخم‌مرغی برای مایکوباکتریوم توبرکلوزیس است.\nج) «بورده ژانگو» — بورده–ژانگو محیط سیب‌زمینی–گلیسرول–خون برای بوردتلا پرتوسیس است.\nد) «تینسدال» — تینسدال محیط تلوریت–سیستین برای کورینه‌باکتریوم دیفتری است و کلنی سیاه تولید می‌کند.",
+    "rationaleEn": "Modified Thayer-Martin is the selective medium for N. meningitidis. Löwenstein-Jensen is for mycobacteria, Bordet-Gengou for Bordetella pertussis, and Tinsdale for C. diphtheriae."
+  },
+  {
+    "id": "m13-mb-18",
+    "source": "olumpaye",
+    "sectionId": "ch13-s3",
+    "stemFa": "تمامی پیامد های بالینی زیر، از عوارض آلودگی به یر:سینیا پستیس است، به‌جز (دندانپزشکی اسفند۹۵ - قطب زنجان)",
+    "stemEn": "All of the following clinical outcomes are complications of Yersinia pestis infection EXCEPT (Dentistry, Esfand 95 - Zanjan region)",
+    "options": [
+      {
+        "fa": "تورم غدد لنفاوی",
+        "en": "Lymph node swelling"
+      },
+      {
+        "fa": "سپتی سمی",
+        "en": "Septicemia"
+      },
+      {
+        "fa": "عفونت دستگاه تنفسی",
+        "en": "Respiratory tract infection"
+      },
+      {
+        "fa": "سقط جنین",
+        "en": "Abortion"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «سقط جنین»\nتحلیل علمی: یرسینیا پستیس عامل طاعون است و اشکال بالینی کلاسیک آن عبارت‌اند از طاعون بوبونیک (تب و بابون دردناک غدد لنفاوی)، طاعون سپتیسمیک (با اندوتوکسین، DIC، پورپورا و شوک) و طاعون پنومونیک (درگیری ریوی و انتقال تنفسی). سقط جنین جزء تظاهرات شاخص طاعون شمرده نمی‌شود، هرچند در عفونت شدید ممکن است در بارداری پیامدهای نامطلوب رخ دهد؛ بنابراین در این سؤال «به‌جز» آن است.\nرد سایر گزینه‌ها:\nالف) «تورم غدد لنفاوی» — بابون علامت شاخص طاعون بوبونیک است و از عوارض شناخته‌شده محسوب می‌شود.\nب) «سپتی سمی» — طاعون سپتیسمیک واقعاً رخ می‌دهد و با DIC و شوک همراه است.\nج) «عفونت دستگاه تنفسی» — طاعون پنومونیک درگیری تنفسی پدید می‌آورد.",
+    "rationaleEn": "Plague due to Y. pestis classically presents as bubonic (painful lymphadenopathy), septicemic, and pneumonic disease. Abortion is not a recognized hallmark complication in this framework, making it the exception."
+  },
+  {
+    "id": "m13-mb-19",
+    "source": "olumpaye",
+    "sectionId": "ch13-s2",
+    "stemFa": "کلیه:ی فاکتورهای بیماریزا زیر در ایجاد اورتریت گنوکوکی نقش دارند، به‌جز (دندانپزشکی شهریور۹۵ - قطب اصفهان)",
+    "stemEn": "All of the following virulence factors play a role in gonococcal urethritis EXCEPT (Dentistry, Shahrivar 95 - Isfahan region)",
+    "options": [
+      {
+        "fa": "لیبواولیکوساکارید",
+        "en": "Lipooligosaccharide (LOS)"
+      },
+      {
+        "fa": "پروتئین opa",
+        "en": "Opa protein"
+      },
+      {
+        "fa": "پروتئین por",
+        "en": "Por protein"
+      },
+      {
+        "fa": "همولیزین",
+        "en": "Hemolysin"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «همولیزین»\nتحلیل علمی: اورتریت گونوکوکی با لیپواولیگوساکارید (اندوتوکسین)، پروتئین‌های Opa (اتصال محکم به اپیتلیوم و PMN) و Por (پورین غشای خارجی، مهار ادغام فاگولیزوزوم و مقاومت سرمی) و نیز پیلی تیپ IV و پروتئاز IgA1 ایجاد می‌شود. گونوکوک همولیزین مشخصی ندارد و روی بلاد آگار غیرهمولیتیک است؛ بنابراین همولیزین در پاتوژنز اورتریت گونوکوکی مطرح نیست.\nرد سایر گزینه‌ها:\nالف) «لیبواولیکوساکارید» — لیپواولیگوساکارید همان LOS اندوتوکسین است که با تحریک سایتوکاین‌ها التهاب چرکی ایجاد می‌کند.\nب) «پروتئین opa» — پروتئین Opa در اتصال محکم ثانویه و ترانس‌سیتوز نقش دارد.\nج) «پروتئین por» — پروتئین Por پورین غشای خارجی است و در مقاومت به سرم و مهار فاگولیزوزوم نقش دارد.",
+    "rationaleEn": "LOS, Opa, and Por are established gonococcal virulence factors in urethritis. Hemolysin is not; gonococci are non-hemolytic on blood agar."
+  },
+  {
+    "id": "m13-mb-20",
+    "source": "olumpaye",
+    "sectionId": "ch13-s2",
+    "stemFa": "کدام‌یک از اجزای گونوکوک عامل اتصال آن به سلول های مخاطی است؟ (پزشکی اسفند ۹۵ – قطب شهیدبهشتی)",
+    "stemEn": "Which gonococcal component mediates its attachment to mucosal cells? (Medicine, Esfand 95 - Shahid Beheshti region)",
+    "options": [
+      {
+        "fa": "لیپوالیگوساکارید",
+        "en": "Lipooligosaccharide"
+      },
+      {
+        "fa": "پروتئین RMP",
+        "en": "Rmp protein"
+      },
+      {
+        "fa": "پروتئین Por",
+        "en": "Por protein"
+      },
+      {
+        "fa": "پروتئین Opa",
+        "en": "Opa protein"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «پروتئین Opa»\nتحلیل علمی: گونوکوک برای اتصال به سلول‌های مخاطی از پیلی نوع IV برای چسبندگی اولیه و از پروتئین‌های Opa برای اتصال محکم به گیرنده‌های CEACAM روی سطح سلول مخاطی استفاده می‌کند؛ Opa از میان گزینه‌ها تنها عامل چسبندگی اختصاصی است.\nرد سایر گزینه‌ها:\nالف) «لیپوالیگوساکارید» — لیپواولیگوساکارید (LOS) در التهاب و آسیب مخاطی نقش دارد، نه به‌عنوان ادهزین اصلی.\nب) «پروتئین RMP» — پروتئین Rmp (پروتئین III) نقش اصلی در ثبات غشای خارجی و فرار از پاسخ ایمنی دارد و عامل چسبندگی محسوب نمی‌شود.\nج) «پروتئین Por» — پروتئین Por کانال غشای خارجی است و در تنظیم ورود مواد و تسهیل تهاجم نقش دارد، اما ادهزین اختصاصی نیست.",
+    "rationaleEn": "Opa proteins mediate tight adherence to CEACAM receptors; LOS drives inflammation, Rmp supports outer-membrane stability/immune escape, and Por is a porin, not a specific adhesin."
+  },
+  {
+    "id": "m13-mb-21",
+    "source": "olumpaye",
+    "sectionId": "ch13-s2",
+    "stemFa": "در رنگ آمیزی گرم از ترشح مجرای مردان مبتلا به اورتریت گنوکوکی، میکروارگانیسم به چه شکلی دیده می‌شود؟ (پزشکی اسفند۹۴ – قطب اصفهان)",
+    "stemEn": "On Gram stain of urethral discharge from men with gonococcal urethritis, what form does the microorganism take? (Medicine, Esfand 94 - Isfahan region)",
+    "options": [
+      {
+        "fa": "کوکسی گرم مثبت زنجیره ای",
+        "en": "Gram-positive cocci in chains"
+      },
+      {
+        "fa": "دیپلوکوک گرم منفی خارج سلولی",
+        "en": "Extracellular Gram-negative diplococci"
+      },
+      {
+        "fa": "دیپلوکوک گرم منفی داخل سلولی",
+        "en": "Intracellular Gram-negative diplococci"
+      },
+      {
+        "fa": "کوکسی گرم مثبت خوشه ای",
+        "en": "Gram-positive cocci in clusters"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «دیپلوکوک گرم منفی داخل سلولی»\nتحلیل علمی: در اورتریت حاد گونوکوکی مردان، رنگ‌آمیزی گرم ترشح مجرا دیپلوکوک‌های گرم‌منفی لوبیایی‌شکل را به‌طور شاخص درون نوتروفیل‌ها نشان می‌دهد. این یافته در مرد علامت‌دار حساسیت ۹۰ تا ۹۵ درصد و ویژگی ۹۹ درصد دارد و برای تشخیص احتمالی معتبر است. فرم‌های خارج‌سلولی نیز ممکن است وجود داشته باشند، ولی ویژگی تشخیصی به درون‌سلولی بودن آن در PMN وابسته است.\nرد سایر گزینه‌ها:\nالف) «کوکسی گرم مثبت زنجیره ای» — کوکسی گرم‌مثبت زنجیره‌ای مانند استرپتوکوک یا انتروکوک است و نه دیپلوکوک گرم‌منفی.\nب) «دیپلوکوک گرم منفی خارج سلولی\nد) «کوکسی گرم مثبت خوشه ای» — کوکسی گرم‌مثبت خوشه‌ای مانند استافیلوکوکوس اورئوس است و با گونوکوک تفاوت رنگی و ساختاری دارد.",
+    "rationaleEn": "In male gonococcal urethritis, Gram stain characteristically shows Gram-negative diplococci inside neutrophils, which is highly specific in symptomatic men. Gram-positive cocci (chained or clustered) and extracellular diplococci alone do not fit."
+  },
+  {
+    "id": "m13-mb-22",
+    "source": "olumpaye",
+    "sectionId": "ch13-s2",
+    "stemFa": "مهم ترین منبع انتشار بیماری سوزاک به کدام‌یک از گزینه های زیر است؟ (پزشکی اسفند ۹۴ – قطب همدان)",
+    "stemEn": "What is the most important source of spread of gonorrhea? (Medicine, Esfand 94 - Hamedan region)",
+    "options": [
+      {
+        "fa": "زنان مبتلا به بیماری بدون علامت",
+        "en": "Women with asymptomatic disease"
+      },
+      {
+        "fa": "زنان مبتلا به بیماری دارای علامت",
+        "en": "Women with symptomatic disease"
+      },
+      {
+        "fa": "مردان مبتلا به بیماری بدون علامت",
+        "en": "Men with asymptomatic disease"
+      },
+      {
+        "fa": "مردان مبتلا به بیماری دارای علامت",
+        "en": "Men with symptomatic disease"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «زنان مبتلا به بیماری بدون علامت»\nتحلیل علمی: حدود ۵۰ درصد زنان مبتلا به سوزاک کاملاً بی‌علامت‌اند و چون تشخیص داده نمی‌شوند، ماه‌ها عفونت فعال را به شریک جنسی منتقل می‌کنند؛ بنابراین مهم‌ترین منبع انتشار در جامعه همین زنان بی‌علامت هستند. مردان معمولاً ظرف ۲ تا ۵ روز دچار اورتریت چرکی و دیزوری می‌شوند و سریع‌تر درمان می‌شوند. کنترل بیماری مبتنی بر غربالگری زنان پرخطر و درمان شریک‌هاست.\nرد سایر گزینه‌ها:\nب) «زنان مبتلا به بیماری دارای علامت» — زنان علامت‌دار معمولاً مراجعه و درمان می‌شوند و پس از درمان دیگر منبع پایدار انتقال نیستند.\nج) «مردان مبتلا به بیماری بدون علامت» — مردان بی‌علامت اقلیت هستند و بیشتر مردان زود علامت‌دار می‌شوند؛ لذا مخزن اصلی به شمار نمی‌روند.\nد) «مردان مبتلا به بیماری دارای علامت» — مردان علامت‌دار به علت دیزوری و ترشح سریع درمان می‌شوند و در انتشار طولانی‌مدت سهم کمتری دارند.",
+    "rationaleEn": "About half of infected women are asymptomatic, remain untreated, and transmit gonorrhea to partners for months, making them the main reservoir. Symptomatic women and men seek care and are treated, so they are not the principal source of spread."
+  },
+  {
+    "id": "m13-mb-23",
+    "source": "olumpaye",
+    "sectionId": "ch13-s2",
+    "stemFa": "تمامی گزینه های زیر به عنوان فاکتورهای بیماری زایی نایسریا گنوره،آ، مطرح هستند به‌جز: (دندانپزشکی شهریور۹۷ - قطب شمال)",
+    "stemEn": "All of the following are regarded as virulence factors of N. gonorrhoeae EXCEPT: (Dentistry, Shahrivar 97 - North region)",
+    "options": [
+      {
+        "fa": "پیلی معمولی",
+        "en": "Ordinary pili"
+      },
+      {
+        "fa": "لیپوالیگوساکارید",
+        "en": "Lipooligosaccharide"
+      },
+      {
+        "fa": "IgA پروتئاز",
+        "en": "IgA protease"
+      },
+      {
+        "fa": "هیالورونیداز",
+        "en": "Hyaluronidase"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «هیالورونیداز»\nتحلیل علمی: پیلی تیپ IV، لیپواولیگوساکارید و پروتئاز IgA1 از فاکتورهای بیماری‌زایی N. gonorrhoeae هستند؛ گونوکوک فاقد هیالورونیداز است و کپسول پلی‌ساکاریدی هم ندارد. هیچ هیالورونیدازی در پاتوژنز گونوکوک توصیف نشده و گزینهٔ هیالورونیداز استثناست.\nرد سایر گزینه‌ها:\nالف) «پیلی معمولی» — پیلی تیپ IV چسبندگی و مقاومت به فاگوسیتوز را تأمین می‌کند.\nب) «لیپوالیگوساکارید» — لیپواولیگوساکارید اندوتوکسین و عامل اصلی التهاب است.\nج) «IgA پروتئاز» — پروتئاز IgA1، IgA1 ترشحی را در ناحیهٔ لولا می‌شکند.",
+    "rationaleEn": "Pili, LOS, and IgA1 protease are gonococcal virulence factors, whereas hyaluronidase is not produced by N. gonorrhoeae, making it the exception."
+  },
+  {
+    "id": "m13-mb-24",
+    "source": "olumpaye",
+    "sectionId": "ch13-s3",
+    "stemFa": "تمامی گزینه های زیر در مورد نایسریا مننژیتیدیس صحیح است، به‌جز: (دندانپزشکی شهریور۹۴ - مشترک کشوری)",
+    "stemEn": "All of the following statements about Neisseria meningitidis are correct EXCEPT: (Dentistry, Shahrivar 94 - National common exam)",
+    "options": [
+      {
+        "fa": "به هنگام بیماری با این باکتری، باکتریمی بسیار نادر است.",
+        "en": "During disease with this bacterium, bacteremia is very rare."
+      },
+      {
+        "fa": "انسان تنها مخزن این باکتری است.",
+        "en": "Humans are the only reservoir of this bacterium."
+      },
+      {
+        "fa": "می‌تواند عفونت مفصلی در انسان ایجاد نماید.",
+        "en": "It can cause joint infection in humans."
+      },
+      {
+        "fa": "ایجاد ضایعات جلدی (Rash) در انسان می نماید.",
+        "en": "It causes skin lesions (rash) in humans."
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «به هنگام بیماری با این باکتری، باکتریمی بسیار نادر است.»\nتحلیل علمی: در بیماری مننگوکوکی، باکتریمی نه‌تنها نادر نیست بلکه اساس مننگوکوکسمی است و در مننژیت نیز باکتری از طریق خون به مننژ می‌رسد؛ راش پتشی و پورپوری نتیجهٔ آسیب اندوتلیال و ترومبوز عروق کوچک با واسطهٔ LOS و DIC است. انسان تنها مخزن مننگوکوک است و عفونت مفصلی (آرتریت سپتیک) هم می‌تواند رخ دهد. بنابراین تنها عبارت نادرست دربارهٔ مننگوکوک، نادر بودن باکتریمی است.\nرد سایر گزینه‌ها:\nب) «انسان تنها مخزن این باکتری است.» — درست است؛ مننگوکوک پاتوژن اختصاصی انسان است و مخزن حیوانی ندارد.\nج) «می‌تواند عفونت مفصلی در انسان ایجاد نماید.» — درست است؛ آرتریت سپتیک از تظاهرات شناخته‌شدهٔ مننگوکوک است.\nد) «ایجاد ضایعات جلدی (Rash) در انسان می نماید.» — درست است؛ پتشی و پورپورا مشخصهٔ مننگوکوکسمی است.",
+    "rationaleEn": "Bacteremia is central to meningococcal disease, not rare: it underlies meningococcemia and allows spread to the meninges, with petechial rash from endothelial injury and DIC. The other statements are true: humans are the only reservoir, septic arthritis occurs, and rash is characteristic."
+  },
+  {
+    "id": "m13-mb-25",
+    "source": "olumpaye",
+    "sectionId": "ch13-s3",
+    "stemFa": "در مورد واکسن نایسریا مننژیتیدیس کدام گزینه صحیح است؟ (پزشکی شهریور ۹۵ - قطب اهواز / پزشکی اسفند۹۳ - قطب شمال / دندانپزشکی اسفند۹۵ - / قطب تبریز دندانپزشکی ریفرم شهریور۹۸ - قطب اهواز)",
+    "stemEn": "Which option is correct regarding the N. meningitidis vaccine? (Medicine, Shahrivar 95 - Ahvaz region / Medicine, Esfand 93 - North region / Dentistry, Esfand 95 - Tabriz region / Dentistry refresher, Shahrivar 98 - Ahvaz region)",
+    "options": [
+      {
+        "fa": "ب اکتری کشته شده",
+        "en": "Killed bacteria"
+      },
+      {
+        "fa": "آنتی ژن های کپسولی باکتری",
+        "en": "Bacterial capsular antigens"
+      },
+      {
+        "fa": "باکتری ضعیف شده",
+        "en": "Live attenuated bacteria"
+      },
+      {
+        "fa": "آنتی ژن های فلاژلی باکتری",
+        "en": "Bacterial flagellar antigens"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «آنتی ژن های کپسولی باکتری»\nتحلیل علمی: واکسن‌های مننگوکوکی بر پایهٔ آنتی‌ژن‌های کپسولی ساخته می‌شوند: واکسن چهارظرفیتی پلی‌ساکاریدی و کونژوگه MenACWY علیه سروگروپ‌های A، C، Y و W-135 و واکسن‌های پروتئینی MenB (نظیر fHbp) برای سروگروپ B که کپسول آن ایمنی‌زایی ضعیفی دارد. کپسول پلی‌ساکاریدی مهم‌ترین فاکتور ویرولانس و اساس سروگروه‌بندی است.\nرد سایر گزینه‌ها:\nالف) «ب اکتری کشته شده» — واکسن سلول کامل کشته‌شدهٔ مننگوکوک به‌صورت روتین به کار نمی‌رود.\nج) «باکتری ضعیف شده\nد) «آنتی ژن های فلاژلی باکتری» — نایسریاها تاژک ندارند و حرکتشان از نوع تکان‌خوردن با پیلی تیپ IV است.",
+    "rationaleEn": "Meningococcal vaccines are based on capsular antigens: quadrivalent polysaccharide/conjugate MenACWY and protein-based MenB vaccines. Killed or live attenuated whole-cell vaccines and flagellar antigens are not used; Neisseria lack flagella."
+  },
+  {
+    "id": "m13-mb-26",
+    "source": "olumpaye",
+    "sectionId": "ch13-s3",
+    "stemFa": "برای پیشگیری از عفونت با نایسریا مننژیتیدیس کدام‌یک از آنتی بیوتیک های زیر پیشنهاد می‌شود؟ (د ندان پزشکی شهریور۹۷ - قطب همدان)",
+    "stemEn": "Which of the following antibiotics is recommended for prevention of N. meningitidis infection? (Dentistry, Shahrivar 97 - Hamedan region)",
+    "options": [
+      {
+        "fa": "ریفامپین",
+        "en": "Rifampin"
+      },
+      {
+        "fa": "تتراسایکلین",
+        "en": "Tetracycline"
+      },
+      {
+        "fa": "کوتریموکسازول",
+        "en": "Co-trimoxazole"
+      },
+      {
+        "fa": "کلوگزاسیلین",
+        "en": "Cloxacillin"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «ریفامپین»\nتحلیل علمی: کموپروفیلاکسی تماس‌های نزدیک با بیمار مننگوکوکی برای ریشه‌کنی ناقلی نازوفارنکس ضروری است و ریفامپین یکی از داروهای استاندارد آن است ($600\\ \\text{mg}$ دو بار در روز به مدت ۲ روز برای بزرگسالان، با دوزهای کودکانه بر اساس وزن). جایگزین‌ها تک‌دوز سیپروفلوکساسین خوراکی (در بارداری و کودکان توصیه نمی‌شود) و تک‌دوز سفتریاکسون عضلانی (مناسب بارداری و کودکان) هستند. پنی‌سیلین و سولفونامیدها برای ریشه‌کنی ناقلی کافی نیستند و مقاومت سولفونامیدی باقی است.\nرد سایر گزینه‌ها:\nب) «تتراسایکلین» — تتراسایکلین داروی استاندارد پروفیلاکسی مننگوکوک نیست و در کودکان و بارداری محدودیت دارد.\nج) «کوتریموکسازول» — مقاومت گسترده به سولفونامیدها و تری‌متوپریم–سولفامتوکسازول کاربرد آن را منسوخ کرده است.\nد) «کلوگزاسیلین» — کلوگزاسیلین پنی‌سیلین ضداستافیلوکوکی است و اثری بر نایسریا ندارد.",
+    "rationaleEn": "Rifampin is a standard chemoprophylaxis for close contacts of meningococcal patients; single-dose ciprofloxacin and ceftriaxone are alternatives. Tetracycline, co-trimoxazole (widespread sulfonamide resistance), and cloxacillin are not recommended."
+  }
+]

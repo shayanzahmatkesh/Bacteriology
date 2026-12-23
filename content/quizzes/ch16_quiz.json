@@ -1,0 +1,730 @@
+[
+  {
+    "id": "m16-op-1",
+    "source": "olumpaye",
+    "sectionId": "ch16-s1",
+    "stemFa": "همگی باسیل‌های گرم منفی غیرتخمیری (Non-fermenter) هستند، به‌جز: (پزشکی شهریور ۹۴ – قطب تبریز)",
+    "stemEn": "All of the following are non-fermenting Gram-negative bacilli EXCEPT:",
+    "options": [
+      {
+        "fa": "کلبسیلا اکسی‌توکا (Klebsiella oxytoca)",
+        "en": "Klebsiella oxytoca"
+      },
+      {
+        "fa": "سودوموناس آئروژینوزا",
+        "en": "P. aeruginosa"
+      },
+      {
+        "fa": "آسینتوباکتر بومانی",
+        "en": "A. baumannii"
+      },
+      {
+        "fa": "استنوتروفوموناس مالتوفیلیا",
+        "en": "S. maltophilia"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «کلبسیلا اکسی‌توکا (Klebsiella oxytoca)»\nتحلیل علمی: این سؤال به شکل «همهٔ موارد به‌جز» طراحی شده است، پس پاسخ درست گزینه‌ای است که با گروه باسیل‌های گرم‌منفی غیرتخمیری (NFGNB) هم‌خوانی ندارد. کلبسیلا اکسی‌توکا عضوی از خانوادهٔ انتروباکتریاسه است و گلوکز و لاکتوز را از مسیر امبدن–مییرهوف تخمیر می‌کند؛ در محیط TSI عمق لوله را اسیدی (زرد) می‌کند، در حالی که غیرتخمیری‌ها با متابولیسم اکسیداتیو الگوی $K/K$ می‌دهند. سودوموناس آئروژینوزا، آسینتوباکتر بومانی و استنوتروفوموناس مالتوفیلیا هر سه از NFGNBهای مهم بالینی هستند.\nرد سایر گزینه‌ها:\nب) «سودوموناس آئروژینوزا» — غیرتخمیری اکسیداتیو (مسیر انتنر–دودوروف) است و در گروه سؤال قرار می‌گیرد، نه استثنا.\nج) «آسینتوباکتر بومانی» — کوکوباسیل غیرتخمیری، هوازی اجباری و اکسیداز-منفی است و در گروه NFGNB طبقه‌بندی می‌شود.\nد) «استنوتروفوموناس مالتوفیلیا» — باسیل غیرتخمیری گروه همولوژی V است که قندها را اکسید می‌کند و استثنای سؤال نیست.",
+    "rationaleEn": "Klebsiella oxytoca is a glucose- and lactose-fermenting Enterobacteriaceae, so it is the exception among non-fermenting Gram-negative bacilli; Pseudomonas, Acinetobacter, and Stenotrophomonas are true non-fermenters."
+  },
+  {
+    "id": "m16-op-2",
+    "source": "olumpaye",
+    "sectionId": "ch16-s2",
+    "stemFa": "کدام مورد درباره Pseudomonas aeruginosa نادرست است؟ (پزشکی شهریور ۹۶ – قطب آزاد؛ پزشکی اسفند ۹۷ – تبریز)",
+    "stemEn": "Which statement about Pseudomonas aeruginosa is FALSE?",
+    "options": [
+      {
+        "fa": "از عوامل مهم عفونت‌های بیمارستانی و مقاوم به ترکیبات چهارظرفیتی آمونیوم است",
+        "en": "Nosocomial pathogen resistant to quaternary ammonium"
+      },
+      {
+        "fa": "کپسول آلژینات و اگزوآنزیم S در پاتوژنز عفونت ریه در سیستیک فایبروزیس نقش دارند",
+        "en": "Alginate & ExoS in CF"
+      },
+      {
+        "fa": "اکسیداز منفی بوده و در محیط مک‌کانکی و EMB رشد نمی‌کند (و نیازمندی غذایی پیچیده‌ای دارد)",
+        "en": "Oxidase-negative, fails to grow on MacConkey/EMB, and has complex nutritional needs"
+      },
+      {
+        "fa": "حتی در آب مقطر و محیط‌های مرطوب بیمارستانی قادر به رشد است",
+        "en": "Grows even in distilled water"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «اکسیداز منفی بوده و در محیط مک‌کانکی و EMB رشد نمی‌کند (و نیازمندی غذایی پیچیده‌ای دارد)»\nتحلیل علمی: این سؤال گزینهٔ نادرست دربارهٔ سودوموناس آئروژینوزا را می‌خواهد و گزینهٔ ج از سه جهت نادرست است: سودوموناس اکسیداز-مثبت است، روی مک‌کانکی و EMB به‌خوبی رشد می‌کند (کلنی‌های بی‌رنگ لاکتوز-منفی) و حداقل نیازهای غذایی را دارد تا جایی که حتی در آب مقطر زنده می‌ماند. این باکتری در $42^\\circ\\mathrm{C}$ نیز رشد می‌کند و این ویژگی آزمون افتراقی آن از P. fluorescens و P. putida است. نیاز غذایی سادهٔ آن با رشد در محیطی که تنها منبع کربنش استات است نیز نشان داده شده است.\nرد سایر گزینه‌ها:\nالف) «از عوامل مهم عفونت‌های بیمارستانی و مقاوم به ترکیبات چهارظرفیتی آمونیوم است» — درست است؛ مقاومت به ترکیبات آمونیوم چهارظرفیتی (مانند بنزالکونیوم کلراید) از دلایل شیوع آن در سینک‌ها، صابون‌های مایع و محلول‌های بیمارستانی است.\nب) «کپسول آلژینات و اگزوآنزیم S در پاتوژنز عفونت ریه در سیستیک فایبروزیس نقش دارند» — درست است؛ آلژینات ماتریکس بیوفیلم ضد فاگوسیتوز است و ExoS از طریق تخریب اکتین و القای آپوپتوز در آسیب بافت ریه در CF نقش دارد.\nد) «حتی در آب مقطر و محیط‌های مرطوب بیمارستانی قادر به رشد است» — درست است؛ سرسختی تغذیه‌ای سودوموناس و بقای آن در آب مقطر در فصل تأکید شده است.",
+    "rationaleEn": "Option C is the false statement: P. aeruginosa is oxidase-positive, grows on MacConkey/EMB as lactose-negative colonies, and has minimal nutritional requirements, surviving even in distilled water."
+  },
+  {
+    "id": "m16-op-3",
+    "source": "olumpaye",
+    "sectionId": "ch16-s2",
+    "stemFa": "شایع‌ترین عامل عفونت زخم سوختگی (با چرک آبی–سبز) و عامل اصلی عفونت ریوی و بیوفیلم (به کمک آلژینات) در بیماران سیستیک فایبروزیس (CF) کدام است؟ (پزشکی و دندانپزشکی شهریور ۹۶، ۹۷ و اسفند ۹۹ – کشوری، مشهد، اصفهان، تهران)",
+    "stemEn": "Which organism is the #1 cause of burn wound infections (blue-green pus) and biofilm/alginate-mediated lung infection in cystic fibrosis?",
+    "options": [
+      {
+        "fa": "آسینتوباکتر بومانی",
+        "en": "A. baumannii"
+      },
+      {
+        "fa": "سودوموناس آئروژینوزا (Pseudomonas aeruginosa)",
+        "en": "Pseudomonas aeruginosa"
+      },
+      {
+        "fa": "استافیلوکوکوس اورئوس",
+        "en": "S. aureus"
+      },
+      {
+        "fa": "کلستریدیوم پرفرنژنس",
+        "en": "C. perfringens"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «سودوموناس آئروژینوزا (Pseudomonas aeruginosa)»\nتحلیل علمی: سودوموناس آئروژینوزا شاخص‌ترین غیرتخمیری بالینی است و در زخم سوختگی با ترشح چرکی آبی–سبز ناشی از پیوسیانین و در ریهٔ بیماران CF با کلنی‌های موکوئیدی وابسته به آلژینات و بیوفیلم شناخته می‌شود. آلژینات فاگوسیتوز و نفوذ آنتی‌بیوتیک را مهار می‌کند و اگزوزیم‌های S و U نیز به تخریب بافت ریه کمک می‌کنند. این باکتری هوازی اجباری با متابولیسم اکسیداتیو و اکسیداز-مثبت است.\nرد سایر گزینه‌ها:\nالف) «آسینتوباکتر بومانی» — پاتوژن بیمارستانی مهم VAP و باکتریمی است، اما پیوسیانین تولید نمی‌کند و کلنی موکوئیدی آلژیناتی در CF ندارد؛ بقای آن بیشتر به مقاومت به خشکی مربوط است.\nج) «استافیلوکوکوس اورئوس» — کوکسی گرم‌مثبت است و اگرچه در سوختگی و CF کلونیزه می‌شود، عامل چرک آبی–سبز و بیوفیلم آلژیناتی مورد سؤال نیست.\nد) «کلستریدیوم پرفرنژنس» — باسیل گرم‌مثبت بی‌هوازی و عامل قانقاریای گازی است و با عفونت سوختگی چرکی آبی–سبز یا CF ارتباط ندارد.",
+    "rationaleEn": "P. aeruginosa causes blue-green burn wound infection and alginate-mediated mucoid biofilm lung disease in cystic fibrosis."
+  },
+  {
+    "id": "m16-op-4",
+    "source": "olumpaye",
+    "sectionId": "ch16-s2",
+    "stemFa": "مکانیسم عمل اگزوتوکسین A سودوموناس آئروژینوزا مشابه سم کدام باکتری است و کدام ضایعه پوستی به دنبال باکتریمی سودوموناس رخ می‌دهد؟ (پزشکی شهریور ۹۸؛ پزشکی اسفند ۱۴۰۰ – کشوری؛ دندانپزشکی ۹۴، ۹۵)",
+    "stemEn": "P. aeruginosa exotoxin A shares its mechanism with which toxin, and which skin lesion follows Pseudomonas bacteremia?",
+    "options": [
+      {
+        "fa": "کلستریدیوم بوتولینوم — زردزخم",
+        "en": "Botulinum; impetigo"
+      },
+      {
+        "fa": "کورینه‌باکتریوم دیفتریه (ADP-ریبوزیلاسیون EF-2) — اکتیما گانگرنوزوم (Ecthyma gangrenosum)",
+        "en": "Diphtheria toxin (ADP-ribosylation of EF-2); Ecthyma gangrenosum"
+      },
+      {
+        "fa": "شیگلا — سندرم ناخن سبز",
+        "en": "Shiga; green nail"
+      },
+      {
+        "fa": "ویبریو کلرا — اوتیت خارجی",
+        "en": "Cholera; otitis externa"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «کورینه‌باکتریوم دیفتریه (ADP-ریبوزیلاسیون EF-2) — اکتیما گانگرنوزوم (Ecthyma gangrenosum)»\nتحلیل علمی: اگزوتوکسین A سودوموناس یک سم A–B است که زیرواحد آنزیمی آن ADP-ریبوز را از $NAD^+$ به فاکتور طویل‌کنندهٔ ۲ (EF-2) منتقل کرده و سنتز پروتئین را متوقف می‌کند؛ این مکانیسم دقیقاً مشابه توکسین دیفتری است، هرچند گیرندهٔ سلولی و ایمونولوژی آن‌ها متفاوت است. در باکتریمی سودوموناسی، به‌ویژه در بیماران نوتروپنیک، ضایعات نکروتیک سیاه و خونریزی‌دهندهٔ اکتیما گانگرنوزوم ظاهر می‌شوند که سرشار از باسیل بوده و فاقد چرک هستند. الاستاز LasB با تخریب دیوارهٔ عروق در ایجاد این ضایعات نقش دارد.\nرد سایر گزینه‌ها:\nالف) «کلستریدیوم بوتولینوم — زردزخم» — توکسین بوتولینوم پروتئازی روی SNARE است که رهاسازی استیل‌کولین را مهار می‌کند و زردزخم نیز بیماری پوستی استافیلوکوک/استرپتوکوک است، نه ضایعهٔ سودوموناسی.\nج) «شیگلا — سندرم ناخن سبز» — شیگا توکسین ۲۸S rRNA را تخریب می‌کند و سندرم ناخن سبز ناشی از نفوذ پیوسیانین در صفحهٔ ناخن است، نه سم شیگلا.\nد) «ویبریو کلرا — اوتیت خارجی» — توکسین وبا آدنیلات سیکلاز را فعال می‌کند و اوتیت خارجی عفونت موضعی گوش است که با این توکسین ایجاد نمی‌شود.",
+    "rationaleEn": "Exotoxin A ADP-ribosylates EF-2 like diphtheria toxin, and Pseudomonas bacteremia produces ecthyma gangrenosum."
+  },
+  {
+    "id": "m16-op-5",
+    "source": "olumpaye",
+    "sectionId": "ch16-s5",
+    "stemFa": "کدام جفت از باکتری‌های غیرتخمیری به درستی با ویژگی یا بیماری‌شان مطابقت دارند؟ (پزشکی و دندانپزشکی اسفند ۹۵، شهریور ۹۷ و دی ۹۹ – شیراز، تبریز، کشوری)",
+    "stemEn": "Which statement accurately describes Acinetobacter baumannii and Burkholderia mallei?",
+    "options": [
+      {
+        "fa": "Acinetobacter baumannii (اکسیداز منفی، کوکوباسیل شبیه نیسریا، عامل عفونت بیمارستانی شدیداً مقاوم) و Burkholderia mallei (زئونوز، عامل مشمشه)",
+        "en": "A. baumannii (oxidase-negative coccobacillus, MDR nosocomial pathogen) & B. mallei (zoonotic cause of glanders)"
+      },
+      {
+        "fa": "Acinetobacter baumannii (اکسیداز مثبت، بسیار حساس به آنتی‌بیوتیک‌ها)",
+        "en": "A. baumannii is oxidase (+) and pan-susceptible"
+      },
+      {
+        "fa": "Burkholderia mallei (عامل تب پونتیاک)",
+        "en": "B. mallei causes Pontiac fever"
+      },
+      {
+        "fa": "Pseudomonas aeruginosa (تخمیرکننده لاکتوز)",
+        "en": "P. aeruginosa ferments lactose"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «Acinetobacter baumannii (اکسیداز منفی، کوکوباسیل شبیه نیسریا، عامل عفونت بیمارستانی شدیداً مقاوم) و Burkholderia mallei (زئونوز، عامل مشمشه)»\nتحلیل علمی: این جفت کاملاً با فصل منطبق است: اسینتوباکتر کوکوباسیل گرم‌منفی غیرمتحرک، هوازی اجباری و اکسیداز-منفی است که در اسمیر شبیه دیپلوکوک نیسریا دیده می‌شود و به‌عنوان عضوی از ESKAPE و سویه‌های XDR/PDR عامل VAP، باکتریمی کاتتر و مننژیت پس از جراحی مغز است. بورخولدریا مالئی نیز پاتوژن اجباری تک‌سُمی‌ها (اسب، الاغ و قاطر) و عامل مشمشه است و در گروه عوامل بیوتروریسم B قرار دارد.\nرد سایر گزینه‌ها:\nب) «Acinetobacter baumannii (اکسیداز مثبت، بسیار حساس به آنتی‌بیوتیک‌ها)» — نادرست است؛ اسینتوباکتر اکسیداز-منفی و یکی از مقاوم‌ترین پاتوژن‌های بیمارستانی (CRAB/XDR/PDR) است.\nج) «Burkholderia mallei (عامل تب پونتیاک)» — نادرست است؛ تب پونتیاک از Legionella pneumophila است، در حالی که B. mallei عامل مشمشه است.\nد) «Pseudomonas aeruginosa (تخمیرکننده لاکتوز)» — نادرست است؛ سودوموناس لاکتوز را تخمیر نمی‌کند و روی مک‌کانکی کلنی‌های بی‌رنگ می‌دهد.",
+    "rationaleEn": "A correctly pairs A. baumannii (oxidase-negative, Neisseria-like, highly resistant) with B. mallei (zoonotic agent of glanders)."
+  },
+  {
+    "id": "m16-op-6",
+    "source": "olumpaye",
+    "sectionId": "ch16-s2",
+    "stemFa": "کدام گزینه درباره باسیل‌های گرم‌منفی غیرتخمیری صحیح است؟ (علوم پایه)",
+    "stemEn": "Which option about non-fermenting Gram-negative bacilli is correct? (Basic Sciences)",
+    "options": [
+      {
+        "fa": "Burkholderia mallei عامل بیماری مشترک انسان و دام (مشمشه) است؛ Pseudomonas aeruginosa در برابر ترکیبات آمونیوم چهارظرفیتی پایدار است، در آب مقطر رشد می‌کند و اکتیماگانگرونوزوم متعاقب باکتریمی آن رخ می‌دهد",
+        "en": "Burkholderia mallei is the agent of a zoonotic disease (glanders); Pseudomonas aeruginosa is resistant to quaternary ammonium compounds, grows in distilled water, and ecthyma gangrenosum occurs following its bacteremia"
+      },
+      {
+        "fa": "سودوموناس نیازمندی‌های غذایی پیچیده‌ای دارد",
+        "en": "Pseudomonas has complex nutritional requirements"
+      },
+      {
+        "fa": "اکتیماگانگرونوزوم متعاقب عفونت گوش خارجی رخ می‌دهد",
+        "en": "Ecthyma gangrenosum occurs following otitis externa"
+      },
+      {
+        "fa": "سودوموناس به ترکیبات آمونیوم چهارظرفیتی بسیار حساس است",
+        "en": "Pseudomonas is highly sensitive to quaternary ammonium compounds"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «Burkholderia mallei عامل بیماری مشترک انسان و دام (مشمشه) است؛ Pseudomonas aeruginosa در برابر ترکیبات آمونیوم چهارظرفیتی پایدار است، در آب مقطر رشد می‌کند و اکتیماگانگرونوزوم متعاقب باکتریمی آن رخ می‌دهد»\nتحلیل علمی: این گزینه چند واقعیت فصل را همزمان درست بیان می‌کند: مشمشه یک زئونوز قدیمی تک‌سُمی‌ها است، سودوموناس به ترکیبات آمونیوم چهارظرفیتی مقاوم است و در آب مقطر زنده می‌ماند، و اکتیما گانگرنوزوم ضایعهٔ پوستی پاتوگنومونیک باکتریمی سودوموناسی در بیماران نوتروپنیک است. اکتیما گانگرنوزوم نکروتیک و خونریزی‌دهنده و فاقد چرک است و الاستاز در آن نقش کلیدی دارد.\nرد سایر گزینه‌ها:\nب) «سودوموناس نیازمندی‌های غذایی پیچیده‌ای دارد» — نادرست است؛ سودوموناس حداقل نیازهای غذایی را دارد و حتی با استات به‌عنوان تنها منبع کربن رشد می‌کند.\nج) «اکتیماگانگرونوزوم متعاقب عفونت گوش خارجی رخ می‌دهد» — نادرست است؛ این ضایعه پس از باکتریمی و سپتیسمی بروز می‌کند، نه به‌دنبال اوتیت خارجی موضعی.\nد) «سودوموناس به ترکیبات آمونیوم چهارظرفیتی بسیار حساس است» — نادرست است؛ مقاومت آن به ترکیبات آمونیوم چهارظرفیتی دلیل شیوع بیمارستانی در سینک‌ها و محلول‌های ضدعفونی است.",
+    "rationaleEn": "Option A is correct: B. mallei causes glanders, and P. aeruginosa resists quaternary ammonium, survives in distilled water, and causes ecthyma gangrenosum after bacteremia."
+  },
+  {
+    "id": "m16-mb-7",
+    "source": "olumpaye",
+    "sectionId": "ch16-s2",
+    "stemFa": "شایع ترین میکروارگانیس می که در سطح چشم به عنوان فلورساکن کلونیزه می‌شود، کدام است؟ (پزشکی شهریور۹۶ - )هشت قطب مشترک",
+    "stemEn": "Which is the most common microorganism colonizing the eye surface as resident flora? (Medicine, Shahrivar 96 - shared across eight regions)",
+    "options": [
+      {
+        "fa": "استافیلوکوکوس اپیدرمیدیس",
+        "en": "Staphylococcus epidermidis"
+      },
+      {
+        "fa": "استرپتوکوکوس پنومونیه",
+        "en": "Streptococcus pneumoniae"
+      },
+      {
+        "fa": "کورینه باکتریوم دیفتریه",
+        "en": "Corynebacterium diphtheriae"
+      },
+      {
+        "fa": "سودوموناس آئروژینوزا",
+        "en": "Pseudomonas aeruginosa"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «استافیلوکوکوس اپیدرمیدیس»\nتحلیل علمی: سطح چشم و ملتحمه در افراد سالم عمدتاً با کوکسی‌های گرم‌مثبت فلور نرمال، به‌ویژه استافیلوکوکوس اپیدرمیدیس (کواگولاز-منفی)، کلونیزه می‌شود و این باکتری شایع‌ترین فلور ساکن ملتحمه است. سودوموناس آئروژینوزا نیز در این فصل به‌عنوان پاتوژن فرصت‌طلب چشم، به‌ویژه کراتیت در مصرف‌کنندگان لنز تماسی و محلول‌های آلوده، شناخته می‌شود، اما فلور نرمال نیست.\nرد سایر گزینه‌ها:\nب) «استرپتوکوکوس پنومونیه» — عامل پنومونی، سینوزیت و مننژیت است و فلور ساکن شایع سطح چشم نیست.\nج) «کورینه باکتریوم دیفتریه» — عامل دیفتری است و به‌عنوان فلور شایع ملتحمه شناخته نمی‌شود؛ دیفتروئیدهای غیرپاتوژن هم به‌مراتب کمتر از استافیلوکوک اپیدرمیدیس هستند.\nد) «سودوموناس آئروژینوزا» — پاتوژن فرصت‌طلب است (به‌ویژه کراتیت لنز تماسی)، نه فلور ساکن شایع چشم.",
+    "rationaleEn": "S. epidermidis is the most common resident flora of the eye surface; P. aeruginosa is an opportunistic pathogen there, not normal flora."
+  },
+  {
+    "id": "m16-mb-8",
+    "source": "olumpaye",
+    "sectionId": "ch16-s3",
+    "stemFa": "کدام‌یک از بیماری های عفونتی زیر در ارتباط با سودوموناس آئروژینوزا ذکر نشده است؟ (پزشکی اسفند۹۵ – قطب آزاد)",
+    "stemEn": "Which of the following infectious diseases has NOT been mentioned in association with Pseudomonas aeruginosa? (Medicine, Esfand 95 - Azad region)",
+    "options": [
+      {
+        "fa": "عفو نت مجاری ادراری دریافت کنندگان سوند",
+        "en": "Urinary tract infection in catheter recipients"
+      },
+      {
+        "fa": "عفونت گوش خارجی در شناگران",
+        "en": "Otitis externa in swimmers"
+      },
+      {
+        "fa": "عفونت در محل های سوختگی",
+        "en": "Infection at burn sites"
+      },
+      {
+        "fa": "عفونت مزمن لگنی (PID)",
+        "en": "Chronic pelvic inflammatory disease (PID)"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «عفونت مزمن لگنی (PID)»\nتحلیل علمی: این سؤال با عبارت «ذکر نشده است» منفی است و پاسخ آن گزینه‌ای است که در فصل به سودوموناس آئروژینوزا نسبت داده نمی‌شود. سودوموناس در فصل با عفونت ادراری کاتتر (CAUTI)، اوتیت خارجی شناگران، عفونت سوختگی، VAP، کراتیت، ناخن سبز و اندوکاردیت معتادان تزریقی آمده است؛ عفونت مزمن لگنی در این فهرست نیست و معمولاً پلی‌میکروبی است (کلامیدیا، نایسریا گونوره، بی‌هوازی‌ها).\nرد سایر گزینه‌ها:\nالف) «عفونت مجاری ادراری دریافت‌کنندگان سوند» — مرتبط است؛ سودوموناس یکی از سه عامل شایع UTI بیمارستانی در بیماران سونددار است.\nب) «عفونت گوش خارجی در شناگران» — مرتبط است؛ گوش شناگران از سندرم‌های کلاسیک سودوموناس است.\nج) «عفونت در محل‌های سوختگی» — مرتبط است؛ عفونت زخم سوختگی با ترشح آبی–سبز از تظاهرات بارز آن است.",
+    "rationaleEn": "Chronic pelvic inflammatory disease is not a P. aeruginosa syndrome, whereas catheter UTI, swimmer's ear, and burn infections are."
+  },
+  {
+    "id": "m16-mb-9",
+    "source": "olumpaye",
+    "sectionId": "ch16-s3",
+    "stemFa": "ضایعات اکتیماگانگرونوزوم متعاقب کدام‌یک از عفونت های سودوموناسی رخ می‌دهد؟ (دندانپزشکی شهریور۹۸ - قطب اهواز)",
+    "stemEn": "Ecthyma gangrenosum lesions occur following which Pseudomonas infection? (Dentistry, Shahrivar 98 - Ahvaz region)",
+    "options": [
+      {
+        "fa": "عف ونت گوش خارجی",
+        "en": "Otitis externa"
+      },
+      {
+        "fa": "باکتریمی",
+        "en": "Bacteremia"
+      },
+      {
+        "fa": "عفونت ناخن سبز",
+        "en": "Green nail infection"
+      },
+      {
+        "fa": "گاستروآنتریت",
+        "en": "Gastroenteritis"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «باکتریمی»\nتحلیل علمی: اکتیما گانگرنوزوم ضایعهٔ پوستی نکروتیک و خونریزی‌دهنده است که در جریان باکتریمی سودوموناسی، به‌ویژه در بیماران نوتروپنیک، سوختگی و نوزادان نارس دیده می‌شود. باکتری از طریق تهاجم به دیوارهٔ عروق پوست و اثر الاستاز ضایعه ایجاد می‌کند و ضایعات سرشار از باسیل و فاقد چرک‌اند.\nرد سایر گزینه‌ها:\nالف) «عفونت گوش خارجی» — عفونت موضعی گوش است و به‌طور کلاسیک اکتیما گانگرنوزوم ایجاد نمی‌کند.\nج) «عفونت ناخن سبز» — ناشی از نفوذ پیوسیانین زیر صفحهٔ ناخن است و ضایعهٔ نکروتیک عروقی نیست.\nد) «گاستروآنتریت» — سودوموناس به‌طور معمول عامل گاستروآنتریت تهاجمی نیست و به اکتیما گانگرنوزوم منجر نمی‌شود.",
+    "rationaleEn": "Ecthyma gangrenosum follows Pseudomonas bacteremia and reflects vascular invasion by the organism."
+  },
+  {
+    "id": "m16-mb-10",
+    "source": "olumpaye",
+    "sectionId": "ch16-s2",
+    "stemFa": "کدام میکرو ارگانیسم در برابر ترک یبات چهار ظرفیتی آمونیوم پایدار است؟ (دندانپزشکی شهریور۹۸ - قطب تهران)",
+    "stemEn": "Which microorganism is resistant to quaternary ammonium compounds? (Dentistry, Shahrivar 98 - Tehran region)",
+    "options": [
+      {
+        "fa": "شیگلا",
+        "en": "Shigella"
+      },
+      {
+        "fa": "استرپتوکوکوس",
+        "en": "Streptococcus"
+      },
+      {
+        "fa": "سودوموناس",
+        "en": "Pseudomonas"
+      },
+      {
+        "fa": "استافیلوکوکوس",
+        "en": "Staphylococcus"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «سودوموناس»\nتحلیل علمی: سودوموناس آئروژینوزا به ترکیبات آمونیوم چهارظرفیتی (QAC؛ مانند بنزالکونیوم کلراید) مقاوم است و همین مقاومت باعث بقا و شیوع آن در سینک‌ها، صابون‌های مایع، لوله‌های آب و محلول‌های نگهداری لنز تماسی بیمارستانی می‌شود. این باکتری اکسیداز-مثبت، متحرک با تاژک قطبی و دارای متابولیسم اکسیداتیو است.\nرد سایر گزینه‌ها:\nالف) «شیگلا» — باسیل گرم‌منفی انتروباکتریاسه و عامل اسهال خونی است، اما مقاومت به QAC ویژگی شاخص آن شناخته نمی‌شود.\nب) «استرپتوکوکوس» — کوکسی گرم‌مثبت است و شاخص مقاومت به ترکیبات آمونیوم چهارظرفیتی نیست.\nد) «استافیلوکوکوس» — کوکسی گرم‌مثبت است؛ اگرچه برخی استافیلوکوک‌ها تحمل نسبی نشان می‌دهند، مقاومت شاخص مورد سؤال به سودوموناس مربوط است.",
+    "rationaleEn": "P. aeruginosa is the classic organism resistant to quaternary ammonium compounds, explaining its persistence in hospital sinks and disinfectants."
+  },
+  {
+    "id": "m16-mb-11",
+    "source": "olumpaye",
+    "sectionId": "ch16-s2",
+    "stemFa": "کدام یک از موارد زیر به احتمال زیاد با تولید بیوفیلم باکتریایی مرتبط است؟ (علوم پایه پزشکی خرداد۱۴۰۰ - میان دوره کشوری)",
+    "stemEn": "Which of the following is most likely associated with bacterial biofilm production? (Basic Medical Sciences, Khordad 1400 - National midterm)",
+    "options": [
+      {
+        "fa": "پنومونی ناشی از سودوموناس آئروژینوزا در بیمار سیستیک فیبروزیس",
+        "en": "Pneumonia caused by Pseudomonas aeruginosa in a cystic fibrosis patient"
+      },
+      {
+        "fa": "مننژیت ناشی از نایسریا مننژیتیدیس در کودکان زیر2 سال",
+        "en": "Meningitis caused by Neisseria meningitidis in children under 2 years"
+      },
+      {
+        "fa": "زرد زخم ناشی از استافیلوکوکوس اورئوس در نوجوانان",
+        "en": "Impetigo caused by Staphylococcus aureus in adolescents"
+      },
+      {
+        "fa": "کزاز ناشی از کلستریدیوم تتانی در سالمندان",
+        "en": "Tetanus caused by Clostridium tetani in the elderly"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «پنومونی ناشی از سودوموناس آئروژینوزا در بیمار سیستیک فیبروزیس»\nتحلیل علمی: در CF، سودوموناس به کلنی‌های موکوئیدی مبدل می‌شود و آلژینات را به‌عنوان ماتریکس اصلی بیوفیلم تولید می‌کند؛ این بیوفیلم به اپیتلیوم می‌چسبد، فاگوسیتوز و نفوذ آنتی‌بیوتیک را مهار می‌کند و عفونت مزمن و تشدیدهای مکرر ریوی را تثبیت می‌کند. ExoS نیز از طریق تخریب اکتین و القای آپوپتوز در تخریب بافت ریه نقش دارد.\nرد سایر گزینه‌ها:\nب) «مننژیت ناشی از نایسریا مننژیتیدیس در کودکان زیر ۲ سال» — پاتوژنز اصلی آن بر کپسول و اندوتوکسین استوار است، نه بیوفیلم.\nج) «زرد زخم ناشی از استافیلوکوکوس اورئوس در نوجوانان» — عفونت سطحی پوست با واسطهٔ چسبندگی و توکسین‌ها است و بیوفیلم محور سؤال نیست.\nد) «کزاز ناشی از کلستریدیوم تتانی در سالمندان» — بیماری ناشی از توکسین تتانواسپاسمین است که نوروترانسمیتر مهاری را مهار می‌کند، نه بیوفیلم.",
+    "rationaleEn": "Mucoid alginate biofilm drives chronic P. aeruginosa pneumonia in cystic fibrosis; the other conditions are not biofilm-centered."
+  },
+  {
+    "id": "m16-mb-12",
+    "source": "olumpaye",
+    "sectionId": "ch16-s4",
+    "stemFa": "بورخولدریا مالئی عامل کدام بیماری زیر می باشد؟ (علوم پایه پزشکی دی۹۹ -میان دوره کشوری)",
+    "stemEn": "Burkholderia mallei is the causative agent of which of the following diseases? (Basic Medical Sciences, Dey 99 - National midterm)",
+    "options": [
+      {
+        "fa": "ویتمور",
+        "en": "Whitmore"
+      },
+      {
+        "fa": "جانسونی",
+        "en": "Johnson"
+      },
+      {
+        "fa": "تب پونتیاک",
+        "en": "Pontiac fever"
+      },
+      {
+        "fa": "گلندرز",
+        "en": "Glanders"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «گلندرز»\nتحلیل علمی: بورخولدریا مالئی، کوکوباسیل یا باسیل گرم‌منفی غیرمتحرک و اکسیداز-مثبت، پاتوژن اجباری تک‌سُمی‌ها و عامل مشمشه (Glanders) است؛ بیماری‌ای با زخم‌های چرکی و گرانولوماتوز پوستی، درگیری مخاط بینی و پنومونی نکروزان که در گروه عوامل بیوتروریسم B طبقه‌بندی می‌شود.\nرد سایر گزینه‌ها:\nالف) «ویتمور» — بیماری ویتمور همان ملیوئیدوزیس است که توسط بورخولدریا سودومالئی و نه مالئی ایجاد می‌شود.\nب) «جانسونی» — این نام با هیچ‌یک از بیماری‌های شاخص جنس بورخولدریا تطبیق نمی‌شود و به B. mallei نسبت داده نمی‌شود؛ اگر منظور نشانگان استیونس–جانسون باشد، واکنش دارویی–ایمنی مخاطی‌پوستی است و عامل باکتریایی ندارد.\nج) «تب پونتیاک» — توسط لژیونلا پنوموفیلا ایجاد می‌شود و مربوط به بورخولدریا نیست.",
+    "rationaleEn": "Burkholderia mallei causes glanders; Whitmore disease is melioidosis from B. pseudomallei, and Pontiac fever is legionellosis."
+  },
+  {
+    "id": "m16-mb-13",
+    "source": "olumpaye",
+    "sectionId": "ch16-s2",
+    "stemFa": "اگزوتوکسین A،از عوامل مهم ویرولانس کدام باکتری است؟ (علوم پایه پزشکی خرداد ۱۴۰۰ - میان دوره کشوری)",
+    "stemEn": "Exotoxin A is an important virulence factor of which bacterium? (Basic Medical Sciences, Khordad 1400 - National midterm)",
+    "options": [
+      {
+        "fa": "سودوموناس آئروژینوزا",
+        "en": "Pseudomonas aeruginosa"
+      },
+      {
+        "fa": "کورینه باکتریوم د یفتریه",
+        "en": "Corynebacterium diphtheriae"
+      },
+      {
+        "fa": "هلیکوباکتر پیلوری",
+        "en": "Helicobacter pylori"
+      },
+      {
+        "fa": "لیستریا مونوسیتوژنز",
+        "en": "Listeria monocytogenes"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «سودوموناس آئروژینوزا»\nتحلیل علمی: اگزوتوکسین A مهم‌ترین سم ترشحی سودوموناس آئروژینوزا است که با ADP-ریبوزیلاسیون EF-2 سنتز پروتئین را مهار کرده و نکروز بافتی ایجاد می‌کند. این سم از عوامل کلیدی ویرولانس در پنومونی، سوختگی، کراتیت و باکتریمی سودوموناسی است.\nرد سایر گزینه‌ها:\nب) «کورینه باکتریوم دیفتریه» — توکسین دیفتری را می‌سازد که مکانیسم مشابه دارد، اما نام «اگزوتوکسین A» به سودوموناس اختصاص دارد و این گزینه خودِ تولیدکنندهٔ اگزوتوکسین A نیست.\nج) «هلیکوباکتر پیلوری» — فاکتورهای اصلی آن CagA، VacA و اوره‌آز هستند، نه اگزوتوکسین A.\nد) «لیستریا مونوسیتوژنز» — لستریولیزین O و S را تولید می‌کند که سیتولیزین‌های تشکیل‌دهندهٔ منافذ هستند، نه اگزوتوکسین A.",
+    "rationaleEn": "Exotoxin A is a signature virulence factor of P. aeruginosa."
+  },
+  {
+    "id": "m16-mb-14",
+    "source": "olumpaye",
+    "sectionId": "ch16-s3",
+    "stemFa": "کدام‌یک از آنتی بیوتیک های زیر در درمان عفونت های ناشی از باسیل های گرم منفی مقاوم از قبیل سودوموناس آئروژینوزا مفید است؟ (پزشکی اسفند۹۴ – قطب آزاد)",
+    "stemEn": "Which of the following antibiotics is useful in the treatment of infections caused by resistant Gram-negative bacilli such as Pseudomonas aeruginosa? (Medicine, Esfand 94 - Azad region)",
+    "options": [
+      {
+        "fa": "ونکومایسین",
+        "en": "Vancomycin"
+      },
+      {
+        "fa": "مترونیدازول",
+        "en": "Metronidazole"
+      },
+      {
+        "fa": "پنی‌سیلین طبیعی (پنی‌سیلین G)",
+        "en": "Natural penicillin (penicillin G)"
+      },
+      {
+        "fa": "نسل سوم سفالوسپورین‌ها (سفتازیدیم)",
+        "en": "Third-generation cephalosporins (ceftazidime)"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «نسل سوم سفالوسپورین‌ها (سفتازیدیم)»\nتحلیل علمی: سفتازیدیم و سفپیم پوشش ضدسودوموناس دارند و در فصل به‌عنوان سفالوسپورین‌های مؤثر علیه P. aeruginosa ذکر شده‌اند؛ غشای خارجی سودوموناس کم نفوذ است و انتخاب دارو باید بر اساس آنتی‌بیوگرام باشد.\nرد سایر گزینه‌ها:\nالف) «ونکومایسین» — گلیکوپپتید مؤثر بر گرم‌مثبت‌ها (MRSA و انتروکوک) است و به گرم‌منفی‌ها از جمله سودوموناس اثر ندارد.\nب) «مترونیدازول» — تنها بر بی‌هوازی‌ها (و برخی انگل‌ها) مؤثر است و بر سودوموناس هوازی اثر ندارد.\nج) «پنی‌سیلین طبیعی (پنی‌سیلین G)» — توسط بتالاکتامازهای سودوموناس تخریب می‌شود و پوشش ضدسودوموناس ندارد.",
+    "rationaleEn": "Ceftazidime, a third-generation cephalosporin, is active against P. aeruginosa; vancomycin, metronidazole, and penicillin G are not."
+  },
+  {
+    "id": "m16-mb-15",
+    "source": "olumpaye",
+    "sectionId": "ch16-s2",
+    "stemFa": "توکسین کدام یک از گونه های باکتریایی زیر می‌تواند به صورت نوروتوکسین عمل کند؟ (علوم پایه پزشکی اسفند۱۴۰۰ - کشوری)",
+    "stemEn": "The toxin of which of the following bacterial species can act as a neurotoxin? (Basic Medical Sciences, Esfand 1400 - National)",
+    "options": [
+      {
+        "fa": "شیگلا دیسانتریه",
+        "en": "Shigella dysenteriae"
+      },
+      {
+        "fa": "سودوموناس آئروژینوزا",
+        "en": "Pseudomonas aeruginosa"
+      },
+      {
+        "fa": "ویبریو کلرا",
+        "en": "Vibrio cholerae"
+      },
+      {
+        "fa": "باسیلوس سوبتیلیس",
+        "en": "Bacillus subtilis"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «شیگلا دیسانتریه»\nتحلیل علمی: توکسین شیگا که توسط شیگلا دیسانتریه ساخته می‌شود، با N-گلیکوزیدازی ۲۸S rRNA سنتز پروتئین را متوقف می‌کند و در سندرم همولیتیک–اورمیک می‌تواند عوارض عصبی مانند تشنج و آنسفالوپاتی ایجاد کند؛ به همین دلیل در برخی منابع اثر نوروتوکسیک نیز به آن نسبت داده شده است.\nرد سایر گزینه‌ها:\nب) «سودوموناس آئروژینوزا» — سموم شاخص آن (اگزوتوکسین A، ExoU، ExoS) عمدتاً سیتوتوکسیک و بافت‌تخریب‌گرند، نه نوروتوکسین کلاسیک.\nج) «ویبریو کلرا» — توکسین وبا یک آنتروتوکسین است که با افزایش cAMP اسهال ترشحی می‌دهد، نه اثر نوروتوکسیک.\nد) «باسیلوس سوبتیلیس» — معمولاً غیربیماری‌زا یا فرصت‌طلب است و توکسین عصبی شاخصی تولید نمی‌کند.",
+    "rationaleEn": "Shiga toxin from S. dysenteriae can cause neurological complications; the toxins of Pseudomonas, Vibrio cholerae, and B. subtilis are not classic neurotoxins."
+  },
+  {
+    "id": "m16-mb-16",
+    "source": "olumpaye",
+    "sectionId": "ch16-s1",
+    "stemFa": "تمام عوامل باکتریایی زیر جزء عفونت های بیمارستانی است به‌جز: (دندانپزشکی شهریور۹۵ - قطب زنجان)",
+    "stemEn": "All of the following bacterial agents are among nosocomial infections except: (Dentistry, Shahrivar 95 - Zanjan region)",
+    "options": [
+      {
+        "fa": "کلبسیلا پنومونیه",
+        "en": "Klebsiella pneumoniae"
+      },
+      {
+        "fa": "اشرشیا کلای",
+        "en": "Escherichia coli"
+      },
+      {
+        "fa": "سودوموناس آئروژینوزا",
+        "en": "Pseudomonas aeruginosa"
+      },
+      {
+        "fa": "استرپتوکوکوس پایوژنز",
+        "en": "Streptococcus pyogenes"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «استرپتوکوکوس پایوژنز»\nتحلیل علمی: این سؤال «به‌جز» است و پاسخ آن عاملی است که عفونت بیمارستانی کلاسیک محسوب نمی‌شود. استرپتوکوکوس پایوژنز کوکسی گرم‌مثبت زنجیره‌ای است و بیشتر بیماری‌های جامعه (فارنژیت، زردزخم، اریزیپل و تب روماتیسمی) را ایجاد می‌کند، در حالی که سه گزینهٔ دیگر از پاتوژن‌های بیمارستانی شناخته‌شده‌اند.\nرد سایر گزینه‌ها:\nالف) «کلبسیلا پنومونیه» — انتروباکتریاسهٔ فرصت‌طلب و از عوامل کلاسیک پنومونی بیمارستانی، باکتریمی و عفونت کاتتر است.\nب) «اشرشیا کلای» — یکی از شایع‌ترین عوامل UTI بیمارستانی (به‌ویژه در بیماران سونددار) و سپسیس است.\nج) «سودوموناس آئروژینوزا» — از مهم‌ترین غیرتخمیری‌های بیمارستانی مقاوم در ICU، سوختگی و ونتیلاتور است.",
+    "rationaleEn": "S. pyogenes is chiefly community-acquired, while Klebsiella, E. coli, and P. aeruginosa are classic nosocomial pathogens."
+  },
+  {
+    "id": "m16-mb-17",
+    "source": "olumpaye",
+    "sectionId": "ch16-s2",
+    "stemFa": "مکانیسم عمل اگزوتوکسین A سودوموناس ائروژ ینوزا مشابه سم کدام باکتری است؟ (دندانپزشکی اسفند۹۵ - قطب کرمان)",
+    "stemEn": "The mechanism of action of Pseudomonas aeruginosa exotoxin A is similar to the toxin of which bacterium? (Dentistry, Esfand 95 - Kerman region)",
+    "options": [
+      {
+        "fa": "کلستریدیوم بوتولینوم",
+        "en": "Clostridium botulinum"
+      },
+      {
+        "fa": "کلستردیوم تتانی",
+        "en": "Clostridium tetani"
+      },
+      {
+        "fa": "کورینه باکتریوم دیفتریه",
+        "en": "Corynebacterium diphtheriae"
+      },
+      {
+        "fa": "باسیلوس انتراسیس",
+        "en": "Bacillus anthracis"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «کورینه باکتریوم دیفتریه»\nتحلیل علمی: اگزوتوکسین A سودوموناس و توکسین دیفتری هر دو با ADP-ریبوزیلاسیون EF-2 سنتز پروتئین را مهار می‌کنند؛ با این حال گیرندهٔ سلولی و آنتی‌ژنیسیتهٔ آن‌ها متفاوت است و واکسن دیفتری ایمنی متقابل علیه سودوموناس ایجاد نمی‌کند.\nرد سایر گزینه‌ها:\nالف) «کلستریدیوم بوتولینوم» — توکسین بوتولینوم پروتئازی است که پروتئین‌های SNARE را شکسته و رهاسازی استیل‌کولین را مهار می‌کند.\nب) «کلستردیوم تتانی» — تتانواسپاسمین با مهار نورون‌های مهاری در نخاع و ساقهٔ مغز اسپاسم عضلانی ایجاد می‌کند.\nد) «باسیلوس انتراسیس» — توکسین سیاه‌زخم شامل فاکتور ادم (آدنیلات سیکلاز)، فاکتور کشنده (پروتئاز) و آنتی‌ژن محافظ است، نه ADP-ریبوزیلاسیون EF-2.",
+    "rationaleEn": "Exotoxin A and diphtheria toxin both ADP-ribosylate EF-2."
+  },
+  {
+    "id": "m16-mb-18",
+    "source": "olumpaye",
+    "sectionId": "ch16-s2",
+    "stemFa": "مکانیسم اثر کدام‌یک از سموم باکتریایی زیر متفاوت است؟ (دندانپزشکی شهریور۹۴ - قطب تبریز)",
+    "stemEn": "The mechanism of action of which of the following bacterial toxins is different? (Dentistry, Shahrivar 94 - Tabriz region)",
+    "options": [
+      {
+        "fa": "کلراتوکسین",
+        "en": "Cholera toxin"
+      },
+      {
+        "fa": "اگزوتوکسین A سودوموناس",
+        "en": "Pseudomonas exotoxin A"
+      },
+      {
+        "fa": "اگزوتوکسین دیفتری",
+        "en": "Diphtheria exotoxin"
+      },
+      {
+        "fa": "وروتوکسین",
+        "en": "Verotoxin"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «کلراتوکسین»\nتحلیل علمی: «کلراتوکسین» (توکسین وبا) تنها گزینه‌ای است که مکانیسم آن مهار سنتز پروتئین نیست: زیرواحد A آن ADP-ریبوز را به $G_s\\alpha$ منتقل می‌کند، آدنیلات سیکلاز را فعال کرده و cAMP را بالا می‌برد تا ترشح آب و الکترولیت ایجاد شود. در مقابل، اگزوتوکسین A سودوموناس و توکسین دیفتری هر دو EF-2 را ADP-ریبوزیله می‌کنند و وروتوکسین نیز با آسیب به rRNA سنتز پروتئین را متوقف می‌کند؛ بنابراین A از نظر مکانیسم مولکولی نهایی متفاوت است.\nرد سایر گزینه‌ها:\nب) «اگزوتوکسین A سودوموناس» — ADP-ریبوزیلاسیون EF-2 و مهار سنتز پروتئین است.\nج) «اگزوتوکسین دیفتری» — همان مکانیسم EF-2 را دارد.\nد) «وروتوکسین» — با N-گلیکوزیدازی rRNA سنتز پروتئین را مهار می‌کند.",
+    "rationaleEn": "Cholera toxin raises cAMP via Gs-alpha instead of inhibiting protein synthesis, unlike exotoxin A, diphtheria toxin, and verotoxin."
+  },
+  {
+    "id": "m16-mb-20",
+    "source": "olumpaye",
+    "sectionId": "ch16-s2",
+    "stemFa": "تولید رنگ سبز فلورسنس توسط P.aeroginosa در محیط کشت مربوط به کدام‌یک از پیگمان های زیر است؟ (پزشکی شهریور۹۴ - قطب اصفهان / دندانپزشکی شهریور۹۶ - قطب آزاد)",
+    "stemEn": "Production of a fluorescent green pigment by P. aeruginosa in culture medium is related to which of the following pigments? (Medicine, Shahrivar 94 - Isfahan region / Dentistry, Shahrivar 96 - Azad region)",
+    "options": [
+      {
+        "fa": "پیورابین",
+        "en": "Pyorubin"
+      },
+      {
+        "fa": "پیوملانین",
+        "en": "Pyomelanin"
+      },
+      {
+        "fa": "پیووردین",
+        "en": "Pyoverdine"
+      },
+      {
+        "fa": "پیوسیانین",
+        "en": "Pyocyanin"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «پیووردین»\nتحلیل علمی: پیووردین (فلورسین) رنگدانهٔ زرد–سبز فلورسنت است که زیر نور UV درخشش دارد و همان سیدروفور قوی سودوموناس برای برداشت آهن از ترانسفرین و لاکتوفرین میزبان است. ترکیب آن با پیوسیانین آبی، نمای سبز–آبی کلاسیک روی محیط کشت ایجاد می‌کند.\nرد سایر گزینه‌ها:\nالف) «پیورابین» (پیوروبین) — رنگدانهٔ قرمز تیره است و فلورسانس سبز ندارد.\nب) «پیوملانین» — رنگدانهٔ قهوه‌ای–سیاه است که در عفونت‌های مزمن دیده می‌شود.\nد) «پیوسیانین» — رنگدانهٔ آبی–سبز غیرفلورسنت است و مسئول درخشش سبز زیر UV نیست.",
+    "rationaleEn": "Pyoverdin is the fluorescent yellow-green siderophore pigment of P. aeruginosa."
+  },
+  {
+    "id": "m16-mb-21",
+    "source": "olumpaye",
+    "sectionId": "ch16-s2",
+    "stemFa": "کدام‌یک از پیگمان های زیر در فرآیند بیماری زایی سودوموناس آئروژینوزا باعث اسیب بافتی از طریق تولید رادیکال های سمی اکسیژن می‌شود؟ (پزشکی اسفند۹۵ - قطب )اصفهان",
+    "stemEn": "Which of the following pigments causes tissue damage through the production of toxic oxygen radicals in the pathogenesis of Pseudomonas aeruginosa? (Medicine, Esfand 95 - Isfahan region)",
+    "options": [
+      {
+        "fa": "پیووردین",
+        "en": "Pyoverdine"
+      },
+      {
+        "fa": "پیورابین",
+        "en": "Pyorubin"
+      },
+      {
+        "fa": "پیوسیانین",
+        "en": "Pyocyanin"
+      },
+      {
+        "fa": "پیوملانین",
+        "en": "Pyomelanin"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «پیوسیانین»\nتحلیل علمی: پیوسیانین با اکسیداسیون–احیای چرخه‌ای گونه‌های فعال اکسیژن (سوپراکسید $O_2^{\\bullet-}$ و پراکسید هیدروژن) تولید می‌کند، به اپیتلیوم تنفسی آسیب می‌زند، حرکت مژک‌ها را مختل کرده و با افزایش ترشح IL-8 هجوم نوتروفیل‌ها را تشدید می‌کند.\nرد سایر گزینه‌ها:\nالف) «پیووردین» — سیدروفور و رنگدانهٔ فلورسنت است و نقش اصلی آن تأمین آهن و تنظیم بیان ژن‌های ویرولانس است، نه تولید ROS.\nب) «پیورابین» (پیوروبین) — رنگدانهٔ قرمز است و اثر تولید ROS به آن نسبت داده نمی‌شود.\nد) «پیوملانین» — رنگدانهٔ قهوه‌ای–سیاه با نقش در محافظت از باکتری است، بدون نقش شاخص در آسیب ROS.",
+    "rationaleEn": "Pyocyanin generates reactive oxygen species and damages respiratory epithelium."
+  },
+  {
+    "id": "m16-mb-22",
+    "source": "olumpaye",
+    "sectionId": "ch16-s1",
+    "stemFa": "تمام موارد زیر جزء خصوصیات فنوتیپی سودوموناس آئروژینوزا است به‌جز (دندانپزشکی شهریور۹۵ - قطب شیراز)",
+    "stemEn": "All of the following are phenotypic characteristics of Pseudomonas aeruginosa except: (Dentistry, Shahrivar 95 - Shiraz region)",
+    "options": [
+      {
+        "fa": "توانایی رشد در دمای۴۲ درجه ی سانتی گراد",
+        "en": "Ability to grow at 42 °C"
+      },
+      {
+        "fa": "اکسیداز مثبت",
+        "en": "Oxidase positive"
+      },
+      {
+        "fa": "تخمیر قند گلوکز",
+        "en": "Fermentation of glucose"
+      },
+      {
+        "fa": "تولید رنگدانه",
+        "en": "Pigment production"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «تخمیر قند گلوکز»\nتحلیل علمی: این سؤال «به‌جز» است و گزینهٔ ج ویژگی فنوتیپی سودوموناس نیست: سودوموناس آئروژینوزا غیرتخمیری است، گلوکز را اکسیداتیو از مسیر انتنر–دودوروف مصرف می‌کند و در TSI الگوی $K/K$ می‌دهد. رشد در $42^\\circ\\mathrm{C}$، اکسیداز-مثبت بودن و تولید رنگدانه از ویژگی‌های شاخص آن هستند.\nرد سایر گزینه‌ها:\nالف) «توانایی رشد در دمای ۴۲ درجه ی سانتی گراد» — ویژگی شاخص است و آن را از P. fluorescens و P. putida افتراق می‌دهد.\nب) «اکسیداز مثبت» — درست است؛ سودوموناس اکسیداز-مثبت است.\nد) «تولید رنگدانه» — درست است؛ پیوسیانین، پیووردین، پیوروبین و پیوملانین از رنگدانه‌های آن هستند.",
+    "rationaleEn": "P. aeruginosa does not ferment glucose; growth at 42 C, oxidase positivity, and pigment production are true phenotypic traits."
+  },
+  {
+    "id": "m16-mb-23",
+    "source": "olumpaye",
+    "sectionId": "ch16-s2",
+    "stemFa": "کدام‌یک از موارد زیر در ایجاد کلنی های موکوئیدی در سودوموناس ائروژنوزای جدا شده از بیماران سیستیک فیبروزیس نقش دارد؟ (دندانپزشکی اسفند۹۵ - قطب شیراز)",
+    "stemEn": "Which of the following plays a role in the formation of mucoid colonies in Pseudomonas aeruginosa isolated from cystic fibrosis patients? (Dentistry, Esfand 95 - Shiraz region)",
+    "options": [
+      {
+        "fa": "پیلی",
+        "en": "Pili"
+      },
+      {
+        "fa": "آلرژیت",
+        "en": "Alginate"
+      },
+      {
+        "fa": "اگزوتوکسین A",
+        "en": "Exotoxin A"
+      },
+      {
+        "fa": "الاستاز",
+        "en": "Elastase"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «آلرژیت»\nتحلیل علمی: در سویه‌های موکوئید سودوموناس آئروژینوزا جداشده از بیماران سیستیک فایبروزیس، تولید فراوان آلژینات (متن گزینه در منبع مخدوش و به‌صورت «آلرژیت» ثبت شده) ماتریکس بیوفیلم و کپسول مخاطی را می‌سازد که به کلونی موکوئیدی می‌انجامد و به چسبندگی و مقاومت به فاگوسیتوز کمک می‌کند.\nرد سایر گزینه‌ها:\nالف) «پیلی» — پیلی در چسبندگی و انتقال DNA نقش دارد اما عامل اصلی کلونی موکوئید نیست.\nج) «اگزوتوکسین A» — اگزوتوکسین A در آسیب بافتی و مهار سنتز پروتئین میزبان نقش دارد، نه در ظاهر موکوئید کلونی.\nد) «الاستاز» — الاستاز یک آنزیم پروتئازی است و کپسول موکوئید نمی‌سازد.",
+    "rationaleEn": "The mucoid colony phenotype of P. aeruginosa in cystic fibrosis is due to overproduction of alginate, which forms the biofilm matrix and capsule; pili, exotoxin A and elastase do not create it."
+  },
+  {
+    "id": "m16-mb-24",
+    "source": "olumpaye",
+    "sectionId": "ch16-s2",
+    "stemFa": "کدام‌یک از عوامل بیماری زایی سودوموناس آئروژینوزا با ADP ریبوزیل کردن EF2، سنتز پروتئین را مختل می‌کند؟ (پزشکی اسفند۹۴ – قطب اصفهان)",
+    "stemEn": "Which virulence factor of Pseudomonas aeruginosa impairs protein synthesis by ADP-ribosylating EF2? (Medicine, Esfand 94 - Isfahan region)",
+    "options": [
+      {
+        "fa": "الاستاز",
+        "en": "Elastase"
+      },
+      {
+        "fa": "اگزوتوکسین A",
+        "en": "Exotoxin A"
+      },
+      {
+        "fa": "لکوسیدین",
+        "en": "Leukocidin"
+      },
+      {
+        "fa": "فسفولیپاز C",
+        "en": "Phospholipase C"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «اگزوتوکسین A»\nتحلیل علمی: اگزوتوکسین A با انتقال ADP-ریبوز به EF-2 سنتز پروتئین را در سلول میزبان متوقف می‌کند و موجب نکروز بافتی می‌شود؛ مکانیسم آن مشابه توکسین دیفتری است.\nرد سایر گزینه‌ها:\nالف) «الاستاز» (الاستاز) — پروتئاز است که الاستین، کلاژن، IgG، IgA و کمپلمان را می‌شکند و مکانیسم آن آنزیمی است، نه ADP-ریبوزیلاسیون.\nج) «لکوسیدین» — به نوتروفیل‌ها و لنفوسیت‌ها آسیب می‌زند و مکانیسم آن تخریب غشا است، نه ADP-ریبوزیلاسیون EF-2.\nد) «فسفولیپاز C» — فسفولیپیدهای غشا و سورفاکتانت را تجزیه می‌کند و همولیزین حساس به حرارت است.",
+    "rationaleEn": "Exotoxin A ADP-ribosylates EF-2 and blocks protein synthesis."
+  },
+  {
+    "id": "m16-mb-25",
+    "source": "olumpaye",
+    "sectionId": "ch16-s3",
+    "stemFa": "سودوموناس آئروژینوزا از عوامل عفونت در هر یک از موارد زیر اهمیت دارد به غیر از: (پزشکی شهریور۹۴ – قطب آزاد)",
+    "stemEn": "Pseudomonas aeruginosa is an important cause of infection in each of the following except: (Medicine, Shahrivar 94 - Azad region)",
+    "options": [
+      {
+        "fa": "عفونت جلدی در محل های سوختگی",
+        "en": "Skin infection at burn sites"
+      },
+      {
+        "fa": "عفونت ادراری در دریافت کنندگان سوند ادراری",
+        "en": "Urinary infection in urinary catheter recipients"
+      },
+      {
+        "fa": "عفونت گوش خارجی در ش ناگران",
+        "en": "Otitis externa in swimmers"
+      },
+      {
+        "fa": "مننژیت نوزادان",
+        "en": "Meningitis in newborns"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «مننژیت نوزادان»\nتحلیل علمی: این سؤال «به‌جز» است و مننژیت نوزادان به‌طور کلاسیک به استرپتوکوکوس گروه B، E. coli و لیستریا نسبت داده می‌شود، نه سودوموناس؛ بنابراین گزینهٔ د در فهرست نقش‌های شاخص سودوموناس قرار ندارد. در فصل، سودوموناس با عفونت سوختگی، UTI سوندی و اوتیت خارجی شناگران همراه آمده است.\nرد سایر گزینه‌ها:\nالف) «عفونت جلدی در محل‌های سوختگی» — نقش شاخص دارد؛ ترشح آبی–سبز و سپسیس سوختگی از تظاهرات مهم آن است.\nب) «عفونت ادراری در دریافت‌کنندگان سوند ادراری» — یکی از سه عامل شایع CAUTI است.\nج) «عفونت گوش خارجی در شناگران» — گوش شناگران از سندرم‌های کلاسیک سودوموناس است.",
+    "rationaleEn": "Neonatal meningitis is classically caused by group B Streptococcus, E. coli, and Listeria, not P. aeruginosa, which is implicated in burns, catheter UTI, and swimmer's ear."
+  },
+  {
+    "id": "m16-mb-26",
+    "source": "olumpaye",
+    "sectionId": "ch16-s2",
+    "stemFa": "کدام‌یک از موارد زیر موجب پیشگیری از ابتلا به عفونت های بیمارستانی سودوموناس آئروژینوزا نمی‌شود؟ (پزشکی اسفند۹۴ – قطب آزاد)",
+    "stemEn": "Which of the following does NOT prevent nosocomial Pseudomonas aeruginosa infections? (Medicine, Esfand 94 - Azad region)",
+    "options": [
+      {
+        "fa": "رفع آلودگی از دستگاه های احیای تنفسی",
+        "en": "Decontamination of respiratory resuscitation devices"
+      },
+      {
+        "fa": "نظافت کردن سینی های ظرفشویی",
+        "en": "Cleaning of sink basins"
+      },
+      {
+        "fa": "تزریق واکسن حاوی سم ضعیف شده",
+        "en": "Injection of a vaccine containing attenuated toxin"
+      },
+      {
+        "fa": "رعایت نمودن بهداشت و نظافت کردن حمام ها و دستشویی ها",
+        "en": "Observing hygiene and cleaning bathrooms and toilets"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «تزریق واکسن حاوی سم ضعیف شده»\nتحلیل علمی: واکسن مؤثری علیه سودوموناس آئروژینوزا در دسترس نیست و ایمونیزاسیون با توکسوئید در پیشگیری از عفونت بیمارستانی نقش اثبات‌شده‌ای ندارد؛ بنابراین این گزینه از راه‌های پیشگیری محسوب نمی‌شود. پیشگیری واقعی بر قطع زنجیرهٔ انتقال بیمارستانی استوار است: بهداشت دست، استریلیزاسیون تجهیزات تنفسی، پاکسازی سینک‌ها و حمام‌ها و مدیریت مصرف آنتی‌بیوتیک.\nرد سایر گزینه‌ها:\nالف) «رفع آلودگی از دستگاه‌های احیای تنفسی» — مؤثر است؛ مدارهای ونتیلاتور و نبولایزرها از مخازن مهم انتقال‌اند.\nب) «نظافت کردن سینی‌های ظرفشویی» — مؤثر است؛ سینک‌ها و محیط مرطوب از منابع کلونیزاسیون و شیوع سودوموناس هستند.\nد) «رعایت بهداشت و نظافت کردن حمام‌ها و دستشویی‌ها» — مؤثر است؛ حمام، دوش و لوله‌های آب در چرخهٔ انتقال نقش دارند.",
+    "rationaleEn": "No effective toxoid vaccine prevents P. aeruginosa nosocomial infection; environmental cleaning and equipment disinfection do help."
+  },
+  {
+    "id": "m16-moved-m17-mb-18",
+    "source": "olumpaye",
+    "sectionId": "ch17-s1",
+    "stemFa": "کدام گونه باکتریایی زیر، عامل ایجادکننده اکتیما گانگرنوزوم می‌باشد؟ (علوم پایه پزشکی آبان۱۴۰۰ - کشوری)",
+    "stemEn": "Which of the following bacterial species is the causative agent of ecthyma gangrenosum? (Basic Medical Sciences, Aban 1400 - National)",
+    "options": [
+      {
+        "fa": "Pseudomonas aeroginosa",
+        "en": "Pseudomonas aeroginosa"
+      },
+      {
+        "fa": "Acinetobacter baumanii",
+        "en": "Acinetobacter baumanii"
+      },
+      {
+        "fa": "Branhamella catarrhalis",
+        "en": "Branhamella catarrhalis"
+      },
+      {
+        "fa": "Burkholderia cepaciae",
+        "en": "Burkholderia cepaciae"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «Pseudomonas aeroginosa»\nتحلیل علمی: اکتیما گانگرنوزوم زخم نکروتیک با اسکار سیاه است که در بیماران نوتروپنیک یا دارای باکتریمی توسط سودوموناس آئروژینوزا ایجاد می‌شود؛ تهاجم باسیل به دیوارهٔ عروق و اگزوتوکسین A، الاستاز و پروتئازها در نکروز بافتی نقش دارند. این ضایعه بیشتر در ناحیهٔ پرینه، باسن و اندام‌ها دیده می‌شود و درمان آن آنتی‌بیوتیک ضدسودوموناس همراه با کنترل نوتروپنی است. سودوموناس گرم منفی غیرتخمیرکننده و اکسیداز مثبت است.\nرد سایر گزینه‌ها:\nب) «Acinetobacter baumanii» — آسینتوباکتر عامل پنومونی و باکتریمی بیمارستانی است، اما عامل کلاسیک اکتیما گانگرنوزوم نیست.\nج) «Branhamella catarrhalis» — موراکسلا کاتارالیس در اوتیت میانی، سینوزیت و تشدید COPD نقش دارد و ضایعهٔ نکروتیک عروقی ایجاد نمی‌کند.\nد) «Burkholderia cepaciae» — بورخولدریا سپاسیا در فیبروز کیستیک و عفونت‌های بیمارستانی مطرح است، نه اکتیما گانگرنوزوم کلاسیک.",
+    "rationaleEn": "Correct: A. Ecthyma gangrenosum, a necrotic ulcer with a black eschar, is classically caused by Pseudomonas aeruginosa bacteremia in neutropenic patients through vessel invasion and exotoxin A, elastase and proteases. Acinetobacter, Moraxella catarrhalis and Burkholderia cepacia are not the classic agents of this lesion."
+  }
+]

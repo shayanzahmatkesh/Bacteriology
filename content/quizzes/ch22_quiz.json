@@ -1,0 +1,562 @@
+[
+  {
+    "id": "m22-op-1",
+    "source": "olumpaye",
+    "sectionId": "ch22-s2",
+    "stemFa": "کدام‌یک از ارگانیسم‌های زیر، سلول‌های اندوتلیال عروق خونی را آلوده کرده و باعث واسکولیت می‌شود؟ (دندانپزشکی اسفند ۹۶ و شهریور ۹۷ – تهران و کرمان)",
+    "stemEn": "Which of the following organisms infects vascular endothelial cells and causes vasculitis? (Dentistry, Esfand 96 and Shahrivar 97 - Tehran and Kerman)",
+    "options": [
+      {
+        "fa": "Salmonella typhi",
+        "en": "Salmonella typhi"
+      },
+      {
+        "fa": "Rickettsia rickettsii",
+        "en": "Rickettsia rickettsii"
+      },
+      {
+        "fa": "Haemophilus ducreyi",
+        "en": "Haemophilus ducreyi"
+      },
+      {
+        "fa": "Legionella micdadei",
+        "en": "Legionella micdadei"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «Rickettsia rickettsii»\nتحلیل علمی: ریکتزیا ریکتزی‌ای به سلول‌های اندوتلیال عروق کوچک حمله می‌کند و واسکولیت منتشر، افزایش نفوذپذیری و راش از آن ایجاد می‌شود.\nرد سایر گزینه‌ها:\nالف) «Salmonella typhi» — سالمونلا تیفی عفونت سیستمیک گوارشی می‌دهد و اندوتلیوتروپیک نیست.\nج) «Haemophilus ducreyi» — هموفیلوس دوکره‌ای زخم تناسلی می‌دهد و اندوتلیال نیست.\nد) «Legionella micdadei» — لژیونلا میخدادی پنومونی در افراد نقص ایمنی می‌دهد، نه واسکولیت اندوتلیال منتشر.",
+    "rationaleEn": "R. rickettsii infects endothelial cells and causes vasculitis."
+  },
+  {
+    "id": "m22-op-2",
+    "source": "olumpaye",
+    "sectionId": "ch22-s2",
+    "stemFa": "درباره کوکسیلا بورنتی (Coxiella burnetii) و بیماری‌های ریکتزیایی، کدام گزینه صحیح است؟ (پزشکی و دندانپزشکی ۹۴، ۹۵، ۹۷، ۹۸ – اصفهان، آزاد، شمال، کرمان، اهواز، کشوری)",
+    "stemEn": "Regarding Coxiella burnetii and rickettsial diseases, which option is correct? (Medicine and Dentistry, 94, 95, 97, 98 - Isfahan, Azad, North, Kerman, Ahvaz, National)",
+    "options": [
+      {
+        "fa": "Coxiella burnetii از طریق استنشاق کسب می‌شود، به شدت عفونت‌زا است، پنومونی ایجاد می‌کند (عامل بالقوه بیوتروریسم) و جزو عوامل عفونت تناسلی نیست؛ تیفوس اپیدمیک توسط شپش، تیفوس اندمیک توسط کک، تب لکه‌ای کوه‌های راکی توسط کنه و تب تاولی توسط Rickettsia conorii ایجاد می‌شود",
+        "en": "Coxiella burnetii is acquired by inhalation, is highly infectious, causes pneumonia (a potential bioterrorism agent) and is not an agent of genital infection; epidemic typhus is caused by lice, endemic typhus by fleas, Rocky Mountain spotted fever by ticks, and vesicular fever by Rickettsia conorii"
+      },
+      {
+        "fa": "کوکسیلا بورنتی توسط کک منتقل می‌شود و عامل عفونت تناسلی است",
+        "en": "Coxiella burnetii is transmitted by fleas and is the causative agent of a genital infection"
+      },
+      {
+        "fa": "تیفوس اپیدمیک توسط کنه منتقل می‌شود",
+        "en": "Epidemic typhus is transmitted by ticks"
+      },
+      {
+        "fa": "Rickettsia typhi عامل تب بوته‌زار است",
+        "en": "Rickettsia typhi causes scrub typhus"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «Coxiella burnetii از طریق استنشاق کسب می‌شود، به شدت عفونت‌زا است، پنومونی ایجاد می‌کند (عامل بالقوه بیوتروریسم) و جزو عوامل عفونت تناسلی نیست؛ تیفوس اپیدمیک توسط شپش، تیفوس اندمیک توسط کک، تب لکه‌ای کوه‌های راکی توسط کنه و تب تاولی توسط Rickettsia conorii ایجاد می‌شود»\nتحلیل علمی: کوکسیلا بورنتی از استنشاق آئروسل (گوسفند، گاو، گربه) منتقل می‌شود، دوز عفونی بسیار پایینی دارد، پنومونی می‌دهد و از عوامل بالقوهٔ بیوتروریسم است.\nرد سایر گزینه‌ها:\nب) «کوکسیلا بورنتی توسط کک منتقل می‌شود و عامل عفونت تناسلی است» — انتقال اصلی استنشاقی است، نه کک، و عفونت تناسلی شاخص نیست.\nج) «تیفوس اپیدمیک توسط کنه منتقل می‌شود» — تیفوس اپیدمیک (R. prowazekii) توسط شپش بدن منتقل می‌شود، نه کنه.\nد) «Rickettsia typhi عامل تب بوته‌زار است» — R. typhi عامل تیفوس موش‌مزاری (اندمیک) است و تب بوته‌زار از Orientia tsutsugamushi است.",
+    "rationaleEn": "C. burnetii is aerosol-transmitted, highly infectious, causes pneumonia and is a biothreat agent."
+  },
+  {
+    "id": "m22-op-3",
+    "source": "olumpaye",
+    "sectionId": "ch22-s6",
+    "stemFa": "همگی سبب عفونت مجاری تناسلی–ادراری می‌شوند، به‌جز: (پزشکی شهریور ۹۴ – قطب تبریز)",
+    "stemEn": "All cause genitourinary tract infection, except: (Medicine, Shahrivar 94 - Tabriz Region)",
+    "options": [
+      {
+        "fa": "Neisseria gonorrhoeae",
+        "en": "Neisseria gonorrhoeae"
+      },
+      {
+        "fa": "Bartonella henselae",
+        "en": "Bartonella henselae"
+      },
+      {
+        "fa": "Chlamydia trachomatis",
+        "en": "Chlamydia trachomatis"
+      },
+      {
+        "fa": "Ureaplasma urealyticum",
+        "en": "Ureaplasma urealyticum"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «Bartonella henselae»\nتحلیل علمی: بارتونلا هنسله عامل بیماری خراش گربه و لنفادنیت است و عفونت ادراری-تناسلی ایجاد نمی‌کند؛ سه گزینهٔ دیگر از عوامل UTI/STI‌اند.\nرد سایر گزینه‌ها:\nالف) «Neisseria gonorrhoeae» — گونوکوک اورتریت و PID می‌دهد.\nج) «Chlamydia trachomatis» — کلامیدیا اورتریت، PID و LGV می‌دهد.\nد) «Ureaplasma urealyticum» — اوره‌آپلاسما در NGU و PID نقش دارد.",
+    "rationaleEn": "Bartonella henselae does not cause genitourinary infection."
+  },
+  {
+    "id": "m22-mb-4",
+    "source": "olumpaye",
+    "sectionId": "ch22-s2",
+    "stemFa": "عامل تب تاولی کدام باکتری است؟ (دندانپزشکی اسفند۹۷ - مشترک کشوری)",
+    "stemEn": "Which bacterium is the causative agent of vesicular fever? (Dentistry, Esfand 97 - Joint National)",
+    "options": [
+      {
+        "fa": "کلامیدیا پسیناسی",
+        "en": "Chlamydia psittaci"
+      },
+      {
+        "fa": "ترپونما پالیدوم",
+        "en": "Treponema pallidum"
+      },
+      {
+        "fa": "ریکتزیا کونوری",
+        "en": "Rickettsia conorii"
+      },
+      {
+        "fa": "مایکوپلاسما هومینیس",
+        "en": "Mycoplasma hominis"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «ریکتزیا کونوری»\nتحلیل علمی: تب لکه‌دار مدیترانه‌ای (بوتونوز/تب تاولی) از ریکتزیا کونوری و با کنهٔ سگ منتقل می‌شود و اسکار (تاش سیاه) و راش دارد.\nرد سایر گزینه‌ها:\nالف) «کلامیدیا پسیناسی» — کلامیدیا پسیتاسی پسیتاکوز تنفسی می‌دهد.\nب) «ترپونما پالیدوم\nد) «مایکوپلاسما هومینیس» — مایکوپلاسما هومینیس عفونت تناسلی می‌دهد.",
+    "rationaleEn": "Boutonneuse (tick) fever is due to R. conorii."
+  },
+  {
+    "id": "m22-mb-5",
+    "source": "olumpaye",
+    "sectionId": "ch22-s2",
+    "stemFa": "کدام‌یک از عفونت های ریکتزیایی زیر توسط کنه منتقل می‌گردد؟ (پزشکی کلاسیک شهریور۹۸ – قطب اهواز)",
+    "stemEn": "Which of the following rickettsial infections is transmitted by ticks? (Classic Medicine, Shahrivar 98 - Ahvaz Region)",
+    "options": [
+      {
+        "fa": "تیفوس اندمیک",
+        "en": "Endemic typhus"
+      },
+      {
+        "fa": "تیفوس اپیدمیک",
+        "en": "Epidemic typhus"
+      },
+      {
+        "fa": "تب بوته زار",
+        "en": "Scrub typhus"
+      },
+      {
+        "fa": "تب لکه ای کوه‌های راکی",
+        "en": "Rocky Mountain spotted fever"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «تب لکه ای کوه‌های راکی»\nتحلیل علمی: تب لکه‌دار راکی‌مونتین (RMSF) از ریکتزیا ریکتزی‌ای و توسط کنه منتقل می‌شود.\nرد سایر گزینه‌ها:\nالف) «تیفوس اندمیک» — تیفوس اندمیک از کک منتقل می‌شود.\nب) «تیفوس اپیدمیک» — تیفوس اپیدمیک از شپش منتقل می‌شود.\nج) «تب بوته زار» — تب بوته‌زار از مایت (کنهٔ بذری) منتقل می‌شود.",
+    "rationaleEn": "RMSF is tick-borne."
+  },
+  {
+    "id": "m22-mb-6",
+    "source": "olumpaye",
+    "sectionId": "ch22-s2",
+    "stemFa": "کدام یک از باکتری های زیر می تو اند سبب بیماری بریل - زینسر شود؟ (علوم پایه پزشکی دی۹۹ -میان دوره کشوری)",
+    "stemEn": "Which of the following bacteria can cause Brill-Zinsser disease? (Basic Medical Sciences, Dey 99 - National Midterm)",
+    "options": [
+      {
+        "fa": "Rickettsia prowazekii",
+        "en": "Rickettsia prowazekii"
+      },
+      {
+        "fa": "Treponema pallidum",
+        "en": "Treponema pallidum"
+      },
+      {
+        "fa": "Borrelia afzelii",
+        "en": "Borrelia afzelii"
+      },
+      {
+        "fa": "Mycobacterium tuberculosis",
+        "en": "Mycobacterium tuberculosis"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «Rickettsia prowazekii»\nتحلیل علمی: بریل-زینسر عود تیفوس اپیدمیک (بیماری بازگشتی) در فردی است که قبلاً مبتلا شده؛ عامل ریکتزیا پرووازکی است.\nرد سایر گزینه‌ها:\nب) «Treponema pallidum» — ترپونما پالیدوم سیفلیس می‌دهد.\nج) «Borrelia afzelii» — بورلیا آفزلی در لایم اروپایی مطرح است.\nد) «Mycobacterium tuberculosis» — مایکوباکتریوم توبرکلوزیس سل می‌دهد.",
+    "rationaleEn": "Brill-Zinsser disease is recrudescent epidemic typhus (R. prowazekii)."
+  },
+  {
+    "id": "m22-mb-7",
+    "source": "olumpaye",
+    "sectionId": "ch22-s4",
+    "stemFa": "معمول ترین تظاهر بالینی در بیماران مبتلا به تب Q مزمن کدام است؟ (دندانپزشکی شهریور۹۸ - قطب کرمان)",
+    "stemEn": "What is the most common clinical manifestation in patients with chronic Q fever? (Dentistry, Shahrivar 98 - Kerman Region)",
+    "options": [
+      {
+        "fa": "آنفلوانزا",
+        "en": "Influenza"
+      },
+      {
+        "fa": "اندوکاردیت تحت حاد",
+        "en": "Subacute endocarditis"
+      },
+      {
+        "fa": "پنومونی",
+        "en": "Pneumonia"
+      },
+      {
+        "fa": "هپاتیت",
+        "en": "Hepatitis"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «اندوکاردیت تحت حاد»\nتحلیل علمی: تب Q مزمن شایع‌ترین تظاهرش اندوکاردیت تحت حاد (به‌ویژه دریچه‌های آسیت‌دیده یا پروتز) است.\nرد سایر گزینه‌ها:\nالف) «آنفلوانزا» — آنفلوانزای‌مانند تظاهر حاد است، نه مزمن.\nج) «پنومونی» — پنومونی در فرم حاد دیده می‌شود.\nد) «هپاتیت» — هپاتیت گرانولوماتوز در فرم حاد/مزمن ممکن است اما معمول‌ترین تظاهر مزمن اندوکاردیت است.",
+    "rationaleEn": "Chronic Q fever most often presents as subacute endocarditis."
+  },
+  {
+    "id": "m22-mb-8",
+    "source": "olumpaye",
+    "sectionId": "ch22-s6",
+    "stemFa": "کدام‌یک از عوامل زیر از عوامل پریودنتیت است؟ (دندانپزشکی شهریور۹۵ - قطب آزاد)",
+    "stemEn": "Which of the following agents is a cause of periodontitis? (Dentistry, Shahrivar 95 - Azad Region)",
+    "options": [
+      {
+        "fa": "کاپنوسیتوفاگا",
+        "en": "Capnocytophaga"
+      },
+      {
+        "fa": "بارتونلا",
+        "en": "Bartonella"
+      },
+      {
+        "fa": "استرپتوباسیلوس مونیلفرمیس",
+        "en": "Streptobacillus moniliformis"
+      },
+      {
+        "fa": "لژیونلا",
+        "en": "Legionella"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «کاپنوسیتوفاگا»\nتحلیل علمی: کاپنوسیتوفاگا از فلور دهان و از عوامل پریودنتیت (به‌ویژه در نقص ایمنی) است.\nرد سایر گزینه‌ها:\nب) «بارتونلا» — بارتونلا بیشتر با خراش گربه و آنژیوماتوز باسیلی مطرح است.\nج) «استرپتوباسیلوس مونیلفرمیس» — استرپتوباسیلوس مونولی‌فرمیس از فلور حیوانی/دهان است و عامل اصلی پریودنتیت نیست.\nد) «لژیونلا",
+    "rationaleEn": "Capnocytophaga is a periodontal pathogen."
+  },
+  {
+    "id": "m22-mb-9",
+    "source": "olumpaye",
+    "sectionId": "ch22-s1",
+    "stemFa": "کدام‌یک از باکتری های زیر طی فرآیند بیماری زایی وارد سلول میزبان نمی‌شود؟ (دندانپزشکی اسفند۹۳ - قطب شمال)",
+    "stemEn": "Which of the following bacteria does not enter the host cell during pathogenesis? (Dentistry, Esfand 93 - North Region)",
+    "options": [
+      {
+        "fa": "کلبسیلا",
+        "en": "Klebsiella"
+      },
+      {
+        "fa": "ریکتزیا",
+        "en": "Rickettsia"
+      },
+      {
+        "fa": "کلامیدیا",
+        "en": "Chlamydia"
+      },
+      {
+        "fa": "یرسینیا",
+        "en": "Yersinia"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «کلبسیلا»\nتحلیل علمی: کلبسیلا عمدتاً خارج‌سلولی است و به‌طور کلاسیک به داخل سلول میزبان تهاجم نمی‌کند، در حالی که ریکتزیا و کلامیدیا داخل‌سلولی اجباری و یرسینیا داخل‌سلولی‌اند.\nرد سایر گزینه‌ها:\nب) «ریکتزیا» — ریکتزیا انگل اجباری داخل‌سلولی است.\nج) «کلامیدیا\nد) «یرسینیا» — یرسینیا (پستیس/انتروکولیتیکا) توان تهاجم داخل‌سلولی دارد.",
+    "rationaleEn": "Klebsiella remains extracellular; Rickettsia, Chlamydia and Yersinia invade cells."
+  },
+  {
+    "id": "m22-mb-10",
+    "source": "olumpaye",
+    "sectionId": "ch22-s6",
+    "stemFa": "کدام‌یک از باکتری های زیر جزء عوامل بیوتروریسم است؟ (دندانپزشکی اسفند۹۶ - قطب تبریز)",
+    "stemEn": "Which of the following bacteria is a bioterrorism agent? (Dentistry, Esfand 96 - Tabriz Region)",
+    "options": [
+      {
+        "fa": "استافیلوکوکوس اورئوس",
+        "en": "Staphylococcus aureus"
+      },
+      {
+        "fa": "مایکوپلاسما هومینیس",
+        "en": "Mycoplasma hominis"
+      },
+      {
+        "fa": "باسیلوس آنتراسیس",
+        "en": "Bacillus anthracis"
+      },
+      {
+        "fa": "بارتونلا هنسله",
+        "en": "Bartonella henselae"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «باسیلوس آنتراسیس»\nتحلیل علمی: باسیلوس آنتراسیس (شاربن) از عوامل شناخته‌شدهٔ بیوتروریسم است.\nرد سایر گزینه‌ها:\nالف) «استافیلوکوکوس اورئوس» — استاف اورئوس پاتوژن بیمارستانی است و عامل بیوتروریسم شاخص نیست.\nب) «مایکوپلاسما هومینیس» — مایکوپلاسما هومینیس از عوامل تناسلی است.\nد) «بارتونلا هنسله» — بارتونلا هنسله خراش گربه می‌دهد.",
+    "rationaleEn": "Bacillus anthracis is a bioterrorism agent."
+  },
+  {
+    "id": "m22-mb-11",
+    "source": "olumpaye",
+    "sectionId": "ch22-s2",
+    "stemFa": "در کدام‌یک از گزینه های ذیل، آنتی بیوتیک ذکر شده جهت درمان عفونت ناشی از باکتری مربوطه مناسب نیست؟ (پزشکی شهریور۹۶ - )هشت قطب مشترک",
+    "stemEn": "In which of the following options is the mentioned antibiotic NOT appropriate for treating the infection caused by the corresponding bacterium? (Medicine, Shahrivar 96 - Eight Joint Regions)",
+    "options": [
+      {
+        "fa": "تتراسیکلین برای ریکتزیا پرووازکی",
+        "en": "Tetracycline for Rickettsia prowazekii"
+      },
+      {
+        "fa": "پنی‌سیلین برای تریپونما پالیدوم",
+        "en": "Penicillin for Treponema pallidum"
+      },
+      {
+        "fa": "اریترومایسین برای لژیونلا پنوموفیلا",
+        "en": "Erythromycin for Legionella pneumophila"
+      },
+      {
+        "fa": "کلیندامایسین برای کلستریدیوم دیفیسیل",
+        "en": "Clindamycin for Clostridium difficile"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «کلیندامایسین برای کلستریدیوم دیفیسیل»\nتحلیل علمی: سؤال «نامناسب» است: کلیندامایسین خود از عوامل خطر کولیت کاذب غشایی است و برای کلستریدیوم دیفیسیل درمان نیست؛ درمان مترونیدازول/وانکومایسین خوراکی (یا فیداکسومایسین) است.\nرد سایر گزینه‌ها:\nالف) «تتراسیکلین برای ریکتزیا پرووازکی» — تتراسیکلین (داکسی‌سایکلین) برای ریکتزیا مناسب است.\nب) «پنی‌سیلین برای تریپونما پالیدوم» — پنی‌سیلین درمان استاندارد سیفلیس است.\nج) «اریترومایسین برای لژیونلا پنوموفیلا» — اریترومایسین/ماکرولید برای لژیونلا مناسب است.",
+    "rationaleEn": "Clindamycin is not appropriate for C. difficile (it is a risk factor); use metronidazole or oral vancomycin."
+  },
+  {
+    "id": "m22-mb-12",
+    "source": "olumpaye",
+    "sectionId": "ch22-s2",
+    "stemFa": "کدام‌یک از بیماری های زیر منبع انتشار آن برج های خنک کننده است؟ (دندانپزشکی اسفند۹۴ - قطب آزاد)",
+    "stemEn": "The source of spread of which of the following diseases is cooling towers? (Dentistry, Esfand 94 - Azad Region)",
+    "options": [
+      {
+        "fa": "تیفوس",
+        "en": "Typhus"
+      },
+      {
+        "fa": "تیفوئید",
+        "en": "Typhoid"
+      },
+      {
+        "fa": "بروسلوز",
+        "en": "Brucellosis"
+      },
+      {
+        "fa": "لژیونر",
+        "en": "Legionnaires' disease"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «لژیونر»\nتحلیل علمی: بیماری لژیونر از آئروسل برج‌های خنک‌کننده و سیستم آب منتقل می‌شود.\nرد سایر گزینه‌ها:\nالف) «تیفوس\nب) «تیفوئید» — تیفوئید از غذا و آب آلوده به مدفوع انسانی است.\nج) «بروسلوز» — بروسلوز از دام و لبنیات غیرپاستوریزه است.",
+    "rationaleEn": "Cooling towers are the source of Legionnaires disease."
+  },
+  {
+    "id": "m22-mb-13",
+    "source": "olumpaye",
+    "sectionId": "ch22-s6",
+    "stemFa": "کدام باکتری در بیوفیلم های تشکیل شده در لوله های سیستم آبی زنده می ماند؟ (پزشکی شهریور۹۷ – قطب تبریز)",
+    "stemEn": "Which bacterium survives in biofilms formed in water system pipes? (Medicine, Shahrivar 97 - Tabriz Region)",
+    "options": [
+      {
+        "fa": "یرسینیا انتروکولیتیکا",
+        "en": "Yersinia enterocolitica"
+      },
+      {
+        "fa": "لژیونلا پنوموفیلا",
+        "en": "Legionella pneumophila"
+      },
+      {
+        "fa": "بارتونلا باسیلی فرمیس",
+        "en": "Bartonella bacilliformis"
+      },
+      {
+        "fa": "بوردتلا پرتوسیس",
+        "en": "Bordetella pertussis"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «لژیونلا پنوموفیلا»\nتحلیل علمی: لژیونلا پنوموفیلا در بیوفیلم لوله‌های آب و آمیب‌های آزادزی زنده می‌ماند و از آئروسل دوش و برج خنک‌کننده منتقل می‌شود.\nرد سایر گزینه‌ها:\nالف) «یرسینیا انتروکولیتیکا» — یرسینیا انتروکولیتیکا از غذا/حیوان منتقل می‌شود و ساکن بیوفیلم آب نیست.\nج) «بارتونلا باسیلی فرمیس» — بارتونلا باسیلی‌فرمیس از کک/گربه منتقل می‌شود.\nد) «بوردتلا پرتوسیس» — بوردتلا پرتوسیس انسان-به-انسان منتقل می‌شود.",
+    "rationaleEn": "Legionella survives in water-system biofilms."
+  },
+  {
+    "id": "m22-mb-14",
+    "source": "olumpaye",
+    "sectionId": "ch22-s6",
+    "stemFa": "کدام باکتری زیر پتانسیل ایجاد عفونت چشمی، تناسلی، تنفسی را دارد؟ (پزشکی شهریور ۹۳ – قطب شهیدبهشتی)",
+    "stemEn": "Which bacterium has the potential to cause eye, genital and respiratory infections? (Medicine, Shahrivar 93 - Shahid Beheshti Region)",
+    "options": [
+      {
+        "fa": "ریکتزیا ریکتزی",
+        "en": "Rickettsia rickettsii"
+      },
+      {
+        "fa": "کلامیدیا تراکوماتیس",
+        "en": "Chlamydia trachomatis"
+      },
+      {
+        "fa": "بارتونلا باسیلیفرمیس",
+        "en": "Bartonella bacilliformis"
+      },
+      {
+        "fa": "بورلیا بورگدوفری",
+        "en": "Borrelia burgdorferi"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «کلامیدیا تراکوماتیس»\nتحلیل علمی: کلامیدیا تراکوماتیس طیف عفونت چشمی (تراخم، کونژنکتیویت)، تناسلی (NGU، LGV) و تنفسی (پنومونی نوزاد) دارد.\nرد سایر گزینه‌ها:\nالف) «ریکتزیا ریکتزی» — ریکتزیا ریکتزی‌ای بیشتر عفونت منتشر با راش و واسکولیت می‌دهد و این سه‌گانه را ندارد.\nج) «بارتونلا باسیلیفرمیس» — بارتونلا باسیلی‌فرمیس آنژیوماتوز باسیلی و تب خندق می‌دهد.\nد) «بورلیا بورگدوفری» — بورلیا بورگدورفری لایم می‌دهد.",
+    "rationaleEn": "C. trachomatis can cause ocular, genital and respiratory infections."
+  },
+  {
+    "id": "m22-mb-15",
+    "source": "olumpaye",
+    "sectionId": "ch22-s6",
+    "stemFa": "کدام‌یک از باکتری های زیر دارای تاژک داخلی (Endoflagella) است؟ (پزشکی اسفند۹۵ – قطب شهیدبهشتی)",
+    "stemEn": "Which of the following bacteria has an internal flagellum (endoflagella)? (Medicine, Esfand 95 - Shahid Beheshti Region)",
+    "options": [
+      {
+        "fa": "ریکتزیا پرووازکی",
+        "en": "Rickettsia prowazekii"
+      },
+      {
+        "fa": "مایکوپلاسما پنومونیه",
+        "en": "Mycoplasma pneumoniae"
+      },
+      {
+        "fa": "ترپونما کاراتئوم",
+        "en": "Treponema carateum"
+      },
+      {
+        "fa": "بورخولدریا سپاسیا",
+        "en": "Burkholderia cepacia"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «ترپونما کاراتئوم»\nتحلیل علمی: ترپونما کاراته‌ئوم اسپیروکت است و رشتهٔ محوری (تاژک درون‌سلولی) دارد.\nرد سایر گزینه‌ها:\nالف) «ریکتزیا پرووازکی» — ریکتزیا تاژک ندارد.\nب) «مایکوپلاسما پنومونیه» — مایکوپلاسما تاژک ندارد.\nد) «بورخولدریا سپاسیا» — بورخولدریا تاژک قطبی دارد اما تاژک درونی در فضای پری‌پلاسمی اسپیروکت نیست.",
+    "rationaleEn": "T. carateum is a spirochete with endoflagella."
+  },
+  {
+    "id": "m22-mb-16",
+    "source": "olumpaye",
+    "sectionId": "ch22-s2",
+    "stemFa": "دندان های هوچینسون از عوارض ابتلا به کدام‌یک از باکتری های زیر است؟ (دندانپزشکی شهریور۹۴ - قطب تهران / دندانپزشکی اسفند۹۴ - / قطب شیراز دندانپزشکی اسفند۹۷ - قطب شمال)",
+    "stemEn": "Hutchinson's teeth are complications of infection with which of the following bacteria? (Dentistry, Shahrivar 94 - Tehran Region / Dentistry, Esfand 94 - Shiraz Region / Dentistry, Esfand 97 - North Region)",
+    "options": [
+      {
+        "fa": "ریکتزیا پرووازکی",
+        "en": "Rickettsia prowazekii"
+      },
+      {
+        "fa": "بوردتلا پرتوسیس",
+        "en": "Bordetella pertussis"
+      },
+      {
+        "fa": "یرسینیا انتروکوکیتیکا",
+        "en": "Yersinia enterocolitica"
+      },
+      {
+        "fa": "ترپونما پالیدوم",
+        "en": "Treponema pallidum"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «ترپونما پالیدوم»\nتحلیل علمی: دندان‌های هاچینسون از عوارض سیفلیس مادرزادی (ترپونما پالیدوم) است.\nرد سایر گزینه‌ها:\nالف) «ریکتزیا پرووازکی» — ریکتزیا پرووازکی تیفوس اپیدمیک می‌دهد.\nب) «بوردتلا پرتوسیس» — بوردتلا پرتوسیس سیاه‌سرفه می‌دهد.\nج) «یرسینیا انتروکوکیتیکا» — یرسینیا انتروکولیتیکا گاستروانتریت می‌دهد.",
+    "rationaleEn": "Hutchinson teeth are a stigma of congenital syphilis."
+  },
+  {
+    "id": "m22-mb-17",
+    "source": "olumpaye",
+    "sectionId": "ch22-s6",
+    "stemFa": "کدام‌یک از جنس های باکتریایی زیر دارای Axial Filament می‌باشد؟ (علوم پایه دندانپزشکی شهریور۱۴۰۰ - کشوری)",
+    "stemEn": "Which of the following bacterial genera has an axial filament? (Basic Dental Sciences, Shahrivar 1400 - National)",
+    "options": [
+      {
+        "fa": "مایکوپلاسما",
+        "en": "Mycoplasma"
+      },
+      {
+        "fa": "کلامیدیا",
+        "en": "Chlamydia"
+      },
+      {
+        "fa": "اسپیروکت",
+        "en": "Spirochete"
+      },
+      {
+        "fa": "ریکتزیا",
+        "en": "Rickettsia"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «اسپیروکت»\nتحلیل علمی: اسپیروکت‌ها رشتهٔ محوری دارند که همان تاژک‌های درون فضای پری‌پلاسمی است.\nرد سایر گزینه‌ها:\nالف) «مایکوپلاسما» — مایکوپلاسما تاژک ندارد.\nب) «کلامیدیا» — کلامیدیا تاژک ندارد.\nد) «ریکتزیا» — ریکتزیا تاژک ندارد.",
+    "rationaleEn": "Spirochetes have axial filaments (endoflagella)."
+  },
+  {
+    "id": "m22-mb-18",
+    "source": "olumpaye",
+    "sectionId": "ch22-s2",
+    "stemFa": "شپش ناقل کدام‌یک از باکتری های زیر محسوب می‌شود؟ (پزشکی شهریور۹۳ – قطب شهیدبهشتی)",
+    "stemEn": "The louse is considered a vector of which of the following bacteria? (Medicine, Shahrivar 93 - Shahid Beheshti Region)",
+    "options": [
+      {
+        "fa": "بورلیا رکورانتیس",
+        "en": "Borrelia recurrentis"
+      },
+      {
+        "fa": "کلامیدیا پسی تاسی",
+        "en": "Chlamydia psittaci"
+      },
+      {
+        "fa": "لپتوسپیرا اینتروگانس",
+        "en": "Leptospira interrogans"
+      },
+      {
+        "fa": "کوکسیلا بورنتی",
+        "en": "Coxiella burnetii"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «بورلیا رکورانتیس»\nتحلیل علمی: بورلیا رکورانتیس عامل تب راجعهٔ اپیدمیک است و توسط شپش بدن منتقل می‌شود.\nرد سایر گزینه‌ها:\nب) «کلامیدیا پسی تاسی» — کلامیدیا پسیتاسی از پرندگان منتقل می‌شود.\nج) «لپتوسپیرا اینتروگانس» — لپتوسپیرا از ادرار جوندگان و آب آلوده.\nد) «کوکسیلا بورنتی» — کوکسیلا بورنتی از آئروسل دام.",
+    "rationaleEn": "Lice transmit Borrelia recurrentis."
+  },
+  {
+    "id": "m22-mb-19",
+    "source": "olumpaye",
+    "sectionId": "ch22-s4",
+    "stemFa": "کدام باکتری از مادر به جنین انتقال می یابد؟ (دندانپزشکی شهریور۹۴ - قطب اصف هان)",
+    "stemEn": "Which bacterium is transmitted from mother to fetus? (Dentistry, Shahrivar 94 - Isfahan Region)",
+    "options": [
+      {
+        "fa": "کوکسیلا",
+        "en": "Coxiella"
+      },
+      {
+        "fa": "مایکوپلاسما",
+        "en": "Mycoplasma"
+      },
+      {
+        "fa": "پورفیا",
+        "en": "Porphyromonas"
+      },
+      {
+        "fa": "لپتوسپیرا",
+        "en": "Leptospira"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «لپتوسپیرا»\nتحلیل علمی: لپتوسپیرا می‌تواند از مادر به جنین منتقل شود و سقط یا عفونت مادرزادی ایجاد کند.\nرد سایر گزینه‌ها:\nالف) «کوکسیلا» — کوکسیلا انتقال مادر-جنین شاخص ندارد.\nب) «مایکوپلاسما» — مایکوپلاسما ممکن است در زایمان منتقل شود اما انتقال ترانس‌جفتی کلاسیک نیست.\nج) «پورفیا» — پورفیروموناس از فلور دهان است و انتقال مادر-جنین ندارد.",
+    "rationaleEn": "Leptospira can cross the placenta and infect the fetus."
+  },
+  {
+    "id": "m22-mb-20",
+    "source": "olumpaye",
+    "sectionId": "ch22-s4",
+    "stemFa": "آگلوتیناسیون سرد یا اریتروسیت های انسانی برای تشخیص عفونت مربوط به کدام باکتری کاربرد دارد؟ (پزشکی اسفند۹۴ – قطب همدان)",
+    "stemEn": "Cold agglutination of human erythrocytes is used to diagnose infection with which bacterium? (Medicine, Esfand 94 - Hamadan Region)",
+    "options": [
+      {
+        "fa": "کلامیدیا تراکوماتیس",
+        "en": "Chlamydia trachomatis"
+      },
+      {
+        "fa": "روشالیما کوینتانا",
+        "en": "Rochalimaea quintana"
+      },
+      {
+        "fa": "مایکوپلاسما نومونیه",
+        "en": "Mycoplasma pneumoniae"
+      },
+      {
+        "fa": "ریکتزیا پرووازکی",
+        "en": "Rickettsia prowazekii"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «مایکوپلاسما نومونیه»\nتحلیل علمی: آگلوتیناسیون سرد (آنتی‌بادی IgM ضد آنتی‌ژن I) در مایکوپلاسما پنومونیه کاربرد تشخیصی کمکی دارد.\nرد سایر گزینه‌ها:\nالف) «کلامیدیا تراکوماتیس» — کلامیدیا تست آگلوتیناسیون سرد شاخص ندارد.\nب) «روشالیما کوینتانا» — روشالیمایا کوینتانا تب خندق می‌دهد و این تست برای آن مطرح نیست.\nد) «ریکتزیا پرووازکی» — ریکتزیا پرووازکی با تست‌های ریکتزیایی تشخیص داده می‌شود.",
+    "rationaleEn": "Cold agglutinins support the diagnosis of M. pneumoniae."
+  }
+]

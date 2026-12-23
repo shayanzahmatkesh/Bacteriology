@@ -1,0 +1,455 @@
+{
+  "totals": {
+    "pdfPages": 1063,
+    "mdFiles": 8,
+    "notesSlides": 0,
+    "voiceChars": 382821,
+    "slideNotesChars": 153339
+  },
+  "files": [
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\متن جلسه اول.md",
+      "status": "read",
+      "chars": 8673,
+      "chapter": 1
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\متن جلسه دوم.md",
+      "status": "read",
+      "chars": 12124,
+      "chapter": 2
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\متن جلسه سوم.md",
+      "status": "read",
+      "chars": 8427,
+      "chapter": 3
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\متن جلسه ششم.md",
+      "status": "read",
+      "chars": 7310,
+      "chapter": 8
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\متن جلسه هشتم.md",
+      "status": "read",
+      "chars": 7002,
+      "chapter": 10
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\متن جلسه هفتم.md",
+      "status": "read",
+      "chars": 7190,
+      "chapter": 9
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\متن جلسه پنجم.md",
+      "status": "read",
+      "chars": 9067,
+      "chapter": 7
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\متن جلسه چهارم.md",
+      "status": "read",
+      "chars": 10644,
+      "chapter": 5
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\اسلاید\\Antibiotics and mechanisms of resistance_play.pptx",
+      "status": "read",
+      "slides": 74,
+      "embeddedImages": 98,
+      "chapter": 7
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\اسلاید\\antibiotics_play.pptx",
+      "status": "read",
+      "slides": 25,
+      "embeddedImages": 39,
+      "chapter": 7
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\اسلاید\\biocides_play_farsi.pptx",
+      "status": "read",
+      "slides": 43,
+      "embeddedImages": 82,
+      "chapter": 4
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\اسلاید\\Chlamydiaceae.pptx",
+      "status": "read",
+      "slides": 23,
+      "embeddedImages": 17,
+      "chapter": 19
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\اسلاید\\Classification_play-farsi (3).pptx",
+      "status": "read",
+      "slides": 21,
+      "embeddedImages": 34,
+      "chapter": 1
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\اسلاید\\Enterobacteriaceae.pptx",
+      "status": "read",
+      "slides": 170,
+      "embeddedImages": 167,
+      "chapter": 10
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\اسلاید\\Eukaryotic vs prokaryotic cells_play-farsi.pptx",
+      "status": "read",
+      "slides": 75,
+      "embeddedImages": 116,
+      "chapter": 2
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\اسلاید\\Genetics of bacteria_play_farsi.pptx",
+      "status": "read",
+      "slides": 33,
+      "embeddedImages": 65,
+      "chapter": 6
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\اسلاید\\Gram positive bacilli-nonspore_voice_farsi.pptx",
+      "status": "read",
+      "slides": 94,
+      "embeddedImages": 146,
+      "chapter": 14
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\اسلاید\\Gram positive bacilli-spore forminf_farsi.pptx",
+      "status": "read",
+      "slides": 100,
+      "embeddedImages": 141,
+      "chapter": 14
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\اسلاید\\Growth of bacteria_play_farsi.pptx",
+      "status": "read",
+      "slides": 47,
+      "embeddedImages": 70,
+      "chapter": 3
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\اسلاید\\Haemophilus Species1.pptx",
+      "status": "read",
+      "slides": 183,
+      "embeddedImages": 68,
+      "chapter": 17
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\اسلاید\\History of Microbiology_play_farsi.pptx",
+      "status": "read",
+      "slides": 24,
+      "embeddedImages": 49,
+      "chapter": 1
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\اسلاید\\Mechanisms of bacterial pathogenesis 2_voice farsi.pptx",
+      "status": "read",
+      "slides": 51,
+      "embeddedImages": 64,
+      "chapter": 5
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\اسلاید\\Methods for study of the bacteria_play_farsi.pptx",
+      "status": "read",
+      "slides": 36,
+      "embeddedImages": 63,
+      "chapter": 5
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\اسلاید\\Neisseria_play_f.pptx",
+      "status": "read",
+      "slides": 100,
+      "embeddedImages": 166,
+      "chapter": 13
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\اسلاید\\normal flora.pptx",
+      "status": "read",
+      "slides": 55,
+      "embeddedImages": 52,
+      "chapter": 8
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\اسلاید\\pracSTOOL.pptx",
+      "status": "read",
+      "slides": 21,
+      "embeddedImages": 22,
+      "chapter": null
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\اسلاید\\Pseudomonaceae.pptx",
+      "status": "read",
+      "slides": 18,
+      "embeddedImages": 18,
+      "chapter": 16
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\اسلاید\\Staphylococci_ new version.pptx",
+      "status": "read",
+      "slides": 60,
+      "embeddedImages": 59,
+      "chapter": 11
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\اسلاید\\Streptococcaceae_voice_farsi.pptx",
+      "status": "read",
+      "slides": 68,
+      "embeddedImages": 71,
+      "chapter": 12
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\اسلاید\\Vibrios.pptx",
+      "status": "read",
+      "slides": 105,
+      "embeddedImages": 52,
+      "chapter": 15
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\اسلاید\\L2 - Normal flora.pdf",
+      "status": "read",
+      "pages": 26
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\اسلاید\\teicoic roles.pdf",
+      "status": "read",
+      "pages": 12
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\all_slides_notes.txt",
+      "status": "read",
+      "chars": 153339,
+      "segments": 23
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\ویس اسلاید.txt",
+      "status": "read",
+      "chars": 382821,
+      "segments": 49
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\جزوه\\دوره 52\\جلسه 1 باکتری‌شناسی.pdf",
+      "status": "read",
+      "pages": 16,
+      "mappedChapter": 1
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\جزوه\\دوره 52\\جلسه 10 باکتری‌شناسی.pdf",
+      "status": "read",
+      "pages": 10,
+      "mappedChapter": 12
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\جزوه\\دوره 52\\جلسه 11 باکتری‌شناسی.pdf",
+      "status": "read",
+      "pages": 18,
+      "mappedChapter": 13
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\جزوه\\دوره 52\\جلسه 12 باکتری‌شناسی.pdf",
+      "status": "read",
+      "pages": 15,
+      "mappedChapter": 14
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\جزوه\\دوره 52\\جلسه 13 باکتری‌شناسی.pdf",
+      "status": "read",
+      "pages": 10,
+      "mappedChapter": 15
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\جزوه\\دوره 52\\جلسه 2 باکتری‌شناسی.pdf",
+      "status": "read",
+      "pages": 18,
+      "mappedChapter": 2
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\جزوه\\دوره 52\\جلسه 3 باکتری‌شناسی.pdf",
+      "status": "read",
+      "pages": 13,
+      "mappedChapter": 3
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\جزوه\\دوره 52\\جلسه 4 باکتری‌شناسی.pdf",
+      "status": "read",
+      "pages": 8,
+      "mappedChapter": 4
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\جزوه\\دوره 52\\جلسه 5 باکتری‌شناسی.pdf",
+      "status": "read",
+      "pages": 16,
+      "mappedChapter": 5
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\جزوه\\دوره 52\\جلسه 6 باکتری‌شناسی.pdf",
+      "status": "read",
+      "pages": 15,
+      "mappedChapter": 8
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\جزوه\\دوره 52\\جلسه 7 باکتری‌شناسی.pdf",
+      "status": "read",
+      "pages": 14,
+      "mappedChapter": 9
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\جزوه\\دوره 52\\جلسه 9 باکتری‌شناسی.pdf",
+      "status": "read",
+      "pages": 8,
+      "mappedChapter": 11
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\جزوه\\دوره 52\\جلسه ۸ باکتری‌شناسی.pdf",
+      "status": "read",
+      "pages": 7,
+      "mappedChapter": 10
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\جزوه\\دوره 57\\جلسه 10 - انتروباکتریاسه.pdf",
+      "status": "read",
+      "pages": 44,
+      "mappedChapter": 10
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\جزوه\\دوره 57\\جلسه 15- باسیل های گرم مثبت.pdf",
+      "status": "read",
+      "pages": 15,
+      "mappedChapter": 14
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\جزوه\\دوره 57\\جلسه 16 - مایکوباکتریوم ها.pdf",
+      "status": "read",
+      "pages": 24,
+      "mappedChapter": 18
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\جزوه\\دوره 57\\جلسه 3 و 4 -  آنتی بیوتیک.pdf",
+      "status": "read",
+      "pages": 20,
+      "mappedChapter": 7
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\جزوه\\دوره 57\\جلسه 6 - استافیلوکوک.pdf",
+      "status": "read",
+      "pages": 22,
+      "mappedChapter": 11
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\جزوه\\دوره 57\\جلسه 7 و 8 - استرپتوکوک ها.pdf",
+      "status": "read",
+      "pages": 27,
+      "mappedChapter": 12
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\جزوه\\دوره 57\\جلسه 9 - باسیل های گرم مثبت.pdf",
+      "status": "read",
+      "pages": 19,
+      "mappedChapter": 14
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\جزوه\\دوره 57\\جلسه یک و دو - مقدمات باکتری شناسی.pdf",
+      "status": "read",
+      "pages": 33,
+      "mappedChapter": 1
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\جزوه\\دوره 57\\جلسه_11_ویبریو،_کمپیلوباکتر_ها_و_هلیوباکتر_ها.pdf",
+      "status": "read",
+      "pages": 22,
+      "mappedChapter": 15
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\جزوه\\دوره 57\\جلسه_12_کوکسی_های_گرم_مثبتنایسریاسه.pdf",
+      "status": "read",
+      "pages": 10,
+      "mappedChapter": 13
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\جزوه\\دوره 57\\جلسه_13_و_14_باسیل_های_گرم_منفی_سخت_رشد.pdf",
+      "status": "read",
+      "pages": 49,
+      "mappedChapter": 17
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\جزوه\\دوره 57\\جلسه_5_باکتری_مکانیسم_بیماری_زایی_باکتری_ها.pdf",
+      "status": "read",
+      "pages": 12,
+      "mappedChapter": 5
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\مقاله\\intera&extra bacteria lifestyle.pdf",
+      "status": "read",
+      "pages": 7,
+      "mappedChapter": 5
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\باکتری تئوری\\مقاله\\s13613-021-00976-5.pdf",
+      "status": "read",
+      "pages": 16,
+      "mappedChapter": 8
+    },
+    {
+      "file": "C:\\Users\\Shayan\\Videos\\باکتری\\نمونه سوال\\باکتری‌شناسی @medbook_403Bahman.pdf",
+      "status": "read",
+      "pages": 537,
+      "kind": "question-bank"
+    }
+  ],
+  "chapterUnits": {
+    "1": 95,
+    "2": 177,
+    "3": 63,
+    "4": 57,
+    "5": 156,
+    "6": 52,
+    "7": 282,
+    "8": 109,
+    "9": 105,
+    "10": 177,
+    "11": 92,
+    "12": 116,
+    "13": 97,
+    "14": 283,
+    "15": 142,
+    "16": 23,
+    "17": 166,
+    "18": 24,
+    "19": 24,
+    "20": 7,
+    "21": 2,
+    "22": 4,
+    "23": 11,
+    "24": 19
+  },
+  "chapterChars": {
+    "1": 239595,
+    "2": 352585,
+    "3": 69968,
+    "4": 68783,
+    "5": 175129,
+    "6": 56986,
+    "7": 373501,
+    "8": 171787,
+    "9": 179924,
+    "10": 165127,
+    "11": 82889,
+    "12": 99401,
+    "13": 119080,
+    "14": 267683,
+    "15": 111689,
+    "16": 13694,
+    "17": 91917,
+    "18": 42291,
+    "19": 14991,
+    "20": 7435,
+    "21": 4754,
+    "22": 5240,
+    "23": 17302,
+    "24": 22249
+  }
+}

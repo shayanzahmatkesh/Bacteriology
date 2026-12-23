@@ -1,0 +1,286 @@
+{
+  "chapters": [
+    {
+      "chapter": "#mod1",
+      "formulas": 145,
+      "mathErrors": [],
+      "raw": [],
+      "emptyLabels": [],
+      "videos": 5,
+      "duplicateIDs": [],
+      "overflow": false,
+      "mobileOverflow": false
+    },
+    {
+      "chapter": "#mod2",
+      "formulas": 223,
+      "mathErrors": [],
+      "raw": [],
+      "emptyLabels": [],
+      "videos": 5,
+      "duplicateIDs": [],
+      "overflow": false,
+      "mobileOverflow": false
+    },
+    {
+      "chapter": "#mod3",
+      "formulas": 303,
+      "mathErrors": [],
+      "raw": [],
+      "emptyLabels": [
+        "سوپراکسید دیسموتاز (SOD): تبدیل آنیون سوپراکسید به  و :",
+        "پراکسیداز (Peroxidase): خنثی‌سازی  به آب بدون تولید حباب گاز  (به‌ویژه در بسیاری از بی‌هوازی‌های تحمل‌کنندهٔ هوا):",
+        "Superoxide dismutase (SOD): Conversion of superoxide anion to  and :",
+        "Peroxidase: Neutralization of  to water without producing  gas bubbles (especially in many aerotolerant anaerobes):"
+      ],
+      "videos": 5,
+      "duplicateIDs": [],
+      "overflow": false,
+      "mobileOverflow": false
+    },
+    {
+      "chapter": "#mod4",
+      "formulas": 507,
+      "mathErrors": [],
+      "raw": [],
+      "emptyLabels": [
+        ": افزایش دمای لازم () برای کاهش  به یک‌دهم مقدار اولیه (افزایش ده‌برابری سرعت کشتار):",
+        "و : زمان معادل استریل‌سازی در دمای مرجع؛ مقدار  زمان معادل در دمای مرجع  با  در کل چرخهٔ حرارتی است:"
+      ],
+      "videos": 5,
+      "duplicateIDs": [],
+      "overflow": false,
+      "mobileOverflow": false
+    },
+    {
+      "chapter": "#mod5",
+      "formulas": 391,
+      "mathErrors": [],
+      "raw": [],
+      "emptyLabels": [],
+      "videos": 4,
+      "duplicateIDs": [],
+      "overflow": false,
+      "mobileOverflow": false
+    },
+    {
+      "chapter": "#mod6",
+      "formulas": 223,
+      "mathErrors": [],
+      "raw": [],
+      "emptyLabels": [],
+      "videos": 5,
+      "duplicateIDs": [],
+      "overflow": false,
+      "mobileOverflow": false
+    },
+    {
+      "chapter": "#mod7",
+      "formulas": 258,
+      "mathErrors": [],
+      "raw": [],
+      "emptyLabels": [],
+      "videos": 5,
+      "duplicateIDs": [],
+      "overflow": false,
+      "mobileOverflow": false
+    },
+    {
+      "chapter": "#mod8",
+      "formulas": 262,
+      "mathErrors": [],
+      "raw": [],
+      "emptyLabels": [],
+      "videos": 5,
+      "duplicateIDs": [],
+      "overflow": false,
+      "mobileOverflow": false
+    },
+    {
+      "chapter": "#mod9",
+      "formulas": 357,
+      "mathErrors": [],
+      "raw": [],
+      "emptyLabels": [],
+      "videos": 4,
+      "duplicateIDs": [],
+      "overflow": false,
+      "mobileOverflow": false
+    },
+    {
+      "chapter": "#mod10",
+      "formulas": 186,
+      "mathErrors": [],
+      "raw": [],
+      "emptyLabels": [
+        "مکانیسم محیط‌های کشت انتخابی، افتراقی و غنی‌کننده:",
+        "Mechanism of selective, differential, and enrichment culture media:"
+      ],
+      "videos": 7,
+      "duplicateIDs": [],
+      "overflow": false,
+      "mobileOverflow": false
+    },
+    {
+      "chapter": "#mod11",
+      "formulas": 112,
+      "mathErrors": [],
+      "raw": [],
+      "emptyLabels": [],
+      "videos": 5,
+      "duplicateIDs": [],
+      "overflow": false,
+      "mobileOverflow": false
+    },
+    {
+      "chapter": "#mod12",
+      "formulas": 397,
+      "mathErrors": [],
+      "raw": [],
+      "emptyLabels": [],
+      "videos": 6,
+      "duplicateIDs": [],
+      "overflow": false,
+      "mobileOverflow": false
+    },
+    {
+      "chapter": "#mod13",
+      "formulas": 161,
+      "mathErrors": [],
+      "raw": [],
+      "emptyLabels": [],
+      "videos": 5,
+      "duplicateIDs": [],
+      "overflow": false,
+      "mobileOverflow": false
+    },
+    {
+      "chapter": "#mod14",
+      "formulas": 355,
+      "mathErrors": [],
+      "raw": [],
+      "emptyLabels": [
+        "تمایز طلایی باسیل‌های گرم مثبت رشته‌ای منشعب (Actinomyces در برابر Nocardia):",
+        "Golden differentiation of branching filamentous gram-positive bacilli (Actinomyces versus Nocardia):"
+      ],
+      "videos": 5,
+      "duplicateIDs": [],
+      "overflow": false,
+      "mobileOverflow": false
+    },
+    {
+      "chapter": "#mod15",
+      "formulas": 372,
+      "mathErrors": [],
+      "raw": [],
+      "emptyLabels": [],
+      "videos": 5,
+      "duplicateIDs": [],
+      "overflow": false,
+      "mobileOverflow": false
+    },
+    {
+      "chapter": "#mod16",
+      "formulas": 92,
+      "mathErrors": [],
+      "raw": [],
+      "emptyLabels": [],
+      "videos": 5,
+      "duplicateIDs": [],
+      "overflow": false,
+      "mobileOverflow": false
+    },
+    {
+      "chapter": "#mod17",
+      "formulas": 172,
+      "mathErrors": [],
+      "raw": [],
+      "emptyLabels": [
+        "تشخیص افتراقی زخم‌های تناسلی:",
+        "Differential diagnosis of genital ulcers:"
+      ],
+      "videos": 5,
+      "duplicateIDs": [],
+      "overflow": false,
+      "mobileOverflow": false
+    },
+    {
+      "chapter": "#mod18",
+      "formulas": 143,
+      "mathErrors": [],
+      "raw": [],
+      "emptyLabels": [],
+      "videos": 6,
+      "duplicateIDs": [],
+      "overflow": false,
+      "mobileOverflow": false
+    },
+    {
+      "chapter": "#mod19",
+      "formulas": 47,
+      "mathErrors": [],
+      "raw": [],
+      "emptyLabels": [],
+      "videos": 5,
+      "duplicateIDs": [],
+      "overflow": false,
+      "mobileOverflow": false
+    },
+    {
+      "chapter": "#mod20",
+      "formulas": 64,
+      "mathErrors": [],
+      "raw": [],
+      "emptyLabels": [],
+      "videos": 5,
+      "duplicateIDs": [],
+      "overflow": false,
+      "mobileOverflow": false
+    },
+    {
+      "chapter": "#mod21",
+      "formulas": 8,
+      "mathErrors": [],
+      "raw": [],
+      "emptyLabels": [],
+      "videos": 5,
+      "duplicateIDs": [],
+      "overflow": false,
+      "mobileOverflow": false
+    },
+    {
+      "chapter": "#mod22",
+      "formulas": 10,
+      "mathErrors": [],
+      "raw": [],
+      "emptyLabels": [],
+      "videos": 5,
+      "duplicateIDs": [],
+      "overflow": false,
+      "mobileOverflow": false
+    },
+    {
+      "chapter": "#mod23",
+      "formulas": 22,
+      "mathErrors": [],
+      "raw": [],
+      "emptyLabels": [],
+      "videos": 5,
+      "duplicateIDs": [],
+      "overflow": false,
+      "mobileOverflow": false
+    },
+    {
+      "chapter": "#mod24",
+      "formulas": 23,
+      "mathErrors": [],
+      "raw": [],
+      "emptyLabels": [],
+      "videos": 6,
+      "duplicateIDs": [],
+      "overflow": false,
+      "mobileOverflow": false
+    }
+  ],
+  "errors": []
+}

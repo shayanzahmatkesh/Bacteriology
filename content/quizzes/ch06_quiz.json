@@ -1,0 +1,730 @@
+[
+  {
+    "id": "m6-op-1",
+    "source": "olumpaye",
+    "sectionId": "ch6-s3",
+    "stemFa": "موتاسیون تغییر قالب (Frameshift mutation) چگونه در باکتری ایجاد می‌شود؟ (پزشکی و دندانپزشکی اسفند ۹۶ – قطب شیراز، زنجان و همدان)",
+    "stemEn": "How does a frameshift mutation occur in bacteria?",
+    "options": [
+      {
+        "fa": "در اثر حذف یا اضافه شدن یک یا چند نوکلئوتید",
+        "en": "Insertion or deletion of one or more nucleotides"
+      },
+      {
+        "fa": "در اثر عوض شدن یک نوکلئوتید با نوکلئوتید دیگر",
+        "en": "Substitution of one nucleotide for another"
+      },
+      {
+        "fa": "در اثر تغییر شکل فضایی یک باز آلی",
+        "en": "Conformational change of a nitrogenous base"
+      },
+      {
+        "fa": "در اثر معکوس شدن یک قطعه DNA",
+        "en": "Inversion of a DNA segment"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «در اثر حذف یا اضافه شدن یک یا چند نوکلئوتید»\nتحلیل علمی: جهش فریم‌شیفت با حذف یا افزودن نوکلئوتیدهایی که مضرب ۳ نیستند، چارچوب خواندن کدون‌ها را جابه‌جا می‌کند و از محل جهش به بعد تمام اسیدهای آمینه تغییر کرده و معمولاً پروتئین غیرفعال یا زودپایان می‌یابد.\nرد سایر گزینه‌ها:\nب) «در اثر عوض شدن یک نوکلئوتید با نوکلئوتید دیگر» — تعویض یک نوکلئوتید با نوکلئوتید دیگر جهش جانشینی (میس‌سنس/سایلنت/نون‌سنس) است و چارچوب را جابه‌جا نمی‌کند.\nج) «در اثر تغییر شکل فضایی یک باز آلی» — تغییر شکل فضایی یک باز (توتومری) منجر به جفت‌شدگی نادرست و جانشینی پایه می‌شود، نه فریم‌شیفت.\nد) «در اثر معکوس شدن یک قطعه DNA» — معکوس شدن یک قطعهٔ DNA (inversion) ترتیب را برمی‌گرداند؛ اگر طول قطعه مضرب ۳ نباشد ممکن است فریم را تغییر دهد، اما تعریف کلاسیک فریم‌شیفت همان حذف/افزودن است.",
+    "rationaleEn": "Frameshift mutations result from insertion or deletion of nucleotides not in multiples of three."
+  },
+  {
+    "id": "m6-op-2",
+    "source": "olumpaye",
+    "sectionId": "ch6-s4",
+    "stemFa": "باکتری‌های دارای پلاسمید F کدام مکانیسم انتقال ژنتیکی را انتخاب می‌نمایند؟ (دندانپزشکی شهریور ۹۴ – قطب تهران)",
+    "stemEn": "Bacteria carrying the F plasmid utilize which genetic transfer mechanism?",
+    "options": [
+      {
+        "fa": "تراریختی (ترانسفورماسیون)",
+        "en": "Transformation"
+      },
+      {
+        "fa": "الحاق (کانژوگاسیون)",
+        "en": "Conjugation"
+      },
+      {
+        "fa": "ترارسانی (ترانسداکشن)",
+        "en": "Transduction"
+      },
+      {
+        "fa": "جابه‌جایی (ترانسپوزیشن)",
+        "en": "Transposition"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «الحاق (کانژوگاسیون)»\nتحلیل علمی: پلاسمید F (فاکتور باروری) ژن‌های پیلی جنسی و دستگاه ترشحی لازم برای انتقال DNA را دارد؛ باکتری F+ با تماس مستقیم DNA پلاسمیدی (و گاهی کروموزومی) را به F- منتقل می‌کند و این فرایند کونژوگاسیون است.\nرد سایر گزینه‌ها:\nالف) «Transformation» — ترانسفورماسیون جذب DNA برهنه از محیط است و به پلاسمید F نیازی ندارد.\nج) «Transduction» — ترانسداکشن توسط باکتریوفاژ انجام می‌شود، نه پیلی جنسی.\nد) «Transposition» — ترانسپوزیشن جابه‌جایی عناصر متحرک در ژنوم است و انتقال بین سلولی نیست.",
+    "rationaleEn": "The F plasmid encodes the sex pilus and conjugation machinery."
+  },
+  {
+    "id": "m6-op-3",
+    "source": "olumpaye",
+    "sectionId": "ch6-s4",
+    "stemFa": "کدام‌یک از فرآیندهای انتقال ژن در باکتری‌ها توسط باکتریوفاژها (ویروس‌های باکتریایی) انجام می‌شود؟ (پزشکی اسفند ۹۳ – تهران، آزاد، شمال؛ شهریور ۹۴ – زنجان؛ اسفند ۹۶ – اصفهان و کرمان)",
+    "stemEn": "Which bacterial gene transfer process is mediated by bacteriophages?",
+    "options": [
+      {
+        "fa": "تراریختی (ترانسفورماسیون)",
+        "en": "Transformation"
+      },
+      {
+        "fa": "ترارسانی (ترانسداکشن)",
+        "en": "Transduction"
+      },
+      {
+        "fa": "الحاق (کانژوگاسیون)",
+        "en": "Conjugation"
+      },
+      {
+        "fa": "جابه‌جایی (ترانسپوزیشن)",
+        "en": "Transposition"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «ترارسانی (ترانسداکشن)»\nتحلیل علمی: ترانسداکشن انتقال DNA باکتریایی از یک باکتری به دیگری توسط باکتریوفاژ است؛ در چرخهٔ لیتیک قطعات تصادفی ژنوم بسته‌بندی می‌شوند (عمومی) و در فاژ معتدل ژن‌های مجاور پروفاژ منتقل می‌شوند (اختصاصی).\nرد سایر گزینه‌ها:\nالف) «Transformation» — ترانسفورماسیون جذب DNA آزاد از محیط است، بدون واسطهٔ فاژ.\nج) «Conjugation» — کونژوگاسیون انتقال DNA از طریق تماس سلول-سلول و پیلی است.\nد) «Transposition» — ترانسپوزیشن جابه‌جایی عنصر متحرک درون همان ژنوم است.",
+    "rationaleEn": "Transduction is phage-mediated gene transfer."
+  },
+  {
+    "id": "m6-op-4",
+    "source": "olumpaye",
+    "sectionId": "ch6-s4",
+    "stemFa": "در کدام‌یک از روش‌های انتقال ژن در بین باکتری‌ها، سویه Hfr (High frequency recombination) ایجاد می‌شود؟ (پزشکی اسفند ۹۴ – مشهد؛ شهریور ۹۵ و دندانپزشکی شهریور ۹۷ – اصفهان)",
+    "stemEn": "In which gene transfer method are Hfr strains formed?",
+    "options": [
+      {
+        "fa": "ترانسپوزیشن",
+        "en": "Transposition"
+      },
+      {
+        "fa": "ترانسفورماسیون",
+        "en": "Transformation"
+      },
+      {
+        "fa": "ترانسداکشن",
+        "en": "Transduction"
+      },
+      {
+        "fa": "کانجوگیشن",
+        "en": "Conjugation"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «کانجوگیشن»\nتحلیل علمی: سویهٔ Hfr (High frequency of recombination) زمانی ایجاد می‌شود که پلاسمید F در کروموزوم باکتری ادغام شود؛ هنگام کونژوگاسیون DNA کروموزومی با فراوانی بالا به سلول گیرنده منتقل می‌شود و برای نقشه‌یابی ژنتیکی کاربرد دارد.\nرد سایر گزینه‌ها:\nالف) «ترانسپوزیشن» — ترانسپوزیشن مربوط به جابه‌جایی عناصر متحرک است و سویهٔ Hfr نمی‌سازد.\nب) «ترانسفورماسیون» — ترانسفورماسیون جذب DNA برهنه است و به ادغام F در کروموزوم مربوط نیست.\nج) «ترانسداکشن» — ترانسداکشن با فاژ انجام می‌شود و سویهٔ Hfr را ایجاد نمی‌کند.",
+    "rationaleEn": "Hfr strains arise when the F plasmid integrates into the chromosome during conjugation-based mapping."
+  },
+  {
+    "id": "m6-op-5",
+    "source": "olumpaye",
+    "sectionId": "ch6-s4",
+    "stemFa": "در انجام فرآیند انتقال ژن از طریق ترانسفورماسیون (Transformation) در باکتری‌ها، وجود کدام‌یک از موارد زیر ضروری است؟ (پزشکی اسفند ۹۳ – اصفهان؛ شهریور ۹۳ و ۹۴ – تبریز)",
+    "stemEn": "Which of the following is essential for bacterial gene transfer via transformation?",
+    "options": [
+      {
+        "fa": "پلاسمید",
+        "en": "Plasmid"
+      },
+      {
+        "fa": "فاژ لامبدا",
+        "en": "Lambda phage"
+      },
+      {
+        "fa": "حالت یا فاکتور صلاحیت‌دار (Competent)",
+        "en": "Competence (Competent state)"
+      },
+      {
+        "fa": "باکتری لیزوژن",
+        "en": "Lysogenic bacterium"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «حالت یا فاکتور صلاحیت‌دار (Competent)»\nتحلیل علمی: برای ترانسفورماسیون طبیعی، سلول گیرنده باید در حالت «صلاحیت‌دار» (competent) باشد؛ یعنی پروتئین‌های اتصال و انتقال DNA و تغییر نفوذپذیری دیواره را بیان کند (مثلاً پنوموکوک و باسیلوس).\nرد سایر گزینه‌ها:\nالف) «پلاسمید» — پلاسمید برای ترانسفورماسیون لازم نیست (DNA کروموزومی هم منتقل می‌شود).\nب) «فاژ لامبدا» — فاژ لامبدا مربوط به ترانسداکشن است.\nد) «باکتری لیزوژن» — لیزوژنی (حضور پروفاژ) برای ترانسفورماسیون ضروری نیست.",
+    "rationaleEn": "Natural transformation requires a competent recipient cell."
+  },
+  {
+    "id": "m6-op-6",
+    "source": "olumpaye",
+    "sectionId": "ch6-s4",
+    "stemFa": "در کدام‌یک از روش‌های تبدیل ژنتیکی باکتری‌ها، انتقال DNA بدون واسطه (به صورت DNA برهنه) انجام می‌گیرد؟ (پزشکی اسفند ۹۴ – اهواز؛ دندانپزشکی شهریور ۹۵ – شمال؛ ۹۶ و ۹۷ – تبریز و اصفهان)",
+    "stemEn": "In which mechanism is naked DNA transferred directly into a bacterium without a biological vector?",
+    "options": [
+      {
+        "fa": "ترانسفورماسیون",
+        "en": "Transformation"
+      },
+      {
+        "fa": "ترانسداکشن",
+        "en": "Transduction"
+      },
+      {
+        "fa": "کونژوگیشن",
+        "en": "Conjugation"
+      },
+      {
+        "fa": "ترانسپوزیشن",
+        "en": "Transposition"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «ترانسفورماسیون»\nتحلیل علمی: ترانسفورماسیون جذب DNA برهنه از محیط توسط سلول صلاحیت‌دار است؛ باکتری مثل پنوموکوک DNA آزادشده از سلول لیز شده را می‌گیرد و ممکن است در ژنومش ادغام کند.\nرد سایر گزینه‌ها:\nب) «ترانسداکشن» — ترانسداکشن DNA را با فاژ منتقل می‌کند، نه به‌صورت برهنه.\nج) «کونژوگیشن» — کونژوگاسیون نیازمند تماس و دستگاه انتقال پلاسمید است.\nد) «ترانسپوزیشن» — ترانسپوزیشن جابه‌جایی داخلی است و DNA خارجی منتقل نمی‌کند.",
+    "rationaleEn": "Transformation is uptake of naked DNA."
+  },
+  {
+    "id": "m6-op-7",
+    "source": "olumpaye",
+    "sectionId": "ch6-s4",
+    "stemFa": "وجود فاکتور F در باکتری سبب کدام ویژگی می‌شود و ژن تولیدکننده پیلی جنسی روی کدام عنصر ژنتیکی قرار دارد؟ (دندانپزشکی اسفند ۹۳ و پزشکی اسفند ۹۴ – قطب شمال؛ پزشکی و دندانپزشکی اسفند ۹۵ – شیراز)",
+    "stemEn": "Presence of the F factor results in which trait, and which genetic element encodes the sex pilus?",
+    "options": [
+      {
+        "fa": "تولید پیگمان – کروموزوم",
+        "en": "Pigment production – Chromosome"
+      },
+      {
+        "fa": "تولید پیلی جنسی – پلاسمید",
+        "en": "Sex pilus production – Plasmid"
+      },
+      {
+        "fa": "فرار از ایمنی – پروفاژ",
+        "en": "Immune evasion – Prophage"
+      },
+      {
+        "fa": "مقاومت به فاگوسیتوز – ترانسپوزون",
+        "en": "Phagocytosis resistance – Transposon"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «تولید پیلی جنسی – پلاسمید»\nتحلیل علمی: ژن‌های پلاسمید F پیلی جنسی را می‌سازند که سلول F+ را قادر به اتصال به F- و انتقال DNA می‌کند؛ بنابراین فاکتور F تولید پیلی را می‌آورد و روی پلاسمید قرار دارد.\nرد سایر گزینه‌ها:\nالف) «تولید پیگمان – کروموزوم» — فاکتور F پیگمان نمی‌سازد و در این مورد کروموزوم مطرح نیست.\nج) «فرار از ایمنی – پروفاژ» — فرار از ایمنی با کپسول و پروتئین‌های سطحی است، نه پروفاژ.\nد) «مقاومت به فاگوسیتوز – ترانسپوزون» — مقاومت به فاگوسیتوز با کپسول و پروتئین M است، نه ترانسپوزون.",
+    "rationaleEn": "The F plasmid encodes the sex pilus."
+  },
+  {
+    "id": "m6-op-8",
+    "source": "olumpaye",
+    "sectionId": "ch6-s4",
+    "stemFa": "برای ترسیم نقشه ژنتیکی در باکتری‌ها کدام‌یک از سلول‌های زیر مورد استفاده قرار می‌گیرد؟ (پزشکی شهریور ۹۳ – قطب اصفهان)",
+    "stemEn": "Which bacterial cells are used for genetic mapping?",
+    "options": [
+      {
+        "fa": "$Hfr$",
+        "en": "$Hfr$"
+      },
+      {
+        "fa": "$F^+$",
+        "en": "$F^+$"
+      },
+      {
+        "fa": "$F^-$",
+        "en": "$F^-$"
+      },
+      {
+        "fa": "$F'$",
+        "en": "$F'$"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «$Hfr$»\nتحلیل علمی: در سویهٔ Hfr پلاسمید F در کروموزوم ادغام شده و انتقال کروموزوم به سلول گیرنده با جهت و ترتیب ثابت انجام می‌شود؛ با قطع‌شدن جفت‌شدگی و بررسی ژن‌های دریافتی، فاصلهٔ ژن‌ها روی کروموزوم ترسیم می‌شود.\nرد سایر گزینه‌ها:\nب) «$F^+$» — سلول F+ فقط پلاسمید F را منتقل می‌کند و ابزار استاندارد نقشه‌یابی کروموزوم نیست.\nج) «$F^-$» — سلول F- فاقد پلاسمید است و گیرنده است، نه اهداکننده.\nد) «$F'$» — F' حامل بخشی از کروموزوم در پلاسمید است و برای مطالعهٔ ژن‌های خاص کاربرد دارد، اما نقشه‌یابی منظم با Hfr انجام می‌شود.",
+    "rationaleEn": "Interrupted-mating with Hfr strains maps chromosomal gene order."
+  },
+  {
+    "id": "m6-op-9",
+    "source": "olumpaye",
+    "sectionId": "ch6-s4",
+    "stemFa": "انتقال ژنتیکی از باکتری $F^+$ به باکتری $F^-$ توسط کدام‌یک از روش‌های زیر صورت می‌گیرد؟ (دندانپزشکی اسفند ۹۶ – قطب اهواز؛ پزشکی و دندانپزشکی شهریور ۹۷ – شیراز)",
+    "stemEn": "Genetic transfer from an $F^+$ donor to an $F^-$ recipient occurs via:",
+    "options": [
+      {
+        "fa": "ترانسفورماسیون",
+        "en": "Transformation"
+      },
+      {
+        "fa": "کونژوگیشن",
+        "en": "Conjugation"
+      },
+      {
+        "fa": "ترانسداکشن",
+        "en": "Transduction"
+      },
+      {
+        "fa": "ترانسپوزون",
+        "en": "Transposon"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «کونژوگیشن»\nتحلیل علمی: انتقال DNA از F+ به F- با تماس سلولی، تشکیل پیلی جنسی و انتقال پلاسمید F انجام می‌شود که کونژوگاسیون نام دارد.\nرد سایر گزینه‌ها:\nالف) «ترانسفورماسیون» — ترانسفورماسیون بدون تماس سلولی و با DNA برهنه است.\nج) «ترانسداکشن» — ترانسداکشن با فاژ است.\nد) «ترانسپوزون» — ترانسپوزون عنصر متحرک است و روش انتقال بین سلولی نیست.",
+    "rationaleEn": "F+ to F- transfer occurs by conjugation."
+  },
+  {
+    "id": "m6-op-10",
+    "source": "olumpaye",
+    "sectionId": "ch6-s2",
+    "stemFa": "کدام‌یک از ساختارهای ژنومی زیر یک رپلیکون (Replicon) تعریف می‌شوند؟ (پزشکی و دندانپزشکی شهریور ۹۷ – قطب همدان)",
+    "stemEn": "Which genomic structures are defined as a replicon?",
+    "options": [
+      {
+        "fa": "اینتگرون",
+        "en": "Integron"
+      },
+      {
+        "fa": "کروموزوم و پلاسمید",
+        "en": "Chromosome and plasmid"
+      },
+      {
+        "fa": "ترانسپوزون",
+        "en": "Transposon"
+      },
+      {
+        "fa": "توالی الحاقی (IS)",
+        "en": "Insertion sequence (IS)"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «کروموزوم و پلاسمید»\nتحلیل علمی: رپلیکون واحدی از DNA است که یک مبدأ همانندسازی مستقل دارد و به‌طور خودمختار تکثیر می‌شود. کروموزوم حلقوی باکتری و پلاسمیدها هر یک مبدأ همانندسازی (ori) مستقل خود را دارند، بنابراین هر دو رپلیکون محسوب می‌شوند. در مقابل، عناصر متحرک درون یک رپلیکون میزبان جابه‌جا می‌شوند و مبدأ همانندسازی مستقل ندارند.\nرد سایر گزینه‌ها:\nالف) «اینتگرون» — اینتگرون سامانهٔ گردآوری و بیان کاست‌های ژنی است که نه ترانسپوزاز دارد و نه مبدأ همانندسازی مستقل؛ بنابراین به‌تنهایی رپلیکون نیست.\nج) «ترانسپوزون» — ترانسپوزون عنصری متحرک با ژن ترانسپوزاز است که درون کروموزوم یا پلاسمید می‌پرد و همانندسازی مستقل از میزبان ندارد.\nد) «توالی الحاقی (IS)» — توالی الحاقی ساده‌ترین عنصر متحرک است و فقط با ترانسپوزاز درون یک رپلیکون دیگر جابه‌جا می‌شود، نه به‌صورت مستقل.",
+    "rationaleEn": "A replicon is a DNA unit with its own origin of replication; the chromosome and plasmids each qualify, whereas IS elements, transposons and integrons are mobile elements that move within a replicon and lack independent origins."
+  },
+  {
+    "id": "m6-op-11",
+    "source": "olumpaye",
+    "sectionId": "ch6-s2",
+    "stemFa": "تولید توکسین در کدام‌یک از باکتری‌های زیر ماحصل فرآیند تبدیل لیزوژنیک (Lysogenic conversion) است؟ (پزشکی اسفند ۹۴ – قطب زنجان)",
+    "stemEn": "Toxin production in which bacterium is a result of lysogenic conversion?",
+    "options": [
+      {
+        "fa": "Bacteroides fragilis",
+        "en": "B. fragilis"
+      },
+      {
+        "fa": "Neisseria gonorrhoeae",
+        "en": "N. gonorrhoeae"
+      },
+      {
+        "fa": "Corynebacterium diphtheriae",
+        "en": "Corynebacterium diphtheriae"
+      },
+      {
+        "fa": "Treponema pallidum",
+        "en": "T. pallidum"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «Corynebacterium diphtheriae»\nتحلیل علمی: تبدیل لیزوژنیک وقتی رخ می‌دهد که ژن باکتریایی حمل‌شده در پروفاژ بیان شود و صفت بیماری‌زایی تازه‌ای بسازد. در Corynebacterium diphtheriae فاژ بتا ژن tox را وارد می‌کند و چون ژن توکسین جایگزین بخشی از ژن‌های تکثیر فاژ شده است، باکتری لیز نمی‌شود، زنده می‌ماند و توکسین دیفتری تولید می‌کند. سویه‌های فاقد فاژ غیرتوکسین‌زا هستند.\nرد سایر گزینه‌ها:\nالف) «Bacteroides fragilis» — در Bacteroides fragilis الگوی کلاسیک توکسین کدشده در پروفاژ دیده نمی‌شود و آنتروتوکسین BFT از ژنوم خود باکتری است.\nب) «Neisseria gonorrhoeae» — در Neisseria gonorrhoeae تنوع آنتی‌ژن‌های سطحی مانند پیلین و Opa از نوترکیبی کاست‌ها حاصل می‌شود، نه از توکسین کدشده در پروفاژ.\nد) «Treponema pallidum» — Treponema pallidum توکسین پروتئینی کلاسیک فاژی ندارد و بیماری‌زایی آن بیشتر با چسبندگی و فرار از ایمنی توضیح داده می‌شود.",
+    "rationaleEn": "Lysogenic conversion means a prophage-carried bacterial gene is expressed, as with phage beta tox in C. diphtheriae; non-lysogenized strains are non-toxigenic."
+  },
+  {
+    "id": "m6-op-12",
+    "source": "olumpaye",
+    "sectionId": "ch6-s3",
+    "stemFa": "کدام‌یک از موارد زیر علت اصلی مقاومت دارویی در Mycobacterium tuberculosis است؟ (دندانپزشکی شهریور ۹۵ – قطب تهران)",
+    "stemEn": "What is the primary mechanism of drug resistance in Mycobacterium tuberculosis?",
+    "options": [
+      {
+        "fa": "کونژوگاسیون",
+        "en": "Conjugation"
+      },
+      {
+        "fa": "موتاسیون (جهش)",
+        "en": "Mutation"
+      },
+      {
+        "fa": "ترانسداکشن",
+        "en": "Transduction"
+      },
+      {
+        "fa": "ترانسفورماسیون",
+        "en": "Transformation"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «موتاسیون (جهش)»\nتحلیل علمی: در Mycobacterium tuberculosis مقاومت به ایزونیازید و ریفامپین عمدتاً از جهش‌های خودبه‌خودی کروموزومی مانند آسیب در katG یا rpoB ناشی می‌شود و انتقال افقی ژن نقش اصلی ندارد. فشار انتخابی رژیم دارویی، کلون‌های جهش‌یافته را غالب می‌کند و سویه‌های MDR پدید می‌آیند. نرخ جهش خودبه‌خودی حدود $10^{-6}$ تا $10^{-10}$ به ازای هر ژن در هر تقسیم است.\nرد سایر گزینه‌ها:\nالف) «کونژوگاسیون» — پلاسمیدهای کانجوگاتیو در Mycobacterium tuberculosis نقش اصلی در مقاومت بالینی ندارند؛ مقاومت عمدتاً کروموزومی است.\nج) «ترانسداکشن» — فاژها واسطهٔ اصلی کسب مقاومت دارویی در این باکتری نیستند و ترانسداکشن توضیح‌دهندهٔ مقاومت اصلی نیست.\nد) «ترانسفورماسیون» — ترانسفورماسیون طبیعی برای کسب ژن‌های مقاومت در این باکتری مسیر غالب نیست.",
+    "rationaleEn": "In M. tuberculosis, resistance to first-line drugs such as isoniazid and rifampicin arises mainly from spontaneous chromosomal mutations (e.g., katG, rpoB) selected by therapy; conjugation, transduction and transformation are not the main mechanisms."
+  },
+  {
+    "id": "m6-op-13",
+    "source": "olumpaye",
+    "sectionId": "ch6-s2",
+    "stemFa": "شکل‌گیری Staphylococcus aureus مقاوم به وانکومایسین (VRSA) ناشی از کسب ژن مقاومت VanA از کدام‌یک از باکتری‌های زیر است؟ (دندانپزشکی اسفند ۹۷ – قطب زنجان و شیراز)",
+    "stemEn": "Acquisition of vancomycin resistance (VRSA) via the VanA gene occurs by horizontal transfer from which bacteria?",
+    "options": [
+      {
+        "fa": "استرپتوکوک‌ها",
+        "en": "Streptococci"
+      },
+      {
+        "fa": "انتروکوک‌ها (Enterococci)",
+        "en": "Enterococci"
+      },
+      {
+        "fa": "انتروباکتریاسه",
+        "en": "Enterobacteriaceae"
+      },
+      {
+        "fa": "Pseudomonas aeruginosa",
+        "en": "P. aeruginosa"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «انتروکوک‌ها (Enterococci)»\nتحلیل علمی: VRSA زمانی پدید می‌آید که Staphylococcus aureus مقاوم به متی‌سیلین عنصر ژنتیکی حامل vanA را از انتروکوک مقاوم به وانکومایسین طی کانجوگیشن دریافت کند. ژن vanA آنزیم‌هایی می‌سازد که پیش‌ساز دیواره را به شکلی تغییر می‌دهند که وانکومایسین نتواند به هدف D-Ala-D-Ala متصل شود. نتیجه، مقاومت بالای بالینی به گلیکوپپتیدها است.\nرد سایر گزینه‌ها:\nالف) «استرپتوکوک‌ها» — استرپتوکوک‌ها منبع شناخته‌شدهٔ vanA برای S. aureus در الگوی بیمارستانی VRSA نیستند.\nج) «انتروباکتریاسه» — انتروباکتریاسه‌ها باکتری‌های گرم‌منفی‌اند و vanA در آن‌ها منشأ کلاسیک VRSA شمرده نمی‌شود.\nد) «Pseudomonas aeruginosa» — Pseudomonas aeruginosa گرم‌منفی است، اما منبع ژن vanA برای VRSA نیست.",
+    "rationaleEn": "VRSA emerges when MRSA acquires the vanA determinant by conjugation from vancomycin-resistant enterococci, producing altered peptidoglycan precursors with low vancomycin affinity."
+  },
+  {
+    "id": "m6-op-14",
+    "source": "olumpaye",
+    "sectionId": "ch6-s2",
+    "stemFa": "ژن mecA در Staphylococcus aureus (مجموعه کاست ژنی SCCmec) باعث مقاومت به کدام‌یک از آنتی‌بیوتیک‌های زیر می‌گردد؟ (پزشکی و دندانپزشکی اسفند ۹۴ – قطب شیراز)",
+    "stemEn": "The mecA gene in Staphylococcus aureus confers resistance to which antibiotic?",
+    "options": [
+      {
+        "fa": "وانکومایسین",
+        "en": "Vancomycin"
+      },
+      {
+        "fa": "اگزاسیلین / متی‌سیلین",
+        "en": "Oxacillin / Methicillin"
+      },
+      {
+        "fa": "کلیندامایسین",
+        "en": "Clindamycin"
+      },
+      {
+        "fa": "اریترومایسین",
+        "en": "Erythromycin"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «اگزاسیلین / متی‌سیلین»\nتحلیل علمی: ژن mecA پروتئین اتصال‌دهندهٔ پنی‌سیلین ۲a (PBP2a) را می‌سازد که میل کمی به بتالاکتام‌ها دارد؛ بنابراین ترانس‌پپتیداسیون دیواره حتی در حضور اگزاسیلین یا متی‌سیلین ادامه می‌یابد. این ژن روی کاست کروموزومی SCCmec قرار دارد و اساس مقاومت MRSA است.\nرد سایر گزینه‌ها:\nالف) «وانکومایسین» — مقاومت به وانکومایسین مکانیسم دیگری مانند vanA دارد و mecA گلیکوپپتیدها را هدف نمی‌گیرد.\nج) «کلیندامایسین» — مقاومت به کلیندامایسین معمولاً از erm (متیلاسیون rRNA ۲۳S) یا تغییر هدف حاصل می‌شود.\nد) «اریترومایسین» — مقاومت به اریترومایسین بیشتر از erm یا پمپ‌های افلاکس است، نه mecA.",
+    "rationaleEn": "mecA encodes PBP2a with low beta-lactam affinity, so peptidoglycan synthesis continues despite oxacillin/methicillin; the gene resides on SCCmec."
+  },
+  {
+    "id": "m6-op-15",
+    "source": "olumpaye",
+    "sectionId": "ch6-s4",
+    "stemFa": "کدام گزینه تفاوت ترانسداکشن اختصاصی (Specialized) و ترانسداکشن عمومی (Generalized) را به درستی بیان می‌کند؟ (جمع‌بندی علوم پایه – مکانیسم ترانسداکشن)",
+    "stemEn": "Which statement accurately distinguishes specialized from generalized transduction?",
+    "options": [
+      {
+        "fa": "در ترانسداکشن اختصاصی هر قطعه تصادفی از ژنوم باکتری منتقل می‌شود",
+        "en": "Specialized transduction transfers random bacterial DNA fragments"
+      },
+      {
+        "fa": "ترانسداکشن عمومی در فاز لیزوژنی و ترانسداکشن اختصاصی در فاز لیتیک رخ می‌دهد",
+        "en": "Generalized occurs during lysogeny and specialized during the lytic cycle"
+      },
+      {
+        "fa": "در ترانسداکشن اختصاصی، فاژ معتدل هنگام جدایی خطادار فقط ژن‌های مجاور محل ادغام پروفاژ را منتقل می‌کند",
+        "en": "Specialized transduction transfers only bacterial genes flanking the prophage integration site upon faulty excision"
+      },
+      {
+        "fa": "ترانسداکشن اختصاصی نیازمند پیلی جنسی پلاسمید F است",
+        "en": "Specialized transduction requires the F-plasmid sex pilus"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «در ترانسداکشن اختصاصی، فاژ معتدل هنگام جدایی خطادار فقط ژن‌های مجاور محل ادغام پروفاژ را منتقل می‌کند»\nتحلیل علمی: ترانسداکشن عمومی در چرخهٔ لیتیک با خطای بسته‌بندی، هر قطعهٔ تصادفی از DNA میزبان را انتقال می‌دهد. ترانسداکشن اختصاصی از پروفاژ فاژ معتدل سرچشمه می‌گیرد: جدایی خطادار حدود ۵ تا ۱۰ درصد DNA مجاور محل ادغام را با خود می‌برد و ذرهٔ حاصل معمولاً معیوب است. بنابراین تفاوت اصلی در منشأ خطا و دامنهٔ ژن‌های منتقل‌شده است.\nرد سایر گزینه‌ها:\nالف) «در ترانسداکشن اختصاصی هر قطعه تصادفی از ژنوم باکتری منتقل می‌شود» — این ویژگی ترانسداکشن عمومی است؛ در نوع اختصاصی تنها ژن‌های مجاور جایگاه att منتقل می‌شوند.\nب) «ترانسداکشن عمومی در فاز لیزوژنی و ترانسداکشن اختصاصی در فاز لیتیک رخ می‌دهد» — این گزینه جای دو نوع را برعکس کرده است: عمومی در چرخهٔ لیتیک و اختصاصی پس از لیزوژنی و القای پروفاژ رخ می‌دهد.\nد) «ترانسداکشن اختصاصی نیازمند پیلی جنسی پلاسمید F است» — پیلی جنسی پلاسمید F مربوط به کانجوگیشن است و در ترانسداکشن نقشی ندارد.",
+    "rationaleEn": "Generalized transduction packages random host DNA during the lytic cycle, whereas specialized transduction transfers only prophage-flanking genes after faulty excision during lysogeny."
+  },
+  {
+    "id": "m6-op-16",
+    "source": "olumpaye",
+    "sectionId": "ch6-s5",
+    "stemFa": "در تنظیم بیان ژن‌های اپران لاکتوز (lac Operon) در باکتری‌ها، نقش مولکول لاکتوز چیست؟ (جمع‌بندی علوم پایه – اپران لاکتوز)",
+    "stemEn": "In the regulation of the bacterial lac operon, what is the role of lactose?",
+    "options": [
+      {
+        "fa": "به عنوان مهارکننده به اپراتور متصل می‌شود",
+        "en": "Binds the operator as a repressor"
+      },
+      {
+        "fa": "به عنوان القاگر (Inducer) به پروتئین مهارکننده متصل شده و آن را غیرفعال می‌کند",
+        "en": "Acts as an inducer that binds and inactivates the repressor protein"
+      },
+      {
+        "fa": "مستقیماً به RNA پلیمراز متصل شده و آن را تخریب می‌کند",
+        "en": "Directly degrades RNA polymerase"
+      },
+      {
+        "fa": "ژن ترانسپوزاز را فعال می‌سازد",
+        "en": "Activates transposase"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «به عنوان القاگر (Inducer) به پروتئین مهارکننده متصل شده و آن را غیرفعال می‌کند»\nتحلیل علمی: در اپران لاکتوز، مهارکنندهٔ LacI در غیاب لاکتوز به اپراتور چسبیده و رونویسی را مهار می‌کند. لاکتوز به‌صورت ایزومر آلولاکتوز به‌عنوان القاگر به مهارکننده متصل شده و با تغییر ساختار آن را از اپراتور جدا می‌کند تا RNA پلیمراز رونویسی کند. در فقدان گلوکز، کمپلکس CAP-cAMP این بیان را به حداکثر می‌رساند.\nرد سایر گزینه‌ها:\nالف) «به عنوان مهارکننده به اپراتور متصل می‌شود» — به اپراتور مهارکنندهٔ LacI متصل می‌شود، نه خود لاکتوز.\nج) «مستقیماً به RNA پلیمراز متصل شده و آن را تخریب می‌کند» — لاکتوز RNA پلیمراز را تخریب نمی‌کند؛ فقط مهارکننده را غیرفعال می‌سازد.\nد) «ژن ترانسپوزاز را فعال می‌سازد» — ژن ترانسپوزاز در این اپران وجود ندارد و تنظیم آن به ترانسپوزیشن مربوط نیست.",
+    "rationaleEn": "Lactose (allolactose) acts as an inducer: it binds the LacI repressor and releases it from the operator, allowing RNA polymerase to transcribe the lac operon."
+  },
+  {
+    "id": "m6-mb-17",
+    "source": "olumpaye",
+    "sectionId": "ch6-s4",
+    "stemFa": "انتقال ژنتیکی از باکتری + f به باکتری - f توسط کدام‌یک از روش های زیر صورت می گیرد؟ (دندانپزشکی اسفند۹۶ - قطب اهواز)",
+    "stemEn": "Genetic transfer from F+ bacteria to F- bacteria is carried out by which of the following methods? (Dentistry, Esfand 96 - Ahvaz region)",
+    "options": [
+      {
+        "fa": "ترانسفورماسیون",
+        "en": "Transformation"
+      },
+      {
+        "fa": "کونژوگاسیون",
+        "en": "Conjugation"
+      },
+      {
+        "fa": "ترانسداکشن",
+        "en": "Transduction"
+      },
+      {
+        "fa": "ترانسپوزون",
+        "en": "Transposon"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «کونژوگاسیون»\nتحلیل علمی: انتقال DNA از سلول F+ دارای پلاسمید باروری به سلول F- با تماس مستقیم و پیلی جنسی انجام می‌شود که همان کانجوگیشن است. برش در oriT و همانندسازی حلقهٔ غلتان یک رشتهٔ خطی را به گیرنده می‌رساند و پس از سنتز رشتهٔ مکمل، هر دو سلول F+ می‌شوند. این فرایند در برابر DNase مقاوم است.\nرد سایر گزینه‌ها:\nالف) «ترانسفورماسیون» — ترانسفورماسیون جذب DNA برهنه توسط سلول کامپتنت است و پیلی F در آن نقشی ندارد.\nج) «ترانسداکشن» — ترانسداکشن با واسطهٔ باکتریوفاژ انجام می‌شود.\nد) «ترانسپوزون» — ترانسپوزون عنصر متحرک درون‌سلولی است، نه روش انتقال ژن میان دو باکتری.",
+    "rationaleEn": "F-to-F-minus transfer is conjugation: the sex pilus mediates contact, F DNA moves through oriT by rolling-circle replication, and the recipient becomes F positive."
+  },
+  {
+    "id": "m6-mb-18",
+    "source": "olumpaye",
+    "sectionId": "ch6-s2",
+    "stemFa": "تمام موارد زیر در ساختار ژنوم باکتری‌ها وجود دارند به‌جز: (دندانپزشکی اسفند۹۷ - قطب مشهد)",
+    "stemEn": "All of the following are present in the bacterial genome structure, except: (Dentistry, Esfand 97 - Mashhad region)",
+    "options": [
+      {
+        "fa": "جزایر بیماری‌زایی",
+        "en": "Pathogenicity islands"
+      },
+      {
+        "fa": "ترانسپوزون‌ها",
+        "en": "Transposons"
+      },
+      {
+        "fa": "اپیزوم‌ها",
+        "en": "Episomes"
+      },
+      {
+        "fa": "اینترون‌ها",
+        "en": "Interons"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «اپیزوم‌ها»\nتحلیل علمی: ژنوم باکتریایی مجموعه‌ای از کروموزوم و عناصر ژنتیکی همراه آن است: جزایر بیماری‌زایی (قطعات بزرگ حامل خوشه‌های ویرولانس)، ترانسپوزون‌ها (حامل ژن‌های مقاومت یا کارکرد) و اینتگرون‌ها (گردآورندهٔ کاست‌های ژنی) همگی درون DNA ژنوم جای دارند. اپیزوم‌ها عناصری خارج‌کروموزومی و اختیاری‌اند که مستقل همانندسازی می‌کنند و می‌توانند از دست بروند، بنابراین جزء ساختار ثابت ژنوم شمرده نمی‌شوند.\nرد سایر گزینه‌ها:\nالف) «Pathogenicity islands» — جزایر بیماری‌زایی در سویه‌های پاتوژن در کروموزوم قرار دارند و بخشی از ژنوم‌اند.\nب) «Transposons» — ترانسپوزون‌ها بخش رایجی از ژنوم باکتری‌ها هستند و در همه‌جا فراوانند.\nد) «Interons» — «Interons» در این سؤال به‌معنای اینتگرون است؛ اینتگرون سامانهٔ جذب و بیان کاست‌های ژنی درون ژنوم باکتری است (حتی اگر اینترون خوانده شود، اینترون‌های خودپیرایشگر در برخی ژن‌های باکتریایی وجود دارند).",
+    "rationaleEn": "Pathogenicity islands, transposons and integrons are genomic constituents, whereas episomes are dispensable extrachromosomal elements that replicate independently."
+  },
+  {
+    "id": "m6-mb-19",
+    "source": "olumpaye",
+    "sectionId": "ch6-s3",
+    "stemFa": "کدام توالی زیر در صورت ورود به DNA باکتری سبب جهش تغییر در چارچوب (freamshift mutation) می‌شود؟ (دندانپزشکی اسفند۹۷ - قطب همدان)",
+    "stemEn": "Which of the following sequences, if inserted into bacterial DNA, causes a frameshift mutation? (Dentistry, Esfand 97 - Hamadan region)",
+    "options": [
+      {
+        "fa": "ACG",
+        "en": "ACG"
+      },
+      {
+        "fa": "ATAGTC",
+        "en": "ATAGTC"
+      },
+      {
+        "fa": "GCATACGCA",
+        "en": "GCATACGCA"
+      },
+      {
+        "fa": "TACGGAGT",
+        "en": "TACGGAGT"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «TACGGAGT»\nتحلیل علمی: چارچوب خواندن کدون‌ها سه‌تایی است، پس هر الحاق یا حذف با طول غیرمضرب $3$ چارچوب را برای همهٔ کدون‌های پایین‌دست جابه‌جا می‌کند. TACGGAGT دارای $8$ نوکلئوتید است که بر $3$ بخش‌پذیر نیست، بنابراین ورود آن جهش تغییر چارچوب می‌دهد. توالی‌های با طول $3$، $6$ و $9$ در صورت ورود، چارچوب را حفظ می‌کنند.\nرد سایر گزینه‌ها:\nالف) «ACG» — ACG با $3$ نوکلئوتید یک کدون کامل است و چارچوب را تغییر نمی‌دهد.\nب) «ATAGTC» — ATAGTC با $6$ نوکلئوتید مضرب $3$ است و دو کدون کامل می‌سازد.\nج) «GCATACGCA",
+    "rationaleEn": "The reading frame is triplet; an 8-nucleotide insert is not a multiple of 3 and shifts downstream codons, unlike 3-, 6- or 9-nucleotide sequences."
+  },
+  {
+    "id": "m6-mb-20",
+    "source": "olumpaye",
+    "sectionId": "ch6-s4",
+    "stemFa": "در صورتی که DNA،یک باکتری با واسطهٔک ویروس به یک باکتری دیگر منتقل شود این فرایند چه نامیده می شود؟ (علوم پایه دندانپزشکی خرداد۱۴۰۰ - میان دوره کشوری)",
+    "stemEn": "If the DNA of one bacterium is transferred to another bacterium via a virus, what is this process called? (Basic dental sciences, Khordad 1400 - National midterm)",
+    "options": [
+      {
+        "fa": "ترانسفورماسیون",
+        "en": "Transformation"
+      },
+      {
+        "fa": "ترانسداکسیون",
+        "en": "Transduction"
+      },
+      {
+        "fa": "کون ژوگاسیون",
+        "en": "Conjugation"
+      },
+      {
+        "fa": "ترانسپوزیشن",
+        "en": "Transposition"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «ترانسداکسیون»\nتحلیل علمی: انتقال DNA باکتریایی با واسطهٔ باکتریوفاژ همان ترانسداکشن است: فاژ هنگام مونتاژ، DNA میزبان را به‌جای یا همراه ژنوم خود در کپسید بسته‌بندی و به باکتری بعدی تزریق می‌کند. گزینهٔ ب شکل خطادار همان واژهٔ ترانسداکشن است.\nرد سایر گزینه‌ها:\nالف) «ترانسفورماسیون» — ترانسفورماسیون جذب DNA برهنه است و ویروس واسطهٔ آن نیست.\nج) «کون ژوگاسیون» — کونژوگاسیون انتقال با تماس مستقیم سلولی و پیلی جنسی است.\nد) «ترانسپوزیشن» — ترانسپوزیشن فقط جابه‌جایی درون‌ژنومی عنصر متحرک است.",
+    "rationaleEn": "Phage-mediated transfer of bacterial DNA is transduction; the option's spelling is a misspelling of the same term."
+  },
+  {
+    "id": "m6-mb-21",
+    "source": "olumpaye",
+    "sectionId": "ch6-s1",
+    "stemFa": "کدام‌یک از موارد زیر در خصوص آندوتوکسین باکتری صحیح است؟ (دندانپزشکی اسفند۹۵ - قطب اصفهان / دندانپزشکی اسفند۹۵ - قطب کرمان / پزشکی اسفند۹۵ - قطب شمال)",
+    "stemEn": "Which of the following statements about bacterial endotoxin is correct? (Dentistry, Esfand 95 - Isfahan region / Dentistry, Esfand 95 - Kerman region / Medicine, Esfand 95 - North region)",
+    "options": [
+      {
+        "fa": "سنتزشان تحت کنترل ژن های پلاسمیدی است.",
+        "en": "Their synthesis is under the control of plasmid genes."
+      },
+      {
+        "fa": "توسط فرمالین و اسید به توکسوئید تبدیل می‌شود.",
+        "en": "It is converted to toxoid by formalin and acid."
+      },
+      {
+        "fa": "به رسپتور اختصاصی سلول میزبان متصل می‌شود.",
+        "en": "It binds to a specific receptor on the host cell."
+      },
+      {
+        "fa": "باعث انعقاد منتشره داخل عروقی (DIC) می‌شود.",
+        "en": "It causes disseminated intravascular coagulation (DIC)."
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «باعث انعقاد منتشره داخل عروقی (DIC) می‌شود.»\nتحلیل علمی: آندوتوکسین لیپوپلی‌ساکارید (LPS) غشای خارجی باکتری‌های گرم‌منفی است و بخش سمی آن لیپید A است. LPS پاسخ التهابی شدید ایجاد کرده، مسیر انعقاد را فعال می‌سازد و می‌تواند به انعقاد منتشرهٔ داخل عروقی (DIC) و شوک سپتیک بیانجامد. برخلاف اگزوتوکسین، پروتئینی نیست، به توکسوئید تبدیل نمی‌شود و در برابر حرارت پایدار است.\nرد سایر گزینه‌ها:\nالف) «سنتزشان تحت کنترل ژن های پلاسمیدی است.» — سنتز LPS توسط ژن‌های کروموزومی مسیر ساخت غشای خارجی انجام می‌شود؛ برخلاف برخی اگزوتوکسین‌ها که پلاسمیدی یا فاژی‌اند.\nب) «توسط فرمالین و اسید به توکسوئید تبدیل می‌شود.» — فرمالین‌دهی اگزوتوکسین‌های پروتئینی را به توکسوئید تبدیل می‌کند؛ LPS غیرپروتئینی و مقاوم به حرارت است و توکسوئید آن معنا ندارد.\nج) «به رسپتور اختصاصی سلول میزبان متصل می‌شود.» — شناخت LPS توسط TLR4/MD2 و CD14 یک شناخت الگوی عمومی ایمنی ذاتی است، نه اتصال به رسپتور اختصاصی به معنای اگزوتوکسین‌هایی مانند دیفتری یا کزاز؛ اثر سمی لیپید A عمومی است.",
+    "rationaleEn": "Endotoxin is LPS with lipid A as the toxic moiety; it drives inflammation and coagulation and can cause DIC. It is not a protein, cannot be toxoided, and is heat-stable."
+  },
+  {
+    "id": "m6-mb-22",
+    "source": "olumpaye",
+    "sectionId": "ch6-s1",
+    "stemFa": "تمامی موارد زیر در مورد ساختار باکتری‌ها صحیح است، به‌جز: (دندانپزشکی شهریور ۹۷ - قطب تبریز)",
+    "stemEn": "All of the following statements about bacterial structure are correct, except: (Dentistry, Shahrivar 97 - Tabriz region)",
+    "options": [
+      {
+        "fa": "لیپوتیکوئیک اسید در دیواره ی گرم منفهای یافت می‌شود",
+        "en": "Lipoteichoic acid is found in the cell wall of Gram-negative bacteria"
+      },
+      {
+        "fa": "کپسول از فاگوسیتوز باکتری جلوگیری می‌کند",
+        "en": "The capsule prevents phagocytosis of the bacterium"
+      },
+      {
+        "fa": "جنس کپسول در اغلب باکتری‌ها پلی ساکاریدی است",
+        "en": "The capsule material is polysaccharide in most bacteria"
+      },
+      {
+        "fa": "فلاژل و پیلی دارای خاصیت آنتی‌ژنتیک هستند",
+        "en": "Flagella and pili have antigenic properties"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «لیپوتیکوئیک اسید در دیواره ی گرم منفهای یافت می‌شود»\nتحلیل علمی: لیپوتیکوئیک اسید (LTA) جزء دیوارهٔ باکتری‌های گرم‌مثبت است و در گرم‌منفی‌ها LPS غشای خارجی جای آن را دارد. کپسول مانع فاگوسیتوز می‌شود و اغلب پلی‌ساکاریدی است. فلاژل و پیلی نیز آنتی‌ژن‌های سطحی مهمی هستند. پس تنها گزینهٔ نادرست A است.\nرد سایر گزینه‌ها:\nب) «کپسول از فاگوسیتوز باکتری جلوگیری می‌کند» — این گزینه صحیح است: کپسول با جلوگیری از فاگوسیتوز، عامل اصلی ویرولانس بسیاری از پاتوژن‌هاست.\nج) «جنس کپسول در اغلب باکتری‌ها پلی ساکاریدی است» — این گزینه صحیح است: جنس کپسول در بیشتر باکتری‌ها پلی‌ساکارید است (استثنایی مانند کپسول پلی-D-گلوتامیک اسید سیاه‌زخم).\nد) «فلاژل و پیلی دارای خاصیت آنتی‌ژنتیک هستند» — این گزینه صحیح است: فلاژل آنتی‌ژن H و پیلی آنتی‌ژن‌های سطحی اختصاصی دارند.",
+    "rationaleEn": "Lipoteichoic acid belongs to the Gram-positive wall; in Gram-negatives LPS occupies the outer membrane. Capsules are anti-phagocytic polysaccharides, and flagella and pili are antigenic."
+  },
+  {
+    "id": "m6-mb-23",
+    "source": "olumpaye",
+    "sectionId": "ch6-s2",
+    "stemFa": "تمام گزینه های زیر در مورد «پیلی» درست است، به‌جز: (پزشکی شهریور۹۵ - مشترک کشوری / دندانپزشکی اسفند۹۷ - قطب تبریز)",
+    "stemEn": "All of the following statements about \"pili\" are correct, except: (Medicine, Shahrivar 95 - National common / Dentistry, Esfand 97 - Tabriz region)",
+    "options": [
+      {
+        "fa": "در انتقال ماده ی ژنتیکی میان باکتری ها، نقش دارد.",
+        "en": "It plays a role in the transfer of genetic material between bacteria."
+      },
+      {
+        "fa": "در اتصال باکتری به سطوح مخاطی، نقش دارد.",
+        "en": "It plays a role in the attachment of bacteria to mucosal surfaces."
+      },
+      {
+        "fa": "از فاگوسینوز باکتری، ممانعت به عمل می آورد.",
+        "en": "It prevents phagocytosis of the bacterium."
+      },
+      {
+        "fa": "ساختمان آن، از واحدهای پروتئینی ساخته شده است.",
+        "en": "Its structure is made of protein subunits."
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «از فاگوسینوز باکتری، ممانعت به عمل می آورد.»\nتحلیل علمی: پیلی یا فیمبریه ساختارهای پروتئینی سطحی از زیرواحد پیلین‌اند. فیمبریه‌های معمولی اتصال به سطوح مخاطی را ممکن می‌کنند و پیلی جنسی در کانجوگیشن و انتقال DNA نقش دارند. ممانعت از فاگوسیتوز وظیفهٔ کپسول است، نه پیلی؛ پس گزینهٔ ج نادرست است.\nرد سایر گزینه‌ها:\nالف) «در انتقال ماده ی ژنتیکی میان باکتری ها، نقش دارد.» — این گزینه صحیح است: پیلی جنسی در کانجوگیشن و انتقال DNA نقش دارد.\nب) «در اتصال باکتری به سطوح مخاطی، نقش دارد.» — این گزینه صحیح است: فیمبریه‌ها به رسپتورهای مخاطی می‌چسبند.\nد) «ساختمان آن، از واحدهای پروتئینی ساخته شده است.» — این گزینه صحیح است: پیلی از زیرواحدهای پروتئینی (پیلین) ساخته شده است.",
+    "rationaleEn": "Pili are protein polymers of pilin that mediate adherence and DNA transfer in conjugation; anti-phagocytic protection is the capsule's role."
+  },
+  {
+    "id": "m6-mb-24",
+    "source": "olumpaye",
+    "sectionId": "ch6-s2",
+    "stemFa": "کدام‌یک از موارد زیر از ویژگی های جزایر پاتولوژیک است؟ (پزشکی اسفند۹۴ - قطب )همدان",
+    "stemEn": "Which of the following is a characteristic of pathogenicity islands? (Medicine, Esfand 94 - Hamadan region)",
+    "options": [
+      {
+        "fa": "حامل ژن های کد کننده ی ویرولانس است.",
+        "en": "It carries genes encoding virulence."
+      },
+      {
+        "fa": "تنها در پلاسمید های باکتری قرار دارند.",
+        "en": "They are found only in bacterial plasmids."
+      },
+      {
+        "fa": "حاوی ژن های کد کننده ی دیواره است.",
+        "en": "It carries genes encoding the cell wall."
+      },
+      {
+        "fa": "حاوی ژن های سازنده ی اسپور است.",
+        "en": "It carries genes that build the spore."
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «حامل ژن های کد کننده ی ویرولانس است.»\nتحلیل علمی: جزایر بیماری‌زایی قطعات بزرگ DNA حامل خوشه‌های ژن ویرولانس مانند سیستم‌های ترشحی III/IV، توکسین‌ها و ادهسین‌ها هستند و فقط در سویه‌های پاتوژن دیده می‌شوند. شواهد اکتساب افقی شامل اختلاف درصد G+C با میزبان، مجاورت tRNA، تکرارهای مستقیم کناری، ژن‌های تحرک و ناپایداری ذاتی است. آن‌ها در کروموزوم قرار دارند، نه فقط پلاسمید.\nرد سایر گزینه‌ها:\nب) «تنها در پلاسمید های باکتری قرار دارند.» — این گزینه نادرست است چون PAIها بیشتر در کروموزوم (غالباً مجاور ژن‌های tRNA) هستند و «تنها در پلاسمید» بودن غلط است.\nج) «حاوی ژن های کد کننده ی دیواره است.» — این گزینه نادرست است: محتوای PAI ژن‌های ویرولانس است، نه ژن‌های ساخت دیواره که در ژنوم اصلی باکتری‌اند.\nد) «حاوی ژن های سازنده ی اسپور است.» — این گزینه نادرست است: ژن‌های اسپورزایی به مسیرهای تمایز باکتری اسپورساز مربوط‌اند و در PAI قرار نمی‌گیرند.",
+    "rationaleEn": "Pathogenicity islands are large chromosomal DNA segments carrying virulence gene clusters acquired horizontally; they are not plasmid-only and do not carry cell-wall or spore genes."
+  },
+  {
+    "id": "m6-mb-25",
+    "source": "olumpaye",
+    "sectionId": "ch6-s2",
+    "stemFa": "کدام‌یک از عوامل ژنتیکی زیر در انتقال ژن های مقاومت آنتی بیوتیکی در باکتری‌ها نقشی ندارند؟ (دندانپزشکی اسفند۹۵ - قطب مشهد)",
+    "stemEn": "Which of the following genetic factors plays no role in the transfer of antibiotic resistance genes in bacteria? (Dentistry, Esfand 95 - Mashhad region)",
+    "options": [
+      {
+        "fa": "توالی درج",
+        "en": "insertion sequence"
+      },
+      {
+        "fa": "ترانسپوزون",
+        "en": "transposon"
+      },
+      {
+        "fa": "جزیرهٔ بیماری‌زایی",
+        "en": "pathogenicity island"
+      },
+      {
+        "fa": "پلاسمید R",
+        "en": "R plasmid"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «توالی درج»\nتحلیل علمی: در گسترش مقاومت آنتی‌بیوتیکی، R plasmid حامل مستقیم ژن‌های مقاومت و کانجوگاتیو است و ترانسپوزون‌ها می‌توانند این ژن‌ها را میان کروموزوم و پلاسمید جابه‌جا کنند. جزایر بیماری‌زایی نیز می‌توانند خوشه‌های ژنی شامل مقاومت را یکجا منتقل کنند. توالی الحاقی به‌تنهایی فقط ژن ترانسپوزاز دارد و هیچ ژن مقاومت آنتی‌بیوتیکی حمل نمی‌کند؛ نقش آن در نوترکیبی و تشکیل ترانسپوزون مرکب است.\nرد سایر گزینه‌ها:\nب) «transposon» — ترانسپوزون‌ها اغلب حامل ژن مقاومت (کلرامفنیکل، تتراسایکلین و غیره) هستند و آن را جابه‌جا می‌کنند.\nج) «pathogenicity island» — جزایر بیماری‌زایی می‌توانند در کنار ژن‌های ویرولانس، ژن‌های مقاومت را نیز داشته و منتقل کنند.\nد) «R plasmid» — R plasmid پلاسمید کانجوگاتیو حامل بخش انتقال و ژن‌های مقاومت است و نقش کلیدی دارد.",
+    "rationaleEn": "R plasmids, transposons and pathogenicity islands can move or carry antibiotic-resistance genes, whereas an IS element alone encodes only transposase and carries no resistance determinant."
+  },
+  {
+    "id": "m6-mb-26",
+    "source": "olumpaye",
+    "sectionId": "ch6-s4",
+    "stemFa": "در انجام فرآیند انتقال ژن از طریق ترانس فورمیشن در باکتری ها، وجود کدام‌یک از موارد زیر ضروری است؟ (پزشکی اسفند۹۳ – قطب اصفهان)",
+    "stemEn": "In the process of gene transfer through transformation in bacteria, which of the following is essential? (Medicine, Esfand 93 - Isfahan region)",
+    "options": [
+      {
+        "fa": "پلاسمید",
+        "en": "Plasmid"
+      },
+      {
+        "fa": "فاژ لامبدا",
+        "en": "Phage lambda"
+      },
+      {
+        "fa": "فاکتور Competent",
+        "en": "Competent factor"
+      },
+      {
+        "fa": "باکتری لیزوژن",
+        "en": "Lysogenic bacterium"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «فاکتور Competent»\nتحلیل علمی: در ترانسفورماسیون، پیش‌نیاز گیرنده حالت کامپتنت است که در آن DNA برهنهٔ خارجی به سطح سلول می‌چسبد، یک رشتهٔ آن وارد شده و با SSB محافظت و با RecA ادغام می‌شود. تنها DNase این فرایند را متوقف می‌کند. گونه‌هایی مانند Streptococcus pneumoniae و Haemophilus influenzae به‌طور طبیعی کامپتنت می‌شوند.\nرد سایر گزینه‌ها:\nالف) «پلاسمید» — پلاسمید ممکن است محمولهٔ DNA باشد، اما شرط جذب DNA برهنه نیست.\nب) «فاژ لامبدا» — فاژ لامبدا واسطهٔ ترانسداکشن است، نه ترانسفورماسیون.\nد) «باکتری لیزوژن» — لیزوژنی مربوط به پروفاژ است و به جذب DNA برهنه ربطی ندارد.",
+    "rationaleEn": "Transformation requires recipient competence: naked DNA binds, one strand enters protected by SSB, and RecA integrates it; DNase abolishes the process."
+  }
+]

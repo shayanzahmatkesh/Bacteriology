@@ -1,0 +1,786 @@
+[
+  {
+    "id": "m10-op-1",
+    "source": "olumpaye",
+    "sectionId": "ch10-s1",
+    "stemFa": "اسهال خونی شیگلا عمدتاً ناشی از چیست؟ (پزشکی شهریور ۹۳ – قطب شمال)",
+    "stemEn": "Shigella dysentery is primarily caused by:",
+    "options": [
+      {
+        "fa": "تهاجم باکتری (Bacterial invasion)",
+        "en": "Bacterial invasion"
+      },
+      {
+        "fa": "توکسین شیگا",
+        "en": "Shiga toxin"
+      },
+      {
+        "fa": "اوره‌آز قوی",
+        "en": "Potent urease"
+      },
+      {
+        "fa": "توکسین ST و LT",
+        "en": "ST and LT toxins"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «تهاجم باکتری (Bacterial invasion)»\nتحلیل علمی: در شیگلوز، اسهال خونی عمدتاً پیامد تهاجم مستقیم شیگلا به مخاط کولون و انتهای ایلئوم و سپس پاسخ التهابی شدید میزبان است. این باکتری از راه سلول‌های M عبور می‌کند، ماکروفاژهای ساکن را با پیروپتوز از بین می‌برد و از سطح قاعده‌ای–جانبی وارد انتروسیت‌ها می‌شود؛ سپس با پلیمریزاسیون اکتین و دم اکتینی IcsA/VirG به سلول‌های مجاور منتقل می‌شود. حاصل این چرخه میکروآبسه، نکروز مخاط، زخم‌های سطحی و غشای کاذب است که با تنسموس، خون، موکوس و انبوه نوتروفیل در مدفوع تظاهر می‌کند. باکتریمی به دلیل کشتن سریع باکتری توسط نوتروفیل‌ها بسیار نادر است و عفونت تقریباً همیشه به مخاط محدود می‌ماند.\nرد سایر گزینه‌ها:\nب) «توکسین شیگا» — شیگاتوکسین تنها توسط S. dysenteriae تیپ ۱ ساخته می‌شود و بیشتر با کولیت هموراژیک، سندرم همولیتیک اورمیک و مننژیسم مرتبط است؛ بنابراین علت اصلی دیسانتری در تمام شیگلوزها نیست.\nج) «اوره‌آز قوی» — شیگلا اوره‌آز منفی است و اوره‌آز بسیار قوی ویژگی پروتئوس است که ادرار را قلیایی کرده و سنگ استروویت می‌سازد.\nد) «توکسین ST و LT» — توکسین‌های ST و LT از عوامل اسهال‌زای اشریشیاکلای هستند (LT مانند سم وبا cAMP را افزایش می‌دهد و ST گوانیلات سیکلاز را فعال می‌کند) و در پاتوژنز شیگلا نقشی ندارند؛ شیگلا انتروتوکسین‌های ShET-1 و ShET-2 دارد.",
+    "rationaleEn": "Correct: A (bacterial invasion). Shigellosis dysentery is driven primarily by invasion of the colonic and terminal ileal mucosa with a severe host inflammatory response, whereas bacteremia is rare. Shiga toxin is produced only by S. dysenteriae type 1 and mainly explains hemorrhagic colitis, HUS and meningismus. Strong urease is characteristic of Proteus, and ST/LT are enterotoxins of E. coli, not Shigella."
+  },
+  {
+    "id": "m10-op-2",
+    "source": "olumpaye",
+    "sectionId": "ch10-s1",
+    "stemFa": "کدام توکسین باکتریایی زیر هم خاصیت انتروتوکسینی و هم نوروتوکسینی دارد؟ (پزشکی شهریور ۹۳ – قطب اهواز)",
+    "stemEn": "Which bacterial toxin exhibits both enterotoxic and neurotoxic properties?",
+    "options": [
+      {
+        "fa": "شیگاتوکسین (Shiga toxin)",
+        "en": "Shiga toxin"
+      },
+      {
+        "fa": "تتانواسپاسمین",
+        "en": "Tetanospasmin"
+      },
+      {
+        "fa": "توکسین LT E. coli",
+        "en": "E. coli LT toxin"
+      },
+      {
+        "fa": "اگزوتوکسین A سودوموناس",
+        "en": "Pseudomonas exotoxin A"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «شیگاتوکسین (Shiga toxin)»\nتحلیل علمی: شیگاتوکسین یک اگزوتوکسین پروتئینی حساس به حرارت از خانواده A–B5 است که پنج زیرواحد B آن به گیرنده گلیکولیپیدی Gb3 روی اندوتلیوم عروق کولون و گلومرول کلیه متصل می‌شوند و زیرواحد A با فعالیت N-گلیکوزیدازی، یک آدنین اختصاصی را از 28S rRNA زیرواحد 60S ریبوزوم جدا کرده و سنتز پروتئین را به‌طور برگشت‌ناپذیر مهار می‌کند. در فصل حاضر برای این سم سه جلوه زیستی مجزا توصیف شده است: اثر انتروتوکسینی با مهار جذب قندها و اسیدهای آمینه و تشدید اسهال آبکی، اثر سیتوتوکسینی با کولیت خونریزی‌دهنده و تریاد سندرم همولیتیک اورمیک، و اثر نوروتوکسینی با تشنج، کما و مننژیسم. تولید آن منحصر به S. dysenteriae تیپ ۱ است.\nرد سایر گزینه‌ها:\nب) «تتانواسپاسمین» — تتانواسپاسمین نوروتوکسین کلستریدیوم تتانی است که آزادسازی ناقل‌های مهارکننده GABA و گلیسین را در شاخ نخاعی مهار کرده و فلج اسپاستیک می‌دهد؛ هیچ اثر انتروتوکسینی ندارد.\nج) «توکسین LT E. coli» — توکسین LT انتروتوکسین اشریشیاکلای است که با ADP-ریبوزیلاسیون Gsα سطح cAMP را افزایش داده و اسهال ترشحی می‌دهد، اما اثر نوروتوکسینی شناخته‌شده‌ای ندارد.\nد) «اگزوتوکسین A سودوموناس» — اگزوتوکسین A سودوموناس با ADP-ریبوزیلاسیون EF-2 سنتز پروتئین را مهار می‌کند و سیتوتوکسین است، اما هم‌زمان ویژگی انتروتوکسینی و نوروتوکسینی ندارد.",
+    "rationaleEn": "Correct: A (Shiga toxin). Shiga toxin is an A–B5 exotoxin that binds Gb3, depurinates 28S rRNA of the 60S subunit and inhibits protein synthesis, giving combined enterotoxic, cytotoxic (HUS, hemorrhagic colitis) and neurotoxic (meningismus, seizures) effects. Tetanospasmin is purely neurotoxic, E. coli LT is enterotoxic without neurotoxicity, and Pseudomonas exotoxin A is cytotoxic through EF-2 ADP-ribosylation."
+  },
+  {
+    "id": "m10-op-3",
+    "source": "olumpaye",
+    "sectionId": "ch10-s1",
+    "stemFa": "کدام‌یک از باکتری‌های زیر از دوز عفونی‌کنندگی بسیار پایین برخوردار است؟ (پزشکی شهریور ۹۳ – قطب تهران و کرمان)",
+    "stemEn": "Which bacterium has a very low infective dose?",
+    "options": [
+      {
+        "fa": "شیگلا دیسانتریه (Shigella dysenteriae)",
+        "en": "Shigella dysenteriae"
+      },
+      {
+        "fa": "سالمونلا تیفی",
+        "en": "Salmonella typhi"
+      },
+      {
+        "fa": "یرسینیا انتروکولیتیکا",
+        "en": "Yersinia enterocolitica"
+      },
+      {
+        "fa": "کمپیلوباکتر ژژونی",
+        "en": "Campylobacter jejuni"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «شیگلا دیسانتریه (Shigella dysenteriae)»\nتحلیل علمی: دوز عفونی شیگلا به‌طور استثنایی پایین است و ورود تنها ۱۰ تا ۱۰۰ ارگانیسم برای ایجاد بیماری کافی دانسته می‌شود؛ علت این مزیت مقاومت نسبی باکتری به اسید معده و املاح صفراوی است. برای مقایسه، سالمونلا به اسید معده حساس است و دوز عفونی آن در حدود $10^5$ تا $10^8$ و برای تیفی $10^3$ تا $10^5$ ارگانیسم برآورد می‌شود. کاهش اسید معده (مصرف مهارکننده‌های پمپ پروتون، گاسترکتومی یا آکلریدری) دوز لازم برای سالمونلا را به‌شدت کم می‌کند، اما شیگلا بدون این کمک هم از سد معده می‌گذرد. انتقال شیگلا مدفوعی–دهانی و بر پایه قانون 4Fs است.\nرد سایر گزینه‌ها:\nب) «سالمونلا تیفی» — سالمونلا تیفی حساس به اسید معده است و برای ابتلا به دوز بالاتری نیاز دارد؛ کاهش اسید معده با PPI یا گاسترکتومی فرد را مستعدتر می‌کند.\nج) «یرسینیا انتروکولیتیکا» — یرسینیا انتروکولیتیکا سرما‌دوست است و در یخچال بقا می‌یابد، اما دوز عفونی آن در حد شیگلا نیست و معمولاً شمار بیشتری از باکتری نیاز دارد.\nد) «کمپیلوباکتر ژژونی» — کمپیلوباکتر ژژونی دوز عفونی نسبتاً پایین دارد، اما از شیگلا بالاتر است و مقاومت اسیدی آن به اندازه شیگلا نیست.",
+    "rationaleEn": "Correct: A (S. dysenteriae). Shigella has an exceptionally low infective dose (10–100 organisms) because it tolerates gastric acid and bile salts. Salmonella Typhi is acid-sensitive and needs a much higher dose, which is why gastric acid suppression predisposes to salmonellosis. Yersinia and Campylobacter need higher doses than Shigella."
+  },
+  {
+    "id": "m10-op-4",
+    "source": "olumpaye",
+    "sectionId": "ch10-s1",
+    "stemFa": "برای تشخیص آزمایشگاهی شیگلوزیس کدام‌یک از آزمایش‌های زیر را پیشنهاد می‌کنید؟ (پزشکی اسفند ۹۶ – هشت قطب مشترک)",
+    "stemEn": "Which diagnostic test is recommended for laboratory diagnosis of shigellosis?",
+    "options": [
+      {
+        "fa": "کشت خون (Blood culture)",
+        "en": "Blood culture"
+      },
+      {
+        "fa": "کشت ادرار",
+        "en": "Urine culture"
+      },
+      {
+        "fa": "کشت مدفوع (Stool culture)",
+        "en": "Stool culture"
+      },
+      {
+        "fa": "کشت مغز استخوان",
+        "en": "Bone marrow culture"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «کشت مدفوع (Stool culture)»\nتحلیل علمی: در شیگلوز، کشت مدفوع روش تشخیص قطعی است، زیرا عفونت تقریباً همیشه به مخاط دستگاه گوارش محدود می‌ماند و باکتریمی بسیار نادر است. نمونه ارجح، مدفوع تازه یا تکه‌های موکوس خونی یا سواب رکتال است که باید سریعاً و ترجیحاً در محیط انتقال کری–بلر به آزمایشگاه رسانده شود، چون شیگلا در خارج بدن نسبتاً شکننده است. نمونه روی مک‌کانکی و SS آگار (کلونی بی‌رنگ بدون مرکز سیاه)، HE آگار (آبی–سبز) و XLD (قرمز–صورتی) کشت داده می‌شود. کلونی مشکوک با TSI (الگوی K/A بدون گاز و بدون سولفید هیدروژن)، عدم تحرک و سپس سروتایپینگ O با آنتی‌سرم اختصاصی تأیید می‌شود.\nرد سایر گزینه‌ها:\nالف) «کشت خون (Blood culture)» — کشت خون در شیگلوز کاربردی ندارد؛ باکتریمی به دلیل فاگوسیتوز و کشتن سریع باکتری توسط نوتروفیل‌ها استثنایی است.\nب) «کشت ادرار» — کشت ادرار در شیگلوز جایگاه تشخیصی ندارد و شیگلا در دستگاه ادراری مطرح نمی‌شود.\nد) «کشت مغز استخوان» — کشت مغز استخوان در تب تیفوئید بالاترین حساسیت را دارد، اما در شیگلوز اندیکاسیون ندارد و یافته مثبت مورد انتظار نیست.",
+    "rationaleEn": "Correct: C (stool culture). Shigellosis is diagnosed by stool culture, since bacteremia is exceptional; fresh stool, bloody mucus flecks or a rectal swab in Cary–Blair medium should be transported promptly. Colonies are non-lactose fermenters on MacConkey/SS without a black center, K/A without gas or H2S on TSI, and are confirmed by O serotyping. Blood, urine and bone marrow cultures are not useful in shigellosis."
+  },
+  {
+    "id": "m10-op-5",
+    "source": "olumpaye",
+    "sectionId": "ch10-s1",
+    "stemFa": "در مورد شیگاتوکسین (Shiga toxin) کدام گزینه صحیح است؟ (پزشکی اسفند ۹۶ – هشت قطب مشترک)",
+    "stemEn": "Which statement regarding Shiga toxin is CORRECT?",
+    "options": [
+      {
+        "fa": "با اتصال به واحد ۴۰S ریبوزوم اثر خود را اعمال می‌کند",
+        "en": "Binds 40S ribosomal subunit"
+      },
+      {
+        "fa": "تمام گونه‌های شیگلا قادر به تولید آن می‌باشند",
+        "en": "Produced by all Shigella species"
+      },
+      {
+        "fa": "با فعال کردن آدنیلات سیکلاز اثر خود را اعمال می‌کند",
+        "en": "Activates adenylyl cyclase"
+      },
+      {
+        "fa": "فقط سویه‌های Shigella dysenteriae (تیپ ۱) قادر به تولید آن می‌باشند",
+        "en": "Produced only by S. dysenteriae (type 1)"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «فقط سویه‌های Shigella dysenteriae (تیپ ۱) قادر به تولید آن می‌باشند»\nتحلیل علمی: شیگاتوکسین منحصراً توسط S. dysenteriae تیپ ۱ تولید می‌شود و سایر گونه‌های شیگلا آن را نمی‌سازند. این سم ساختار A–B5 دارد؛ پنج زیرواحد B به گیرنده Gb3 متصل می‌شوند و زیرواحد A پس از ورود، با فعالیت N-گلیکوزیدازی یک آدنین از 28S rRNA در زیرواحد 60S ریبوزوم را برمی‌دارد و سنتز پروتئین را متوقف می‌کند. پیامد بالینی این مکانیسم کولیت خونریزی‌دهنده، سندرم همولیتیک اورمیک و تظاهرات عصبی است. در برابر آن، انتروتوکسین‌های شیگلا (ShET-1 و ShET-2) فاز اسهال آبکی را توضیح می‌دهند.\nرد سایر گزینه‌ها:\nالف) «با اتصال به واحد ۴۰S ریبوزوم اثر خود را اعمال می‌کند» — هدف ریبوزومی شیگاتوکسین 28S rRNA در زیرواحد 60S است، نه زیرواحد 40S؛ اتصال اولیه نیز به گیرنده سطحی Gb3 است.\nب) «تمام گونه‌های شیگلا قادر به تولید آن می‌باشند» — تنها S. dysenteriae تیپ ۱ مولد شیگاتوکسین است و سایر گونه‌های شیگلا آن را تولید نمی‌کنند؛ گونه‌های دیگر اسهال خونی را عمدتاً با تهاجم مخاطی می‌سازند.\nج) «با فعال کردن آدنیلات سیکلاز اثر خود را اعمال می‌کند» — فعال‌سازی آدنیلات سیکلاز مکانیسم انتروتوکسین‌هایی مانند LT اشریشیاکلای و سم وبا است که cAMP را بالا می‌برند؛ شیگاتوکسین یک N-گلیکوزیداز است و آدنیلات سیکلاز را فعال نمی‌کند.",
+    "rationaleEn": "Correct: D. Shiga toxin is produced only by S. dysenteriae type 1. It is an A–B5 toxin that binds Gb3 and depurinates 28S rRNA of the 60S subunit, blocking protein synthesis and causing hemorrhagic colitis, HUS and neurologic signs. It does not act on the 40S subunit, is not made by all Shigella species, and does not activate adenylate cyclase."
+  },
+  {
+    "id": "m10-op-6",
+    "source": "olumpaye",
+    "sectionId": "ch10-s1",
+    "stemFa": "تمام عفونت‌های باکتریایی ذیل زئونوز هستند، به‌جز: (پزشکی شهریور ۹۷ – قطب مشهد)",
+    "stemEn": "All of the following bacterial infections are zoonoses, EXCEPT:",
+    "options": [
+      {
+        "fa": "طاعون (Plague)",
+        "en": "Plague"
+      },
+      {
+        "fa": "شیگلوز (Shigellosis)",
+        "en": "Shigellosis"
+      },
+      {
+        "fa": "تب مالت",
+        "en": "Brucellosis"
+      },
+      {
+        "fa": "سالمونلوز غیرتیفوئیدی",
+        "en": "Non-typhoidal salmonellosis"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «شیگلوز (Shigellosis)»\nتحلیل علمی: زئونوز به بیماری‌ای گفته می‌شود که به‌طور طبیعی از حیوان مهره‌دار به انسان منتقل شود و مخزن آن حیوان باشد. طاعون با مخزن جوندگان و ناقل کک، تب مالت با مخزن گوسفند، بز و گاو، و سالمونلوز غیرتیفوئیدی با مخازن گسترده پرندگان، خزندگان و پستانداران در این دسته قرار می‌گیرند. در مقابل، مخزن شیگلا منحصراً انسان است و هیچ مخزن حیوانی شناخته‌شده‌ای ندارد؛ بنابراین شیگلوز زئونوز نیست و بروز هر مورد نشانه وجود منبع انسانی (بیمار حاد، عفونت تحت بالینی یا ناقل) است.\nرد سایر گزینه‌ها:\nالف) «طاعون (Plague)» — طاعون نمونه زئونوز است؛ یرسینیا پستیس در جوندگان وحشی و شهری و کک موش چرخه دارد و انسان تصادفاً مبتلا می‌شود.\nج) «تب مالت» — تب مالت زئونوز با مخزن نشخوارکنندگان (بز، گوسفند، گاو) و انتقال از شیر غیرپاستوریزه یا تماس شغلی است.\nد) «سالمونلوز غیرتیفوئیدی» — سالمونلوز غیرتیفوئیدی زئونوز با مخازن وسیع حیوانی شامل مرغ، تخم‌مرغ، گوشت، خزندگان و حیوانات خانگی است.",
+    "rationaleEn": "Correct: B (shigellosis). Zoonoses have an animal reservoir; plague (rodents/fleas), brucellosis (ruminants) and non-typhoidal salmonellosis (poultry, reptiles and other animals) are zoonoses. Shigella has an exclusively human reservoir and is therefore not a zoonosis."
+  },
+  {
+    "id": "m10-op-7",
+    "source": "olumpaye",
+    "sectionId": "ch10-s1",
+    "stemFa": "مخزن کدام باکتری زیر صرفاً انسان است؟ (پزشکی کلاسیک و دندانپزشکی شهریور ۹۸ – قطب شیراز)",
+    "stemEn": "Which bacterium has an exclusively human reservoir?",
+    "options": [
+      {
+        "fa": "اشرشیاکلای",
+        "en": "E. coli"
+      },
+      {
+        "fa": "سالمونلا (سالمونلوز غیرتیفوئیدی)",
+        "en": "Salmonella (general)"
+      },
+      {
+        "fa": "شیگلا (Shigella)",
+        "en": "Shigella"
+      },
+      {
+        "fa": "لیستریا",
+        "en": "Listeria"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «شیگلا (Shigella)»\nتحلیل علمی: مخزن طبیعی شیگلا صرفاً انسان است و هیچ مخزن حیوانی یا محیطی پایدار برای آن شناخته نشده است؛ به همین علت کنترل آن بر بهسازی آب و غذا، ایزوله بیمار، شناسایی و درمان ناقلین استوار است. میان گزینه‌های حاضر، شیگلا تنها جنس با مخزن منحصراً انسانی است. سالمونلاهای تیفوئیدی نیز مخزن انسانی دارند، اما گزینه حاضر از سالمونلای غیرتیفوئیدی سخن می‌گوید که مخازن حیوانی گسترده دارد. انتقال شیگلا مدفوعی–دهانی و با دوز عفونی بسیار پایین است.\nرد سایر گزینه‌ها:\nالف) «اشرشیاکلای» — اشریشیاکلای بخشی از فلور طبیعی روده انسان است، اما سویه‌های آن در حیوانات نیز یافت می‌شوند و مخزن آن صرفاً انسان نیست.\nب) «سالمونلا (سالمونلوز غیرتیفوئیدی)» — سالمونلای غیرتیفوئیدی مخازن حیوانی گسترده‌ای در مرغ، تخم‌مرغ، گوشت، خزندگان و حیوانات خانگی دارد و زئونوز است.\nد) «لیستریا» — لیستریا مخزن محیطی و طیف وسیعی از حیوانات دارد و انتقال عمدتاً از راه غذاهای آلوده (لبنیات غیرپاستوریزه و گوشت سرد) رخ می‌دهد.",
+    "rationaleEn": "Correct: C (Shigella). Shigella has an exclusively human reservoir, which is why control relies on sanitation, isolation and treatment of carriers. E. coli, non-typhoidal Salmonella and Listeria all have non-human reservoirs; non-typhoidal Salmonella is a zoonosis transmitted from poultry, eggs, reptiles and pets."
+  },
+  {
+    "id": "m10-op-8",
+    "source": "olumpaye",
+    "sectionId": "ch10-s2",
+    "stemFa": "کدام‌یک از گزینه‌های زیر در مورد بیماری تیفوئید (حصبه) نادرست است؟ (پزشکی اسفند ۹۳ – قطب کرمان)",
+    "stemEn": "Which statement about typhoid fever is FALSE?",
+    "options": [
+      {
+        "fa": "یکی از عوامل ویرولانس آن آنتی‌ژن Vi است",
+        "en": "Vi antigen is a virulence factor"
+      },
+      {
+        "fa": "سوراخ شدن روده (پرفوراسیون) از عواقب آن می‌تواند باشد",
+        "en": "Intestinal perforation can occur"
+      },
+      {
+        "fa": "آزمایش ویدال در هفته اول عفونت مثبت است",
+        "en": "Widal test is positive in the first week"
+      },
+      {
+        "fa": "احتمال مثبت شدن کشت خون در هفته اول بیماری زیاد است",
+        "en": "Blood culture is frequently positive in week 1"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «آزمایش ویدال در هفته اول عفونت مثبت است»\nتحلیل علمی: این گزاره نادرست است و پاسخ سؤال محسوب می‌شود، زیرا در هفته اول تب تیفوئید آنتی‌بادی اختصاصی کافی ساخته نشده و تست ویدال معمولاً منفی یا غیرقابل استناد است؛ تیتر ویدال از هفته دوم تا سوم افزایش می‌یابد. در هفته اول، کشت خون استاندارد طلایی است و در ۸۰ تا ۹۰ درصد موارد مثبت می‌شود، در حالی که کشت مغز استخوان حتی پس از شروع آنتی‌بیوتیک بالاترین حساسیت را دارد. آنتی‌ژن Vi یک کپسول ضد فاگوسیتی با نقش در ویرولانس تیفی است و پرفوراسیون روده از عوارض هفته سوم به شمار می‌رود. لذا تنها گزاره نادرست درباره تیفوئید، مثبت بودن ویدال در هفته اول است.\nرد سایر گزینه‌ها:\nالف) «یکی از عوامل ویرولانس آن آنتی‌ژن Vi است» — این گزاره درست است و پاسخ سؤال نیست؛ کپسول پلی‌ساکاریدی Vi از شناسایی TLR-4 و نوتروفیل‌ها می‌گریزد و از عوامل ویرولانس مهم سالمونلا تیفی است.\nب) «سوراخ شدن روده (پرفوراسیون) از عواقب آن می‌تواند باشد» — این گزاره درست است؛ نکروز زخم‌های پلاک پیر در هفته سوم می‌تواند به پرفوراسیون روده و پریتونیت بینجامد.\nد) «احتمال مثبت شدن کشت خون در هفته اول بیماری زیاد است» — این گزاره درست است؛ کشت خون در هفته اول حصبه با حساسیت بالا مثبت می‌شود، برخلاف تست ویدال.",
+    "rationaleEn": "Correct: C, the false statement. The Widal test is usually negative or unreliable in the first week of typhoid fever; antibodies rise during weeks 2–3. Blood culture is positive in 80–90% during week 1, Vi antigen is a virulence factor, and intestinal perforation is a third-week complication."
+  },
+  {
+    "id": "m10-op-9",
+    "source": "olumpaye",
+    "sectionId": "ch10-s2",
+    "stemFa": "بیماری‌زایی کدام‌یک از باکتری‌های زیر مختص انسان است؟ (پزشکی شهریور ۹۴ – قطب شیراز؛ شهریور ۹۳ – تبریز؛ دندانپزشکی شهریور ۹۶)",
+    "stemEn": "Pathogenicity of which bacterium is restricted to humans?",
+    "options": [
+      {
+        "fa": "باسیلوس آنتراسیس",
+        "en": "Bacillus anthracis"
+      },
+      {
+        "fa": "یرسینیا پستیس",
+        "en": "Yersinia pestis"
+      },
+      {
+        "fa": "بروسلا ملی‌تنسیس",
+        "en": "Brucella melitensis"
+      },
+      {
+        "fa": "سالمونلا تیفی (Salmonella typhi)",
+        "en": "Salmonella typhi"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «سالمونلا تیفی (Salmonella typhi)»\nتحلیل علمی: سالمونلا تیفی از نظر اپیدمیولوژیک منحصراً انسان را آلوده می‌کند و مخزن آن بیماران حاد و ناقلین مزمن (به‌ویژه ناقلین کیسه صفرا) هستند؛ هیچ مخزن حیوانی برای آن شناخته نشده و ابتلا نشانه آلودگی آب یا غذا با مدفوع انسان است. سایر گزینه‌ها به‌طور طبیعی حیوانات را آلوده می‌کنند و انتقال آن‌ها به انسان از الگوی زئونوز پیروی می‌کند. این تفاوت برای کنترل حصبه اهمیت کلیدی دارد، چون ریشه‌کنی ناقلین انسانی و بهداشت آب و غذا محور پیشگیری است.\nرد سایر گزینه‌ها:\nالف) «باسیلوس آنتراسیس» — باسیلوس آنتراسیس بیماری‌زایی محدود به انسان ندارد؛ اسپور آن در خاک پایدار است و دام (گاو، گوسفند، بز) مخزن اصلی است.\nب) «یرسینیا پستیس» — یرسینیا پستیس زئونوز با مخزن جوندگان و ناقل کک است و انسان میزبان تصادفی محسوب می‌شود.\nج) «بروسلا ملی‌تنسیس» — بروسلا ملی‌تنسیس زئونوز است و مخزن طبیعی آن گوسفند و بز (و گاو و خوک برای گونه‌های دیگر) است.",
+    "rationaleEn": "Correct: D (Salmonella typhi). S. Typhi is an exclusively human pathogen with patients and chronic carriers as its reservoir. B. anthracis, Y. pestis and B. melitensis naturally infect animals and reach humans as zoonoses."
+  },
+  {
+    "id": "m10-op-10",
+    "source": "olumpaye",
+    "sectionId": "ch10-s2",
+    "stemFa": "باکتریمی مرتبط با عفونت گوارشی به احتمال زیاد توسط کدام‌یک از موارد زیر رخ می‌دهد؟ (دندانپزشکی اسفند ۹۴ – قطب آزاد؛ دی ۹۹ – کشوری)",
+    "stemEn": "Bacteremia associated with gastrointestinal infection is most likely caused by:",
+    "options": [
+      {
+        "fa": "سالمونلا تیفی (Salmonella typhi)",
+        "en": "Salmonella typhi"
+      },
+      {
+        "fa": "کمپیلوباکتر ژژونی",
+        "en": "Campylobacter jejuni"
+      },
+      {
+        "fa": "ویبریو کلرا",
+        "en": "Vibrio cholerae"
+      },
+      {
+        "fa": "شیگلا بویدی",
+        "en": "Shigella boydii"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «سالمونلا تیفی (Salmonella typhi)»\nتحلیل علمی: باکتریمی همراه با عفونت گوارشی الگوی کلاسیک تب روده‌ای است: سالمونلا تیفی پس از عبور از سلول‌های M به گره‌های لنفاوی مزانتریک، مجرای توراسیک و جریان خون (باکتریمی اولیه) وارد می‌شود و در کبد، طحال، مغز استخوان و کیسه صفرا مستقر می‌شود. سپس باکتریمی ثانویه و بازگشت از طریق صفرا به روده رخ می‌دهد و کشت خون در هفته اول حصبه در ۸۰ تا ۹۰ درصد موارد مثبت است. تب، لکوپنی و برادیکاردی نسبی همراه این مرحله دیده می‌شوند. در مقابل، بیشتر انتروپاتوژن‌های دیگر عفونت موضعی مخاطی ایجاد می‌کنند و وارد خون نمی‌شوند.\nرد سایر گزینه‌ها:\nب) «کمپیلوباکتر ژژونی» — کمپیلوباکتر ژژونی عمدتاً ایلئوکولیت التهابی می‌دهد و باکتریمی در آن نادر است، مگر در بیماران نقص ایمنی.\nج) «ویبریو کلرا» — ویبریو کلرا غیرتهاجمی است و با توکسین وبا (افزایش cAMP) اسهال ترشحی حجیم ایجاد می‌کند، بدون ورود به خون.\nد) «شیگلا بویدی» — شیگلا بویدی به مخاط کولون محدود می‌ماند و باکتریمی در آن بسیار نادر است.",
+    "rationaleEn": "Correct: A (S. Typhi). S. Typhi invades through M cells, disseminates via lymphatics and blood to the reticuloendothelial system, and causes bacteremia in the first week, when blood cultures are positive in 80–90%. Campylobacter, Vibrio cholerae and Shigella usually stay localized and rarely cause bacteremia."
+  },
+  {
+    "id": "m10-op-11",
+    "source": "olumpaye",
+    "sectionId": "ch10-s2",
+    "stemFa": "کدام باکتری از عوامل مهم استئومیلیت در کودکان مبتلا به کم‌خونی داسی‌شکل (Sickle Cell Anemia) است؟ (دندانپزشکی شهریور ۹۴ – قطب تبریز)",
+    "stemEn": "Which bacterium is an important cause of osteomyelitis in children with sickle cell anemia?",
+    "options": [
+      {
+        "fa": "هلیکوباکتر",
+        "en": "Helicobacter"
+      },
+      {
+        "fa": "پاستورلا",
+        "en": "Pasteurella"
+      },
+      {
+        "fa": "پلزیوموناس",
+        "en": "Plesiomonas"
+      },
+      {
+        "fa": "سالمونلا (Salmonella)",
+        "en": "Salmonella"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «سالمونلا (Salmonella)»\nتحلیل علمی: در کودکان و بیماران مبتلا به کم‌خونی داسی‌شکل، آسپلنی عملکردی و انفارکت‌های استخوانی آن‌ها را مستعد استئومیلیت می‌کند و سالمونلا شایع‌ترین عامل این عفونت است. پس از ورود خوراکی، باکتری می‌تواند به جریان خون منتقل شود و به‌صورت کانونی در استخوان، ریه، مننژ یا جدار آنوریسم مستقر شود؛ کشت خون و کشت ضایعه استخوانی، و در صورت لزوم نمونه مغز استخوان، برای جداسازی عامل لازم است. درمان آنتی‌بیوتیکی داخل وریدی بر اساس آنتی‌بیوگرام و در صورت نیاز تخلیه جراحی انجام می‌شود.\nرد سایر گزینه‌ها:\nالف) «هلیکوباکتر» — هلیکوباکتر عامل گاستریت و اولسر پپتیک است و در استئومیلیت کودکان داسی شکل نقشی ندارد.\nب) «پاستورلا» — پاستورلا بیشتر عفونت زخم گزش حیوانی و در موارد نادر استئومیلیت می‌دهد، اما عامل شایع این بیماران نیست.\nج) «پلزیوموناس» — پلزیوموناس عامل گاستروانتریت و در موارد نادر عفونت خارج روده‌ای است و با این سناریو مطابقت ندارد.",
+    "rationaleEn": "Correct: D (Salmonella). Children with sickle cell anemia are prone to Salmonella osteomyelitis because of functional asplenia and bone infarcts. Salmonella can seed bone hematogenously after oral infection, and blood or lesion cultures are needed. H. pylori, Pasteurella and Plesiomonas do not fit this presentation."
+  },
+  {
+    "id": "m10-op-12",
+    "source": "olumpaye",
+    "sectionId": "ch10-s2",
+    "stemFa": "افزایش تیتر آنتی‌بادی علیه آنتی‌ژن Vi سالمونلا تیفی نشان‌دهنده کدام‌یک از مراحل بیماری است؟ (دندانپزشکی شهریور ۹۵ – قطب همدان)",
+    "stemEn": "Elevated antibody titer against the Vi antigen of S. typhi indicates which state?",
+    "options": [
+      {
+        "fa": "عفونت حاد",
+        "en": "Acute infection"
+      },
+      {
+        "fa": "حامل (Carrier)",
+        "en": "Chronic carrier state"
+      },
+      {
+        "fa": "دوره نقاهت اولیه",
+        "en": "Early convalescence"
+      },
+      {
+        "fa": "واکسیناسیون غیرموثر",
+        "en": "Ineffective vaccination"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «حامل (Carrier)»\nتحلیل علمی: آنتی‌بادی ضد آنتی‌ژن Vi در ناقلین مزمن سالمونلا تیفی، که باکتری را در کیسه صفرا (اغلب روی سنگ‌های صفراوی و در قالب بیوفیلم) نگه می‌دارند، افزایش می‌یابد؛ بنابراین تیتر بالا شاخص غربالگری مهمی برای شناسایی این ناقلین است. حدود ۳ درصد بازماندگان حصبه ناقل دائمی بدون علامت می‌شوند و نمونه تاریخی آن ماری حصبه است. این ناقلین می‌توانند به‌طور متناوب باکتری را به مدفوع دفع کرده و منبع اپیدمی‌های غذایی باشند؛ در موارد مقاوم یا وجود سنگ صفراوی، کوله‌سیستکتومی برای ریشه‌کنی لازم است.\nرد سایر گزینه‌ها:\nالف) «عفونت حاد» — در عفونت حاد، کشت خون و آنتی‌بادی‌های ضد O و H مطرح‌اند؛ Vi به‌تنهایی نشانگر عفونت حاد نیست.\nج) «دوره نقاهت اولیه» — در دوره نقاهت اولیه، آنتی‌بادی‌ها به‌تدریج کاهش می‌یابند و افزایش پایدار ضد Vi تفسیر نمی‌شود.\nد) «واکسیناسیون غیرموثر» — واکسن Vi عمداً آنتی‌بادی ضد Vi ایجاد می‌کند؛ تیتر بالا به‌تنهایی نه نشانه بی‌اثر بودن واکسن است و نه مرحله بیماری، بلکه باید در بافتار بالینی به ناقلین مزمن تفسیر شود.",
+    "rationaleEn": "Correct: B (carrier state). Persistent high anti-Vi titers are a screening marker for chronic S. Typhi carriers, who harbor the organism in the gallbladder, often on gallstones. About 3% of typhoid survivors become permanent carriers. In acute infection O and H antibodies and blood cultures are relevant, and a Vi vaccine itself induces anti-Vi antibodies, so a single titer must be interpreted clinically."
+  },
+  {
+    "id": "m10-op-13",
+    "source": "olumpaye",
+    "sectionId": "ch10-s2",
+    "stemFa": "آزمایش کشت خون را برای جداسازی عامل عفونت در کدام بیماری زیر توصیه می‌کنید و کدام بیماری بیشترین احتمال تبدیل به حامل مزمن بدون علامت را دارد؟ (پزشکی ریفرم شهریور ۹۸ – قطب تبریز و مشهد)",
+    "stemEn": "Blood culture is recommended for isolation, and asymptomatic chronic carriage most commonly follows which disease?",
+    "options": [
+      {
+        "fa": "شیگلوز",
+        "en": "Shigellosis"
+      },
+      {
+        "fa": "پرتوسیس",
+        "en": "Pertussis"
+      },
+      {
+        "fa": "دیفتری",
+        "en": "Diphtheria"
+      },
+      {
+        "fa": "تیفوئید (Typhoid fever)",
+        "en": "Typhoid fever"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «تیفوئید (Typhoid fever)»\nتحلیل علمی: در تب تیفوئید، سالمونلا تیفی در هفته اول وارد خون می‌شود و کشت خون با حساسیت ۸۰ تا ۹۰ درصدی روش استاندارد طلایی جداسازی عامل است؛ کشت مغز استخوان حتی پس از مصرف آنتی‌بیوتیک حساسیت بالاتری دارد. این بیماری همچنین بیشترین احتمال تبدیل به حامل مزمن بدون علامت را دارد: حدود ۳ درصد بازماندگان به ناقل دائمی کیسه صفرا تبدیل می‌شوند که با آنتی‌بادی ضد Vi قابل غربالگری است. در مقابل، شیگلوز، پرتوسیس و دیفتری با کشت مدفوع، PCR سواب نازوفارنکس و کشت گلو تشخیص داده می‌شوند.\nرد سایر گزینه‌ها:\nالف) «شیگلوز» — شیگلوز باکتریمی بسیار نادر دارد و تشخیص آن با کشت مدفوع است؛ ناقل مزمن کیسه صفرا هم ندارد.\nب) «پرتوسیس» — پرتوسیس ناشی از بوردتلا پرتوسیس است و تشخیص آن با PCR یا کشت سواب نازوفارنکس انجام می‌شود، نه کشت خون.\nج) «دیفتری» — دیفتری ناشی از کورینه‌باکتریوم دیفتریه است و با کشت سواب گلو و بررسی سم تومسن تشخیص داده می‌شود؛ حامل مزمن صفراوی ندارد.",
+    "rationaleEn": "Correct: D (typhoid fever). S. Typhi bacteremia in week 1 makes blood culture the gold standard (80–90% sensitivity), and about 3% of survivors become asymptomatic chronic gallbladder carriers, detectable by anti-Vi antibodies. Shigellosis, pertussis and diphtheria are diagnosed by stool culture, nasopharyngeal PCR/culture and throat culture, respectively."
+  },
+  {
+    "id": "m10-op-14",
+    "source": "olumpaye",
+    "sectionId": "ch10-s4",
+    "stemFa": "همگی از عوامل ایجادکننده پنومونی غیرایتیپیک (Atypical pneumonia) هستند، به‌جز: (پزشکی شهریور ۹۵ – قطب تبریز)",
+    "stemEn": "All of the following cause atypical pneumonia, EXCEPT:",
+    "options": [
+      {
+        "fa": "لژیونلا پنوموفیلا",
+        "en": "Legionella pneumophila"
+      },
+      {
+        "fa": "مایکوپلاسما پنومونیه",
+        "en": "Mycoplasma pneumoniae"
+      },
+      {
+        "fa": "کلبسیلا پنومونیه (Klebsiella pneumoniae)",
+        "en": "Klebsiella pneumoniae"
+      },
+      {
+        "fa": "کلامیدیا پنومونیه",
+        "en": "Chlamydia pneumoniae"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «کلبسیلا پنومونیه (Klebsiella pneumoniae)»\nتحلیل علمی: پنومونی آتیپیک تابلویی است که در آن نمای گرافی برخلاف پنومونی لوبار تیپیک، منتشر یا بینابینی است و کلبسیلا در آن قرار نمی‌گیرد؛ کلبسیلا پنومونی لوبار تیپیک با تراکم و نکروز خونریزی‌دهنده می‌سازد. دو نشانه کلاسیک آن خلط غلیظ خونی موکوئیدی شبیه ژله مویز و علامت برجستگی شقاق است و به‌طور کلاسیک در الکلی‌ها، دیابتی‌ها و بیماران ونتیلاتوری (VAP) رخ می‌دهد. لژیونلا، مایکوپلاسما و کلامیدیا پنومونیه از عوامل کلاسیک آتیپیک محسوب می‌شوند.\nرد سایر گزینه‌ها:\nالف) «لژیونلا پنوموفیلا» — لژیونلا پنوموفیلا پنومونی آتیپیک ایجاد می‌کند، اغلب با هیپوناترمی، علائم گوارشی و عصبی و آنتی‌ژن ادراری مثبت.\nب) «مایکوپلاسما پنومونیه» — مایکوپلاسما پنومونیه فاقد دیواره سلولی است، به بتالاکتام‌ها مقاوم است و پنومونی آتیپیک (walking pneumonia) با آگلوتینین سرد می‌سازد.\nد) «کلامیدیا پنومونیه» — کلامیدیا پنومونیه از عوامل شناخته‌شده پنومونی آتیپیک است و در الگوی آتیپیک قرار می‌گیرد.",
+    "rationaleEn": "Correct: C (K. pneumoniae). Atypical pneumonia (Legionella, Mycoplasma, Chlamydia pneumoniae) lacks lobar consolidation, whereas Klebsiella causes typical necrotizing lobar pneumonia with currant-jelly sputum and a bulging fissure, especially in alcoholics, diabetics and ventilated patients."
+  },
+  {
+    "id": "m10-op-15",
+    "source": "olumpaye",
+    "sectionId": "ch10-s2",
+    "stemFa": "کلیه موارد زیر در ایجاد عفونت‌های بیمارستانی نقش دارند، به‌جز: (دندانپزشکی اردیبهشت ۹۷ – میان‌دوره کشوری)",
+    "stemEn": "All of the following are important causes of nosocomial infections, EXCEPT:",
+    "options": [
+      {
+        "fa": "کلبسیلا پنومونیه",
+        "en": "Klebsiella pneumoniae"
+      },
+      {
+        "fa": "انتروکوکوس فکالیس",
+        "en": "Enterococcus faecalis"
+      },
+      {
+        "fa": "سالمونلا تیفی (Salmonella typhi)",
+        "en": "Salmonella typhi"
+      },
+      {
+        "fa": "آسینتوباکتر بومانی",
+        "en": "Acinetobacter baumannii"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «سالمونلا تیفی (Salmonella typhi)»\nتحلیل علمی: عفونت‌های بیمارستانی از فلور فرصت‌طلب بیمارستان و تجهیزات آلوده منشأ می‌گیرند و کلبسیلا، انتروکوک و آسینتوباکتر از عوامل کلیدی آن‌اند. سالمونلا تیفی، با آنکه در محیط بیمارستان هم می‌تواند منتقل شود، به‌طور نمونه یک عفونت اکتسابی جامعه است که از آب و غذای آلوده با مدفوع انسانی بروز می‌کند و با تب روده‌ای و باکتریمی، نه با الگوی عفونت فرصت‌طلب بیمارستانی، شناخته می‌شود. بنابراین از میان گزینه‌ها، تنها تیفی عامل اصلی عفونت‌های بیمارستانی نیست.\nرد سایر گزینه‌ها:\nالف) «کلبسیلا پنومونیه» — کلبسیلا پنومونیه سوپرباگ بیمارستانی با ESBL و کارباپنماز (KPC/NDM) است و VAP، عفونت ادراری مرتبط با سوند و باکتریمی بیمارستانی می‌دهد.\nب) «انتروکوکوس فکالیس» — انتروکوکوس فکالیس عامل مهم عفونت ادراری، زخم و باکتریمی بیمارستانی و مقاوم به وانکومایسین (VRE) است.\nد) «آسینتوباکتر بومانی» — آسینتوباکتر بومانی از عوامل اصلی پنومونی مرتبط با ونتیلاتور و عفونت در ICU با مقاومت چنددارویی است.",
+    "rationaleEn": "Correct: C (S. Typhi). Klebsiella pneumoniae, E. faecalis and A. baumannii are leading nosocomial opportunists (ESBL/KPC, VRE, ICU MDR). S. Typhi is classically a community-acquired, food- and waterborne enteric fever pathogen rather than a hospital opportunist."
+  },
+  {
+    "id": "m10-op-16",
+    "source": "olumpaye",
+    "sectionId": "ch10-s3",
+    "stemFa": "تمام باکتری‌های زیر علامتی شبیه آپاندیسیت (آپاندیسیت کاذب) ایجاد می‌کنند، به‌جز: (پزشکی اسفند ۹۶ – قطب مشهد)",
+    "stemEn": "All of the following cause pseudoappendicitis, EXCEPT:",
+    "options": [
+      {
+        "fa": "یرسینیا انتروکولیتیکا",
+        "en": "Yersinia enterocolitica"
+      },
+      {
+        "fa": "یرسینیا پسودوتوبرکلوزیس",
+        "en": "Yersinia pseudotuberculosis"
+      },
+      {
+        "fa": "کمپیلوباکتر فتوس (Campylobacter fetus)",
+        "en": "Campylobacter fetus"
+      },
+      {
+        "fa": "کمپیلوباکتر ژژونی",
+        "en": "Campylobacter jejuni"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «کمپیلوباکتر فتوس (Campylobacter fetus)»\nتحلیل علمی: آپاندیسیت کاذب به تابلوی درد ربع تحتانی راست شکم با تب و لکوسیتوز گفته می‌شود که در اثر لنفادنیت مزانتریک و ایلئیت انتهایی ایجاد شده و شبیه آپاندیسیت حاد است؛ یرسینیا انتروکولیتیکا، یرسینیا پسودوتوبرکلوزیس و کمپیلوباکتر ژژونی از عوامل شناخته‌شده آن‌اند. کمپیلوباکتر فتوس در مقابل بیشتر عفونت سیستمیک و عروقی در افراد مسن، ایمونوساپرس، نوزادان و زنان باردار ایجاد می‌کند (سقط سپتیک، مننژیت نوزاد، اندوکاردیت و عفونت آنوریسم) و تابلوی آن آپاندیسیت کاذب نیست. بنابراین گزینه ج استثنای درست است.\nرد سایر گزینه‌ها:\nالف) «یرسینیا انتروکولیتیکا» — یرسینیا انتروکولیتیکا با درگیری ایلئوم انتهایی و گره‌های لنفاوی مزانتریک آپاندیسیت کاذب ایجاد می‌کند و روی CIN آگار کلونی چشم گاوی دارد.\nب) «یرسینیا پسودوتوبرکلوزیس» — یرسینیا پسودوتوبرکلوزیس نیز لنفادنیت مزانتریک و ایلئیت انتهایی می‌دهد و تابلوی شبه‌آپاندیسیت ایجاد می‌کند.\nد) «کمپیلوباکتر ژژونی» — کمپیلوباکتر ژژونی با کولیت و ایلئیت می‌تواند آپاندیسیت کاذب بسازد و از عوامل شایع اسهال التهابی است.",
+    "rationaleEn": "Correct: C (C. fetus). Pseudoappendicitis reflects mesenteric lymphadenitis and terminal ileitis, classically caused by Y. enterocolitica, Y. pseudotuberculosis and C. jejuni. C. fetus instead causes systemic and vascular infections, septic abortion, neonatal meningitis and endocarditis in older or immunocompromised patients, so it is the exception."
+  },
+  {
+    "id": "m10-op-17",
+    "source": "olumpaye",
+    "sectionId": "ch10-s5",
+    "stemFa": "کدام‌یک از ویژگی‌های زیر در Proteus mirabilis موجب قلیایی شدن ادرار و تشکیل سنگ‌های استروویت می‌شود؟ (علوم پایه – مکانیسم سنگ ادراری پروتئوس)",
+    "stemEn": "Which feature of Proteus mirabilis alkalinizes urine and promotes struvite stone formation?",
+    "options": [
+      {
+        "fa": "تخمیر سریع لاکتوز و تولید اسید",
+        "en": "Rapid lactose fermentation"
+      },
+      {
+        "fa": "تولید آنزیم اوره‌آز قوی و آزادسازی آمونیاک و $CO_2$",
+        "en": "Potent urease hydrolyzing urea to ammonia and $CO_2$"
+      },
+      {
+        "fa": "تولید پیگمان قرمز پرودژیوزین",
+        "en": "Prodigiosin pigment"
+      },
+      {
+        "fa": "کپسول موکوئیدی با تست استرینگ مثبت",
+        "en": "Mucoid capsule with positive string test"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «تولید آنزیم اوره‌آز قوی و آزادسازی آمونیاک و $CO_2$»\nتحلیل علمی: پروتئوس میزابیلیس اوره‌آز بسیار قوی دارد و اوره ادرار را با واکنش زیر هیدرولیز می‌کند: $\\text{CO}(\\text{NH}_2)_2 + \\text{H}_2\\text{O} \\rightarrow 2\\text{NH}_3 + \\text{CO}_2$. آمونیاک آزادشده پروتون می‌گیرد و به آمونیوم و هیدروکسید تبدیل می‌شود، ادرار به‌شدت قلیایی ($\\text{pH} > 7.5$) می‌شود و رسوب نمک‌های کم‌محلول رخ می‌دهد: استروویت ($\\text{MgNH}_4\\text{PO}_4 \\cdot 6\\text{H}_2\\text{O}$) و کربنات آپاتیت. محصول آن سنگ‌های شاخ‌گوزنی است که باکتری‌ها در لایه‌های آن پناه می‌گیرند و درمان قطعی نیازمند آنتی‌بیوتیک بر اساس آنتی‌بیوگرام همراه با حذف سنگ است.\nرد سایر گزینه‌ها:\nالف) «تخمیر سریع لاکتوز و تولید اسید» — پروتئوس لاکتوزمنفی است و تولید اسید، ادرار را اسیدی می‌کند نه قلیایی؛ تخمیر سریع لاکتوز ویژگی کلبسیلا و اشریشیاکلای است.\nج) «تولید پیگمان قرمز پرودژیوزین» — تولید پیگمان قرمز پرودژیوزین ویژگی سراشیا مارسسنس است و نقشی در سنگ ادراری ندارد.\nد) «کپسول موکوئیدی با تست استرینگ مثبت» — کپسول موکوئیدی و تست استرینگ مثبت ویژگی کلبسیلا پنومونیه است؛ کپسول در تشکیل سنگ استروویت نقشی ندارد.",
+    "rationaleEn": "Correct: B (strong urease). Proteus hydrolyzes urea to ammonia and CO2; ammonia raises urinary pH above 7.5, precipitating struvite and carbonate apatite, leading to staghorn calculi that protect bacteria and require antimicrobials plus stone removal. Proteus is lactose-negative, does not make prodigiosin, and its stone formation is not mediated by a mucoid capsule."
+  },
+  {
+    "id": "m10-op-18",
+    "source": "olumpaye",
+    "sectionId": "ch10-s4",
+    "stemFa": "کدام باکتری موجب رینیت آتروفیک (آتروفی پیشرونده غشاهای مخاطی بینی) می‌شود، و کدام ویژگی درباره Klebsiella pneumoniae صحیح است؟ (علوم پایه)",
+    "stemEn": "Which bacterium causes atrophic rhinitis (progressive atrophy of the nasal mucosa), and which feature about Klebsiella pneumoniae is correct? (Basic Sciences)",
+    "options": [
+      {
+        "fa": "Klebsiella ozaenae — طی فرآیند بیماری‌زایی وارد سلول میزبان نمی‌شود و عامل شایع مننژیت نیست (برخلاف پنومونی)",
+        "en": "Klebsiella ozaenae — it does not enter host cells during pathogenesis and is not a common cause of meningitis (unlike pneumonia)"
+      },
+      {
+        "fa": "Klebsiella pneumoniae — عامل شایع مننژیت کودکان است",
+        "en": "Klebsiella pneumoniae — it is a common cause of meningitis in children"
+      },
+      {
+        "fa": "Pseudomonas — عامل اصلی رینیت آتروفیک است",
+        "en": "Pseudomonas — it is the main cause of atrophic rhinitis"
+      },
+      {
+        "fa": "Yersinia — وارد سلول میزبان نمی‌شود",
+        "en": "Yersinia — it does not enter host cells"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «Klebsiella ozaenae — طی فرآیند بیماری‌زایی وارد سلول میزبان نمی‌شود و عامل شایع مننژیت نیست (برخلاف پنومونی)»\nتحلیل علمی: رینیت آتروفیک اولیه (اوزنا) با آتروفی پیشرونده مخاط و استخوان بینی، دلمه‌های خشک ضخیم، بوی بسیار متعفن، آنوسمی یا کاکوسمی و گاه خونریزی بینی شناخته می‌شود و کلبسیلا اوزنه عامل کلاسیک آن است. این باکتری خارج سلولی باقی می‌ماند، به‌طور اصلی پاتوژن موضعی مخاط است و از عوامل شایع مننژیت به شمار نمی‌آید. کلبسیلا پنومونیه در مقابل عامل مهم پنومونی لوبار تخریبی با خلط ژله‌ای مویز و برجستگی شقاق در الکلی‌ها، دیابتی‌ها و بیماران ونتیلاتوری است و در نوزادان نیز می‌تواند مننژیت ایجاد کند، اما نه به‌عنوان عامل شایع مننژیت کودکان. درمان اوزنا عمدتاً شست‌وشو، لوبریکاسیون، آنتی‌بیوتیک و گاه جراحی است.\nرد سایر گزینه‌ها:\nب) «Klebsiella pneumoniae — عامل شایع مننژیت کودکان است» — نادرست است؛ مننژیت شایع کودکان عمدتاً از استرپتوکوکوس پنومونیه، نایسریا مننژیتیدیس و هموفیلوس آنفلوانزای تیپ b است و کلبسیلا بیشتر در نوزادان، بیماران بیمارستانی و دارای شنت مطرح است؛ نقش تثبیت‌شده کلبسیلا در پنومونی لوبار است.\nج) «Pseudomonas — عامل اصلی رینیت آتروفیک است» — نادرست است؛ سودوموناس عامل اوتیت خارجی بدخیم، عفونت سوختگی و VAP است و اوزنا توسط کلبسیلا اوزنه ایجاد می‌شود.\nد) «Yersinia — وارد سلول میزبان نمی‌شود» — نادرست است؛ یرسینیاها تهاجمی‌اند و وارد سلول‌های M و ماکروفاژها می‌شوند؛ ضمناً عامل اوزنا هم نیستند.",
+    "rationaleEn": "Correct: A. K. ozaenae causes primary atrophic rhinitis (ozena) with progressive mucosal and bone atrophy, dry crusts and foul odor; it remains extracellular and is not a common cause of meningitis. K. pneumoniae is instead a major cause of necrotizing lobar pneumonia (and neonatal/nosocomial meningitis), but it is not the common cause of childhood meningitis, and Pseudomonas and Yersinia do not explain ozena."
+  },
+  {
+    "id": "m10-op-19",
+    "source": "olumpaye",
+    "sectionId": "ch10-s2",
+    "stemFa": "کدام گزینه درباره تشخیص تب تیفوئید (حصبه) نادرست است؟ (علوم پایه)",
+    "stemEn": "Which option about the diagnosis of typhoid fever is incorrect? (Basic Sciences)",
+    "options": [
+      {
+        "fa": "احتمال مثبت شدن کشت خون در هفته اول بیماری زیاد است",
+        "en": "Blood culture is likely to become positive in the first week of the disease"
+      },
+      {
+        "fa": "سوراخ شدن روده (پرفوراسیون) از عوارض آن است",
+        "en": "Intestinal perforation is among its complications"
+      },
+      {
+        "fa": "افزایش تیتر آنتی‌بادی علیه آنتی‌ژن Vi نشان‌دهنده وضعیت حامل مزمن است",
+        "en": "An elevated antibody titer against the Vi antigen indicates chronic carrier status"
+      },
+      {
+        "fa": "آزمایش ویدال (Widal) در هفته اول عفونت مثبت است",
+        "en": "The Widal test is positive in the first week of infection"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «آزمایش ویدال (Widal) در هفته اول عفونت مثبت است»\nتحلیل علمی: این گزاره درباره تشخیص تب تیفوئید نادرست است، زیرا تست ویدال برای پاسخ آنتی‌بادی طراحی شده و در هفته اول عفونت معمولاً منفی یا غیرقابل استناد است؛ افزایش معنی‌دار تیتر از هفته دوم تا سوم رخ می‌دهد و برای اثبات عفونت حاد افزایش چهاربرابری تیتر در دو نمونه با فاصله ۷ تا ۱۰ روز لازم است. در هفته اول، کشت خون با حساسیت ۸۰ تا ۹۰ درصد روش ارجح است و کشت مغز استخوان حساسیت بالاتری حتی پس از آنتی‌بیوتیک دارد. تیتر ضد Vi در پیگیری ناقلین مزمن کاربرد دارد و پرفوراسیون روده از عوارض خطرناک هفته سوم است.\nرد سایر گزینه‌ها:\nالف) «احتمال مثبت شدن کشت خون در هفته اول بیماری زیاد است» — این گزاره درست است و پاسخ سؤال نیست؛ باکتریمی هفته اول پایه حساسیت بالای کشت خون است.\nب) «سوراخ شدن روده (پرفوراسیون) از عوارض آن است» — این گزاره درست است؛ نکروز زخم‌های پلاک پیر می‌تواند در هفته سوم به پرفوراسیون و پریتونیت بینجامد.\nج) «افزایش تیتر آنتی‌بادی علیه آنتی‌ژن Vi نشان‌دهنده وضعیت حامل مزمن است» — این گزاره درست است؛ ناقلین کیسه صفرا اغلب تیتر بالای anti-Vi دارند.",
+    "rationaleEn": "Correct: D, the false statement. Widal is usually negative or unreliable in week 1 and rises in weeks 2–3; paired sera showing a fourfold rise are needed. Blood culture is the preferred week-1 test, bone marrow culture is the most sensitive, anti-Vi indicates chronic carriage, and perforation is a third-week complication."
+  },
+  {
+    "id": "m10-mb-20",
+    "source": "olumpaye",
+    "sectionId": "ch10-s5",
+    "stemFa": "از نمونه ادرار بیماری یک باسیل گرم منفی جدا شده که در سطح محیط آگار خوندار Swarming ایجاد کرده اس ت. احتمالاًً کدام یک از باکتری های زیر عامل عفونت می‌باشند؟ (علوم پایه دندانپزشکی اسفند۹۹ - کشوری)",
+    "stemEn": "A Gram-negative bacillus isolated from a patient's urine shows swarming on the surface of blood agar. Which of the following bacteria is most likely the cause of the infection? (Basic Sciences, Dentistry, Esfand 99 - National)",
+    "options": [
+      {
+        "fa": "اشرشیا کولای",
+        "en": "Escherichia coli"
+      },
+      {
+        "fa": "پروتئوس میرابیلیس",
+        "en": "Proteus mirabilis"
+      },
+      {
+        "fa": "کلبسیلا پنومونیه",
+        "en": "Klebsiella pneumoniae"
+      },
+      {
+        "fa": "سراشیا مارسسنس",
+        "en": "Serratia marcescens"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «پروتئوس میرابیلیس»\nتحلیل علمی: جداسازی باسیل گرم‌منفی از ادرار که روی آگار خوندار حرکت موجی سوارمینگ نشان می‌دهد تقریباً مشخصه پروتئوس است؛ سوارمینگ نتیجه انبوه تاژک‌های پری‌تریکوس و تحرک فوق‌العاده است و به‌جای کلونی‌های مجزا تمام سطح پلیت را با امواج متحدالمرکز می‌پوشاند. پروتئوس لاکتوزمنفی، $\\text{H}_2\\text{S}$ مثبت، PAD مثبت و اوره‌آز بسیار قوی است و با قلیایی کردن ادرار به تشکیل سنگ استروویت شاخ‌گوزنی کمک می‌کند. عفونت ادراری صعودی، باکتریمی و عفونت زخم از تظاهرات آن است و برای مهار سوارمینگ اغلب از CLED یا مک‌کانکی استفاده می‌شود.\nرد سایر گزینه‌ها:\nالف) «اشرشیا کولای» — اشریشیاکلای لاکتوزمثبت است و سوارمینگ ندارد؛ کلونی آن روی بلاد آگار یکنواخت و بدون امواج است.\nج) «کلبسیلا پنومونیه» — کلبسیلا پنومونیه غیرمتحرک است و اصلاً تاژک ندارد؛ کپسول موکوئیدی و تست استرینگ مثبت از ویژگی‌های آن است.\nد) «سراشیا مارسسنس» — سراشیا مارسسنس متحرک است اما سوارمینگ نمی‌دهد، پیگمان قرمز پرودژیوزین تولید می‌کند و DNase، لیپاز و ژلاتیناز مثبت است.",
+    "rationaleEn": "Correct: B (P. mirabilis). Swarming on blood agar from a urinary Gram-negative rod is characteristic of Proteus, which is lactose-negative, H2S-positive and strongly urease-positive, and can cause ascending UTI and struvite stones. E. coli does not swarm, K. pneumoniae is non-motile, and Serratia is motile without swarming."
+  },
+  {
+    "id": "m10-mb-21",
+    "source": "olumpaye",
+    "sectionId": "ch10-s4",
+    "stemFa": "کدام گونه کلبسیلا عامل آتروفی پیشرونده همراه با بوی بد مخاط بینی است؟ (علوم پایه دندانپزشکی خرداد۱۴۰۰ - میان دوره کشوری)",
+    "stemEn": "Which Klebsiella species causes progressive atrophy of the nasal mucosa with foul odor? (Basic Sciences, Dentistry, Khordad 1400 - National midterm)",
+    "options": [
+      {
+        "fa": "K. ozaenae",
+        "en": "K. ozaenae"
+      },
+      {
+        "fa": "K. rhinoscleromatis",
+        "en": "K. rhinoscleromatis"
+      },
+      {
+        "fa": "K. oxytoca",
+        "en": "K. oxytoca"
+      },
+      {
+        "fa": "K. pneumoniae",
+        "en": "K. pneumoniae"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «K. ozaenae»\nتحلیل علمی: کلبسیلا اوزنه (زیرگونه کلبسیلا پنومونیه) عامل اوزنا یا رینیت آتروفیک اولیه است؛ بیماری مزمن پیشرونده مخاط بینی با آتروفی مخاط و استخوان زیرین، گشادی حفره بینی، دلمه‌های خشک و ضخیم، بوی بسیار متعفن و آنوسمی یا کاکوسمی. این عفونت موضعی و خارج سلولی است و درمان آن محافظه‌کارانه (شست‌وشو، لوبریکاسیون و آنتی‌بیوتیک) و گاه جراحی است. از نظر آزمایشگاهی، کلبسیلاها غیرمتحرک، لاکتوزمثبت و دارای کپسول هستند و افتراق گونه‌ها بر پایه تظاهر بالینی و نشانه‌های بیوشیمیایی مانند ایندول انجام می‌شود.\nرد سایر گزینه‌ها:\nب) «K. rhinoscleromatis» — K. rhinoscleromatis عامل رینواسکلروما است؛ گرانولوماتوز مزمن تخریبی بینی با سلول‌های میکولیچ و اجسام راسل و بینی هبرا، نه اوزنای بدبو با آتروفی ساده.\nج) «K. oxytoca» — K. oxytoca ایندول‌مثبت است و بیشتر با عفونت‌های بیمارستانی، عفونت ادراری و کولیت هموراژیک مرتبط است، نه رینیت آتروفیک.\nد) «K. pneumoniae» — K. pneumoniae عامل پنومونی لوبار، عفونت ادراری و آبسه‌های کبدی است؛ رینیت آتروفیک مربوط به زیرگونه اوزنه است.",
+    "rationaleEn": "Correct: A (K. ozaenae). K. ozaenae is the classic agent of primary atrophic rhinitis (ozena): progressive nasal mucosal and bone atrophy with dry crusts, foul odor and anosmia. Treatment is conservative (irrigation, lubrication, antibiotics) and sometimes surgical. K. rhinoscleromatis causes rhinoscleroma, K. oxytoca is an indole-positive nosocomial pathogen, and K. pneumoniae causes pneumonia, UTI and liver abscesses."
+  },
+  {
+    "id": "m10-mb-22",
+    "source": "olumpaye",
+    "sectionId": "ch10-s2",
+    "stemFa": "عامل بیماری حصبه کدام باکتری است؟ (دندانپزشکی اسفند۹۷ - مشترک کشوری)",
+    "stemEn": "Which bacterium causes typhoid fever? (Dentistry, Esfand 97 - National common exam)",
+    "options": [
+      {
+        "fa": "سالمونلا تیفی",
+        "en": "Salmonella Typhi"
+      },
+      {
+        "fa": "سالمونلا پاراتیفی",
+        "en": "Salmonella Paratyphi"
+      },
+      {
+        "fa": "شیگلا سونئی",
+        "en": "Shigella sonnei"
+      },
+      {
+        "fa": "شیگلا فلکستری",
+        "en": "Shigella flexneri"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «سالمونلا تیفی»\nتحلیل علمی: حصبه (تب تیفوئید) توسط سالمونلا تیفی و به شکل خفیف‌تر توسط پاراتیفی A، B و C ایجاد می‌شود؛ S. Typhi با کپسول Vi، سیر چهارهفته‌ای تب نردبانی، برادیکاردی نسبی، لکوپنی و باکتریمی شناخته می‌شود. تشخیص قطعی با کشت خون (هفته اول)، مدفوع (هفته‌های دوم تا چهارم) و مغز استخوان است و ۳ درصد بازماندگان ناقل مزمن کیسه صفرا می‌شوند. واکسن‌های Vi تزریقی و Ty21a خوراکی برای پیشگیری به کار می‌روند.\nرد سایر گزینه‌ها:\nب) «سالمونلا پاراتیفی» — سالمونلا پاراتیفی عامل تب پاراتیفوئید است که تابلویی خفیف‌تر از حصبه می‌دهد و به‌طور دقیق عامل بیماری حصبه محسوب نمی‌شود.\nج) «شیگلا سونئی» — شیگلا سونئی عامل شیگلوز و اسهال خونی باسیلی است، نه حصبه؛ شایع‌ترین گونه شیگلا در کشورهای صنعتی است.\nد) «شیگلا فلکستری» — شیگلا فلکستری نیز عامل شیگلوز است؛ شایع‌ترین گونه شیگلا در کشورهای در حال توسعه است و آرتریت واکنشی HLA-B27 می‌دهد.",
+    "rationaleEn": "Correct: A (S. Typhi). Typhoid fever is caused by S. Typhi, with milder paratyphoid fever caused by S. Paratyphi A, B and C. Diagnosis relies on blood, stool and bone marrow cultures, and about 3% become chronic gallbladder carriers. Shigella sonnei and S. flexneri cause shigellosis, not typhoid."
+  },
+  {
+    "id": "m10-mb-23",
+    "source": "olumpaye",
+    "sectionId": "ch10-s1",
+    "stemFa": "کدام‌یک از باکتری های زیر اگزوتوکسین مشابه شیگلا تولید می‌کند؟ (پزشکی اسفند۹۴ – قطب همدان)",
+    "stemEn": "Which of the following bacteria produces an exotoxin similar to that of Shigella? (Medicine, Esfand 94 - Hamedan region)",
+    "options": [
+      {
+        "fa": "یرسینیا انتروکولیتیکا",
+        "en": "Yersinia enterocolitica"
+      },
+      {
+        "fa": "سالمونلا تایفی",
+        "en": "Salmonella Typhi"
+      },
+      {
+        "fa": "پروتئوس میرابیلیس",
+        "en": "Proteus mirabilis"
+      },
+      {
+        "fa": "اشرشیا کلای",
+        "en": "Escherichia coli"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «اشرشیا کلای»\nتحلیل علمی: سویه‌های مولد شیگا-مانند (STEC/EHEC، به‌ویژه O157:H7) در اشریشیاکلای توکسین‌هایی به نام Stx1 و Stx2 می‌سازند که از نظر ساختار A–B5 و مکانیسم دپوریناسیون 28S rRNA در زیرواحد 60S ریبوزوم، بسیار شبیه شیگاتوکسین هستند؛ Stx1 تقریباً همان سم شیگا است. همین اشتراک توکسینی است که سندرم همولیتیک اورمیک و کولیت خونریزی‌دهنده را در EHEC توجیه می‌کند. بنابراین میان گزینه‌ها، اشریشیاکلای تنها باکتری مولد اگزوتوکسین مشابه شیگلا است.\nرد سایر گزینه‌ها:\nالف) «یرسینیا انتروکولیتیکا» — یرسینیا انتروکولیتیکا انتروتوکسین اختصاصی خود را دارد (Yst شبیه ST)، اما شیگاتوکسین یا توکسین شیگا-مانند تولید نمی‌کند.\nب) «سالمونلا تایفی» — سالمونلا تایفی دارای اندوتوکسین LPS و عوامل تهاجم است، اما اگزوتوکسین مشابه شیگا نمی‌سازد.\nج) «پروتئوس میرابیلیس» — پروتئوس میرابیلیس اوره‌آز قوی، همولیزین و فاکتورهای ادهزین دارد، اما هیچ توکسین شیگا-مانندی تولید نمی‌کند.",
+    "rationaleEn": "Correct: D (E. coli). Shiga toxin-producing E. coli (STEC/EHEC, especially O157:H7) makes Stx1/Stx2, which are A–B5 toxins almost identical to Shiga toxin in structure and 28S rRNA depurination, explaining hemorrhagic colitis and HUS. Y. enterocolitica, S. Typhi and P. mirabilis do not produce Shiga-like toxins."
+  },
+  {
+    "id": "m10-mb-24",
+    "source": "olumpaye",
+    "sectionId": "ch10-s5",
+    "stemFa": "کدام ویژگی پروتئوس ها باعث ایجاد سنگ های ادراری می‌شود؟ (دندانپزشکی اسفند ۹۳ - قطب اهواز)",
+    "stemEn": "Which feature of Proteus causes urinary stones? (Dentistry, Esfand 93 - Ahvaz region)",
+    "options": [
+      {
+        "fa": "تولید اندول",
+        "en": "Indole production"
+      },
+      {
+        "fa": "تخمیر سیترات",
+        "en": "Citrate utilization"
+      },
+      {
+        "fa": "تخ میر لاکتوز",
+        "en": "Lactose fermentation"
+      },
+      {
+        "fa": "تولید اوره آز",
+        "en": "Urease production"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «تولید اوره آز»\nتحلیل علمی: ویژگی پروتئوس که سنگ ادراری می‌سازد، اوره‌آز بسیار قوی آن است؛ هیدرولیز اوره ادرار باعث آزاد شدن آمونیاک و $\\text{CO}_2$ و سپس قلیایی شدن شدید ادرار می‌شود. در محیط قلیایی غنی از آمونیوم، نمک‌های کم‌محلول رسوب می‌کنند و سنگ‌های عفونی استروویت ($\\text{MgNH}_4\\text{PO}_4 \\cdot 6\\text{H}_2\\text{O}$) و کربنات آپاتیت شکل می‌گیرند؛ سنگ‌های شاخ‌گوزنی حاصل این فرآیندند. چون باکتری در لایه‌های سنگ پناه می‌گیرد، درمان نیازمند آنتی‌بیوتیک بر پایه آنتی‌بیوگرام همراه با حذف جراحی سنگ است.\nرد سایر گزینه‌ها:\nالف) «تولید اندول\nب) «تخمیر سیترات» — پروتئوس از نظر مصرف سیترات متغیر است و سیترات نقشی در رسوب استروویت ندارد؛ عامل کلیدی قلیایی شدن ادرار و آمونیوم است.\nج) «تخ میر لاکتوز» — پروتئوس لاکتوزمنفی است؛ تخمیر لاکتوز (ویژگی کلبسیلا و E. coli) اسید تولید می‌کند و ادرار را اسیدی می‌سازد که مانع رسوب استروویت است.",
+    "rationaleEn": "Correct: D (urease production). Proteus urease hydrolyzes urea to ammonia and CO2, alkalinizing urine and precipitating struvite and carbonate apatite staghorn stones. Indole only differentiates species, citrate use is variable and unrelated, and Proteus is lactose-negative."
+  },
+  {
+    "id": "m10-mb-25",
+    "source": "olumpaye",
+    "sectionId": "ch10-s5",
+    "stemFa": "کدام‌یک از باکتری های زیر مقادیر زیادی آنزیم اوره آز تولید می‌کند؟ (علوم پایه پزشکی شهریور۱۴۰۰ - کشوری)",
+    "stemEn": "Which of the following bacteria produces large amounts of urease? (Basic Sciences, Medicine, Shahrivar 1400 - National)",
+    "options": [
+      {
+        "fa": "سالمونلا",
+        "en": "Salmonella"
+      },
+      {
+        "fa": "شیگلا",
+        "en": "Shigella"
+      },
+      {
+        "fa": "کلبسیلا",
+        "en": "Klebsiella"
+      },
+      {
+        "fa": "پروتئوس",
+        "en": "Proteus"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «پروتئوس»\nتحلیل علمی: پروتئوس اوره‌آز بسیار قوی تولید می‌کند و اوره را به‌سرعت به آمونیاک و دی‌اکسیدکربن می‌شکند؛ همین آنزیم است که ادرار را قلیایی کرده و در عفونت ادراری سنگ‌های استروویت و کربنات آپاتیت شاخ‌گوزنی می‌سازد. پروتئوس همچنین متحرک با تاژک‌های پری‌تریکوس، لاکتوزمنفی، $\\text{H}_2\\text{S}$ مثبت و PAD مثبت است و در کشت ادرار با سوارمینگ شناخته می‌شود.\nرد سایر گزینه‌ها:\nالف) «سالمونلا» — سالمونلا اوره‌آز منفی است؛ در TSI الگوی K/A با $\\text{H}_2\\text{S}$ و در تیفی بدون گاز می‌دهد.\nب) «شیگلا» — شیگلا اوره‌آز منفی است؛ غیرمتحرک، لاکتوزمنفی و بدون گاز و $\\text{H}_2\\text{S}$ است.\nج) «کلبسیلا» — کلبسیلا اوره‌آز آهسته و ضعیف دارد، نه مقادیر فراوان؛ ویژگی بارز آن کپسول موکوئیدی و لاکتوزمثبت بودن است.",
+    "rationaleEn": "Correct: D (Proteus). Proteus is strongly urease-positive, and ureolysis alkalinizes urine and causes struvite stones. Salmonella and Shigella are urease-negative, and Klebsiella has only weak, slow urease activity together with a mucoid capsule."
+  },
+  {
+    "id": "m10-mb-26",
+    "source": "olumpaye",
+    "sectionId": "ch10-s1",
+    "stemFa": "اسهال خونی شیگلا ناشی از چیست؟ (پزشکی شهریور۹۳ – قطب شمال)",
+    "stemEn": "What causes bloody diarrhea in Shigella infection? (Medicine, Shahrivar 93 - North region)",
+    "options": [
+      {
+        "fa": "تهاجم باکتری",
+        "en": "Bacterial invasion"
+      },
+      {
+        "fa": "توکسین شیگا",
+        "en": "Shiga toxin"
+      },
+      {
+        "fa": "اوره آز قوی",
+        "en": "Strong urease"
+      },
+      {
+        "fa": "توکسین ST و LT",
+        "en": "ST and LT toxins"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «تهاجم باکتری»\nتحلیل علمی: مکانیسم اصلی اسهال خونی شیگلا تهاجم باکتری به اپیتلیوم کولون و انتهای ایلئوم و پاسخ التهابی شدید است. شیگلا پس از عبور از سلول‌های M و فرار از ماکروفاژ با پیروپتوز، از سطح قاعده‌ای–جانبی وارد انتروسیت می‌شود و با دم اکتینی به سلول‌های مجاور منتقل می‌شود؛ نتیجه آن میکروآبسه، زخم سطحی و غشای کاذب است. بنابراین مدفوع حاوی خون، موکوس و نوتروفیل فراوان است و باکتریمی به‌ندرت دیده می‌شود.\nرد سایر گزینه‌ها:\nب) «توکسین شیگا» — تنها S. dysenteriae تیپ ۱ شیگاتوکسین می‌سازد و نقش آن بیشتر در شدت بیماری، کولیت هموراژیک و HUS است، نه علت اصلی دیسانتری در همه موارد.\nج) «اوره آز قوی» — اوره‌آز قوی از ویژگی‌های پروتئوس است و شیگلا اوره‌آز ندارد.\nد) «توکسین ST و LT» — توکسین‌های ST و LT سموم اسهال‌زای اشریشیاکلای هستند و در شیگلا مطرح نمی‌شوند.",
+    "rationaleEn": "Correct: A (bacterial invasion). Dysentery in shigellosis is primarily due to mucosal invasion of the colon and terminal ileum with severe inflammation. Shiga toxin is limited to S. dysenteriae type 1 and mainly worsens severity (HUS, hemorrhagic colitis). Shigella lacks strong urease and does not produce E. coli ST/LT."
+  },
+  {
+    "id": "m10-mb-27",
+    "source": "olumpaye",
+    "sectionId": "ch10-s2",
+    "stemFa": "شایع ترین تظاهر عفونت سالمونلایی کدام‌یک است؟ (پزشکی شهریور۹۵ - قطب زنجان / پزشکی اسفند93و۹۴ - قطب مشهد)",
+    "stemEn": "What is the most common manifestation of Salmonella infection? (Medicine, Shahrivar 95 - Zanjan region / Medicine, Esfand 93 and 94 - Mashhad region)",
+    "options": [
+      {
+        "fa": "حصبه",
+        "en": "Typhoid fever"
+      },
+      {
+        "fa": "باکتریمی",
+        "en": "Bacteremia"
+      },
+      {
+        "fa": "انتروکولیت",
+        "en": "Enterocolitis"
+      },
+      {
+        "fa": "زخم های پوستی",
+        "en": "Skin ulcers"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «انتروکولیت»\nتحلیل علمی: شایع‌ترین تظاهر عفونت سالمونلایی، گاستروانتریت یا انتروکولیت غیرتیفوئیدی است که عمدتاً توسط سالمونلا تایفی موریوم و انتریتیدیس ایجاد می‌شود. پس از ۸ تا ۴۸ ساعت از مصرف غذای آلوده (به‌ویژه مرغ و تخم‌مرغ نیم‌پز)، تهوع، سردرد، استفراغ، تب خفیف و اسهال التهابی بروز می‌کند. باکتریمی در آن نادر است (۲ تا ۴ درصد) مگر در نقص ایمنی و نوزادان؛ در افراد سالم آنتی‌بیوتیک توصیه نمی‌شود، چون دوره دفع و ناقلیت را طولانی می‌کند.\nرد سایر گزینه‌ها:\nالف) «حصبه» — حصبه فقط توسط سالمونلا تیفی (و پاراتیفی) ایجاد می‌شود و در مقایسه با انتروکولیت غیرتیفوئیدی شیوع کمتری دارد.\nب) «باکتریمی» — باکتریمی تظاهری غیرشایع است (۲ تا ۴ درصد) و بیشتر در بیماران مستعد، داسی شکل یا نوزادان دیده می‌شود.\nد) «زخم های پوستی» — زخم‌های پوستی تظاهر معمول سالمونلوز نیستند؛ ضایعات کانونی در باکتریمی ممکن است رخ دهند، اما شایع‌ترین تظاهر نیستند.",
+    "rationaleEn": "Correct: C (enterocolitis). Non-typhoidal Salmonella most commonly causes gastroenteritis/enterocolitis (S. Typhimurium, S. Enteritidis), which is usually self-limited and should not be treated with antibiotics in healthy hosts. Typhoid fever is limited to S. Typhi/Paratyphi, bacteremia occurs in only 2–4%, and skin ulcers are not a typical manifestation."
+  },
+  {
+    "id": "m10-mb-28",
+    "source": "olumpaye",
+    "sectionId": "ch10-s2",
+    "stemFa": "کدام‌یک از موارد زیر در ارتباط با تشخیص بیماری حصبه ذکر نشده است؟ (پزشکی اسفند۹۶ – قطب آزاد)",
+    "stemEn": "Which of the following is NOT mentioned in relation to the diagnosis of typhoid fever? (Medicine, Esfand 96 - Azad region)",
+    "options": [
+      {
+        "fa": "نمونه برداری از مغز استخوان و کشت در محیط های انتخابی",
+        "en": "Bone marrow sampling and culture on selective media"
+      },
+      {
+        "fa": "نمونه برداری از زخم های پوست و انجام کشت در محیط کاستاندا",
+        "en": "Skin ulcer sampling and culture on Castaneda medium"
+      },
+      {
+        "fa": "تعیین تیتر سرمی آنتی بادی های ضد سالمونلاتیفی به روش آگلوتیناسیون لوله ای",
+        "en": "Determination of serum titers of anti-Salmonella Typhi antibodies by tube agglutination"
+      },
+      {
+        "fa": "گرفتن نمونه ی خون در هفته ی اول بیماری و ت زریق آن در بطری کشت خون",
+        "en": "Taking a blood sample in the first week of illness and injecting it into a blood culture bottle"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «نمونه برداری از زخم های پوست و انجام کشت در محیط کاستاندا»\nتحلیل علمی: در تشخیص حصبه، کشت خون در هفته اول (۸۰ تا ۹۰ درصد مثبت)، کشت مغز استخوان با بالاترین حساسیت، کشت مدفوع در هفته‌های دوم تا چهارم و کشت ادرار پس از هفته دوم کاربرد دارند و تست ویدال با آگلوتیناسیون لوله‌ای از هفته دوم به بعد به‌کار می‌رود. در مقابل، نمونه‌برداری از زخم‌های پوستی و کشت در محیط کاستاندا بخشی از تشخیص حصبه نیست؛ محیط کاستاندا یک محیط کشت خون برای جداسازی بروسلا است و زخم پوستی هم از نمونه‌های مناسب برای سالمونلا تیفی محسوب نمی‌شود. بنابراین این گزینه در ارتباط با تشخیص حصبه ذکر نشده و پاسخ است.\nرد سایر گزینه‌ها:\nالف) «نمونه برداری از مغز استخوان و کشت در محیط های انتخابی» — درست است؛ کشت مغز استخوان حتی پس از مصرف آنتی‌بیوتیک حساسیت بالایی دارد.\nج) «تعیین تیتر سرمی آنتی بادی های ضد سالمونلاتیفی به روش آگلوتیناسیون لوله ای» — درست است؛ این همان تست ویدال است که از هفته دوم به بعد در تشخیص سرولوژیک به کار می‌رود.\nد) «گرفتن نمونه ی خون در هفته ی اول بیماری و ت زریق آن در بطری کشت خون» — درست است؛ کشت خون روش استاندارد طلایی در هفته اول است.",
+    "rationaleEn": "Correct: B (skin wound sampling and Castaneda culture). Typhoid diagnosis uses blood culture in week 1, bone marrow culture (most sensitive), stool and urine cultures later, and the Widal tube agglutination test from week 2. Castaneda is a blood culture medium for Brucella, and skin wounds are not a typhoid specimen."
+  }
+]

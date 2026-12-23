@@ -1,0 +1,926 @@
+[
+  {
+    "id": "m11-op-1",
+    "source": "olumpaye",
+    "sectionId": "ch11-s2",
+    "stemFa": "کدام گونه باکتریایی زیر هر دو آنزیم کاتالاز و کواگولاز را تولید می‌کند؟ (پزشکی ریفرم شهریور ۹۸ – مشترک کشوری)",
+    "stemEn": "Which bacterial species produces both catalase and coagulase?",
+    "options": [
+      {
+        "fa": "استافیلوکوکوس اورئوس (Staphylococcus aureus)",
+        "en": "Staphylococcus aureus"
+      },
+      {
+        "fa": "استافیلوکوکوس اپیدرمیدیس",
+        "en": "S. epidermidis"
+      },
+      {
+        "fa": "استرپتوکوکوس پنومونیه",
+        "en": "S. pneumoniae"
+      },
+      {
+        "fa": "استرپتوکوکوس پایوژنز",
+        "en": "S. pyogenes"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «استافیلوکوکوس اورئوس (Staphylococcus aureus)»\nتحلیل علمی: استافیلوکوک‌ها کوکسی‌های گرم‌مثبت خوشه‌ای و کاتالاز‌مثبت‌اند که آب‌اکسیژنه را طی واکنش $2\\text{H}_2\\text{O}_2 \\rightarrow 2\\text{H}_2\\text{O} + \\text{O}_2$ تجزیه می‌کنند و همین آزمون، آن‌ها را از استرپتوکوک‌های کاتالاز‌منفی جدا می‌سازد. کواگولاز آزاد نیز با اتصال به پروترومبین، کمپلکس استافیلوترومبین می‌سازد و فیبرینوژن را به لخته فیبرین تبدیل می‌کند. در میان استافیلوکوک‌های انسانی، تنها S. aureus کواگولاز‌مثبت است و مثبت بودن هر دو آزمون کاتالاز و کواگولاز شناسه قطعی این گونه محسوب می‌شود.\nرد سایر گزینه‌ها:\nب) «استافیلوکوکوس اپیدرمیدیس» — کاتالاز‌مثبت است اما کواگولاز لوله‌ای و لامی منفی، DNase منفی و به دیسک نووبیوسین حساس است.\nج) «استرپتوکوکوس پنومونیه» — دیپلوکوک گرم‌مثبت کاتالاز‌منفی است و کواگولاز ندارد.\nد) «استرپتوکوکوس پایوژنز» — کوکسی زنجیره‌ای گروه A، کاتالاز‌منفی و حساس به باسیتراسین است.",
+    "rationaleEn": "S. aureus is the only human staphylococcus that is both catalase-positive (degrades H2O2 to water and oxygen) and coagulase-positive (converts fibrinogen to fibrin via staphylothrombin). S. epidermidis is coagulase-negative, and streptococci such as S. pneumoniae and S. pyogenes are catalase-negative."
+  },
+  {
+    "id": "m11-op-2",
+    "source": "olumpaye",
+    "sectionId": "ch11-s6",
+    "stemFa": "کدام‌یک از پاتوژن‌های شایع، مانیتول را تخمیر کرده و روی محیط کشت مانیتول سالت آگار (MSA) پیگمان زرد تولید می‌کند؟ (دندانپزشکی شهریور ۹۸ – مشترک کشوری)",
+    "stemEn": "Which common pathogen ferments mannitol and produces yellow colonies on mannitol salt agar (MSA)?",
+    "options": [
+      {
+        "fa": "استافیلوکوکوس اورئوس (Staphylococcus aureus)",
+        "en": "S. aureus"
+      },
+      {
+        "fa": "استافیلوکوکوس اپیدرمیدیس",
+        "en": "S. epidermidis"
+      },
+      {
+        "fa": "استافیلوکوکوس ساپروفیتیکوس",
+        "en": "S. saprophyticus"
+      },
+      {
+        "fa": "استافیلوکوکوس دلفینی",
+        "en": "S. delphini"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «استافیلوکوکوس اورئوس (Staphylococcus aureus)»\nتحلیل علمی: مانیتول سالت آگار با ۷.۵ درصد نمک طعام محیطی انتخابی و با مانیتول و فنل‌رد محیطی افتراقی است، و S. aureus به دلیل تحمل نمک بالا و تخمیر مانیتول، اسید تولید کرده و کلنی و محیط را زرد می‌کند. این گونه همچنین کواگولاز‌مثبت، DNase‌مثبت و حساس به نووبیوسین است.\nرد سایر گزینه‌ها:\nب) «استافیلوکوکوس اپیدرمیدیس» — مانیتول را تخمیر نمی‌کند، روی MSA کلنی صورتی می‌دهد، به نووبیوسین حساس و کواگولاز‌منفی است.\nج) «استافیلوکوکوس ساپروفیتیکوس» — مقاوم به نووبیوسین است و به‌ندرت می‌تواند مانیتول را تخمیر کند؛ به همین دلیل زردی MSA به‌تنهایی قطعی نیست و تأیید با کواگولاز لازم است.\nد) «استافیلوکوکوس دلفینی» — استافیلوکوک کواگولاز‌مثبت حیوانی (دلفین) است که به‌ندرت انسان را درگیر می‌کند و شاخص روتین جداسازی S. aureus انسانی روی MSA نیست.",
+    "rationaleEn": "S. aureus tolerates 7.5% NaCl and ferments mannitol, turning MSA yellow; it is also coagulase- and DNase-positive. S. epidermidis remains pink and is novobiocin-sensitive, while S. saprophyticus is novobiocin-resistant and only occasionally ferments mannitol, so coagulase testing remains definitive."
+  },
+  {
+    "id": "m11-op-3",
+    "source": "olumpaye",
+    "sectionId": "ch11-s1",
+    "stemFa": "از کشت ادرار خانم متأهل ۲۳ ساله، کوکسی گرم مثبت، کاتالاز مثبت و مقاوم به نووبیوسین (Novobiocin) جدا شده است. کدام گزینه عامل این عفونت است؟ (پزشکی اسفند ۹۳ – قطب کرمان؛ دندانپزشکی اسفند ۹۳ – قطب شمال)",
+    "stemEn": "Urine culture from a 23-year-old married woman grows Gram-positive, catalase-positive, novobiocin-resistant cocci. What is the pathogen?",
+    "options": [
+      {
+        "fa": "استرپتوکوکوس آگالاکتیه",
+        "en": "S. agalactiae"
+      },
+      {
+        "fa": "استافیلوکوکوس اورئوس",
+        "en": "S. aureus"
+      },
+      {
+        "fa": "انتروکوکوس فکالیس",
+        "en": "Enterococcus faecalis"
+      },
+      {
+        "fa": "استافیلوکوکوس ساپروفیتیکوس (Staphylococcus saprophyticus)",
+        "en": "Staphylococcus saprophyticus"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «استافیلوکوکوس ساپروفیتیکوس (Staphylococcus saprophyticus)»\nتحلیل علمی: کوکسی گرم‌مثبت و کاتالاز‌مثبت، جنس استافیلوکوک را مطرح می‌کند و در میان CoNS‌ها مقاومت به نووبیوسین (هاله کمتر از ۱۶ میلی‌متر) شناسه طلایی S. saprophyticus است. این گونه دومین عامل شایع عفونت ادراری بدون عارضه در زنان جوان فعال از نظر جنسی (سیستیت ماه‌عسل) است و بیمار با دیزوری و پیوری مراجعه می‌کند. کواگولاز‌منفی بودن، آن را از S. aureus جدا می‌کند.\nرد سایر گزینه‌ها:\nالف) «استرپتوکوکوس آگالاکتیه» — استرپتوکوک گروه B و کاتالاز‌منفی است، بنابراین با کوکسی کاتالاز‌مثبت گزارش‌شده هم‌خوانی ندارد.\nب) «استافیلوکوکوس اورئوس» — کواگولاز‌مثبت و حساس به نووبیوسین است؛ یافتن آن در ادرار زنگ خطر انتشار هماتوژن است.\nج) «انتروکوکوس فکالیس» — کوکسی گرم‌مثبت زنجیره‌ای از گروه D و کاتالاز‌منفی است و الگوی نووبیوسین استافیلوکوکی ندارد.",
+    "rationaleEn": "Gram-positive, catalase-positive cocci with novobiocin resistance identify S. saprophyticus, the second most common cause of uncomplicated UTI in sexually active young women (dysuria and pyuria). S. agalactiae and E. faecalis are catalase-negative, and S. aureus is coagulase-positive and novobiocin-sensitive."
+  },
+  {
+    "id": "m11-op-4",
+    "source": "olumpaye",
+    "sectionId": "ch11-s5",
+    "stemFa": "بیماری با دریچه مصنوعی قلب (یا آنژیوکت و مفصل مصنوعی) همراه با تب و علائم سپسیس مراجعه کرده است. در کشت خون، کوکسی‌های گرم مثبت، کاتالاز مثبت و کواگولاز منفی جدا شده است. کدام باکتری عامل عفونت است؟ (پزشکی شهریور ۹۷ – قطب شمال؛ پزشکی شهریور ۹۶ – قطب آزاد)",
+    "stemEn": "A patient with a prosthetic heart valve presents with fever and sepsis; blood culture grows Gram-positive, catalase-positive, coagulase-negative cocci. Which is the most likely organism?",
+    "options": [
+      {
+        "fa": "استرپتوکوکوس پیوژنز",
+        "en": "S. pyogenes"
+      },
+      {
+        "fa": "استرپتوکوکوس آگالاکتیه",
+        "en": "S. agalactiae"
+      },
+      {
+        "fa": "استافیلوکوکوس اورئوس",
+        "en": "S. aureus"
+      },
+      {
+        "fa": "استافیلوکوکوس اپیدرمیدیس (Staphylococcus epidermidis)",
+        "en": "Staphylococcus epidermidis"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «استافیلوکوکوس اپیدرمیدیس (Staphylococcus epidermidis)»\nتحلیل علمی: کوکسی‌های گرم‌مثبت، کاتالاز‌مثبت و کواگولاز‌منفی همراه با زمینه پروتز دریچه قلب، الگوی کلاسیک اندوکاردیت تحت حاد دریچه مصنوعی ناشی از CoNS است. S. epidermidis با لایه بیوفیلم پلی‌ساکاریدی (PIA) به سطوح پلاستیکی و فلزی می‌چسبد، از فاگوسیتوز و آنتی‌بیوتیک فرار می‌کند و حدود ۷۵ درصد عفونت‌های CoNS را می‌سازد.\nرد سایر گزینه‌ها:\nالف) «استرپتوکوکوس پیوژنز» — کاتالاز‌منفی و بتاهمولیتیک گروه A است، نه استافیلوکوک.\nب) «استرپتوکوکوس آگالاکتیه» — گروه B و کاتالاز‌منفی است؛ بیشتر عامل سپسیس و مننژیت نوزادان است.\nج) «استافیلوکوکوس اورئوس» — کواگولاز‌مثبت است و با گزارش کواگولاز‌منفی سازگار نیست؛ عفونت پروتزی با آن حادتر و همراه چرک واضح است.",
+    "rationaleEn": "Coagulase-negative, catalase-positive cocci in prosthetic valve endocarditis point to S. epidermidis, whose PIA biofilm adheres to implants and causes most CoNS infections. Streptococci are catalase-negative, and S. aureus is coagulase-positive with a more acute prosthetic infection."
+  },
+  {
+    "id": "m11-op-5",
+    "source": "olumpaye",
+    "sectionId": "ch11-s3",
+    "stemFa": "کدام‌یک از عوامل بیماری‌زایی استافیلوکوکوس اورئوس فعالیت سوپرآنتی‌ژنی دارد؟ (پزشکی و دندانپزشکی اسفند ۹۵ – قطب اصفهان؛ شهریور ۹۷؛ تبریز؛ کرمان)",
+    "stemEn": "Which virulence factor of S. aureus acts as a superantigen?",
+    "options": [
+      {
+        "fa": "پپتیدوگلیکان",
+        "en": "Peptidoglycan"
+      },
+      {
+        "fa": "آنزیم لوکوسیدین",
+        "en": "Leukocidin"
+      },
+      {
+        "fa": "توکسین شوک توکسیک (TSST-1)",
+        "en": "Toxic shock syndrome toxin (TSST-1)"
+      },
+      {
+        "fa": "آنزیم کواگولاز",
+        "en": "Coagulase"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «توکسین شوک توکسیک (TSST-1)»\nتحلیل علمی: سوپرآنتی‌ژن‌ها بدون پردازش آنتی‌ژنی، خارج از شیار پپتیدی MHC-II و به زنجیره Vβ گیرنده TCR متصل می‌شوند و به‌طور پلی‌کلونال ۲ تا ۳۰ درصد لنفوسیت‌های T را فعال می‌کنند. TSST-1 و انتروتوکسین‌های استافیلوکوکی سوپرآنتی‌ژن‌اند و با آزادسازی انبوه TNF-α و IL-1 طوفان سایتوکاینی، تب، نشت مویرگی، افت فشار خون و نارسایی چندارگانی ایجاد می‌کنند.\nرد سایر گزینه‌ها:\nالف) «پپتیدوگلیکان» — فعالیت شبه‌اندوتوکسینی دارد (فعال‌سازی کمپلمان، تحریک IL-1 و جذب نوتروفیل) اما سوپرآنتی‌ژن نیست.\nب) «آنزیم لوکوسیدین» — توکسین منفذساز غشایی است که نوتروفیل‌ها را لیز می‌کند و فعال‌سازی غیراختصاصی T ندارد.\nد) «آنزیم کواگولاز» — آنزیم لخته‌کننده فیبرین است، نه اگزوتوکسین سوپرآنتی‌ژنی.",
+    "rationaleEn": "TSST-1, like staphylococcal enterotoxins, is a superantigen bridging MHC-II and the TCR Vβ chain, activating 2–30% of T cells and producing a TNF-α/IL-1 cytokine storm. Peptidoglycan is endotoxin-like, leukocidin is a pore-forming toxin, and coagulase is a clotting enzyme."
+  },
+  {
+    "id": "m11-op-6",
+    "source": "olumpaye",
+    "sectionId": "ch11-s3",
+    "stemFa": "سندرم پوست سوخته استافیلوکوکی (SSSS / بیماری رایتر Ritter disease) توسط کدام‌یک از توکسین‌های استافیلوکوکوس اورئوس ایجاد می‌شود؟ (پزشکی شهریور ۹۵ – اصفهان؛ اسفند ۹۳ – اهواز؛ اسفند ۹۶ – شمال/اصفهان/کرمان/مشهد؛ ریفرم ۹۸ – اهواز)",
+    "stemEn": "Staphylococcal scalded skin syndrome (SSSS / Ritter disease) is caused by which S. aureus toxin?",
+    "options": [
+      {
+        "fa": "لوکوسیدین",
+        "en": "Leukocidin"
+      },
+      {
+        "fa": "همولیزین",
+        "en": "Hemolysin"
+      },
+      {
+        "fa": "اگزوفولیاتیو توکسین (Exfoliative toxin)",
+        "en": "Exfoliative toxin"
+      },
+      {
+        "fa": "TSST-1",
+        "en": "TSST-1"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «اگزوفولیاتیو توکسین (Exfoliative toxin)»\nتحلیل علمی: اگزوفولیاتیو توکسین‌های A و B پروتئاز سرینی‌اند که دسموگلئین-۱ را در استراتوم گرانولوزوم اپیدرم می‌شکنند و موجب جدا شدن لایه سطحی و تاول می‌شوند. ETA ژن کروموزومی و مقاوم به حرارت دارد و ETB پلاسمیدی و حساس به حرارت است؛ در نوزادان به دلیل گیرنده گلیکولیپیدی شبیه GM-4، نبود آنتی‌بادی و کلیه نابالغ، SSSS یا بیماری رایتر با نیکولسکی مثبت، مخاط سالم و تاول استریل رخ می‌دهد.\nرد سایر گزینه‌ها:\nالف) «لوکوسیدین» — منفذساز روی گلبول‌های سفید است (PVL دوجزئی) و نقش آن در لیز نوتروفیل و نکروز است، نه گسست دسموزوم.\nب) «همولیزین» — آلفا منفذ هپتامری، بتا اسفنگومیلیناز C و گاما لیزکننده لکوسیت است؛ هدف هیچ‌یک دسموگلئین-۱ نیست.\nد) «TSST-1» — سوپرآنتی‌ژن است و سندرم شوک سمی با اریترودرما می‌سازد، نه پوسته‌ریزی تاولی SSSS.",
+    "rationaleEn": "Exfoliative toxins A and B are serine proteases that cleave desmoglein-1 in the stratum granulosum, causing SSSS (Ritter disease) with a positive Nikolsky sign, intact mucosa and sterile bullae. Leukocidin, hemolysins and TSST-1 act on membranes, red cells or T cells, not desmosomes."
+  },
+  {
+    "id": "m11-op-7",
+    "source": "olumpaye",
+    "sectionId": "ch11-s4",
+    "stemFa": "همه بیماری‌های استافیلوکوکی زیر ناشی از ترشح توکسین می‌باشند، به‌جز: (دندانپزشکی اسفند ۹۷ – قطب اهواز)",
+    "stemEn": "All of the following staphylococcal diseases are toxin-mediated, EXCEPT:",
+    "options": [
+      {
+        "fa": "سندرم پوست سوخته (SSSS)",
+        "en": "SSSS"
+      },
+      {
+        "fa": "زرد زخم غیرتاولی / فولیکولیت (Impetigo / Folliculitis)",
+        "en": "Impetigo (non-bullous) / Folliculitis"
+      },
+      {
+        "fa": "مسمومیت غذایی استافیلوکوکی",
+        "en": "Food poisoning"
+      },
+      {
+        "fa": "سندرم شوک سمی (TSS)",
+        "en": "Toxic shock syndrome"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «زرد زخم غیرتاولی / فولیکولیت (Impetigo / Folliculitis)»\nتحلیل علمی: SSSS با اگزوفولیاتیو توکسین، سندرم شوک سمی با TSST-1 و مسمومیت غذایی با انتروتوکسین از پیش ساخته‌شده بیماری‌های توکسین‌محورند، اما زردزخم غیرتاولی و فولیکولیت عفونت‌های چرکی موضعی حاصل تکثیر مستقیم باکتری و هجوم نوتروفیل‌اند و توکسین سیستمیک در آن‌ها نقش اصلی ندارد. در مقابل، زردزخم تاولی (حدود ۳۰ درصد زردزخم‌ها) توکسین‌محور است و فرم موضعی SSSS به شمار می‌رود.\nرد سایر گزینه‌ها:\nالف) «سندرم پوست سوخته (SSSS)» — توکسین‌محور است (ETA/ETB)، پس استثنا نیست.\nج) «مسمومیت غذایی استافیلوکوکی» — توکسین‌محور است و از بلع انتروتوکسین مقاوم به حرارت ناشی می‌شود.\nد) «سندرم شوک سمی (TSS)» — توکسین‌محور است و TSST-1 سوپرآنتی‌ژن آن را می‌سازد.",
+    "rationaleEn": "SSSS, toxic shock syndrome and food poisoning are toxin-mediated, whereas non-bullous impetigo and folliculitis are pyogenic local infections; only bullous impetigo is toxin-driven."
+  },
+  {
+    "id": "m11-op-8",
+    "source": "olumpaye",
+    "sectionId": "ch11-s2",
+    "stemFa": "عملکرد کدام‌یک از آنزیم‌های زیر در استافیلوکوک عکس عمل آنزیم کواگولاز است؟ (پزشکی شهریور ۹۴ – قطب شیراز)",
+    "stemEn": "Which staphylococcal enzyme has the opposite effect of coagulase?",
+    "options": [
+      {
+        "fa": "هیالورونیداز",
+        "en": "Hyaluronidase"
+      },
+      {
+        "fa": "فاکتور تجمع‌دهنده",
+        "en": "Clumping factor"
+      },
+      {
+        "fa": "استافیلواکیناز (Staphylokinase)",
+        "en": "Staphylokinase"
+      },
+      {
+        "fa": "کاتالاز",
+        "en": "Catalase"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «استافیلواکیناز (Staphylokinase)»\nتحلیل علمی: کواگولاز آزاد با پروترومبین کمپلکس استافیلوترومبین می‌سازد، فیبرینوژن را به لخته فیبرین تبدیل می‌کند و دیواره فیبرینی اطراف آبسه را می‌سازد. استافیلواکیناز یا فیبرینولیزین پلاسمینوژن را به پلاسمین فعال می‌کند و لخته فیبرینی را هضم و حل می‌نماید؛ بنابراین عملکرد آن دقیقاً معکوس کواگولاز است و به انتشار باکتری کمک می‌کند.\nرد سایر گزینه‌ها:\nالف) «هیالورونیداز» — اسید هیالورونیک ماتریکس را هیدرولیز می‌کند و فاکتور گسترش بافتی است، اما لخته فیبرین را حل نمی‌کند.\nب) «فاکتور تجمع‌دهنده» — همان کواگولاز متصل به دیواره است که فیبرینوژن را مستقیم روی سطح باکتری رسوب می‌دهد و هم‌جهت با کواگولاز عمل می‌کند.\nد) «کاتالاز» — آب‌اکسیژنه را به آب و اکسیژن تجزیه می‌کند و ارتباطی با فیبرین ندارد.",
+    "rationaleEn": "Coagulase builds a fibrin clot via staphylothrombin, while staphylokinase (fibrinolysin) activates plasminogen to plasmin and dissolves fibrin, acting in direct opposition. Hyaluronidase, clumping factor and catalase do not lyse fibrin."
+  },
+  {
+    "id": "m11-op-9",
+    "source": "olumpaye",
+    "sectionId": "ch11-s2",
+    "stemFa": "کدام آنزیم استافیلوکوکوس اورئوس مهم‌ترین نقش را در محدود شدن و ممانعت از انتشار باکتری در عفونت‌های جلدی نظیر جوش و کورک ایفا می‌کند؟ (دندانپزشکی شهریور ۹۳ – قطب کرمان)",
+    "stemEn": "Which S. aureus enzyme plays the major role in localizing and walling off skin infections like furuncles?",
+    "options": [
+      {
+        "fa": "کاتالاز",
+        "en": "Catalase"
+      },
+      {
+        "fa": "هیالورونیداز",
+        "en": "Hyaluronidase"
+      },
+      {
+        "fa": "کواگولاز (Coagulase)",
+        "en": "Coagulase"
+      },
+      {
+        "fa": "استافیلواکیناز",
+        "en": "Staphylokinase"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «کواگولاز (Coagulase)»\nتحلیل علمی: کواگولاز آزاد با واسطه پروترومبین، لخته فیبرینی را دور کانون عفونت می‌سازد و بدین ترتیب عفونت را محدود و از دسترس ایمنی پنهان می‌کند. همین دیواره فیبرینی نفوذ آنتی‌بیوتیک به مرکز چرکی را کاهش می‌دهد و دلیل آن است که برش و تخلیه جراحی رکن اصلی درمان آبسه استافیلوکوکی است.\nرد سایر گزینه‌ها:\nالف) «کاتالاز» — فقط آب‌اکسیژنه نوتروفیل را خنثی می‌کند و در بقا در فاگوسیتوز نقش دارد، اما لخته‌ساز نیست.\nب) «هیالورونیداز» — با تخریب هیالورونان ماتریکس، برخلاف محدودسازی به گسترش عفونت کمک می‌کند.\nد) «استافیلواکیناز» — لخته فیبرین را حل می‌کند و عملکردی معکوس کواگولاز دارد.",
+    "rationaleEn": "Coagulase walls off the lesion with a fibrin barrier, hiding the bacterium from phagocytes and antibiotics, which is why surgical drainage is essential. Catalase only detoxifies H2O2, while hyaluronidase and staphylokinase promote spread instead."
+  },
+  {
+    "id": "m11-op-10",
+    "source": "olumpaye",
+    "sectionId": "ch11-s4",
+    "stemFa": "کدام‌یک از گزینه‌های زیر عامل بیماری زرد زخم (Impetigo) است؟ (پزشکی اسفند ۹۴ – قطب اهواز؛ شهریور ۹۳ – قطب کرمان)",
+    "stemEn": "Which organisms cause impetigo?",
+    "options": [
+      {
+        "fa": "استافیلوکوکوس اپیدرمیدیس و کورینه‌باکتریوم دیفتریه",
+        "en": "S. epidermidis and C. diphtheriae"
+      },
+      {
+        "fa": "استافیلوکوکوس اورئوس و استرپتوکوک‌های گروه A",
+        "en": "S. aureus and Group A streptococci"
+      },
+      {
+        "fa": "استرپتوکوک‌های گروه D و استافیلوکوکوس اورئوس",
+        "en": "Group D streptococci and S. aureus"
+      },
+      {
+        "fa": "استرپتوکوک‌های گروه B و استافیلوکوکوس اورئوس",
+        "en": "Group B streptococci and S. aureus"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «استافیلوکوکوس اورئوس و استرپتوکوک‌های گروه A»\nتحلیل علمی: زردزخم شایع‌ترین عفونت چرکی سطحی پوست در کودکان است و S. aureus (به‌ویژه در فرم تاولی) و S. pyogenes گروه A کلاسیک‌ترین عوامل آن‌اند. زردزخم غیرتاولی با دلمه عسلی از تکثیر موضعی باکتری ناشی می‌شود، در حالی که زردزخم تاولی منحصراً با S. aureus مولد اگزوفولیاتیو توکسین (ETA/ETB) رخ می‌دهد.\nرد سایر گزینه‌ها:\nالف) «استافیلوکوکوس اپیدرمیدیس و کورینه‌باکتریوم دیفتریه» — اپیدرمیدیس فلور پوست است و کورینه‌باکتریوم دیفتریه عامل دیفتری با پرده شبه‌غشایی است، نه زردزخم.\nج) «استرپتوکوک‌های گروه D و استافیلوکوکوس اورئوس» — گروه D (انتروکوک) فلور روده است و در زردزخم نقشی ندارد.\nد) «استرپتوکوک‌های گروه B و استافیلوکوکوس اورئوس» — گروه B عامل سپسیس و مننژیت نوزادان است و در زردزخم دخالت نمی‌کند.",
+    "rationaleEn": "Impetigo is classically caused by S. aureus and group A streptococci, and bullous impetigo is exclusively S. aureus producing exfoliative toxin. S. epidermidis, group D and group B streptococci are not impetigo pathogens."
+  },
+  {
+    "id": "m11-op-11",
+    "source": "olumpaye",
+    "sectionId": "ch11-s4",
+    "stemFa": "هر یک از موارد زیر توسط استافیلوکوکوس اورئوس ایجاد می‌شود، به‌جز: (پزشکی شهریور ۹۴ – قطب آزاد)",
+    "stemEn": "S. aureus causes all of the following, EXCEPT:",
+    "options": [
+      {
+        "fa": "فارنژیت و لارنژیت",
+        "en": "Pharyngitis and laryngitis"
+      },
+      {
+        "fa": "باکتریمی و اندوکاردیت",
+        "en": "Bacteremia and endocarditis"
+      },
+      {
+        "fa": "سندرم شوک سمی",
+        "en": "Toxic shock syndrome"
+      },
+      {
+        "fa": "مسمومیت غذایی",
+        "en": "Food poisoning"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «فارنژیت و لارنژیت»\nتحلیل علمی: S. aureus عامل شایع فارنژیت یا لارنژیت باکتریال نیست و فارنژیت چرکی باکتریایی عمدتاً ناشی از S. pyogenes است. در مقابل، این باکتری طیف وسیعی از عفونت‌های چرکی و توکسین‌محور از باکتریمی و اندوکاردیت حاد تا TSS، مسمومیت غذایی، SSSS و استئومیلیت را می‌سازد.\nرد سایر گزینه‌ها:\nب) «باکتریمی و اندوکاردیت» — از بیماری‌های شاخص آن است؛ ۲۵ تا ۳۵ درصد اندوکاردیت عفونی و اندوکاردیت حاد دریچه تریکوسپید در معتادان تزریقی.\nج) «سندرم شوک سمی» — با TSST-1 ایجاد می‌شود.\nد) «مسمومیت غذایی» — با انتروتوکسین مقاوم به حرارت ایجاد می‌شود.",
+    "rationaleEn": "S. aureus is not a typical cause of bacterial pharyngitis or laryngitis, which is mainly due to S. pyogenes. It does cause bacteremia, acute endocarditis, toxic shock syndrome and food poisoning."
+  },
+  {
+    "id": "m11-op-12",
+    "source": "olumpaye",
+    "sectionId": "ch11-s4",
+    "stemFa": "شایع‌ترین عامل آرتریت چرکی و استئومیلیت کدام باکتری است؟ (دندانپزشکی شهریور ۹۸ – قطب تبریز)",
+    "stemEn": "Which bacterium is the most common cause of septic arthritis and osteomyelitis?",
+    "options": [
+      {
+        "fa": "انتروکوکوس فاسیوم",
+        "en": "Enterococcus faecium"
+      },
+      {
+        "fa": "اشرشیا کلای",
+        "en": "E. coli"
+      },
+      {
+        "fa": "استافیلوکوکوس اورئوس (Staphylococcus aureus)",
+        "en": "Staphylococcus aureus"
+      },
+      {
+        "fa": "ترپونما پالیدوم",
+        "en": "Treponema pallidum"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «استافیلوکوکوس اورئوس (Staphylococcus aureus)»\nتحلیل علمی: S. aureus رتبه اول را در استئومیلیت حاد هماتوژن (متافیز استخوان‌های دراز کودکان و مهره‌ها در بزرگسالان) و آرتریت سپتیک بزرگسالان دارد. ادهسین‌های MSCRAMM مانند پروتئین متصل‌شونده به کلاژن (Cna) در چسبیدن به غضروف و استخوان نقش دارند و انتشار هماتوژن یا تزریق داخل مفصلی زمینه‌ساز آن است.\nرد سایر گزینه‌ها:\nالف) «انتروکوکوس فاسیوم» — کوکسی گرم‌مثبت فلور روده است که بیشتر در عفونت ادراری، اندوکاردیت و عفونت‌های فرصت‌طلب بیمارستانی مطرح می‌شود، نه عامل شماره یک استئومیلیت.\nب) «اشرشیا کلای» — باسیل گرم‌منفی، عامل شایع عفونت ادراری و سپسیس نوزادان است و در استئومیلیت جایش را به S. aureus می‌دهد.\nد) «ترپونما پالیدوم» — اسپیروکت عامل سیفلیس است و در سیفلیس استخوانی خاص دیده می‌شود، اما شایع‌ترین علت آرتریت چرکی نیست.",
+    "rationaleEn": "S. aureus ranks first in acute osteomyelitis and septic arthritis, aided by MSCRAMM adhesins such as collagen-binding protein. Enterococcus, E. coli and T. pallidum are not the leading pyogenic causes."
+  },
+  {
+    "id": "m11-op-13",
+    "source": "olumpaye",
+    "sectionId": "ch11-s2",
+    "stemFa": "هر یک از موارد زیر از عوامل مؤثر در بیماری‌زایی استافیلوکوکوس اورئوس است، به‌جز: (دندانپزشکی شهریور ۹۸ – قطب آزاد)",
+    "stemEn": "All of the following are virulence factors of S. aureus, EXCEPT:",
+    "options": [
+      {
+        "fa": "پروتئاز IgA",
+        "en": "IgA protease"
+      },
+      {
+        "fa": "کواگولاز",
+        "en": "Coagulase"
+      },
+      {
+        "fa": "توکسین اگزوفولیاتین",
+        "en": "Exfoliative toxin"
+      },
+      {
+        "fa": "توکسین سندرم شوک سمی",
+        "en": "TSST-1"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «پروتئاز IgA»\nتحلیل علمی: S. aureus فاقد پروتئاز IgA1 است؛ این آنزیم ویژگی سه پاتوژن مخاط تنفسی یعنی Neisseria، Haemophilus influenzae و Streptococcus pneumoniae است. در مقابل، کواگولاز، اگزوفولیاتیو توکسین و TSST-1 از فاکتورهای ویرولانس مسلم و شاخص این باکتری‌اند.\nرد سایر گزینه‌ها:\nب) «کواگولاز» — آنزیم کلیدی است که با لخته فیبرینی عفونت را محدود می‌کند و تست لوله‌ای شناسه S. aureus است.\nج) «توکسین اگزوفولیاتین» — با گسست دسموگلئین-۱ در SSSS و زردزخم تاولی نقش دارد.\nد) «توکسین سندرم شوک سمی» — سوپرآنتی‌ژن مسئول TSS است.",
+    "rationaleEn": "IgA protease is made by Neisseria, H. influenzae and S. pneumoniae, not S. aureus, which instead possesses coagulase, exfoliative toxin and TSST-1."
+  },
+  {
+    "id": "m11-op-14",
+    "source": "olumpaye",
+    "sectionId": "ch11-s2",
+    "stemFa": "فعالیت شبه‌اندوتوکسین در استافیلوکوکوس اورئوس مربوط به کدام مورد است؟ (دندانپزشکی شهریور ۹۸ – قطب اهواز)",
+    "stemEn": "Endotoxin-like activity in S. aureus is mediated by:",
+    "options": [
+      {
+        "fa": "پپتیدوگلیکان (Peptidoglycan)",
+        "en": "Peptidoglycan"
+      },
+      {
+        "fa": "تایکوئیک اسید دیواره‌ای",
+        "en": "Wall teichoic acid"
+      },
+      {
+        "fa": "پروتئین A",
+        "en": "Protein A"
+      },
+      {
+        "fa": "لیپوتایکوئیک اسید",
+        "en": "Lipoteichoic acid"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «پپتیدوگلیکان (Peptidoglycan)»\nتحلیل علمی: کوکسی‌های گرم‌مثبت فاقد LPS هستند و در آن‌ها لایه ضخیم پپتیدوگلیکان با پل‌های پنتاگلایسین فعالیت شبه‌اندوتوکسینی دارد؛ کمپلمان را فعال می‌کند، ماکروفاژها را به تولید IL-1 وادار می‌کند، نوتروفیل‌ها را جذب می‌کند و در تشکیل آبسه نقش محوری دارد.\nرد سایر گزینه‌ها:\nب) «تایکوئیک اسید دیواره‌ای» — عمدتاً ادهسین است (اتصال به فیبرونکتین) و ترکیب آن ویژگی گونه‌ای دارد (ریبیتول در S. aureus و گلیسرول در S. epidermidis)؛ فعالیت شبه‌اندوتوکسینی اصلی از آن نیست.\nج) «پروتئین A» — به Fc آنتی‌بادی‌های IgG (زیرکلاس‌های ۱، ۲ و ۴) متصل می‌شود و مانع اپسونیزاسیون می‌شود، نه ایجاد پاسخ اندوتوکسین‌مانند.\nد) «لیپوتایکوئیک اسید» — لنگرش غشایی است و به‌عنوان ادهسین و محرک التهابی عمل می‌کند، اما پاسخ این سؤال پپتیدوگلیکان است.",
+    "rationaleEn": "Peptidoglycan mediates endotoxin-like activity in gram-positive cocci, activating complement, inducing IL-1 and recruiting neutrophils. Teichoic acid and LTA are mainly adhesins, and protein A blocks opsonization by binding IgG Fc."
+  },
+  {
+    "id": "m11-op-15",
+    "source": "olumpaye",
+    "sectionId": "ch11-s6",
+    "stemFa": "از زخم چرکی کودک ۸ ساله‌ای، استافیلوکوکوس اورئوس مولد پنی‌سیلیناز جدا شده است. کدام آنتی‌بیوتیک جهت درمان توصیه می‌شود؟ (پزشکی و دندانپزشکی شهریور ۹۷ – قطب زنجان)",
+    "stemEn": "Penicillinase-producing S. aureus (MSSA) is isolated from a child's purulent wound. Which antibiotic is recommended?",
+    "options": [
+      {
+        "fa": "پنی‌سیلین V",
+        "en": "Penicillin V"
+      },
+      {
+        "fa": "آمپی‌سیلین",
+        "en": "Ampicillin"
+      },
+      {
+        "fa": "پنی‌سیلین G",
+        "en": "Penicillin G"
+      },
+      {
+        "fa": "کلوگزاسیلین (Cloxacillin)",
+        "en": "Cloxacillin"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «کلوگزاسیلین (Cloxacillin)»\nتحلیل علمی: حدود ۹۰ درصد سویه‌های S. aureus ژن blaZ و پنی‌سیلیناز تولید می‌کنند و بنابراین پنی‌سیلین G، پنی‌سیلین V و آمپی‌سیلین توسط این آنزیم هیدرولیز می‌شوند. برای سویه حساس به متی‌سیلین (MSSA)، پنی‌سیلین‌های مقاوم به پنی‌سیلیناز مانند کلوگزاسیلین، دی‌کلوگزاسیلین، نفسیلین و اگزاسیلین یا سفازولین درمان انتخاب‌اند.\nرد سایر گزینه‌ها:\nالف) «پنی‌سیلین V» — حلقه بتالاکتام آن توسط پنی‌سیلیناز شکسته می‌شود.\nب) «آمپی‌سیلین» — آمینوپنی‌سیلین حساس به پنی‌سیلیناز است.\nج) «پنی‌سیلین G» — نیز توسط بتالاکتاماز S. aureus غیرفعال می‌شود.",
+    "rationaleEn": "Penicillinase-producing MSSA responds to penicillinase-resistant penicillins such as cloxacillin, dicloxacillin, nafcillin or oxacillin (or cefazolin). Penicillin V, ampicillin and penicillin G are hydrolyzed by blaZ beta-lactamase."
+  },
+  {
+    "id": "m11-op-16",
+    "source": "olumpaye",
+    "sectionId": "ch11-s6",
+    "stemFa": "کدام گزینه مکانیسم مقاومت به متی‌سیلین را در استافیلوکوکوس اورئوس توصیف می‌کند؟ (پزشکی ریفرم شهریور ۹۸ – قطب تبریز)",
+    "stemEn": "Which mechanism explains methicillin resistance in S. aureus (MRSA)?",
+    "options": [
+      {
+        "fa": "تغییر در نفوذپذیری غشای سلولی",
+        "en": "Altered membrane permeability"
+      },
+      {
+        "fa": "کسب ژن مقاومت vanA",
+        "en": "Acquisition of vanA"
+      },
+      {
+        "fa": "کسب ژن مقاومت mecA*",
+        "en": "Acquisition of mecA*"
+      },
+      {
+        "fa": "افزایش ضخامت دیواره باکتری",
+        "en": "Increased cell wall thickness"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «کسب ژن مقاومت mecA*»\nتحلیل علمی: ژن کروموزومی mecA روی کاست متحرک SCCmec قرار دارد و ترانس‌پپتیداز جایگزین PBP2a (PBP2′) را می‌سازد که میل ترکیبی بسیار پایینی به بتالاکتام‌ها دارد؛ بنابراین در حضور دارو سنتز پپتیدوگلیکان ادامه می‌یابد. نتیجه آن MRSA مقاوم به تمام بتالاکتام‌ها و کارباپنم‌ها به استثنای سفتارولین است و غربالگری با دیسک سفوکسیتین ۳۰ میکروگرم انجام می‌شود.\nرد سایر گزینه‌ها:\nالف) «تغییر در نفوذپذیری غشای سلولی» — مکانیسمی ثانویه در برخی باکتری‌هاست، نه سازوکار اصلی مقاومت به متی‌سیلین.\nب) «کسب ژن مقاومت vanA» — مقاومت به ونکومایسین (VRSA) را می‌سازد، نه مقاومت به متی‌سیلین.\nد) «افزایش ضخامت دیواره باکتری» — سازوکار VISA (به دام افتادن ونکومایسین) است.",
+    "rationaleEn": "mecA on SCCmec encodes PBP2a, a transpeptidase with low affinity for beta-lactams, conferring resistance to all beta-lactams except ceftaroline. vanA underlies VRSA and wall thickening underlies VISA, not methicillin resistance."
+  },
+  {
+    "id": "m11-op-17",
+    "source": "olumpaye",
+    "sectionId": "ch11-s6",
+    "stemFa": "کدام‌یک از آنتی‌بیوتیک‌های زیر برای درمان عفونت جریان خون ناشی از MRSA مناسب است؟ (پزشکی و دندانپزشکی اسفند ۹۷ – اصفهان، تهران، کرمان؛ دندانپزشکی شهریور ۹۸ – اهواز)",
+    "stemEn": "Which antibiotic class/agent is appropriate for treating MRSA bloodstream infection?",
+    "options": [
+      {
+        "fa": "کلاریترومایسین",
+        "en": "Clarithromycin"
+      },
+      {
+        "fa": "تیکوپلانین / ونکومایسین (گلیکوپپتیدها)",
+        "en": "Teicoplanin / Vancomycin (Glycopeptides)"
+      },
+      {
+        "fa": "سفوتاکسیم",
+        "en": "Cefotaxime"
+      },
+      {
+        "fa": "جنتامایسین",
+        "en": "Gentamicin"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «تیکوپلانین / ونکومایسین (گلیکوپپتیدها)»\nتحلیل علمی: در باکتریمی و اندوکاردیت MRSA، ونکومایسین یا داپتومایسین خط اول کلاسیک‌اند و تیکوپلانین جایگزین گلیکوپپتیدی است؛ تعیین MIC ونکومایسین (میکرودایلوشن یا E-test) الزامی است چون دیسک‌دیفیوژن برای آن اعتبار ندارد. فلوئوروکینولون‌ها نباید در MRSA استفاده شوند و داپتومایسین در پنومونی ممنوع است.\nرد سایر گزینه‌ها:\nالف) «کلاریترومایسین» — ماکرولید است و سویه‌های MRSA اغلب به آن مقاوم‌اند؛ برای عفونت سیستمیک MRSA مناسب نیست.\nج) «سفوتاکسیم» — سفالوسپورین نسل سه است و PBP2a را مهار نمی‌کند، بنابراین بر MRSA بی‌اثر است.\nد) «جنتامایسین» — آمینوگلیکوزید فقط برای هم‌افزایی در اندوکاردیت به کار می‌رود و مونوتراپی آن جایگاه ندارد.",
+    "rationaleEn": "MRSA bacteremia is treated with vancomycin or daptomycin, with teicoplanin as a glycopeptide alternative, and the vancomycin MIC must be determined. Clarithromycin, cefotaxime and gentamicin monotherapy are inadequate against MRSA."
+  },
+  {
+    "id": "m11-op-18",
+    "source": "olumpaye",
+    "sectionId": "ch11-s6",
+    "stemFa": "استافیلوکوک‌های مقاوم به ونکومایسین (VRSA)، ژن مقاومت vanA را از کدام باکتری‌های زیر دریافت می‌نمایند؟ (دندانپزشکی اسفند ۹۷ – قطب شیراز)",
+    "stemEn": "Vancomycin-resistant S. aureus (VRSA) acquires the vanA gene from which bacteria?",
+    "options": [
+      {
+        "fa": "انتروکوک‌ها (Enterococci)",
+        "en": "Enterococci"
+      },
+      {
+        "fa": "استرپتوکوک‌ها",
+        "en": "Streptococci"
+      },
+      {
+        "fa": "انتروباکتریاسه",
+        "en": "Enterobacteriaceae"
+      },
+      {
+        "fa": "استافیلوکوک‌های مقاوم به متی‌سیلین (MRSA)",
+        "en": "MRSA"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «انتروکوک‌ها (Enterococci)»\nتحلیل علمی: VRSA از طریق انتقال پلاسمیدی اوپرون vanA از انتروکوک‌های مقاوم به ونکومایسین (VRE) به S. aureus پدید می‌آید. آنزیم‌های vanA پیش‌ساز انتهایی را از D-Ala-D-Ala به دپسی‌پپتید D-Ala-D-Lac تغییر می‌دهند، پیوند هیدروژنی کلیدی ونکومایسین از بین می‌رود و میل دارو حدود هزار برابر کاهش می‌یابد؛ به همین دلیل MIC به ۱۶ میکروگرم بر میلی‌لیتر یا بیشتر می‌رسد.\nرد سایر گزینه‌ها:\nب) «استرپتوکوک‌ها» — منبع شناخته‌شده vanA برای VRSA نیستند و مقاومت گلیکوپپتیدی آن‌ها سازوکارهای دیگری دارد.\nج) «انتروباکتریاسه» — باسیل‌های گرم‌منفی‌اند و در انتقال vanA به S. aureus به‌عنوان منبع مطرح نمی‌شوند.\nد) «استافیلوکوک‌های مقاوم به متی‌سیلین (MRSA)» — خود S. aureus است و vanA را در VRSA از VRE می‌گیرد، نه از سویه MRSA.",
+    "rationaleEn": "VRSA acquires the vanA operon on a plasmid from vancomycin-resistant enterococci, replacing D-Ala-D-Ala with D-Ala-D-Lac and lowering vancomycin affinity about 1000-fold. Streptococci, Enterobacteriaceae and MRSA itself are not the vanA source."
+  },
+  {
+    "id": "m11-op-19",
+    "source": "olumpaye",
+    "sectionId": "ch11-s3",
+    "stemFa": "در بررسی اپیدمی باکتریمی S. aureus در بخش مراقبت‌های ویژه که منشأ آن یکی از کارکنان درمان است، شایع‌ترین محل استقرار (ناقلین سالم) این باکتری کدام است و کدام توکسین در سویه‌های CA-MRSA توسط باکتریوفاژ کدگذاری می‌شود؟ (علوم پایه – جایگاه اصلی کلونیزاسیون ناقلین و PVL در CA-MRSA)",
+    "stemEn": "What is the primary carriage site of S. aureus in healthcare workers, and which phage-encoded toxin is characteristic of CA-MRSA?",
+    "options": [
+      {
+        "fa": "حلق — توکسین آلفا",
+        "en": "Pharynx; alpha-toxin"
+      },
+      {
+        "fa": "بینی (سوراخ‌های قدامی بینی) — لوکوسیدین پانتون–ولنتاین (PVL)",
+        "en": "Anterior nares; Panton-Valentine leukocidin (PVL)"
+      },
+      {
+        "fa": "روده بزرگ — اگزوفولیاتیو توکسین B",
+        "en": "Colon; ETB"
+      },
+      {
+        "fa": "واژن — استافیلواکیناز",
+        "en": "Vagina; staphylokinase"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «بینی (سوراخ‌های قدامی بینی) — لوکوسیدین پانتون–ولنتاین (PVL)»\nتحلیل علمی: مهم‌ترین مخزن کلونیزاسیون S. aureus در ناقلین سالم، سوراخ‌های قدامی بینی است (۲۰ تا ۳۰ درصد ناقل دائمی و حدود ۶۰ درصد ناقل متناوب) و پرینه و چین‌های پوستی جایگاه‌های بعدی‌اند. سویه‌های CA-MRSA با کاست SCCmec تیپ IV و V و غالباً ژن PVL مشخص می‌شوند که از طریق باکتریوفاژ وارد ژنوم می‌شود و با لیز نوتروفیل به نکروز بافتی و عفونت‌های پوستی شدید کمک می‌کند.\nرد سایر گزینه‌ها:\nالف) «حلق — توکسین آلفا» — حلق جایگاه اصلی ناقلین نیست و آلفا-توکسین ژن کروموزومی دارد، نه فاژی.\nج) «روده بزرگ — اگزوفولیاتیو توکسین B» — روده محل استقرار شاخص ناقلین بینی نیست و ETB پلاسمیدی است، نه فاژی.\nد) «واژن — استافیلواکیناز» — واژن در TSS تامپونی مطرح است و استافیلواکیناز آنزیم حل‌کننده لخته است و شاخص فاژی CA-MRSA نیست.",
+    "rationaleEn": "The anterior nares are the main S. aureus carriage site (20–30% persistent carriers), and phage-encoded PVL is characteristic of CA-MRSA with SCCmec IV–V. Alpha-toxin is chromosomal, ETB is plasmid-encoded, and staphylokinase is not the CA-MRSA marker."
+  },
+  {
+    "id": "m11-op-20",
+    "source": "olumpaye",
+    "sectionId": "ch11-s3",
+    "stemFa": "کدام فاکتور ویرولانس Staphylococcus aureus باعث تخریب گلبول‌های سفید شده و غالباً در عفونت‌های اکتسابی از جامعه (CA-MRSA) نقش دارد؟ (دندانپزشکی اسفند ۹۷ – قطب تبریز)",
+    "stemEn": "Which S. aureus virulence factor destroys white blood cells and is predominantly associated with community-acquired (CA-MRSA) infections?",
+    "options": [
+      {
+        "fa": "آنزیم کواگولاز",
+        "en": "Coagulase"
+      },
+      {
+        "fa": "آنزیم هیالورونیداز",
+        "en": "Hyaluronidase"
+      },
+      {
+        "fa": "توکسین اگزوفولیاتیو",
+        "en": "Exfoliative toxin"
+      },
+      {
+        "fa": "لوکوسیدین پانتون–ولنتاین (Panton-Valentine Leukocidin / PVL)",
+        "en": "Panton-Valentine leukocidin (PVL)"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «لوکوسیدین پانتون–ولنتاین (Panton-Valentine Leukocidin / PVL)»\nتحلیل علمی: PVL اگزوتوکسین دوجزئی LukS-PV و LukF-PV است که ژنش با باکتریوفاژ منتقل می‌شود و به‌طور اختصاصی نوتروفیل انسان را هدف می‌گیرد. در غلظت بالا هپتامر منفذساز روی غشای PMN تشکیل شده و لیز سریع، آزادسازی ROS و محتویات گرانول‌ها و نکروز شدید بافتی را به دنبال دارد، و در غلظت پایین آپوپتوز میتوکندریایی را فعال می‌کند؛ از این رو شاخص ویرولانس CA-MRSA در فورونکولوز و پنومونی نکروزان است.\nرد سایر گزینه‌ها:\nالف) «آنزیم کواگولاز» — با لخته فیبرینی عفونت را محدود می‌کند و رفتار آن برخلاف تخریب گسترده است.\nب) «آنزیم هیالورونیداز» — با تجزیه هیالورونان ماتریکس نفوذ بافت را افزایش می‌دهد اما لیز لکوسیت انجام نمی‌دهد.\nج) «توکسین اگزوفولیاتیو» — پروتئاز سرینی گسست‌دهنده دسموگلئین-۱ است و SSSS یا زردزخم تاولی می‌سازد.",
+    "rationaleEn": "Phage-encoded PVL (LukS-PV/LukF-PV) lyses neutrophils at high concentrations and drives CA-MRSA necrotizing disease, while at low concentrations it induces mitochondrial apoptosis. Coagulase, hyaluronidase and exfoliative toxin do not destroy leukocytes."
+  },
+  {
+    "id": "m11-op-21",
+    "source": "olumpaye",
+    "sectionId": "ch11-s4",
+    "stemFa": "کدام‌یک از باکتری‌های زیر عامل شایع عفونت زخم پس از جراحی و یکی از سه عامل اصلی عفونت‌های بیمارستانی (در کنار انتروباکتریاسه و سودوموناس) محسوب می‌شود؟ (پزشکی کلاسیک شهریور ۹۸ – قطب اصفهان؛ دندانپزشکی اسفند ۹۵ – قطب تبریز)",
+    "stemEn": "Which bacterium is a leading cause of post-surgical wound infection and a top hospital-acquired pathogen alongside Enterobacteriaceae and Pseudomonas?",
+    "options": [
+      {
+        "fa": "استافیلوکوکوس اورئوس (Staphylococcus aureus)",
+        "en": "Staphylococcus aureus"
+      },
+      {
+        "fa": "استرپتوکوکوس پیوژنز",
+        "en": "Streptococcus pyogenes"
+      },
+      {
+        "fa": "لیستریا مونوسیتوژنز",
+        "en": "Listeria monocytogenes"
+      },
+      {
+        "fa": "هموفیلوس آنفولانزا",
+        "en": "Haemophilus influenzae"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «استافیلوکوکوس اورئوس (Staphylococcus aureus)»\nتحلیل علمی: S. aureus شایع‌ترین عامل عفونت زخم‌های جراحی است و در کنار انتروباکتریاسه و سودوموناس یکی از سه عامل اصلی عفونت‌های بیمارستانی محسوب می‌شود. به همین دلیل پیش از اعمال پرخطر، غربالگری و ریشه‌کنی ناقلین با پماد موپیروسین داخل بینی و شست‌وشوی کلرهگزیدین انجام می‌شود.\nرد سایر گزینه‌ها:\nب) «استرپتوکوکوس پیوژنز» — عامل زردزخم، سلولیت و نکروز فاشیال است اما یکی از سه‌گانه اصلی عفونت بیمارستانی زخم جراحی نیست.\nج) «لیستریا مونوسیتوژنز» — باسیل گرم‌مثبت عامل مننژیت و سپسیس نوزادان و سالمندان و مسمومیت با لبنیات است، نه عفونت زخم جراحی.\nد) «هموفیلوس آنفولانزا» — باسیل گرم‌منفی تنفسی و عامل مننژیت کودکان است و در این زمینه نقشی ندارد.",
+    "rationaleEn": "S. aureus is the leading cause of post-surgical wound infection and one of the top three hospital-acquired pathogens with Enterobacteriaceae and Pseudomonas, hence mupirocin and chlorhexidine decolonization. S. pyogenes, Listeria and H. influenzae are not in this triad."
+  },
+  {
+    "id": "m11-op-22",
+    "source": "olumpaye",
+    "sectionId": "ch11-s3",
+    "stemFa": "در کدام‌یک از سندرم‌های زیر، توکسین TSST-1 دخالت دارد؟ (علوم پایه دندانپزشکی اسفند ۱۴۰۰ – کشوری)",
+    "stemEn": "TSST-1 is involved in which syndrome?",
+    "options": [
+      {
+        "fa": "پوسته پوسته شدن پوست (SSSS)",
+        "en": "SSSS"
+      },
+      {
+        "fa": "مخملک",
+        "en": "Scarlet fever"
+      },
+      {
+        "fa": "شوک سمی / سپتیک (Toxic Shock Syndrome)",
+        "en": "Toxic shock syndrome"
+      },
+      {
+        "fa": "بادسرخ",
+        "en": "Erysipelas"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «شوک سمی / سپتیک (Toxic Shock Syndrome)»\nتحلیل علمی: TSST-1 سوپرآنتی‌ژن استافیلوکوکی با پیوند خارج شیار MHC-II و Vβ از TCR، ۲ تا ۳۰ درصد لنفوسیت‌های T را فعال کرده و با آزادسازی TNF-α موجب تب بالا، اریترودرما، افت فشار خون، درگیری چندارگانی و در نهایت پوسته‌ریزی کف دست و پا می‌شود. در TSS کلاسیک باکتری موضعی می‌ماند و کشت خون منفی است، و در صورت عدم درمان احتمال عود تا ۶۵ درصد گزارش شده است.\nرد سایر گزینه‌ها:\nالف) «پوسته پوسته شدن پوست (SSSS)» — با اگزوفولیاتیو توکسین (ETA/ETB) ایجاد می‌شود.\nب) «مخملک» — به واسطه توکسین اریتروژنیک استرپتوکوک‌ها (مانند SpeA) و پادتن استرپتوکوکی است، نه TSST-1.\nد) «بادسرخ» — عفونت چرکی درم ناشی از S. pyogenes است و توکسین آن مطرح نیست.",
+    "rationaleEn": "TSST-1 is the staphylococcal superantigen causing toxic shock syndrome with fever, erythroderma, hypotension, multi-organ failure and later palm/plantar desquamation; blood cultures are typically negative. SSSS is due to exfoliative toxin, scarlet fever to streptococcal erythrogenic toxin, and erysipelas is a pyogenic streptococcal infection."
+  },
+  {
+    "id": "m11-mb-23",
+    "source": "olumpaye",
+    "sectionId": "ch11-s1",
+    "stemFa": "میکرو فلور نرمال غالب آلوئول های ریوی کدام است؟ (علوم پایه دندانپزشکی اسفند۹۹ - کشوری)",
+    "stemEn": "What is the predominant normal microflora of the pulmonary alveoli? (Basic Sciences, Dentistry, Esfand 99 - National)",
+    "options": [
+      {
+        "fa": "استرپتوکوک های گروه B لانسفیلد",
+        "en": "Lancefield group B streptococci"
+      },
+      {
+        "fa": "استافیلوکوکوس اپیدرمیدیس",
+        "en": "Staphylococcus epidermidis"
+      },
+      {
+        "fa": "انتروکوکوس فکالیس",
+        "en": "Enterococcus faecalis"
+      },
+      {
+        "fa": "فاقد میکروفلور است",
+        "en": "Has no microflora (sterile)"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «فاقد میکروفلور است»\nتحلیل علمی: آلوئول‌های ریوی و برونشیول‌ها در شرایط طبیعی استریل‌اند و فلور طبیعی دستگاه تنفس فقط در نواحی فوقانی مانند بینی و حلق متمرکز است؛ همین اصل برای مثانه، مایع مفصلی و پیشابراه خلفی نیز صادق است. وجود میکروب در آلوئول نشانه عفونت یا پنومونی است، نه فلور طبیعی.\nرد سایر گزینه‌ها:\nالف) «استرپتوکوک‌های گروه B لانسفیلد» — فلور واژن و روده در بخشی از زنان‌اند و عامل سپسیس نوزادان، نه فلور آلوئول.\nب) «استافیلوکوکوس اپیدرمیدیس» — فلور پوست، بینی و ملتحمه است و در آلوئول سالم یافت نمی‌شود.\nج) «انتروکوکوس فکالیس» — فلور روده است و می‌تواند عفونت ادراری یا اندوکاردیت فرصت‌طلب بسازد، اما فلور آلوئول نیست.",
+    "rationaleEn": "Pulmonary alveoli and bronchioles are normally sterile with no resident flora; microbiota are restricted to the upper respiratory tract and other exposed sites. Group B streptococci, S. epidermidis and E. faecalis are not alveolar flora, and their presence there indicates infection."
+  },
+  {
+    "id": "m11-mb-24",
+    "source": "olumpaye",
+    "sectionId": "ch11-s3",
+    "stemFa": "کدام‌یک از توکسین های استافیلوکوک اورئوس، سوپرآنتی ژن است؟ (پزشکی اسفند۹۴ – قطب زنجان)",
+    "stemEn": "Which toxin of Staphylococcus aureus is a superantigen? (Medicine, Esfand 94 - Zanjan region)",
+    "options": [
+      {
+        "fa": "توکسین آلفا",
+        "en": "Alpha toxin"
+      },
+      {
+        "fa": "انتروتوکسین A",
+        "en": "Enterotoxin A"
+      },
+      {
+        "fa": "توکسین بتا",
+        "en": "Beta toxin"
+      },
+      {
+        "fa": "توکسین گاما",
+        "en": "Gamma toxin"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «انتروتوکسین A»\nتحلیل علمی: انتروتوکسین‌های استافیلوکوکی و TSST-1 سوپرآنتی‌ژن‌اند و بدون پردازش آنتی‌ژنی، خارج شیار MHC-II و به Vβ از TCR متصل شده و ۲ تا ۳۰ درصد لنفوسیت‌های T را فعال می‌کنند. انتروتوکسین A شایع‌ترین عامل مسمومیت غذایی استافیلوکوکی است و به حرارت ۱۰۰ درجه به مدت ۳۰ دقیقه و آنزیم‌های گوارشی مقاوم است.\nرد سایر گزینه‌ها:\nالف) «توکسین آلفا» — منفذ هپتامری در غشا می‌سازد و سیتوتوکسین است، نه سوپرآنتی‌ژن.\nج) «توکسین بتا» — اسفنگومیلیناز C است و با دلتا-توکسین در فرار از فاگوزوم هم‌افزایی دارد.\nد) «توکسین گاما» — همولیزین منفذساز روی گلبول‌های سفید است و فعال‌سازی پلی‌کلونال T ندارد.",
+    "rationaleEn": "Enterotoxin A is a superantigen (as is TSST-1), activating 2–30% of T cells and being heat-stable; it is the leading cause of staphylococcal food poisoning. Alpha-, beta- and gamma-toxins are membrane-damaging cytotoxins, not superantigens."
+  },
+  {
+    "id": "m11-mb-25",
+    "source": "olumpaye",
+    "sectionId": "ch11-s1",
+    "stemFa": "ناقلین استافیلوکوک اورئوس باکتری‌ها را در هر یک از نقاط بدن خود ممکن است داشته باشند به غیر از: (دندانپزشکی شهریور۹۷ - قطب آزاد)",
+    "stemEn": "Carriers of Staphylococcus aureus may harbor the bacterium at any of the following body sites EXCEPT: (Dentistry, Shahrivar 97 - Azad region)",
+    "options": [
+      {
+        "fa": "سوراخ های قدامی بینی",
+        "en": "Anterior nares"
+      },
+      {
+        "fa": "کشاله ی ران",
+        "en": "Groin"
+      },
+      {
+        "fa": "سوراخ ناف",
+        "en": "Umbilicus"
+      },
+      {
+        "fa": "مجرای پیشابراه",
+        "en": "Urethra"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «مجرای پیشابراه»\nتحلیل علمی: S. aureus در ناقلین سالم عمدتاً در سوراخ‌های قدامی بینی (محل اصلی با ۲۰ تا ۳۰ درصد ناقل دائمی)، پرینه و چین‌های پوستی، نواحی دور ناف و تا حدودی حلق استقرار می‌یابد. مجرای پیشابراه با فلور مختلط خود جایگاه شناخته‌شده ناقلی استافیلوکوک نیست و یافتن S. aureus در آن به عنوان عفونت یا آلودگی ارزیابی می‌شود.\nرد سایر گزینه‌ها:\nالف) «سوراخ‌های قدامی بینی» — مخزن اصلی و شناخته‌شده ناقلین است.\nب) «کشاله ران» — پرینه و چین‌های پوستی از جایگاه‌های شایع کلونیزاسیون‌اند.\nج) «سوراخ ناف» — ناف به‌ویژه در نوزادان از محل‌های شناخته‌شده کلونیزاسیون پوستی است.",
+    "rationaleEn": "S. aureus carriers harbor the organism mainly in the anterior nares, perineum and skin folds, and umbilicus; the urethra is not a recognized carriage site. The nares are the primary reservoir, with groin and umbilicus as secondary sites."
+  },
+  {
+    "id": "m11-mb-26",
+    "source": "olumpaye",
+    "sectionId": "ch11-s3",
+    "stemFa": "کدام توکسین استافیلوکوکوس اورئوس پل های درون سلولی را در استراتئوم گرانولوزوم اپیدرم می شکند؟ (دندانپزشکی اسفند۹۷ - قطب همدان)",
+    "stemEn": "Which S. aureus toxin breaks the intercellular bridges in the stratum granulosum of the epidermis? (Dentistry, Esfand 97 - Hamedan region)",
+    "options": [
+      {
+        "fa": "فیبرینولیزین",
+        "en": "Fibrinolysin"
+      },
+      {
+        "fa": "اگزوفولیاتیو توکسین",
+        "en": "Exfoliative toxin"
+      },
+      {
+        "fa": "توکسین سندرم شوک سمی",
+        "en": "Toxic shock syndrome toxin"
+      },
+      {
+        "fa": "کواگولاز",
+        "en": "Coagulase"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «اگزوفولیاتیو توکسین»\nتحلیل علمی: اگزوفولیاتیو توکسین‌های A و B پروتئاز سرینی‌اند که دسموگلئین-۱ را در استراتوم گرانولوزوم اپیدرم می‌شکنند و اتصالات دسموزومی را از بین می‌برند. نتیجه آن جدا شدن لایه سطحی اپیدرم با تاول شل و پوسته‌ریزی وسیع در SSSS و زردزخم تاولی است.\nرد سایر گزینه‌ها:\nالف) «فیبرینولیزین» — همان استافیلواکیناز است و لخته فیبرین را حل می‌کند، بدون اثر بر دسموزوم.\nج) «توکسین سندرم شوک سمی» — سوپرآنتی‌ژن است و شوک ایجاد می‌کند، نه گسست اتصالات اپیدرمی.\nد) «کواگولاز» — آنزیم لخته‌کننده فیبرین است و ارتباطی با دسموگلئین-۱ ندارد.",
+    "rationaleEn": "Exfoliative toxins A and B are serine proteases cleaving desmoglein-1 in the stratum granulosum, producing SSSS and bullous impetigo. Fibrinolysin, TSST-1 and coagulase do not disrupt desmosomes."
+  },
+  {
+    "id": "m11-mb-27",
+    "source": "olumpaye",
+    "sectionId": "ch11-s3",
+    "stemFa": "Ritter disease (بیماری رایتر) توسط کدام‌یک از فاکتورهای بیماری زایی استافیلوکوکوس اروئوس ایجاد می‌شود؟ (پزشکی ریفرم شهریور۹۸ – قطب اهواز)",
+    "stemEn": "Ritter disease is caused by which virulence factor of Staphylococcus aureus? (Medicine refresher, Shahrivar 98 - Ahvaz region)",
+    "options": [
+      {
+        "fa": "اگزفولیاتیوتوکسین ها",
+        "en": "Exfoliative toxins"
+      },
+      {
+        "fa": "انتروتوکسین A",
+        "en": "Enterotoxin A"
+      },
+      {
+        "fa": "آنزیم هیالورونیداز",
+        "en": "Hyaluronidase enzyme"
+      },
+      {
+        "fa": "پروتئین A",
+        "en": "Protein A"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «اگزفولیاتیوتوکسین ها»\nتحلیل علمی: بیماری رایتر نام دیگر سندرم پوست سوخته استافیلوکوکی (SSSS) است که در آن اگزوفولیاتیو توکسین‌های ETA و ETB با گسست دسموگلئین-۱ در استراتوم گرانولوزوم، پوسته‌ریزی وسیع ایجاد می‌کنند. این سندرم در نوزادان و کودکان شایع است و با نیکولسکی مثبت، مخاط سالم و تاول استریل مشخص می‌شود.\nرد سایر گزینه‌ها:\nب) «انتروتوکسین A» — مسمومیت غذایی با کمون کوتاه و استفراغ بدون تب می‌سازد.\nج) «آنزیم هیالورونیداز» — فاکتور گسترش بافتی است و اپیدرم را نمی‌شکند.\nد) «پروتئین A» — با اتصال به Fc IgG اپسونیزاسیون را مهار می‌کند و اثر توکسینی ندارد.",
+    "rationaleEn": "Ritter disease is another name for SSSS, caused by exfoliative toxins A and B cleaving desmoglein-1. Enterotoxin A, hyaluronidase and protein A do not cause epidermal peeling."
+  },
+  {
+    "id": "m11-mb-28",
+    "source": "olumpaye",
+    "sectionId": "ch11-s2",
+    "stemFa": "فعالیت شبه اندوتوکسین در استافیلوکوس آرئوس مربوط به کدام مورد است؟ (دندانپزشکی شهریور۹۸ - قطب اهواز)",
+    "stemEn": "The endotoxin-like activity of Staphylococcus aureus is related to which component? (Dentistry, Shahrivar 98 - Ahvaz region)",
+    "options": [
+      {
+        "fa": "پپتیدوگلیکان",
+        "en": "Peptidoglycan"
+      },
+      {
+        "fa": "تایکوئیک اسید دیواره ای",
+        "en": "Wall teichoic acid"
+      },
+      {
+        "fa": "پروتئین A",
+        "en": "Protein A"
+      },
+      {
+        "fa": "لیپوتابکوئیک اسید",
+        "en": "Lipoteichoic acid"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «پپتیدوگلیکان»\nتحلیل علمی: در S. aureus که LPS ندارد، فعالیت شبه‌اندوتوکسینی به لایه ضخیم پپتیدوگلیکان با پل‌های پنتاگلایسین مربوط است؛ این ماده کمپلمان را فعال می‌کند، ماکروفاژ را به تولید IL-1 تحریک می‌کند و در تشکیل آبسه نقش دارد. پروتئین A نیز با اتصال به Fc IgG اپسونیزاسیون را مهار می‌کند اما شبه‌اندوتوکسین نیست.\nرد سایر گزینه‌ها:\nب) «تایکوئیک اسید دیواره‌ای» — عمدتاً ادهسین است و در S. aureus از نوع ریبیتول (پلی‌ساکارید A) است.\nج) «پروتئین A» — نقش ضد‌فاگوسیتوزی و کوآگلوتیناسیون دارد، نه فعالیت شبه‌اندوتوکسینی.\nد) «لیپوتایکوئیک اسید» — لنگر غشایی و ادهسین است و اثر شبه‌اندوتوکسینی اصلی را نمی‌سازد.",
+    "rationaleEn": "Peptidoglycan carries the endotoxin-like activity of S. aureus, activating complement, inducing IL-1 and promoting abscess formation; protein A instead blocks opsonization by binding IgG Fc. Wall teichoic acid and LTA act mainly as adhesins."
+  },
+  {
+    "id": "m11-mb-29",
+    "source": "olumpaye",
+    "sectionId": "ch11-s2",
+    "stemFa": "کدام‌یک از آنزیم های مترشحه از استافیلوکوکوس اورئوس باعث تسهیل در انتشار عفونت نمی‌گردد؟ (دندانپزشکی شهریور۹۸ - قطب مشهد)",
+    "stemEn": "Which enzyme secreted by S. aureus does NOT facilitate the spread of infection? (Dentistry, Shahrivar 98 - Mashhad region)",
+    "options": [
+      {
+        "fa": "کواگولاز",
+        "en": "Coagulase"
+      },
+      {
+        "fa": "استافیلواکیناز",
+        "en": "Staphylokinase"
+      },
+      {
+        "fa": "نوکلئاز",
+        "en": "Nuclease"
+      },
+      {
+        "fa": "هیالورونیداز",
+        "en": "Hyaluronidase"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «کواگولاز»\nتحلیل علمی: کواگولاز با ساخت لخته فیبرینی اطراف کانون عفونت، برخلاف سایر آنزیم‌ها، عفونت را محدود می‌کند و مانع گسترش آن می‌شود؛ همین دیواره دسترسی ایمنی و آنتی‌بیوتیک را هم کاهش می‌دهد. در مقابل، هیالورونیداز، استافیلواکیناز و DNase با تخریب ماتریکس، حل لخته و تجزیه DNA خارج سلولی به انتشار کمک می‌کنند.\nرد سایر گزینه‌ها:\nب) «استافیلواکیناز» — لخته فیبرین را با فعال‌سازی پلاسمین حل می‌کند و انتشار را تسهیل می‌کند.\nج) «نوکلئاز» — DNA خارج سلولی و تله‌های نوتروفیلی را می‌شکند و در فرار و گسترش نقش دارد.\nد) «هیالورونیداز» — با تخریب هیالورونان ماتریکس، فاکتور گسترش بافتی است.",
+    "rationaleEn": "Coagulase is the enzyme that limits spread by forming a fibrin barrier around the infection, whereas hyaluronidase, staphylokinase and DNase degrade matrix, fibrin and extracellular DNA to facilitate dissemination."
+  },
+  {
+    "id": "m11-mb-30",
+    "source": "olumpaye",
+    "sectionId": "ch11-s4",
+    "stemFa": "مسمومیت غذایی ایجاد شده توسط استافیلوکوکوس اورئوس به علت تولید کدام ماده زیر است؟ (علوم پایه پزشکی اسفند۹۹ - کشوری)",
+    "stemEn": "Food poisoning caused by S. aureus is due to the production of which substance? (Basic Sciences, Medicine, Esfand 99 - National)",
+    "options": [
+      {
+        "fa": "اندوتوکسین",
+        "en": "Endotoxin"
+      },
+      {
+        "fa": "انتروتوکسین",
+        "en": "Enterotoxin"
+      },
+      {
+        "fa": "همولیزین",
+        "en": "Hemolysin"
+      },
+      {
+        "fa": "لوکوسیدین",
+        "en": "Leukocidin"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «انتروتوکسین»\nتحلیل علمی: مسمومیت غذایی استافیلوکوکی یک مسمومیت خالص است که از بلع انتروتوکسین از پیش ساخته‌شده و مقاوم به حرارت ناشی می‌شود، نه از عفونت فعال روده‌ای. کمون آن ۱ تا ۶ ساعت است و با تهوع، استفراغ غالب، کرامپ شکمی و گاه اسهال بدون تب تظاهر می‌کند؛ بیماری خودمحدود است و آنتی‌بیوتیک جایگاهی ندارد.\nرد سایر گزینه‌ها:\nالف) «اندوتوکسین» — LPS دیواره گرم‌منفی است؛ S. aureus گرم‌مثبت است و اندوتوکسین ندارد.\nج) «همولیزین» — گلبول قرمز را لیز می‌کند و عامل مسمومیت غذایی نیست.\nد) «لوکوسیدین» — گلبول سفید را لیز می‌کند و در عفونت‌های نکروزان نقش دارد، نه مسمومیت غذایی.",
+    "rationaleEn": "Staphylococcal food poisoning is an intoxication from preformed, heat-stable enterotoxin, with a 1–6 h incubation, predominant vomiting, no fever and a self-limited course without antibiotics. Endotoxin is a gram-negative LPS, and hemolysins and leukocidins are cytotoxins."
+  },
+  {
+    "id": "m11-mb-31",
+    "source": "olumpaye",
+    "sectionId": "ch11-s3",
+    "stemFa": "کدام یک از سموم استافیلوکوکوس اورئوس، اسفنگو میلین را هیدرولیز می نماید؟ (علوم پایه پزشکی دی۹۹ -میان دوره کشوری)",
+    "stemEn": "Which S. aureus toxin hydrolyzes sphingomyelin? (Basic Sciences, Medicine, Dey 99 - National midterm)",
+    "options": [
+      {
+        "fa": "آلفا توکسین",
+        "en": "Alpha toxin"
+      },
+      {
+        "fa": "بتا توکسین",
+        "en": "Beta toxin"
+      },
+      {
+        "fa": "دلتا توکسین",
+        "en": "Delta toxin"
+      },
+      {
+        "fa": "گاما توکسین",
+        "en": "Gamma toxin"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «بتا توکسین»\nتحلیل علمی: بتا-توکسین یک اسفنگومیلیناز C است که اسفنگومیلین غشای سلول‌ها را به سرامید و فسفوکولین هیدرولیز می‌کند و شدت لیز آن با میزان اسفنگومیلین غشا متناسب است. این توکسین با آلفا-توکسین در تخریب بافت هم‌افزایی دارد و با دلتا-توکسین در فرار از فاگوزوم روی نواحی سرامیدی همکاری می‌کند.\nرد سایر گزینه‌ها:\nالف) «آلفا توکسین» — منفذ هپتامری در غشا می‌سازد و اسفنگومیلیناز نیست.\nج) «دلتا توکسین» — پپتید شوینده‌مانند از خانواده PSM است و ماست‌سل‌ها را دگرانوله می‌کند.\nد) «گاما توکسین» — منفذساز روی گلبول‌های سفید است و فعالیت اسفنگومیلینازی ندارد.",
+    "rationaleEn": "Beta-toxin is a sphingomyelinase C that hydrolyzes membrane sphingomyelin into ceramide and phosphocholine, synergizing with alpha-toxin for tissue damage and with delta-toxin for phagosomal escape. Alpha- and gamma-toxins are pore-formers, and delta-toxin is a detergent-like PSM."
+  },
+  {
+    "id": "m11-mb-32",
+    "source": "olumpaye",
+    "sectionId": "ch11-s6",
+    "stemFa": "کدام‌یک از سفالوسپورین های زیر در درمان سویه های مقاوم به متی سیلین استافیلوکوک اورئوس (MRSA) مؤثر است؟ (پزشکی شهریور۹۵ – قطب مشهد)",
+    "stemEn": "Which of the following cephalosporins is effective in treating methicillin-resistant S. aureus (MRSA)? (Medicine, Shahrivar 95 - Mashhad region)",
+    "options": [
+      {
+        "fa": "سفازولین",
+        "en": "Cefazolin"
+      },
+      {
+        "fa": "سفتارولین",
+        "en": "Ceftaroline"
+      },
+      {
+        "fa": "سفتریاکسون",
+        "en": "Ceftriaxone"
+      },
+      {
+        "fa": "سفیکسیم",
+        "en": "Cefixime"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «سفتارولین»\nتحلیل علمی: سفتارولین یک سفالوسپورین نسل پنجم با اثر باکتریوسیدال علیه MRSA است، زیرا می‌تواند به PBP2a نیز متصل شود؛ از آن در پنومونی بیمارستانی و عفونت‌های پوست و بافت نرم استفاده می‌شود و تنها بتالاکتام مؤثر بر MRSA است.\nرد سایر گزینه‌ها:\nالف) «سفازولین» — سفالوسپورین نسل اول است و برای MSSA به کار می‌رود، نه MRSA.\nج) «سفتریاکسون» — نسل سه و مؤثر بر گرم‌منفی‌ها و پنوموکوک است و PBP2a را مهار نمی‌کند.\nد) «سفیکسیم» — نسل سه خوراکی برای عفونت‌های گرم‌منفی است و علیه MRSA اثری ندارد.",
+    "rationaleEn": "Ceftaroline, a fifth-generation cephalosporin, is the only beta-lactam active against MRSA because it binds PBP2a; it is used in hospital-acquired pneumonia and skin infections. Cefazolin, ceftriaxone and cefixime do not cover MRSA."
+  },
+  {
+    "id": "m11-moved-m17-mb-10",
+    "source": "olumpaye",
+    "sectionId": "ch17-s1",
+    "stemFa": "هر یک از موارد زیر از عوامل مؤثر در بیماری‌زایی استافیلوکوک اورئوس است، به غیر از: (دندانپزشکی شهریور۹۸ - قطب آزاد)",
+    "stemEn": "Each of the following is a virulence factor of Staphylococcus aureus except: (Dentistry, Shahrivar 98 - Azad region)",
+    "options": [
+      {
+        "fa": "پروتئاز IgA",
+        "en": "IgA protease"
+      },
+      {
+        "fa": "کواگولاز",
+        "en": "Coagulase"
+      },
+      {
+        "fa": "توکسین اکسفولیاتین",
+        "en": "Exfoliative toxin"
+      },
+      {
+        "fa": "توکسین سندرم شوک سمی",
+        "en": "Toxic shock syndrome toxin"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «پروتئاز IgA»\nتحلیل علمی: سؤال منفی است و سه گزینهٔ دیگر از فاکتورهای کلاسیک ویرولانس استافیلوکوکوس اورئوس‌اند: کواگولاز، توکسین اکسفولیاتیو و توکسین سندرم شوک سمی. پروتئاز IgA به‌طور مشخص فاکتور ویرولانس مخاطی هموفیلوس، نایسریا و پنوموکوک است و در این فصل هم به‌عنوان مکانیسم هموفیلوس معرفی شده است، نه شاخص بیماری‌زایی استافیلوکوک. کواگولاز با تبدیل فیبرینوژن به فیبرین و تشکیل لخته، باکتری را از فاگوسیتوز می‌پوشاند.\nرد سایر گزینه‌ها:\nب) «کواگولاز» — کواگولاز از فاکتورهای اصلی S. aureus است و لختهٔ فیبرینی حفاظتی ایجاد می‌کند؛ پس استثنا نیست.\nج) «توکسین اکسفولیاتین» — توکسین اپیدرمولیتیک در سندرم پوست سوختهٔ استافیلوکوکی (SSSS) نقش دارد؛ پس استثنا نیست.\nد) «توکسین سندرم شوک سمی» — TSST-1 سوپرآنتی‌ژن است و سندرم شوک سمی ایجاد می‌کند؛ پس استثنا نیست.",
+    "rationaleEn": "Correct: A. The question asks which is not a S. aureus virulence factor. Coagulase, exfoliatin and toxic-shock syndrome toxin are classic staphylococcal virulence determinants. IgA protease is a mucosal virulence factor of Haemophilus, Neisseria and pneumococci, not a hallmark of S. aureus."
+  }
+]

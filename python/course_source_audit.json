@@ -1,0 +1,242 @@
+{
+  "slides": 1393,
+  "decks": 21,
+  "failedDecks": [
+    "Genetics of bacteria_play_farsi.pptx: BadZipFile: Bad CRC-32 for file 'ppt/media/media27.m4a'"
+  ],
+  "chapters": {
+    "1": {
+      "matchedSlides": 12,
+      "slideImages": 19,
+      "uniqueSourceTerms": 5082,
+      "termsFoundInModule": 209,
+      "coverageEstimate": 0.041,
+      "sessionFiles": [
+        "متن جلسه 1.md",
+        "متن جلسه 2.md"
+      ]
+    },
+    "2": {
+      "matchedSlides": 12,
+      "slideImages": 18,
+      "uniqueSourceTerms": 5081,
+      "termsFoundInModule": 191,
+      "coverageEstimate": 0.038,
+      "sessionFiles": [
+        "متن جلسه 2.md"
+      ]
+    },
+    "3": {
+      "matchedSlides": 12,
+      "slideImages": 15,
+      "uniqueSourceTerms": 5086,
+      "termsFoundInModule": 172,
+      "coverageEstimate": 0.034,
+      "sessionFiles": [
+        "متن جلسه 3.md"
+      ]
+    },
+    "4": {
+      "matchedSlides": 12,
+      "slideImages": 18,
+      "uniqueSourceTerms": 5088,
+      "termsFoundInModule": 128,
+      "coverageEstimate": 0.025,
+      "sessionFiles": [
+        "متن جلسه 4.md",
+        "متن جلسه 5.md"
+      ]
+    },
+    "5": {
+      "matchedSlides": 12,
+      "slideImages": 16,
+      "uniqueSourceTerms": 5091,
+      "termsFoundInModule": 217,
+      "coverageEstimate": 0.043,
+      "sessionFiles": [
+        "متن جلسه 5.md"
+      ]
+    },
+    "6": {
+      "matchedSlides": 12,
+      "slideImages": 12,
+      "uniqueSourceTerms": 5096,
+      "termsFoundInModule": 108,
+      "coverageEstimate": 0.021,
+      "sessionFiles": [
+        "متن جلسه 6.md"
+      ]
+    },
+    "7": {
+      "matchedSlides": 12,
+      "slideImages": 18,
+      "uniqueSourceTerms": 5074,
+      "termsFoundInModule": 107,
+      "coverageEstimate": 0.021,
+      "sessionFiles": [
+        "متن جلسه 7.md"
+      ]
+    },
+    "8": {
+      "matchedSlides": 12,
+      "slideImages": 17,
+      "uniqueSourceTerms": 5076,
+      "termsFoundInModule": 100,
+      "coverageEstimate": 0.02,
+      "sessionFiles": [
+        "متن جلسه 8.md"
+      ]
+    },
+    "9": {
+      "matchedSlides": 12,
+      "slideImages": 18,
+      "uniqueSourceTerms": 5082,
+      "termsFoundInModule": 100,
+      "coverageEstimate": 0.02,
+      "sessionFiles": [
+        "متن جلسه 9.md"
+      ]
+    },
+    "10": {
+      "matchedSlides": 12,
+      "slideImages": 31,
+      "uniqueSourceTerms": 5086,
+      "termsFoundInModule": 59,
+      "coverageEstimate": 0.012,
+      "sessionFiles": [
+        "متن جلسه 10.md"
+      ]
+    },
+    "11": {
+      "matchedSlides": 12,
+      "slideImages": 19,
+      "uniqueSourceTerms": 5088,
+      "termsFoundInModule": 96,
+      "coverageEstimate": 0.019,
+      "sessionFiles": [
+        "متن جلسه 11.md"
+      ]
+    },
+    "12": {
+      "matchedSlides": 12,
+      "slideImages": 18,
+      "uniqueSourceTerms": 5093,
+      "termsFoundInModule": 71,
+      "coverageEstimate": 0.014,
+      "sessionFiles": [
+        "متن جلسه 12.md",
+        "متن جلسه 13.md"
+      ]
+    },
+    "13": {
+      "matchedSlides": 12,
+      "slideImages": 13,
+      "uniqueSourceTerms": 5101,
+      "termsFoundInModule": 78,
+      "coverageEstimate": 0.015,
+      "sessionFiles": [
+        "متن جلسه 14.md"
+      ]
+    },
+    "14": {
+      "matchedSlides": 12,
+      "slideImages": 8,
+      "uniqueSourceTerms": 5077,
+      "termsFoundInModule": 148,
+      "coverageEstimate": 0.029,
+      "sessionFiles": [
+        "متن جلسه 15.md"
+      ]
+    },
+    "15": {
+      "matchedSlides": 12,
+      "slideImages": 21,
+      "uniqueSourceTerms": 5074,
+      "termsFoundInModule": 36,
+      "coverageEstimate": 0.007,
+      "sessionFiles": [
+        "متن جلسه 16.md"
+      ]
+    },
+    "16": {
+      "matchedSlides": 12,
+      "slideImages": 24,
+      "uniqueSourceTerms": 5068,
+      "termsFoundInModule": 31,
+      "coverageEstimate": 0.006,
+      "sessionFiles": [
+        "متن جلسه 18.md"
+      ]
+    },
+    "17": {
+      "matchedSlides": 12,
+      "slideImages": 12,
+      "uniqueSourceTerms": 5080,
+      "termsFoundInModule": 38,
+      "coverageEstimate": 0.007,
+      "sessionFiles": [
+        "متن جلسه 19.md"
+      ]
+    },
+    "18": {
+      "matchedSlides": 12,
+      "slideImages": 3,
+      "uniqueSourceTerms": 5079,
+      "termsFoundInModule": 25,
+      "coverageEstimate": 0.005,
+      "sessionFiles": [
+        "متن جلسه 20.md"
+      ]
+    },
+    "19": {
+      "matchedSlides": 12,
+      "slideImages": 18,
+      "uniqueSourceTerms": 5085,
+      "termsFoundInModule": 17,
+      "coverageEstimate": 0.003,
+      "sessionFiles": [
+        "متن جلسه 21.md"
+      ]
+    },
+    "20": {
+      "matchedSlides": 12,
+      "slideImages": 17,
+      "uniqueSourceTerms": 5077,
+      "termsFoundInModule": 36,
+      "coverageEstimate": 0.007,
+      "sessionFiles": [
+        "متن جلسه 22.md"
+      ]
+    },
+    "21": {
+      "matchedSlides": 12,
+      "slideImages": 13,
+      "uniqueSourceTerms": 5087,
+      "termsFoundInModule": 23,
+      "coverageEstimate": 0.005,
+      "sessionFiles": [
+        "متن جلسه 23.md"
+      ]
+    },
+    "22": {
+      "matchedSlides": 12,
+      "slideImages": 13,
+      "uniqueSourceTerms": 5081,
+      "termsFoundInModule": 15,
+      "coverageEstimate": 0.003,
+      "sessionFiles": [
+        "متن جلسه 24.md"
+      ]
+    },
+    "23": {
+      "matchedSlides": 12,
+      "slideImages": 20,
+      "uniqueSourceTerms": 5085,
+      "termsFoundInModule": 37,
+      "coverageEstimate": 0.007,
+      "sessionFiles": [
+        "متن جلسه 25.md"
+      ]
+    }
+  }
+}

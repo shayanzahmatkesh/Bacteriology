@@ -1,0 +1,814 @@
+[
+  {
+    "id": "m4-op-1",
+    "source": "olumpaye",
+    "sectionId": "ch4-s2",
+    "stemFa": "برای استریلیزاسیون مایعات یا مواد نیمه‌جامدی که توسط حرارت‌های اتوکلاو یا دستگاه فور تخریب می‌شوند، از چه روشی استفاده می‌کنیم؟ (پزشکی شهریور ۹۵ – قطب آزاد)",
+    "stemEn": "Which method is used to sterilize liquids or semi-solid media damaged by autoclave or hot-air oven temperatures?",
+    "options": [
+      {
+        "fa": "کوره هوای داغ",
+        "en": "Hot-air oven"
+      },
+      {
+        "fa": "تیندالیزاسیون",
+        "en": "Tyndallization"
+      },
+      {
+        "fa": "امواج ورای صوت",
+        "en": "Ultrasound"
+      },
+      {
+        "fa": "پاستوریزاسیون",
+        "en": "Pasteurization"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «تیندالیزاسیون»\nتحلیل علمی: تیندالیزاسیون استریل‌سازی کسری است: ماده در $100^\\circ\\text{C}$ به مدت $15\\text{–}30$ دقیقه گرم می‌شود و در فاصلهٔ روزهای متوالی انکوبه می‌گردد تا اسپورها جوانه بزنند. روز اول سلول‌های رویشی کشته می‌شوند و در روزهای دوم و سوم شکل‌های رویشی تازه‌جوانه‌زده نیز نابود می‌گردند؛ بنابراین برای محیط‌های قندی و ژلاتینی که اتوکلاو آن‌ها را تخریب می‌کند مناسب است. این روش برخلاف پاستوریزاسیون تکرارشونده است و هدف آن دستیابی به استریلیتی است، نه صرفاً حذف پاتوژن‌های رویشی.\nرد سایر گزینه‌ها:\nالف) «کوره هوای داغ» — فور حرارت خشک با نفوذ کند در $160^\\circ\\text{C}$ تا $180^\\circ\\text{C}$ عمدتاً برای شیشه‌آلات، روغن‌ها و پودرهاست و مایعات و محیط‌های نیمه‌جامد حساس به گرما را به‌طور یکنواخت استریل نمی‌کند.\nج) «امواج ورای صوت» — اولتراسوند عمدتاً ابزار شست‌وشو و جداسازی آلودگی است و اسپورکش قابل‌اعتماد برای استریل‌سازی محیط کشت محسوب نمی‌شود.\nد) «پاستوریزاسیون» — پاستوریزاسیون با رژیم‌هایی مانند $63^\\circ\\text{C}$ به مدت $30$ دقیقه یا $72^\\circ\\text{C}$ به مدت $15$ ثانیه پاتوژن‌های رویشی را حذف می‌کند ولی اسپورها زنده می‌مانند و استریل‌سازی کامل نیست.",
+    "rationaleEn": "Tyndallization is fractional sterilization: heating at $100^\\circ\\text{C}$ on three consecutive days, with incubation between cycles so spores germinate and are then killed. It suits heat-labile media such as sugar or gelatin media. Hot-air oven is for glassware, oils and powders, ultrasound is not a reliable sterilant, and pasteurization leaves spores alive."
+  },
+  {
+    "id": "m4-op-2",
+    "source": "olumpaye",
+    "sectionId": "ch4-s2",
+    "stemFa": "در کدام‌یک از روش‌های زیر استریلیزاسیون (سترون‌سازی) انجام نمی‌گیرد؟ (دندانپزشکی اسفند ۹۵ – قطب تهران؛ و اسفند ۹۴ – قطب آزاد)",
+    "stemEn": "In which of the following methods does sterilization NOT occur?",
+    "options": [
+      {
+        "fa": "استفاده از اتوکلاو",
+        "en": "Autoclave"
+      },
+      {
+        "fa": "پاستوریزاسیون",
+        "en": "Pasteurization"
+      },
+      {
+        "fa": "تیندالیزاسیون",
+        "en": "Tyndallization"
+      },
+      {
+        "fa": "استفاده از فور",
+        "en": "Hot-air oven"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «پاستوریزاسیون»\nتحلیل علمی: استریل‌سازی یعنی حذف کامل همهٔ میکروب‌ها ازجمله اندوسپورها روی اشیای غیرزنده، درحالی‌که پاستوریزاسیون فقط بار پاتوژن‌های رویشی شیر مانند $Brucella$ و $Listeria$ را کاهش می‌دهد. اسپورهای مقاوم در برابر حرارت ملایم در پاستوریزاسیون و جوشاندن باقی می‌مانند و می‌توانند بعداً جوانه بزنند. بنابراین پاستوریزاسیون استثنای سؤال است و روش‌های دیگر در شرایط استاندارد استریل‌کننده‌اند.\nرد سایر گزینه‌ها:\nالف) «استفاده از اتوکلاو» — اتوکلاو با بخار اشباع تحت فشار در $121^\\circ\\text{C}$ و $15\\text{ psi}$ پروتئین‌ها را به‌طور برگشت‌ناپذیر دناتوره و اسپورها را نابود می‌کند، پس استثنا نیست.\nج) «تیندالیزاسیون» — تیندالیزاسیون با گرمادهی $100^\\circ\\text{C}$ در ۳ روز متوالی و جوانه‌زنی اسپورها در فاصلهٔ روزها، سلول‌های تازه‌جوانه‌زده را هم می‌کشد و استریل‌سازی کسری محسوب می‌شود.\nد) «استفاده از فور» — فور با حرارت خشک اکسیدکننده در شرایط استاندارد بالا مانند $170^\\circ\\text{C}$ برای یک ساعت برای ظروف شیشه‌ای اسپورکش است و استثنا نیست.",
+    "rationaleEn": "Pasteurization only removes vegetative milk pathogens such as Brucella and Listeria, while heat-resistant spores survive, so it is not sterilization. Autoclave, tyndallization and hot-air oven, under standard conditions, achieve sterilization including spores."
+  },
+  {
+    "id": "m4-op-3",
+    "source": "olumpaye",
+    "sectionId": "ch4-s2",
+    "stemFa": "تمام روش‌های زیر سبب استریلیزاسیون می‌شوند، به‌جز: (پزشکی اسفند ۹۴ – قطب مشهد)",
+    "stemEn": "All of the following methods achieve sterilization, EXCEPT:",
+    "options": [
+      {
+        "fa": "فیلتراسیون",
+        "en": "Filtration"
+      },
+      {
+        "fa": "اتوکلاو کردن",
+        "en": "Autoclaving"
+      },
+      {
+        "fa": "جوشاندن",
+        "en": "Boiling"
+      },
+      {
+        "fa": "استفاده از فور",
+        "en": "Hot-air oven"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «جوشاندن»\nتحلیل علمی: جوشاندن در $100^\\circ\\text{C}$ در فشار اتمسفریک سلول‌های رویشی را می‌کشد اما اندوسپورهای باکتریایی به‌علت کورتکس، آب کم و کلسیم–دی‌پیکولینات مقاومت زیادی دارند. به همین دلیل جوشاندن مانند پاستوریزاسیون استریل‌سازی نیست و ممکن است اسپور زنده بماند. در مقابل اتوکلاو و فور در شرایط استاندارد اسپورکش‌اند و فیلتراسیون درجهٔ استریل‌سازی نیز با حذف فیزیکی باکتری‌ها برای مایعات حساس به گرما به کار می‌رود.\nرد سایر گزینه‌ها:\nالف) «فیلتراسیون» — غشای $0.22\\,\\mu\\text{m}$ تقریباً همهٔ باکتری‌ها را از مایع حذف می‌کند و روش استاندارد استریل‌سازی محلول‌های حساس به گرما مانند آنتی‌بیوتیک و سرم است، با این قید آزمونی که ویروس‌ها و مایکوپلاسماها ممکن است عبور کنند.\nب) «اتوکلاو کردن» — اتوکلاو با بخار اشباع در $121^\\circ\\text{C}$ و $15\\text{ psi}$ باعث دناتوراسیون پروتئین و کشتن اسپورهای شاخص $Geobacillus\\ stearothermophilus$ می‌شود.\nد) «استفاده از فور» — فور با اکسیداسیون در رژیم‌هایی مانند $180^\\circ\\text{C}$ به مدت $30$ دقیقه اسپورها را نابود می‌کند و برای شیشه‌آلات استریل‌کننده است.",
+    "rationaleEn": "Boiling at $100^\\circ\\text{C}$ kills vegetative cells but bacterial endospores survive, so boiling is not sterilization. Sterilizing-grade filtration, autoclaving and hot-air oven under standard conditions are sporicidal or remove bacteria from heat-labile fluids."
+  },
+  {
+    "id": "m4-op-4",
+    "source": "olumpaye",
+    "sectionId": "ch4-s2",
+    "stemFa": "برای استریل کردن وسایل جراحی، لباس‌های اتاق عمل و محیط‌های کشت آزمایشگاه کدام دستگاه یا روش را انتخاب می‌کنید؟ (پزشکی شهریور ۹۴ و ۹۸؛ دندانپزشکی شهریور ۹۷ – قطب آزاد)",
+    "stemEn": "Which method is selected to sterilize surgical instruments, operating room linens, and laboratory culture media?",
+    "options": [
+      {
+        "fa": "پاستوریزاسیون",
+        "en": "Pasteurization"
+      },
+      {
+        "fa": "اتوکلاو",
+        "en": "Autoclave"
+      },
+      {
+        "fa": "انکوباتور ۳۷ درجه سانتی‌گراد",
+        "en": "$37^\\circ\\text{C}$ incubator"
+      },
+      {
+        "fa": "فور",
+        "en": "Hot-air oven"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «اتوکلاو»\nتحلیل علمی: اتوکلاو رایج‌ترین و قابل‌اعتمادترین روش استریل‌سازی است و بخار اشباع تحت فشار در $121^\\circ\\text{C}$، فشار $15\\text{ psi}$ و زمان $15\\text{–}20$ دقیقه نفوذ می‌کند. میعان بخار گرمای نهان آزاد می‌کند و دناتوراسیون برگشت‌ناپذیر پروتئین‌های میکروبی و اسپورها رخ می‌دهد. این روش ابزار جراحی، پارچهٔ اتاق عمل و محیط‌های کشت را بدون باقی‌گذاشتن مادهٔ شیمیایی سمی استریل می‌کند.\nرد سایر گزینه‌ها:\nالف) «پاستوریزاسیون» — پاستوریزاسیون فقط پاتوژن‌های رویشی را در شیر حذف می‌کند و اسپورها زنده می‌مانند، پس برای ابزار جراحی و محیط کشت استریل‌کننده نیست.\nج) «انکوباتور ۳۷ درجه سانتی‌گراد» — انکوباتور در $37^\\circ\\text{C}$ شرایط بهینهٔ رشد باکتری‌هاست و میکروب را تکثیر می‌کند، نه اینکه نابود یا استریل کند.\nد) «فور» — فور حرارت خشک با نفوذ کند عمدتاً برای شیشه‌آلات، روغن‌ها و پودرهاست و برای لباس‌ها و محیط‌های مرطوب کشت انتخاب مناسبی نیست.",
+    "rationaleEn": "The autoclave uses saturated steam at $121^\\circ\\text{C}$ and 15 psi for 15-20 minutes; condensation releases latent heat and irreversibly denatures microbial proteins including spores. Pasteurization leaves spores, an incubator promotes growth, and dry heat is unsuited to linens and culture media."
+  },
+  {
+    "id": "m4-op-5",
+    "source": "olumpaye",
+    "sectionId": "ch4-s2",
+    "stemFa": "کدام عبارت زیر در مورد استریلیزاسیون توسط دستگاه اتوکلاو صحیح است؟ (دندانپزشکی شهریور ۹۴ – قطب شمال)",
+    "stemEn": "Which condition is correct for standard sterilization by an autoclave?",
+    "options": [
+      {
+        "fa": "۶۰ دقیقه – ۱۰۰ درجه",
+        "en": "60 min – $100^\\circ\\text{C}$"
+      },
+      {
+        "fa": "۳۰ دقیقه – ۱۱۱ درجه",
+        "en": "30 min – $111^\\circ\\text{C}$"
+      },
+      {
+        "fa": "۱۵ دقیقه – ۱۲۱ درجه",
+        "en": "15 min – $121^\\circ\\text{C}$"
+      },
+      {
+        "fa": "۳ دقیقه – ۲۰۰ درجه",
+        "en": "3 min – $200^\\circ\\text{C}$"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «۱۵ دقیقه – ۱۲۱ درجه»\nتحلیل علمی: چرخهٔ ثقلی استاندارد اتوکلاو در $121^\\circ\\text{C}$، فشار $15\\text{ psi}$ و زمان $15\\text{–}20$ دقیقه با بخار اشباع انجام می‌شود. میعان بخار گرمای نهان آزاد می‌کند و دناتوراسیون برگشت‌ناپذیر پروتئین‌های میکروبی و اسپورها رخ می‌دهد. ترکیب $15$ دقیقه در $121^\\circ\\text{C}$ تنها ترکیب درست در گزینه‌هاست و شاخص بیولوژیک آن اسپور $Geobacillus\\ stearothermophilus$ است.\nرد سایر گزینه‌ها:\nالف) «۶۰ دقیقه – ۱۰۰ درجه» — دمای $100^\\circ\\text{C}$ دمای جوشاندن یا تیندالیزاسیون است و در یک چرخهٔ بخار تحت فشار اتوکلاو، اسپورهای مقاوم را به‌طور قابل‌اعتماد نابود نمی‌کند.\nب) «۳۰ دقیقه – ۱۱۱ درجه» — دمای $111^\\circ\\text{C}$ پایین‌تر از دمای استاندارد بخار اشباع اتوکلاو است و زمان $30$ دقیقه آن را به شرایط استاندارد $121^\\circ\\text{C}$ تبدیل نمی‌کند.\nد) «۳ دقیقه – ۲۰۰ درجه» — دمای $200^\\circ\\text{C}$ از محدودهٔ حرارت خشک است اما $3$ دقیقه برای نفوذ حرارت و اکسیداسیون کامل بسیار کوتاه است و چرخهٔ استاندارد اتوکلاو محسوب نمی‌شود.",
+    "rationaleEn": "The standard gravity autoclave cycle is saturated steam at $121^\\circ\\text{C}$, 15 psi, for 15-20 minutes, which denatures proteins and kills spores. One hundred degrees is boiling temperature, 111 degrees is below standard, and 200 degrees for 3 minutes is far too short for dry-heat sterilization."
+  },
+  {
+    "id": "m4-op-6",
+    "source": "olumpaye",
+    "sectionId": "ch4-s2",
+    "stemFa": "مکانیسم اثر ضدمیکروبی اشعه ماوراءبنفش (UV) بر باکتری‌ها کدام است؟ (دندانپزشکی شهریور ۹۵ – قطب شمال؛ و پزشکی اسفند ۹۶ – قطب تبریز)",
+    "stemEn": "What is the antimicrobial mechanism of ultraviolet (UV) radiation on bacteria?",
+    "options": [
+      {
+        "fa": "مهار سنتز پروتئین",
+        "en": "Inhibiting protein synthesis"
+      },
+      {
+        "fa": "تخریب دیواره سلولی",
+        "en": "Disrupting cell wall"
+      },
+      {
+        "fa": "اختلال در قابلیت نفوذ غشا",
+        "en": "Altering membrane permeability"
+      },
+      {
+        "fa": "مهار تکثیر دزاکسی‌ریبونوکلئیک‌اسید (ایجاد دایمرهای تیمین در DNA)",
+        "en": "Inhibiting DNA replication (thymine dimer formation)"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «مهار تکثیر دزاکسی‌ریبونوکلئیک‌اسید (ایجاد دایمرهای تیمین در DNA)»\nتحلیل علمی: اشعهٔ فرابنفش با طول موج $254\\text{–}260$ نانومتر بین دو باز تیمین مجاور در یک رشتهٔ DNA پیوند کووالانسی ایجاد می‌کند. این دایمرهای تیمین پیشرفت همانندسازی و رونویسی را متوقف می‌کنند و سلول توانایی تکثیر ندارد. نفوذ UV بسیار کم است و فقط با تابش مستقیم و بدون سایه اثر می‌کند.\nرد سایر گزینه‌ها:\nالف) «مهار سنتز پروتئین» — مهار سنتز پروتئین مکانیسم آنتی‌بیوتیک‌های هدف‌گیرندهٔ ریبوزوم است، نه اثر اصلی UV که هدف آن DNA است.\nب) «تخریب دیواره سلولی» — تخریب دیوارهٔ سلولی مکانیسم عوامل ضد دیواره مانند بتالاکتام‌هاست؛ UV عمدتاً با دایمر تیمین در DNA عمل می‌کند.\nج) «اختلال در قابلیت نفوذ غشا» — اختلال در نفوذپذیری غشا مکانیسم الکل‌ها، شوینده‌ها و ترکیبات آمونیوم چهارتایی است و هدف اولیهٔ UV نیست.",
+    "rationaleEn": "UV radiation at 254-260 nm creates thymine dimers in DNA, blocking replication and transcription. Protein-synthesis inhibition describes ribosomal antibiotics, cell-wall disruption describes beta-lactams, and membrane permeability change describes alcohols and detergents."
+  },
+  {
+    "id": "m4-op-7",
+    "source": "olumpaye",
+    "sectionId": "ch4-s2",
+    "stemFa": "برای ضدعفونی و نابود کردن میکروارگانیسم‌های معلق در هوای آزمایشگاه یا اتاق عمل کدام‌یک از موارد زیر کاربرد دارد؟ (پزشکی شهریور ۹۶ – قطب آزاد)",
+    "stemEn": "Which of the following is used to disinfect airborne microorganisms in a laboratory or operating room?",
+    "options": [
+      {
+        "fa": "حرارت خشک دستگاه فور",
+        "en": "Dry-heat oven"
+      },
+      {
+        "fa": "حرارت مرطوب دستگاه اتوکلاو",
+        "en": "Autoclave"
+      },
+      {
+        "fa": "حرارت مرطوب بن‌ماری",
+        "en": "Water bath"
+      },
+      {
+        "fa": "اشعه ماوراءبنفش لامپ بخار جیوه (لامپ UV)",
+        "en": "UV mercury-vapor lamp"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «اشعه ماوراءبنفش لامپ بخار جیوه (لامپ UV)»\nتحلیل علمی: لامپ بخار جیوهٔ UV با ایجاد دایمر تیمین در DNA میکروب‌های معلق در هوا و روی سطوح در معرض تابش مستقیم را غیرفعال می‌کند. کاربرد اصلی UV ضدعفونی هواست و نفوذ بسیار محدود آن با تابش مستقیم و زمان کافی جبران می‌شود. فور، اتوکلاو و بن‌ماری محفظه‌های بسته برای اقلام‌اند و هوای اتاق را به‌طور پیوسته ضدعفونی نمی‌کنند.\nرد سایر گزینه‌ها:\nالف) «حرارت خشک دستگاه فور» — فور حرارت خشک در یک محفظهٔ بسته عمدتاً شیشه‌آلات، روغن‌ها و پودرها را استریل می‌کند و برای هوای آزاد اتاق عمل کاربرد ندارد.\nب) «حرارت مرطوب دستگاه اتوکلاو» — اتوکلاو بخار تحت فشار را داخل محفظه روی اقلام متمرکز می‌کند و روش ضدعفونی هوای اتاق یا آزمایشگاه نیست.\nج) «حرارت مرطوب بن‌ماری» — بن‌ماری حرارت مرطوب ملایم برای گرم‌کردن ظروف محتوی مایع است و میکروب‌های معلق در هوا را هدف نمی‌گیرد.",
+    "rationaleEn": "The mercury-vapor UV lamp inactivates airborne microbes by thymine dimers when exposure is direct. A hot-air oven, autoclave and water bath are enclosed item-treatment devices and do not continuously disinfect room air."
+  },
+  {
+    "id": "m4-op-8",
+    "source": "olumpaye",
+    "sectionId": "ch4-s2",
+    "stemFa": "برای استریل کردن وسایل پزشکی و دندان‌پزشکی یک‌بارمصرف اغلب از کدام روش استفاده می‌شود؟ (دندانپزشکی شهریور ۹۶ – قطب آزاد)",
+    "stemEn": "Which method is most commonly used to sterilize single-use disposable medical and dental items?",
+    "options": [
+      {
+        "fa": "اشعه ماوراءبنفش",
+        "en": "UV radiation"
+      },
+      {
+        "fa": "بتادین",
+        "en": "Povidone-iodine"
+      },
+      {
+        "fa": "اشعه گاما",
+        "en": "Gamma radiation"
+      },
+      {
+        "fa": "فرمالدئید",
+        "en": "Formaldehyde"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «اشعه گاما»\nتحلیل علمی: پرتو گاما از منبع $^{60}\\text{Co}$ با شکست تک‌رشته و دورشته در DNA و تولید رادیکال هیدروکسیل از رادیولیز آب اثر اسپورکش دارد. نفوذ بالای آن امکان استریل‌سازی در دمای اتاق و داخل بسته‌بندی را فراهم می‌کند و روش صنعتی رایج برای سرنگ، کاتتر، دستکش و نخ بخیهٔ یک‌بارمصرف است. UV نفوذ ناچیزی دارد و محلول‌های آنتی‌سپتیک نمی‌توانند اقلام بسته‌بندی‌شده را استریل کنند.\nرد سایر گزینه‌ها:\nالف) «اشعه ماوراءبنفش» — UV نفوذ بسیار کمی دارد و سایه، شیشه و بسته‌بندی آن را متوقف می‌کند؛ کارایی آن زیر $100\\%$ است و برای استریل‌کردن اقلام بسته‌بندی‌شده مناسب نیست.\nب) «بتادین» — بتادین یا پوویدون آیوداین آنتی‌سپتیک پوست و بافت زنده با ماندگاری کوتاه است و روش استریل‌سازی اقلام یک‌بارمصرف بسته‌بندی‌شده نیست.\nد) «فرمالدئید» — فرمالدهید استریل‌کنندهٔ آلکیلان‌کننده است اما سمی و سرطان‌زا بوده و نیازمند تهویه و کنترل باقی‌مانده است؛ روش رایج صنعتی اقلام یک‌بارمصرف گاما است، نه فرمالدهید.",
+    "rationaleEn": "Gamma radiation breaks DNA strands and generates hydroxyl radicals, penetrates packaging and sterilizes disposable items at room temperature. UV is blocked by packaging, povidone-iodine is a tissue antiseptic, and formaldehyde is toxic and not the common industrial method for disposables."
+  },
+  {
+    "id": "m4-op-9",
+    "source": "olumpaye",
+    "sectionId": "ch4-s4",
+    "stemFa": "فعالیت میکروب‌کشی عوامل شیمیایی ضدمیکروبی مختلف در مقایسه با کدام مورد زیر سنجیده می‌شود؟ (دندانپزشکی اسفند ۹۵ – قطب کرمان)",
+    "stemEn": "The antimicrobial potency of various chemical disinfectants is benchmarked against which reference compound?",
+    "options": [
+      {
+        "fa": "فرمالدئید",
+        "en": "Formaldehyde"
+      },
+      {
+        "fa": "اتانول",
+        "en": "Ethanol"
+      },
+      {
+        "fa": "فنل",
+        "en": "Phenol"
+      },
+      {
+        "fa": "اکسید اتیلن",
+        "en": "Ethylene oxide"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «فنل»\nتحلیل علمی: فنل معیار تاریخی سنجش قدرت میکروب‌کشی ضدعفونی‌کننده‌هاست و قدرت هر عامل نسبت به فنل با ضریب فنل بیان می‌شود. فنل با تخریب غشای لیپیدی و دناتوراسیون پروتئین عمل می‌کند، در برابر مواد آلی مقاوم است و بر مایکوباکتریا اثر دارد. این معیار آزمونی است و به معنای توصیهٔ فنل برای پوست زنده نیست، زیرا فنل سمی و محرک است و بیشتر برای سطوح بی‌جان به کار می‌رود.\nرد سایر گزینه‌ها:\nالف) «فرمالدئید» — فرمالدهید آلکیلان‌کننده و استریل‌کنندهٔ سمی است اما معیار مقایسهٔ قدرت ضدعفونی‌کننده‌ها نیست.\nب) «اتانول» — اتانول ضدعفونی‌کنندهٔ سطح متوسط و آنتی‌سپتیک پوستی است اما مرجع سنجش قدرت سایر عوامل محسوب نمی‌شود.\nد) «اکسید اتیلن» — اتیلن اکسید گاز استریل‌کنندهٔ آلکیلان‌کننده برای اقلام حساس به حرارت است و نقشی در ضریب فنل ندارد.",
+    "rationaleEn": "Phenol is the historical reference standard and disinfectant potency is expressed as the phenol coefficient. Formaldehyde and ethylene oxide are alkylating sterilants, and ethanol is an intermediate-level disinfectant, none of which serve as the benchmark."
+  },
+  {
+    "id": "m4-op-10",
+    "source": "olumpaye",
+    "sectionId": "ch4-s3",
+    "stemFa": "کدام‌یک از عوامل استریل‌کننده زیر سرطان‌زا (کارسینوژن) است؟ (دندانپزشکی شهریور ۹۴ – قطب تبریز)",
+    "stemEn": "Which of the following sterilizing agents is carcinogenic?",
+    "options": [
+      {
+        "fa": "پراکسید هیدروژن",
+        "en": "Hydrogen peroxide"
+      },
+      {
+        "fa": "گاز پلاسما",
+        "en": "Gas plasma"
+      },
+      {
+        "fa": "اتیلن اکسید",
+        "en": "Ethylene oxide"
+      },
+      {
+        "fa": "پراستیک اسید",
+        "en": "Peracetic acid"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «اتیلن اکسید»\nتحلیل علمی: اتیلن اکسید با آلکیلاسیون گروه‌های هیدروکسیل، کربوکسیل، آمین و سولفیدریل، اسپورکش قوی است اما قابل انفجار، سمی و سرطان‌زا است. پس از چرخه به تهویهٔ طولانی نیاز دارد تا باقی‌ماندهٔ آن از اقلام حساس به حرارت حذف شود. در میان گزینه‌ها، عامل سرطان‌زای کلاسیک آزمون اتیلن اکسید است.\nرد سایر گزینه‌ها:\nالف) «پراکسید هیدروژن» — پراکسید هیدروژن با رادیکال هیدروکسیل اکسیدکننده است و به آب و اکسیژن تجزیه می‌شود؛ در طبقه‌بندی فصل سرطان‌زای شاخص معرفی نشده است.\nب) «گاز پلاسما» — گاز پلاسما بر پایهٔ بخار پراکسید هیدروژن و رادیکال‌های فعال در دمای پایین و بدون رطوبت است و باقی‌ماندهٔ سمی سرطان‌زای آن مطرح نیست.\nد) «پراستیک اسید» — پراستیک اسید اکسیدکنندهٔ گروه‌های سولفیدریل است و به اکسیژن، آب و اسید استیک تجزیه می‌شود؛ خورنده است اما سرطان‌زای گزینهٔ آزمون نیست.",
+    "rationaleEn": "Ethylene oxide alkylates microbial macromolecules and is sporicidal, but it is flammable, toxic and carcinogenic and needs prolonged aeration. Hydrogen peroxide, plasma and peracetic acid act by oxidation and decompose to comparatively benign products."
+  },
+  {
+    "id": "m4-op-11",
+    "source": "olumpaye",
+    "sectionId": "ch4-s3",
+    "stemFa": "جهت استریل کردن وسایل پزشکی چندبارمصرف حساس به حرارت مانند لوله‌های آندوسکوپ، برونکوسکوپ و وسایل جراحی پلاستیکی استفاده از کدام روش زیر مناسب‌تر است؟ (دندانپزشکی و پزشکی شهریور ۹۴ و ۹۵ – قطب همدان، تبریز، کرمان و آزاد)",
+    "stemEn": "Which method is most suitable for sterilizing reusable heat-sensitive instruments such as endoscopes, bronchoscopes, and plastic surgical tools?",
+    "options": [
+      {
+        "fa": "گلوتارآلدهید ۲٪",
+        "en": "2% Glutaraldehyde"
+      },
+      {
+        "fa": "اتوکلاو",
+        "en": "Autoclave"
+      },
+      {
+        "fa": "ترکیبات چهارظرفیتی آمونیوم",
+        "en": "Quaternary ammonium compounds"
+      },
+      {
+        "fa": "اشعه اولتراویوله",
+        "en": "UV radiation"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «گلوتارآلدهید ۲٪»\nتحلیل علمی: گلوتارآلدهید $2\\%$ قلیایی استریل‌کنندهٔ سرد کلاسیک با مکانیسم آلکیلاسیون اسیدهای آمینه، گروه‌های سولفیدریل و بازهای پورینی است. در تماس $10$ تا $20$ دقیقه ضدعفونی سطح بالا و در تماس $10$ ساعت اسپورکشی کامل ایجاد می‌کند و برای آندوسکوپ، برونکوسکوپ و ابزار جراحی پلاستیکی حساس به حرارت مناسب است. در اسپالدینگ، ابزار نیمه‌بحرانی حداقل به ضدعفونی سطح بالا نیاز دارند و گلوتارآلدهید انتخاب استاندارد است.\nرد سایر گزینه‌ها:\nب) «اتوکلاو» — اتوکلاو حرارت و رطوبت بالا دارد و پلاستیک‌ها، چسب‌ها و اجزای حساس آندوسکوپ را تخریب می‌کند، پس برای وسایل حساس به حرارت مناسب نیست.\nج) «ترکیبات چهارظرفیتی آمونیوم» — ترکیبات آمونیوم چهارتایی ضدعفونی‌کنندهٔ سطح پایین برای اقلام غیربحرانی‌اند و سودوموناس، مایکوباکتریا و اسپورها نسبت به آن‌ها مقاوم‌اند.\nد) «اشعه اولتراویوله» — اشعهٔ اولتراویوله نفوذ بسیار کمی دارد، به سایه و داخل لومن آندوسکوپ نمی‌رسد و کارایی آن زیر $100\\%$ است.",
+    "rationaleEn": "Alkaline 2% glutaraldehyde is a cold sterilant that alkylates proteins and nucleic acids; prolonged contact is sporicidal and shorter contact gives high-level disinfection for endoscopes and bronchoscopes. Heat damages these devices, quaternary ammonium compounds are low-level only, and UV cannot penetrate lumens."
+  },
+  {
+    "id": "m4-op-12",
+    "source": "olumpaye",
+    "sectionId": "ch4-s3",
+    "stemFa": "در روش استریل کردن وسایل با گاز پلاسما از بخار کدام ترکیب زیر استفاده می‌شود؟ (دندانپزشکی اسفند ۹۷ – قطب همدان)",
+    "stemEn": "Vapor from which chemical is used in gas plasma sterilization?",
+    "options": [
+      {
+        "fa": "فرمالدئید",
+        "en": "Formaldehyde"
+      },
+      {
+        "fa": "پراستیک اسید",
+        "en": "Peracetic acid"
+      },
+      {
+        "fa": "اتیلن اکسید",
+        "en": "Ethylene oxide"
+      },
+      {
+        "fa": "پراکسید هیدروژن",
+        "en": "Hydrogen peroxide"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «پراکسید هیدروژن»\nتحلیل علمی: در گاز پلاسمای STERRAD بخار پراکسید هیدروژن در میدان الکترومغناطیسی یونیزه می‌شود و رادیکال‌های هیدروکسیل و هیدروپراکسی تولید می‌کند. این فرایند در دمای پایین‌تر از $50^\\circ\\text{C}$ و بدون رطوبت انجام می‌شود و برای وسایل الکترونیکی و فلزات حساس به خوردگی مناسب است. بنابراین مادهٔ آغازین آن بخار $\\\\text{H}_2\\\\text{O}_2$ است، نه گازهای آلکیلان‌کننده.\nرد سایر گزینه‌ها:\nالف) «فرمالدئید» — فرمالدهید در روش LTSF با بخار در $60^\\circ\\text{C}$ تا $70^\\circ\\text{C}$ و برای فیلتر HEPA به کار می‌رود، اما پایهٔ گاز پلاسمایی STERRAD نیست.\nب) «پراستیک اسید» — پراستیک اسید و بخار آن VPA استریل‌کنندهٔ اکسیدان جداگانه‌ای است و در پلاسمای پراکسید هیدروژن استفاده نمی‌شود.\nج) «اتیلن اکسید» — اتیلن اکسید گاز آلکیلان‌کننده با چرخهٔ طولانی حدود $16$ ساعت است و مادهٔ بخار در سامانهٔ پلاسما نیست.",
+    "rationaleEn": "Gas plasma STERRAD vaporizes hydrogen peroxide and ionizes it into hydroxyl radicals at low temperature without moisture. Formaldehyde is used in LTSF, peracetic acid vapor is a separate system, and ethylene oxide is a long-cycle alkylating gas."
+  },
+  {
+    "id": "m4-op-13",
+    "source": "olumpaye",
+    "sectionId": "ch4-s4",
+    "stemFa": "مکانیسم عمل ترکیبات آمونیوم چهارظرفیتی (QACs) چگونه است؟ (پزشکی اسفند ۹۳ – قطب شیراز)",
+    "stemEn": "What is the mechanism of action of quaternary ammonium compounds (QACs)?",
+    "options": [
+      {
+        "fa": "ممانعت از سنتز دیواره سلولی",
+        "en": "Inhibiting cell wall synthesis"
+      },
+      {
+        "fa": "ایجاد تغییر در DNA سلولی",
+        "en": "Altering DNA"
+      },
+      {
+        "fa": "آسیب به غشای سیتوپلاسمی سلول",
+        "en": "Disrupting the cytoplasmic membrane"
+      },
+      {
+        "fa": "ممانعت از سنتز پروتئین‌های سلولی",
+        "en": "Inhibiting protein synthesis"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «آسیب به غشای سیتوپلاسمی سلول»\nتحلیل علمی: ترکیبات آمونیوم چهارتایی شوینده‌های کاتیونی با نیتروژن متصل به چهار گروه آلی‌اند. آن‌ها غشای سیتوپلاسمی را دناتوره و نفوذپذیر می‌کنند؛ در غلظت پایین باکتریوستاتیک و در غلظت بالا باکتریوسیدال‌اند. صابون‌های آنیونی و مواد آلی اثرشان را خنثی می‌کنند و برای اقلام غیربحرانی به کار می‌روند.\nرد سایر گزینه‌ها:\nالف) «ممانعت از سنتز دیواره سلولی» — مهار سنتز دیوارهٔ سلولی مکانیسم بتالاکتام‌ها و گلیکوپپتیدها روی پپتیدوگلیکان است و مکانیسم اصلی QACها نیست.\nب) «ایجاد تغییر در DNA سلولی» — تغییر DNA مکانیسم عوامل آلکیلان‌کننده، پرتوها و هدف‌گیرنده‌های DNA مانند کینولون‌هاست؛ QACها هدف غشایی دارند.\nد) «ممانعت از سنتز پروتئین‌های سلولی» — مهار سنتز پروتئین مکانیسم آنتی‌بیوتیک‌های ریبوزومی است و ارتباطی با اثر شویندهٔ کاتیونی QACها ندارد.",
+    "rationaleEn": "Quaternary ammonium compounds are cationic detergents that denature the cytoplasmic membrane, bacteriostatic at low concentration and bactericidal at high concentration. Cell-wall synthesis inhibition, DNA alteration and protein-synthesis inhibition describe other antimicrobial classes."
+  },
+  {
+    "id": "m4-op-14",
+    "source": "olumpaye",
+    "sectionId": "ch4-s4",
+    "stemFa": "کدام میکروارگانیسم در برابر ترکیبات چهارظرفیتی آمونیوم (QACs) پایدار (مقاوم) است؟ (دندانپزشکی شهریور ۹۸ – قطب تهران)",
+    "stemEn": "Which microorganism is resistant (stable) against quaternary ammonium compounds (QACs)?",
+    "options": [
+      {
+        "fa": "شیگلا",
+        "en": "Shigella"
+      },
+      {
+        "fa": "استرپتوکوکوس",
+        "en": "Streptococcus"
+      },
+      {
+        "fa": "سودوموناس",
+        "en": "Pseudomonas"
+      },
+      {
+        "fa": "استافیلوکوکوس",
+        "en": "Staphylococcus"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «سودوموناس»\nتحلیل علمی: سودوموناس آئروژینوزا غشای خارجی و پمپ‌های افلاکس دارد و می‌تواند درون محلول‌های QAC رشد کند. در ماتریس فصل، QACها بر باکتری‌های رویشی اثر دارند اما سودوموناس علامت منفی دارد و در کنار اسپورها، مایکوباکتریا و $Trichophyton$ مقاوم است. این مقاومت ذاتی، تلهٔ اصلی آزمونی QACهاست.\nرد سایر گزینه‌ها:\nالف) «شیگلا» — شیگلا باکتری گرم‌منفی رویشی است و برخلاف سودوموناس، در دستهٔ مقاوم شاخص QACها قرار نمی‌گیرد.\nب) «استرپتوکوکوس» — استرپتوکوکوس گرم‌مثبت رویشی است و نسبت به ضدعفونی‌کننده‌های شوینده حساس‌تر است.\nد) «استافیلوکوکوس» — استافیلوکوکوس گرم‌مثبت رویشی از اهداف معمول سطوح پایین ضدعفونی است و مقاومت شاخص QAC ندارد.",
+    "rationaleEn": "Pseudomonas aeruginosa has an outer membrane and efflux capacity and can even grow in QAC solutions, making it intrinsically resistant. Shigella is a susceptible vegetative organism, while Streptococcus and Staphylococcus are susceptible Gram-positive bacteria."
+  },
+  {
+    "id": "m4-op-15",
+    "source": "olumpaye",
+    "sectionId": "ch4-s4",
+    "stemFa": "در ارتباط با عوامل ضدمیکروبی، کدام جمله صحیح نیست؟ (پزشکی شهریور ۹۵ – قطب تبریز؛ و دندانپزشکی شهریور ۹۸ – قطب مشهد)",
+    "stemEn": "Which statement regarding antimicrobial agents is INCORRECT?",
+    "options": [
+      {
+        "fa": "از الکل ۷۰٪ جهت از بین بردن اسپور باکتری‌ها و استریلیزاسیون استفاده می‌شود",
+        "en": "70% alcohol is used to kill bacterial spores and achieve sterilization"
+      },
+      {
+        "fa": "از گلوتارآلدهید ۲٪ جهت استریل نمودن ابزارهای حساس جراحی و دندان‌پزشکی استفاده می‌شود",
+        "en": "2% glutaraldehyde sterilizes surgical/dental instruments"
+      },
+      {
+        "fa": "از اتیلن اکسید جهت استریل کردن وسایل حساس به حرارت استفاده می‌گردد",
+        "en": "Ethylene oxide sterilizes heat-sensitive items"
+      },
+      {
+        "fa": "از فنل می‌توان برای ضدعفونی کردن سطوح بی‌جان استفاده نمود",
+        "en": "Phenol disinfects inanimate surfaces"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «از الکل ۷۰٪ جهت از بین بردن اسپور باکتری‌ها و استریلیزاسیون استفاده می‌شود»\nتحلیل علمی: جهت سؤال یافتن گزارهٔ نادرست است و گزارهٔ نادرست ادعای اسپورکشی الکل $70\\%$ است. الکل با دناتوراسیون پروتئین و انحلال لیپید غشا باکتری‌های رویشی، مایکوباکتریا و ویروس‌های پوشش‌دار را می‌کشد اما فاقد اثر اسپورکشی است و در بهترین حالت اسپوراستاتیک است. بنابراین الکل برای ازبین‌بردن اسپور باکتری و رسیدن به استریلیتی قابل اعتماد نیست.\nرد سایر گزینه‌ها:\nب) «از گلوتارآلدهید ۲٪ جهت استریل نمودن ابزارهای حساس جراحی و دندان‌پزشکی استفاده می‌شود» — گلوتارآلدهید قلیایی $2\\%$ استریل‌کنندهٔ سرد با آلکیلاسیون است و در تماس طولانی اسپورکش می‌شود، پس این گزاره درست است و استثنا نیست.\nج) «از اتیلن اکسید جهت استریل کردن وسایل حساس به حرارت استفاده می‌گردد» — اتیلن اکسید گاز آلکیلان‌کننده و اسپورکش برای اقلام پلاستیکی و حساس به حرارت است، پس این گزاره درست است.\nد) «از فنل می‌توان برای ضدعفونی کردن سطوح بی‌جان استفاده نمود» — فنل با تخریب غشا و دناتوراسیون پروتئین برای سطوح بی‌جان به کار می‌رود و در برابر مواد آلی مقاوم است، هرچند برای بافت زنده سمی است.",
+    "rationaleEn": "The incorrect statement is that 70% alcohol kills spores and sterilizes, because alcohol denatures proteins and dissolves lipids but is non-sporicidal and at best sporostatic. Glutaraldehyde and ethylene oxide are sterilants, and phenol is used on inanimate surfaces."
+  },
+  {
+    "id": "m4-op-16",
+    "source": "olumpaye",
+    "sectionId": "ch4-s4",
+    "stemFa": "کدام‌یک از مواد شیمیایی زیر توانایی نابودی اسپور باکتری‌ها را دارد؟ (دندانپزشکی اسفند ۹۹ – کشوری)",
+    "stemEn": "Which of the following chemical agents can destroy bacterial spores?",
+    "options": [
+      {
+        "fa": "بتادین (پوویدون آیوداین)",
+        "en": "Povidone-iodine (Betadine)"
+      },
+      {
+        "fa": "اتانول",
+        "en": "Ethanol"
+      },
+      {
+        "fa": "پروپانول",
+        "en": "Propanol"
+      },
+      {
+        "fa": "کرزول",
+        "en": "Cresol"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «بتادین (پوویدون آیوداین)»\nتحلیل علمی: ید مؤثرترین هالوژن معرفی شده و با رسوب پروتئین‌ها و اکسیداسیون آنزیم‌ها بر سلول‌های رویشی و حتی اسپورها اثر دارد. بتادین $10\\%$ یا پوویدون آیوداین در ماتریس فصل برای اسپور اثر مثبت تا ++ دارد و در میان گزینه‌ها تنها عامل اسپورکش است. الکل‌ها و فنولی‌ها اسپورکش نیستند و اسپور در برابر آن‌ها می‌تواند زنده بماند.\nرد سایر گزینه‌ها:\nب) «اتانول» — اتانول الکل دناتوره‌کنندهٔ پروتئین و حل‌کنندهٔ لیپید است اما فاقد اثر اسپورکشی است و اسپور را نابود نمی‌کند.\nج) «پروپانول» — پروپانول مانند دیگر الکل‌ها بر باکتری رویشی و ویروس پوشش‌دار اثر دارد اما اسپورکش نیست.\nد) «کرزول» — کرزول مشتق فنولی است؛ فنولی‌ها در ماتریس فصل برای اسپور علامت منفی دارند و اسپورکش محسوب نمی‌شوند.",
+    "rationaleEn": "Iodine oxidizes enzymes and precipitates proteins and is presented as effective even against spores, with povidone-iodine showing positive sporicidal activity in the matrix. Ethanol and propanol are non-sporicidal alcohols, and cresol is a non-sporicidal phenolic."
+  },
+  {
+    "id": "m4-op-17",
+    "source": "olumpaye",
+    "sectionId": "ch4-s1",
+    "stemFa": "تمامی عوامل ضدمیکروبی زیر خاصیت اسپورکشی دارند، به‌جز: (دندانپزشکی شهریور ۹۸ – قطب شمال)",
+    "stemEn": "All of the following antimicrobial agents have sporicidal activity, EXCEPT:",
+    "options": [
+      {
+        "fa": "فرمالدئید",
+        "en": "Formaldehyde"
+      },
+      {
+        "fa": "اکسید اتیلن",
+        "en": "Ethylene oxide"
+      },
+      {
+        "fa": "کلرهگزیدین",
+        "en": "Chlorhexidine"
+      },
+      {
+        "fa": "پوویدون آیوداین",
+        "en": "Povidone-iodine"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «کلرهگزیدین»\nتحلیل علمی: جهت سؤال یافتن استثناست: کلرهگزیدین بی‌گوانیدی است که غشای سیتوپلاسمی را تخریب می‌کند و ماندگاری طولانی دارد اما اسپوراستاتیک است، نه اسپوروسیدال. این عامل توسط مواد آلی و pH بالا تضعیف می‌شود و اسپور را کاملاً نابود نمی‌کند. سه عامل دیگر در فصل اسپورکش معرفی شده‌اند، پس کلرهگزیدین پاسخ استثناست.\nرد سایر گزینه‌ها:\nالف) «فرمالدئید» — فرمالدهید با آلکیلاسیون اثر اسپورکشی دارد و در LTSF و استریل فیلتر HEPA به کار می‌رود، پس استثنا نیست.\nب) «اکسید اتیلن» — اتیلن اکسید با آلکیلاسیون گروه‌های انتهایی، اسپورکش قوی برای اقلام حساس به حرارت است و استثنا نیست.\nد) «پوویدون آیوداین» — پوویدون آیوداین فرم یدوفر بتادین است و ید در فصل حتی اسپورکش معرفی شده و در ماتریس اثر مثبت تا ++ دارد.",
+    "rationaleEn": "The exception is chlorhexidine: it disrupts the cytoplasmic membrane and has long residual activity, but it is sporostatic rather than sporicidal. Formaldehyde, ethylene oxide and povidone-iodine all have sporicidal activity."
+  },
+  {
+    "id": "m4-op-18",
+    "source": "olumpaye",
+    "sectionId": "ch4-s1",
+    "stemFa": "کلیه عوامل ضدمیکروبی زیر به عنوان یک آنتی‌سپتیک در تولید دهان‌شویه یا بهداشت دهان کاربرد دارند، به‌جز: (دندانپزشکی شهریور ۹۶ – قطب مشهد)",
+    "stemEn": "All of the following are used as antiseptics in mouthwashes or oral hygiene, EXCEPT:",
+    "options": [
+      {
+        "fa": "کلرهگزیدین",
+        "en": "Chlorhexidine"
+      },
+      {
+        "fa": "تریکلوزان",
+        "en": "Triclosan"
+      },
+      {
+        "fa": "گلوتارآلدهید",
+        "en": "Glutaraldehyde"
+      },
+      {
+        "fa": "اتانول",
+        "en": "Ethanol"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «گلوتارآلدهید»\nتحلیل علمی: جهت سؤال یافتن استثناست: گلوتارآلدهید آنتی‌سپتیک دهان‌شویه نیست، بلکه استریل‌کننده و تثبیت‌کنندهٔ پروتئین است که پوست و مخاط را تحریک و سوزانده می‌کند. کلرهگزیدین استاندارد دهان‌شویه با ماندگاری طولانی است، تریکلوزار در خمیردندان و محصولات بهداشتی به کار می‌رود و اتانول جزء برخی دهان‌شویه‌هاست. پس گلوتارآلدهید تنها گزینهٔ غیرقابل‌استفاده در دهان‌شویه است.\nرد سایر گزینه‌ها:\nالف) «کلرهگزیدین» — کلرهگزیدین با تخریب غشای سیتوپلاسمی و ماندگاری بسیار طولانی، استاندارد دهان‌شویه در دندان‌پزشکی است و در بهداشت دهان به کار می‌رود.\nب) «تریکلوزان» — تریکلوزان با مهار FabI در سنتز اسید چرب، در خمیردندان‌ها و صابون‌های دئودورانت به عنوان عامل ضدمیکروبی به کار می‌رود.\nد) «اتانول» — اتانول در برخی دهان‌شویه‌ها با دناتوراسیون پروتئین و انحلال لیپید غشا اثر آنتی‌سپتیک سریع ایجاد می‌کند.",
+    "rationaleEn": "The exception is glutaraldehyde, a protein-fixing sterilant that irritates tissue and is never a mouthwash antiseptic. Chlorhexidine is the dental mouthwash standard, triclosan is used in toothpastes, and ethanol is a component of some mouthwashes."
+  },
+  {
+    "id": "m4-op-19",
+    "source": "olumpaye",
+    "sectionId": "ch4-s5",
+    "stemFa": "معمول‌ترین آنتی‌سپتیکی که در بعضی از خمیردندان‌ها یافت می‌شود کدام است؟ (دندانپزشکی شهریور ۹۸ – قطب کرمان)",
+    "stemEn": "Which is the most common antiseptic found in certain toothpastes?",
+    "options": [
+      {
+        "fa": "کلرهگزیدین",
+        "en": "Chlorhexidine"
+      },
+      {
+        "fa": "تریکلوزان",
+        "en": "Triclosan"
+      },
+      {
+        "fa": "یدوفر",
+        "en": "Iodophor"
+      },
+      {
+        "fa": "پاراکلرومتاکسی‌لنول",
+        "en": "Parachlorometaxylenol"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «تریکلوزان»\nتحلیل علمی: تریکلوزان یک بیس‌فنول با مهار FabI در سنتز اسیدهای چرب است و باکتری‌کش و ضدقارچ محسوب می‌شود. فصل آن را عامل رایج خمیردندان‌ها، صابون‌های دئودورانت و برس‌های اسکراب جراحی معرفی می‌کند. کلرهگزیدین بیشتر دهان‌شویه و آماده‌ساز پوست است و یدوفر و PCMX پاسخ تیپیک خمیردندان نیستند.\nرد سایر گزینه‌ها:\nالف) «کلرهگزیدین» — کلرهگزیدین استاندارد دهان‌شویه و ترکیب پوستی پیش از جراحی است اما آنتی‌سپتیک تیپیک خمیردندان در سؤال تریکلوزان است.\nج) «یدوفر» — یدوفر یا بتادین آنتی‌سپتیک پوستی با ماندگاری کوتاه است و مادهٔ رایج خمیردندان معرفی نشده است.\nد) «پاراکلرومتاکسی‌لنول» — پاراکلرومتاکسی‌لنول یا PCMX جزء دتول و شویندهٔ دست با اثر عمدتاً ضد گرم‌مثبت است، نه آنتی‌سپتیک شاخص خمیردندان.",
+    "rationaleEn": "Triclosan inhibits FabI in fatty-acid synthesis and is the classic antiseptic added to toothpastes, deodorant soaps and surgical scrub brushes. Chlorhexidine is mainly a mouthwash and skin prep, iodophors are skin antiseptics, and PCMX is a hand-wash phenolic."
+  },
+  {
+    "id": "m4-op-20",
+    "source": "olumpaye",
+    "sectionId": "ch4-s4",
+    "stemFa": "کدام‌یک از ترکیبات زیر خاصیت ضدعفونی‌کنندگی داشته اما توانایی استریل نمودن وسایل را ندارد؟ (علوم پایه پزشکی اسفند ۱۴۰۰ – کشوری)",
+    "stemEn": "Which compound acts as a disinfectant but CANNOT sterilize instruments?",
+    "options": [
+      {
+        "fa": "پراکسید هیدروژن ۳۰٪",
+        "en": "30% Hydrogen peroxide"
+      },
+      {
+        "fa": "گلوتارآلدهید",
+        "en": "Glutaraldehyde"
+      },
+      {
+        "fa": "ترکیبات آمونیوم چهارتایی",
+        "en": "Quaternary ammonium compounds"
+      },
+      {
+        "fa": "گاز اکسید اتیلن",
+        "en": "Ethylene oxide gas"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «ترکیبات آمونیوم چهارتایی»\nتحلیل علمی: ترکیبات آمونیوم چهارتایی ضدعفونی‌کنندهٔ سطح پایین برای اقلام غیربحرانی‌اند و با اثر شویندهٔ کاتیونی غشا را مختل می‌کنند. اسپورها، مایکوباکتریا، بیشتر ویروس‌های برهنه، $Trichophyton$ و سودوموناس نسبت به آن‌ها مقاوم‌اند و صابون آنیونی اثرشان را خنثی می‌کند. بنابراین این ترکیبات ضدعفونی می‌کنند اما استریل‌کننده نیستند.\nرد سایر گزینه‌ها:\nالف) «پراکسید هیدروژن ۳۰٪» — پراکسید هیدروژن در غلظت‌های اسپورکش بالا، در محدودهٔ $10\\%$ تا $25\\%$ و بالاتر، اکسیدان استریل‌کننده محسوب می‌شود و فقط سطح پایین نیست.\nب) «گلوتارآلدهید» — گلوتارآلدهید $2\\%$ استریل‌کنندهٔ سرد است و در تماس $10$ ساعته اسپورها را کاملاً نابود می‌کند.\nد) «گاز اکسید اتیلن» — اتیلن اکسید گاز آلکیلان‌کننده و اسپورکش برای اقلام حساس به حرارت است و استریل‌کنندهٔ کامل محسوب می‌شود.",
+    "rationaleEn": "Quaternary ammonium compounds are low-level disinfectants for noncritical items; spores, mycobacteria, Trichophyton and Pseudomonas are resistant, so they cannot sterilize. Concentrated hydrogen peroxide, glutaraldehyde and ethylene oxide can act as sterilants."
+  },
+  {
+    "id": "m4-op-21",
+    "source": "olumpaye",
+    "sectionId": "ch4-s1",
+    "stemFa": "کدام عامل شیمیایی زیر قادر به از بین بردن و کشتن اسپور باکتری‌ها است؟ (دندانپزشکی شهریور ۹۷ – قطب مشهد و همدان؛ پزشکی شهریور ۹۸ – قطب کرمان)",
+    "stemEn": "Which chemical agent is capable of killing bacterial spores?",
+    "options": [
+      {
+        "fa": "الکل ۷۰٪",
+        "en": "70% Alcohol"
+      },
+      {
+        "fa": "هگزاکلروفن",
+        "en": "Hexachlorophene"
+      },
+      {
+        "fa": "گلوتارآلدهید",
+        "en": "Glutaraldehyde"
+      },
+      {
+        "fa": "ترکیبات آمونیوم چهارظرفیتی",
+        "en": "Quaternary ammonium compounds"
+      }
+    ],
+    "correctIndex": 2,
+    "rationaleFa": "گزینه صحیح: ج — «گلوتارآلدهید»\nتحلیل علمی: گلوتارآلدهید $2\\%$ قلیایی با آلکیلاسیون گروه‌های آمین، سولفیدریل و بازهای پورینی عمل می‌کند. در تماس طولانی $10$ ساعته اسپورکش کامل است و در ماتریس فصل برای اسپور +++ دارد. الکل، هگزاکلروفن و QACها در این سطح اسپورکش نیستند و اسپور می‌تواند پس از تماس زنده بماند.\nرد سایر گزینه‌ها:\nالف) «الکل ۷۰٪» — الکل $70\\%$ پروتئین را دناتوره و غشای رویشی را مختل می‌کند اما فاقد اثر اسپورکشی است و اسپور را نمی‌کشد.\nب) «هگزاکلروفن» — هگزاکلروفن بیس‌فنول هالوژنه‌شده با اثر عمدتاً ضد گرم‌مثبت برای شست‌وشوی پوست است و اسپورکش نیست.\nد) «ترکیبات آمونیوم چهارظرفیتی» — ترکیبات آمونیوم چهارتایی سطح پایین‌اند و اسپورها، مایکوباکتریا و سودوموناس نسبت به آن‌ها مقاوم‌اند.",
+    "rationaleEn": "Two percent glutaraldehyde alkylates microbial targets and, with prolonged contact, is completely sporicidal. Seventy percent alcohol and hexachlorophene are not sporicidal, and quaternary ammonium compounds are low-level agents to which spores are resistant."
+  },
+  {
+    "id": "m4-op-22",
+    "source": "olumpaye",
+    "sectionId": "ch4-s3",
+    "stemFa": "کدام‌یک از موارد زیر به عنوان آنتی‌سپتیک برای ضدعفونی کردن پوست و امور پانسمان کاربرد ندارد؟ (پزشکی کلاسیک شهریور ۹۸ – قطب آزاد)",
+    "stemEn": "Which of the following is NOT used as an antiseptic for skin disinfection or wound dressing?",
+    "options": [
+      {
+        "fa": "اتانول",
+        "en": "Ethanol"
+      },
+      {
+        "fa": "اکسید اتیلن",
+        "en": "Ethylene oxide"
+      },
+      {
+        "fa": "بتادین",
+        "en": "Povidone-iodine"
+      },
+      {
+        "fa": "آب اکسیژنه ۳٪",
+        "en": "3% Hydrogen peroxide"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «اکسید اتیلن»\nتحلیل علمی: جهت سؤال یافتن گزینهٔ نامناسب برای آنتی‌سپتیک پوست و پانسمان است: اتیلن اکسید گاز استریل‌کنندهٔ اقلام بی‌جان و حساس به حرارت است و هرگز برای بافت زنده به کار نمی‌رود. این گاز آلکیلان‌کننده، سمی، قابل انفجار و سرطان‌زا است و پس از چرخه نیازمند تهویهٔ طولانی است. آنتی‌سپتیک فقط برای پوست و بافت زنده است و اتیلن اکسید چنین کاربردی ندارد.\nرد سایر گزینه‌ها:\nالف) «اتانول» — اتانول $70\\%$ سریع‌ترین آنتی‌سپتیک پوستی برای آماده‌سازی تزریق و پوست است، هرچند ماندگاری و اثر اسپورکشی ندارد.\nج) «بتادین» — بتادین یا پوویدون آیوداین $10\\%$ آنتی‌سپتیک پوستی و زخم با طیف گسترده است و برای پانسمان به کار می‌رود.\nد) «آب اکسیژنه ۳٪» — آب اکسیژنهٔ $3\\%$ برای پاک‌سازی مکانیکی زخم به کار می‌رود؛ توسط کاتالاز بافتی سریع تجزیه می‌شود اما آنتی‌سپتیک زخم محسوب می‌شود.",
+    "rationaleEn": "Ethylene oxide is a toxic, carcinogenic alkylating gas for inanimate heat-sensitive items and is never used on skin or wounds. Ethanol, povidone-iodine and 3% hydrogen peroxide are all used as skin or wound antiseptics."
+  },
+  {
+    "id": "m4-op-23",
+    "source": "olumpaye",
+    "sectionId": "ch4-s3",
+    "stemFa": "کدام‌یک از ترکیبات زیر استریل‌کننده است؟ (دندانپزشکی اسفند ۹۵ – قطب شیراز؛ اسفند ۹۷ – میان‌دوره کشوری)",
+    "stemEn": "Which of the following compounds is a sterilizing agent?",
+    "options": [
+      {
+        "fa": "هگزاکلروفن",
+        "en": "Hexachlorophene"
+      },
+      {
+        "fa": "الکل ایزوپروپیلیک",
+        "en": "Isopropyl alcohol"
+      },
+      {
+        "fa": "کلرهگزیدین",
+        "en": "Chlorhexidine"
+      },
+      {
+        "fa": "فرمالدئید",
+        "en": "Formaldehyde"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «فرمالدئید»\nتحلیل علمی: فرمالدهید با آلکیلاسیون پروتئین‌ها و اسیدهای نوکلئیک اسپورکش است و استریل‌کننده محسوب می‌شود. فرمالین محلول آبی $37\\%$ فرمالدهید است و روش LTSF با بخار و فرمالدهید در $60^\\circ\\text{C}$ تا $70^\\circ\\text{C}$ برای آندوسکوپ و فیلتر HEPA به کار می‌رود. این ماده سمی و سرطان‌زاست و هرگز آنتی‌سپتیک نیست، اما در سطح بی‌جان استریل‌کننده است.\nرد سایر گزینه‌ها:\nالف) «هگزاکلروفن» — هگزاکلروفن بیس‌فنول هالوژنه‌شدهٔ آنتی‌سپتیک پوست با اثر ضد گرم‌مثبت است و خطر سمیت عصبی در نوزادان دارد؛ استریل‌کننده نیست.\nب) «الکل ایزوپروپیلیک» — الکل ایزوپروپیلیک ضدعفونی‌کنندهٔ سطح متوسط و آنتی‌سپتیک پوستی با دناتوراسیون پروتئین است و اسپورکش نیست.\nج) «کلرهگزیدین» — کلرهگزیدین آنتی‌سپتیک غشایی پوست و دهان‌شویه با ماندگاری طولانی است اما اسپوراستاتیک است و استریل‌کننده نیست.",
+    "rationaleEn": "Formaldehyde alkylates proteins and nucleic acids, is sporicidal, and in formalin or LTSF sterilizes inanimate items, although it is toxic and never an antiseptic. Hexachlorophene, isopropyl alcohol and chlorhexidine are antiseptics, not sterilants."
+  },
+  {
+    "id": "m4-op-24",
+    "source": "olumpaye",
+    "sectionId": "ch4-s4",
+    "stemFa": "کدام‌یک از ترکیبات ضدعفونی‌کننده زیر با قدرت اثر بالا (High-level disinfectant) نمی‌باشد؟ (دندانپزشکی اسفند ۹۹ – کشوری)",
+    "stemEn": "Which of the following is NOT a high-level disinfectant?",
+    "options": [
+      {
+        "fa": "گلوتارآلدهید",
+        "en": "Glutaraldehyde"
+      },
+      {
+        "fa": "پراکسید هیدروژن",
+        "en": "Hydrogen peroxide"
+      },
+      {
+        "fa": "پراستیک اسید",
+        "en": "Peracetic acid"
+      },
+      {
+        "fa": "تریکلوزان",
+        "en": "Triclosan"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «تریکلوزان»\nتحلیل علمی: جهت سؤال یافتن استثناست: ضدعفونی‌کنندهٔ سطح بالا نزدیک به استریل‌سازی است و عمدتاً شامل گلوتارآلدهید $2\\%$، پراستیک اسید، پراکسید هیدروژن و OPA است. این عوامل مایکوباکتریا و بیشتر ویروس‌ها و قارچ‌ها را می‌کشند و برای ابزار نیمه‌بحرانی به کار می‌روند. تریکلوزان آنتی‌سپتیک خمیردندان و صابون با مهار FabI است و در فهرست HLD قرار نمی‌گیرد.\nرد سایر گزینه‌ها:\nالف) «گلوتارآلدهید» — گلوتارآلدهید $2\\%$ در تماس کوتاه HLD و در تماس $10$ ساعته استریل‌کنندهٔ اسپورکش است، پس استثنا نیست.\nب) «پراکسید هیدروژن» — پراکسید هیدروژن در بازهٔ $3\\%$ تا $25\\%$ در فهرست HLD فصل است و در غلظت اسپورکش بالاتر استریل‌کننده می‌شود.\nج) «پراستیک اسید» — پراستیک اسید اکسیدکنندهٔ سطح بالا و اسپورکش است و محصولات تجزیهٔ آن اکسیژن، آب و اسید استیک‌اند.",
+    "rationaleEn": "The exception is triclosan, an antiseptic for toothpastes and soaps that inhibits FabI. Glutaraldehyde, hydrogen peroxide and peracetic acid are high-level disinfectants approaching sterilization."
+  },
+  {
+    "id": "m4-mb-25",
+    "source": "olumpaye",
+    "sectionId": "ch4-s1",
+    "stemFa": "در ارتباط با عوامل ضد میکروبی، کدام جمله صحیح نیست؟ (دندانپزشکی شهریور۹۸ - قطب مشهد)",
+    "stemEn": "Regarding antimicrobial agents, which statement is incorrect? (Dentistry, Shahrivar 98 - Mashhad region)",
+    "options": [
+      {
+        "fa": "از الکل۷۰ جهت از بین بردن اسپور باکتری%ها استفاده می‌شود.",
+        "en": "70% alcohol is used to eliminate bacterial spores."
+      },
+      {
+        "fa": "از گلوتارآلوئید2 جهت استریل نمودن ابز%ارهای جراحی در دندانپزشکی استفاده می‌شود.",
+        "en": "2% glutaraldehyde is used to sterilize surgical instruments in dentistry."
+      },
+      {
+        "fa": "از اتیلن اکساید جهت استریل کردن وسایل حساس به حرارت مثل سرنگ استفاده می‌گردد.",
+        "en": "Ethylene oxide is used to sterilize heat-sensitive equipment such as syringes."
+      },
+      {
+        "fa": "از فنل می توان برای ضد عفونی کردن سطوح بی جان استفاده نمود.",
+        "en": "Phenol can be used to disinfect inanimate surfaces."
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «از الکل۷۰ جهت از بین بردن اسپور باکتری%ها استفاده می‌شود.»\nتحلیل علمی: جهت سؤال یافتن گزارهٔ نادرست است و گزارهٔ نادرست ادعای اسپورکشی الکل $70\\%$ است. الکل‌ها پروتئین را دناتوره و غشای سلول رویشی را مختل می‌کنند اما اندوسپور را نابود نمی‌کنند و در بهترین حالت اسپوراستاتیک‌اند. بنابراین استفاده از الکل برای ازبین‌بردن اسپور و استریلیزاسیون نادرست است، درحالی‌که سه گزارهٔ دیگر در فصل درست آمده‌اند.\nرد سایر گزینه‌ها:\nب) «از گلوتارآلوئید2 جهت استریل نمودن ابز%ارهای جراحی در دندانپزشکی استفاده می‌شود» — گلوتارآلدهید $2\\%$ استریل‌کنندهٔ سرد ابزار حساس جراحی و دندان‌پزشکی است و در تماس طولانی اسپورها را می‌کشد، پس گزاره درست است.\nج) «از اتیلن اکساید جهت استریل کردن وسایل حساس به حرارت مثل سرنگ استفاده می‌گردد» — اتیلن اکسید گاز آلکیلان‌کننده و اسپورکش برای وسایل حساس به حرارت مانند سرنگ است و گزاره درست است.\nد) «از فنل می توان برای ضد عفونی کردن سطوح بی جان استفاده نمود» — فنل با تخریب غشا و دناتوراسیون پروتئین برای ضدعفونی سطوح بی‌جان به کار می‌رود و در برابر مواد آلی مقاوم است.",
+    "rationaleEn": "The false statement is that 70% alcohol destroys bacterial spores, because alcohols are non-sporicidal and at best sporostatic. Glutaraldehyde sterilizes sensitive surgical and dental instruments, ethylene oxide sterilizes heat-sensitive items, and phenol disinfects inanimate surfaces."
+  },
+  {
+    "id": "m4-mb-26",
+    "source": "olumpaye",
+    "sectionId": "ch4-s2",
+    "stemFa": "در ارتباط با کنترل بروسلوز انسانی کدام‌یک از اقدامات زیر انجام نمی‌شود؟ (پزشکی شهریور۹۹ – کشوری)",
+    "stemEn": "Regarding the control of human brucellosis, which of the following measures is not taken? (Medicine, Shahrivar 99 - National)",
+    "options": [
+      {
+        "fa": "واکسینه کردن افراد جامعه",
+        "en": "Vaccination of the population"
+      },
+      {
+        "fa": "پاستوریزه کردن محصولات لبنی",
+        "en": "Pasteurization of dairy products"
+      },
+      {
+        "fa": "تشخیص دام های آلوده و حذف آن ها",
+        "en": "Identification and removal of infected livestock"
+      },
+      {
+        "fa": "پوشیدن لباس محافظ توسط کارگران کشتارگاه",
+        "en": "Wearing protective clothing by slaughterhouse workers"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «واکسینه کردن افراد جامعه»\nتحلیل علمی: کنترل بروسلوز بر حذف مخزن حیوانی و قطع انتقال به انسان استوار است و واکسیناسیون روتین افراد جامعه اقدام انجام‌شده نیست. پاستوریزاسیون محصولات لبنی $Brucella$ و دیگر پاتوژن‌های رویشی شیر را حذف می‌کند، دام آلوده با آزمون شناسایی و حذف می‌شود و لباس محافظ کارگران کشتارگاه تماس با خون و بافت آلوده را کم می‌کند. واکسن‌های دام برای کنترل مخزن‌اند، نه واکسیناسیون انسان به‌عنوان اقدام کنترل بیماری انسانی.\nرد سایر گزینه‌ها:\nب) «پاستوریزه کردن محصولات لبنی» — پاستوریزاسیون شیر در رژیم‌های LTLT و HTST پاتوژن‌های رویشی ازجمله $Brucella$ را حذف می‌کند و اقدام اصلی پیشگیری غذایی است.\nج) «تشخیص دام های آلوده و حذف آن ها» — شناسایی دام‌های آلوده و حذف آن‌ها زنجیرهٔ مخزن را قطع می‌کند و اقدام استاندارد کنترل بروسلوز انسانی است.\nد) «پوشیدن لباس محافظ توسط کارگران کشتارگاه» — لباس محافظ کارگران کشتارگاه تماس پوستی و مخاطی با خون و بافت آلوده و آئروسل را کاهش می‌دهد و اقدام پیشگیری شغلی است.",
+    "rationaleEn": "Human brucellosis is controlled by pasteurizing dairy products, identifying and removing infected livestock, and protecting slaughterhouse workers. Vaccinating the human community is not a routine control measure; animal vaccination targets the reservoir."
+  },
+  {
+    "id": "m4-mb-27",
+    "source": "olumpaye",
+    "sectionId": "ch4-s2",
+    "stemFa": "در استفاده از تمام روش های شیمیائی زیر، عمل استریلیزاسیون صورت می:گیرد به‌جز (پزشکی شهریور۹۵ – قطب تبریز)",
+    "stemEn": "Sterilization is achieved using all of the following chemical methods, except: (Medicine, Shahrivar 95 - Tabriz region)",
+    "options": [
+      {
+        "fa": "اکسید اتیلن",
+        "en": "Ethylene oxide"
+      },
+      {
+        "fa": "اتانول",
+        "en": "Ethanol"
+      },
+      {
+        "fa": "گلوتار آلدئید",
+        "en": "Glutaraldehyde"
+      },
+      {
+        "fa": "پراکسید هیدروژن",
+        "en": "Hydrogen peroxide"
+      }
+    ],
+    "correctIndex": 1,
+    "rationaleFa": "گزینه صحیح: ب — «اتانول»\nتحلیل علمی: جهت سؤال یافتن استثناست: استریلیزاسیون شیمیایی مستلزم اثر اسپورکش کامل با آلکیلاسیون یا اکسیداسیون قوی در غلظت و زمان کافی است. اتانول $70\\%$ ضدعفونی‌کنندهٔ سطح متوسط و آنتی‌سپتیک است و اندوسپورها در برابر آن زنده می‌مانند. پس اتانول روش شیمیایی استریل‌کننده نیست و پاسخ استثناست.\nرد سایر گزینه‌ها:\nالف) «اکسید اتیلن» — اتیلن اکسید با آلکیلاسیون اسپورکش است و اقلام حساس به حرارت را در چرخهٔ طولانی استریل می‌کند.\nج) «گلوتار آلدئید» — گلوتارآلدهید $2\\%$ در تماس $10$ ساعته اسپورکش کامل است و استریل‌کنندهٔ سرد محسوب می‌شود.\nد) «پراکسید هیدروژن» — پراکسید هیدروژن در غلظت اسپورکش و به شکل بخار یا پلاسما رادیکال هیدروکسیل تولید می‌کند و می‌تواند استریل‌کننده باشد.",
+    "rationaleEn": "The exception is ethanol, a medium-level disinfectant whose protein denaturation does not kill endospores. Ethylene oxide and glutaraldehyde are alkylating sporicidal sterilants, and concentrated or vaporized hydrogen peroxide is sporicidal."
+  },
+  {
+    "id": "m4-mb-28",
+    "source": "olumpaye",
+    "sectionId": "ch4-s2",
+    "stemFa": "توسط کدام‌یک از دستگاه ها یا روش های زیر می توانیم اسپور باکتری را تخریب کنیم؟ (دندانپزشکی اسفند۹۶ - قطب آزاد)",
+    "stemEn": "By which of the following devices or methods can bacterial spores be destroyed? (Dentistry, Esfand 96 - Azad region)",
+    "options": [
+      {
+        "fa": "دستگاه اتوکلاو",
+        "en": "Autoclave"
+      },
+      {
+        "fa": "جوشاندن به مدت1 ساعت",
+        "en": "Boiling for 1 hour"
+      },
+      {
+        "fa": "منجمد کردن",
+        "en": "Freezing"
+      },
+      {
+        "fa": "پاستوریزاسیون",
+        "en": "Pasteurization"
+      }
+    ],
+    "correctIndex": 0,
+    "rationaleFa": "گزینه صحیح: الف — «دستگاه اتوکلاو»\nتحلیل علمی: اتوکلاو با بخار اشباع تحت فشار در $121^\\circ\\text{C}$ و $15\\text{ psi}$ به مدت $15$ تا $20$ دقیقه پروتئین‌های میکروبی را دناتوره و اسپورها را نابود می‌کند. شاخص بیولوژیک موفقیت آن اسپورهای $Geobacillus\\ stearothermophilus$ در مرکز بار است و مرگ آن‌ها نشانهٔ سیکل موفق است. این شرایط از جوشاندن یک‌ساعته، انجماد و پاستوریزاسیون بسیار شدیدتر و اسپورکش است.\nرد سایر گزینه‌ها:\nب) «جوشاندن به مدت1 ساعت» — جوشاندن در $100^\\circ\\text{C}$ حتی به مدت یک ساعت در فشار اتمسفریک، استریل‌سازی قابل‌اعتماد محسوب نمی‌شود و اسپورهای مقاوم ممکن است زنده بمانند.\nج) «منجمد کردن» — انجماد متابولیسم میکروب را متوقف می‌کند اما اسپورها را نمی‌کشد و برای نگهداری کشت‌ها بقای میکروب را حفظ می‌کند.\nد) «پاستوریزاسیون» — پاستوریزاسیون فقط پاتوژن‌های رویشی شیر را حذف می‌کند و اسپورها زنده می‌مانند، پس اسپور را تخریب نمی‌کند.",
+    "rationaleEn": "An autoclave at $121^\\circ\\text{C}$ and 15 psi kills even indicator spores of Geobacillus stearothermophilus. Boiling for one hour is not reliable sterilization, freezing preserves viability, and pasteurization leaves spores alive."
+  },
+  {
+    "id": "m4-mb-29",
+    "source": "olumpaye",
+    "sectionId": "ch4-s1",
+    "stemFa": "کدام‌یک از ضدعفونی کننده های زیر را می توان در مواد آرایشی بهداشتی استفاده کرد؟ (علوم پایه دندانپزش کی آبان۱۴۰۰ - کشوری)",
+    "stemEn": "Which of the following disinfectants can be used in cosmetics and hygiene products? (Basic dental sciences, Aban 1400 - National)",
+    "options": [
+      {
+        "fa": "گلوتارآلدهید",
+        "en": "Glutaraldehyde"
+      },
+      {
+        "fa": "آب اکسیژنه",
+        "en": "Hydrogen peroxide"
+      },
+      {
+        "fa": "پراستیک اسید",
+        "en": "peracetic acid"
+      },
+      {
+        "fa": "تری‌کلوسان",
+        "en": "Triclosan"
+      }
+    ],
+    "correctIndex": 3,
+    "rationaleFa": "گزینه صحیح: د — «تری‌کلوسان»\nتحلیل علمی: تریکلوزان در فصل به‌عنوان آنتی‌سپتیک و مادهٔ رایج خمیردندان‌ها، صابون‌های دئودورانت و محصولات برس اسکراب معرفی شده و با مهار FabI در سنتز اسید چرب اثر باکتری‌کش و ضدقارچ دارد. چنین کاربردی در فرآورده‌های آرایشی–بهداشتی و بهداشت شخصی با نقش نگهدارنده و آنتی‌سپتیک سازگار است. گلوتارآلدهید و پراستیک اسید عوامل خورندهٔ پردازش وسایل و سطوح‌اند و هرگز مادهٔ آرایشی–بهداشتی نیستند.\nرد سایر گزینه‌ها:\nالف) «Glutaraldehyde» — گلوتارآلدهید استریل‌کنندهٔ سرد و تثبیت‌کنندهٔ پروتئین است، برای پوست و فرآوردهٔ آرایشی سوزاننده و نامناسب است و هرگز آنتی‌سپتیک نیست.\nب) «Hydrogen peroxide» — پراکسید هیدروژن در فصل نقش آنتی‌سپتیک زخم $3\\%$ و اکسیدان اسپورکش غلیظ وسایل دارد و به‌علت تجزیهٔ سریع توسط کاتالاز، مادهٔ نگهدارندهٔ شاخص آرایشی–بهداشتی نیست.\nج) «peracetic acid» — پراستیک اسید اکسیدکنندهٔ قوی و خورنده برای ضدعفونی وسایل و سطوح است و در فرآوردهٔ آرایشی–بهداشتی به کار نمی‌رود.",
+    "rationaleEn": "Triclosan is the cosmetic use case: it inhibits FabI and is added to toothpastes, deodorant soaps and toiletries. Glutaraldehyde is a corrosive protein-fixing sterilant never used as an antiseptic, hydrogen peroxide decomposes rapidly, and peracetic acid is a corrosive device oxidant."
+  }
+]
