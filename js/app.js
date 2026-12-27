@@ -109,7 +109,7 @@
         localStorage.removeItem(key);
       } catch (e) {
         // Keep the old copy untouched if migration fails for this key
-        console.warn('[viro-portal] storage migration skipped for', key, e);
+        console.warn('[bact-portal] storage migration skipped for', key, e);
       }
     }
   }
@@ -128,7 +128,7 @@
       dbReady = true;
     } catch (e) {
       dbReady = false;
-      console.warn('[viro-portal] IndexedDB unavailable — falling back to localStorage:', e);
+      console.warn('[bact-portal] IndexedDB unavailable — falling back to localStorage:', e);
     }
     await migrateLegacyStorage();
   }
@@ -154,7 +154,7 @@
           return value;
         }
       } catch (e) {
-        console.warn('[viro-portal] IndexedDB read failed, trying localStorage:', e);
+        console.warn('[bact-portal] IndexedDB read failed, trying localStorage:', e);
       }
     }
     const legacy = readEntry(key);
@@ -166,7 +166,7 @@
     memStore.set(key, value);
     if (dbReady) {
       return idbWrite(key, value).then(() => true).catch(err => {
-        console.warn('[viro-portal] IndexedDB write failed, trying localStorage:', err);
+        console.warn('[bact-portal] IndexedDB write failed, trying localStorage:', err);
         return writeLegacyEntry(key, value);
       });
     }
@@ -178,7 +178,7 @@
       localStorage.setItem(key, JSON.stringify(value));
       return true;
     } catch (e) {
-      console.warn('[viro-portal] localStorage write failed:', e);
+      console.warn('[bact-portal] localStorage write failed:', e);
       return false;
     }
   }
@@ -289,7 +289,6 @@
     mod17: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v10"/><path d="M12 10c-3 0-6 2-7 5s0 5 3 5 4-2 4-5"/><path d="M12 10c3 0 6 2 7 5s0 5-3 5-4-2-4-5"/></svg>',
     mod18: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 17 17 4"/><path d="M7 20 20 7"/><circle cx="11" cy="11" r="1"/><circle cx="14" cy="14" r="1"/></svg>',
     mod19: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5" stroke-dasharray="2.5 2"/><circle cx="12" cy="12" r="1.3"/></svg>',
-    mod20: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M3 12c1.5-4 3-4 4.5 0s3 4 4.5 0 3-4 4.5 0 3 4 4.5 0"/></svg>',
     mod21: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 4c4.5 0 8 2.5 8 7.5S16 20 11 20s-7-3-7-7.5S7.5 4 12 4Z" stroke-dasharray="3 2.2"/><circle cx="11.5" cy="12" r="3"/></svg>',
     mod22: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="13" rx="4.5" ry="6"/><path d="M12 7V4"/><path d="M8 10 4 8"/><path d="M16 10 20 8"/><path d="M7.5 14 4 15"/><path d="M16.5 14 20 15"/><path d="M9 18 6 21"/><path d="M15 18 18 21"/></svg>',
     mod23: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/><circle cx="10" cy="14" r="1.2"/></svg>',
@@ -990,10 +989,10 @@
       }).then(() => {
         if (target.isConnected) fixBidi(target);
       }).catch(err => {
-        console.warn('[viro-portal] MathJax typeset failed:', err);
+        console.warn('[bact-portal] MathJax typeset failed:', err);
       });
     }).catch(err => {
-      console.warn('[viro-portal] MathJax unavailable:', err);
+      console.warn('[bact-portal] MathJax unavailable:', err);
     });
   }
 
@@ -1393,11 +1392,24 @@
     } catch (e) { /* ignore */ }
   }
 
+  function normalizeModId(rawId) {
+    const s = String(rawId || '').trim();
+    if (window.PORTAL_MODULES && window.PORTAL_MODULES[s]) return s;
+    const m = s.match(/^mod0*(\d+)$/i);
+    if (m) {
+      const k1 = 'mod' + Number(m[1]);
+      if (window.PORTAL_MODULES && window.PORTAL_MODULES[k1]) return k1;
+      const k2 = 'mod' + String(Number(m[1])).padStart(2, '0');
+      if (window.PORTAL_MODULES && window.PORTAL_MODULES[k2]) return k2;
+    }
+    return s;
+  }
+
   function parseRouteHash(rawHash) {
     const clean = String(rawHash || '').replace(/^#/, '').trim();
     if (!clean || clean === 'home') return { view: 'home', modId: null, targetId: null };
     const slashIdx = clean.indexOf('/');
-    const first = slashIdx >= 0 ? clean.slice(0, slashIdx) : clean;
+    const first = normalizeModId(slashIdx >= 0 ? clean.slice(0, slashIdx) : clean);
     const rest = slashIdx >= 0 ? clean.slice(slashIdx + 1) : null;
     if (window.PORTAL_MODULES && window.PORTAL_MODULES[first]) {
       return { view: 'module', modId: first, targetId: rest || null };
@@ -1443,7 +1455,7 @@
     try {
       await ensureModuleLoaded(modId);
     } catch (err) {
-      console.warn('[viro-portal] module load failed:', err);
+      console.warn('[bact-portal] module load failed:', err);
       if (token === openModuleToken) {
         showModuleLoading(false);
         toast('بارگذاری مبحث ناموفق بود؛ اتصال اینترنت را بررسی کنید و دوباره تلاش کنید.');
@@ -1781,14 +1793,16 @@
   function buildGalleryHTML(chIdx, spIdx, figures) {
     const f = figures[0];
     const delBtn = IS_PUBLIC ? '' : `<button type="button" class="blk-btn del editor-only-el" data-gal-del="${chIdx},${spIdx},0">حذف تصویر</button>`;
+    const chevRight = '<svg class="nav-chev" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>';
+    const chevLeft = '<svg class="nav-chev" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>';
     const navBtns = figures.length > 1 ? `
-      <button type="button" class="gallery-nav-btn prev" aria-label="تصویر قبلی" data-gal-nav="${chIdx},${spIdx},-1">›</button>
-      <button type="button" class="gallery-nav-btn next" aria-label="تصویر بعدی" data-gal-nav="${chIdx},${spIdx},1">‹</button>
+      <button type="button" class="gallery-nav-btn prev" aria-label="تصویر قبلی" title="تصویر قبلی" data-gal-nav="${chIdx},${spIdx},-1">${chevRight}</button>
+      <button type="button" class="gallery-nav-btn next" aria-label="تصویر بعدی" title="تصویر بعدی" data-gal-nav="${chIdx},${spIdx},1">${chevLeft}</button>
     ` : '';
     const mobileNav = figures.length > 1 ? `
       <div class="gallery-mobile-nav">
         <button type="button" class="gallery-mob-btn" aria-label="تصویر قبلی" data-gal-nav="${chIdx},${spIdx},-1">
-          <span aria-hidden="true">›</span>
+          ${chevRight}
           <span class="lang-fa">قبلی</span>
           <span class="lang-en">Prev</span>
         </button>
@@ -1796,7 +1810,7 @@
         <button type="button" class="gallery-mob-btn" aria-label="تصویر بعدی" data-gal-nav="${chIdx},${spIdx},1">
           <span class="lang-fa">بعدی</span>
           <span class="lang-en">Next</span>
-          <span aria-hidden="true">‹</span>
+          ${chevLeft}
         </button>
       </div>
     ` : '';
@@ -2636,7 +2650,7 @@
           for (const sp of (ch.spreads || [])) {
             for (const fig of (sp.figures || [])) {
               if (fig.src && !/^(data:|https?:)/.test(fig.src)) {
-                try { fig.src = await fetchAsDataUrl(fig.src); } catch (e) { console.warn('[viro-portal] figure inline failed:', fig.src, e); }
+                try { fig.src = await fetchAsDataUrl(fig.src); } catch (e) { console.warn('[bact-portal] figure inline failed:', fig.src, e); }
               }
             }
           }
@@ -3013,8 +3027,8 @@
     if (!overlay || overlay.classList.contains('hidden')) return;
     switch (e.key) {
       case 'Escape': e.preventDefault(); closeLightbox(); break;
-      case 'ArrowLeft': e.preventDefault(); navigateLightbox(-1); break;
-      case 'ArrowRight': e.preventDefault(); navigateLightbox(1); break;
+      case 'ArrowLeft': e.preventDefault(); navigateLightbox(document.documentElement.dir === 'ltr' ? -1 : 1); break;
+      case 'ArrowRight': e.preventDefault(); navigateLightbox(document.documentElement.dir === 'ltr' ? 1 : -1); break;
       case '+': case '=': e.preventDefault(); setLightboxZoom(lightboxView.scale + 0.5, null, null, true); break;
       case '-': case '_': e.preventDefault(); setLightboxZoom(lightboxView.scale - 0.5, null, null, true); break;
       case '0': e.preventDefault(); setLightboxZoom(1, null, null, true); break;
@@ -3859,7 +3873,7 @@
     try {
       await initStorage();
     } catch (e) {
-      console.warn('[viro-portal] storage init failed:', e);
+      console.warn('[bact-portal] storage init failed:', e);
     }
     applyLang(state.langMode);
     applyTheme(state.themeMode);

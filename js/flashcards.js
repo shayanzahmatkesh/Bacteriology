@@ -7,18 +7,22 @@
   const OPT_FA = ['الف', 'ب', 'ج', 'د', 'هـ'];
   const OPT_EN = ['A', 'B', 'C', 'D', 'E'];
   const MOD_COUNT = 19;
-    const MOD_META = Array.from({ length: MOD_COUNT }, (_, i) => {
-    const num = i + 1;
-    const id = 'mod' + String(num).padStart(2, '0');
-    const pm = (window.PORTAL_MODULES && window.PORTAL_MODULES[id]) || {};
-    return {
-      id,
-      num,
-      icon: pm.icon || '🦠',
-      fa: (pm.titleFa || ('فصل ' + num)).replace(/^فصل\s+[^:]+:\s*/, ''),
-      en: (pm.titleEn || ('Chapter ' + num)).replace(/^Chapter\s+\d+:\s*/i, '')
-    };
-  });
+    function getModMeta() {
+    return Array.from({ length: MOD_COUNT }, (_, i) => {
+      const num = i + 1;
+      const id = 'mod' + String(num).padStart(2, '0');
+      const pm = (window.PORTAL_MODULES && (window.PORTAL_MODULES['mod' + num] || window.PORTAL_MODULES[id]))
+        || (window.GI_MODULES || []).find(m => m && Number(m.number) === num)
+        || {};
+      return {
+        id,
+        num,
+        icon: pm.icon || '🦠',
+        fa: (pm.titleFa || ('فصل ' + num)).replace(/^فصل\s+[^:]+:\s*/, ''),
+        en: (pm.titleEn || ('Chapter ' + num)).replace(/^Chapter\s+\d+:\s*/i, '')
+      };
+    });
+  }
 
   let allCards = [];
   let loadedMods = new Set();
@@ -85,7 +89,7 @@
         mods.forEach(mod => {
           if (!mod) return;
           const modId = 'mod' + String(mod.number).padStart(2, '0');
-          const meta = MOD_META.find(x => x.num === mod.number) || { icon: '🦠', fa: mod.titleFa, en: mod.titleEn };
+          const meta = getModMeta().find(x => x.num === Number(mod.number)) || { icon: '🦠', fa: mod.titleFa, en: mod.titleEn };
           // 1. MCQ Cards
           (mod.quiz || []).forEach((q, qi) => {
             cards.push({
@@ -396,22 +400,21 @@
     const en = isEnMode();
     modalEl.querySelector('.fc-shell').setAttribute('dir', en ? 'ltr' : 'rtl');
     modalEl.querySelector('.fc-title').textContent = en
-      ? 'Interactive Flashcards (Spaced Repetition)'
-      : 'فلش‌کارت تعاملی علوم تشریح اعصاب (بومی)';
+      ? 'Interactive Bacteriology Flashcards (Spaced Repetition)'
+      : 'فلش‌کارت تعاملی باکتری‌شناسی پزشکی';
     modalEl.querySelector('.fc-subtitle').textContent = en
-      ? '448 MCQs + 47 Exam-Night Summary Cards • SM-2 progress saved locally'
-      : '۴۴۸ سؤال چهارگزینه‌ای + ۴۷ کارت خلاصهٔ شب‌امتحانی • ذخیرهٔ خودکار پیشرفت در مرورگر';
+      ? '571 Basic Sciences MCQs + Exam-Night Summary Cards (19 Chapters) • SM-2 progress saved locally'
+      : '۵۷۱ سؤال علوم پایه + کارت‌های خلاصهٔ شب‌امتحانی (۱۹ فصل) • ذخیرهٔ خودکار پیشرفت در مرورگر';
 
     const sel = modalEl.querySelector('#fcModSelect');
-    sel.innerHTML = `<option value="all">${en ? 'All Modules (9)' : 'همهٔ فصل‌ها (۹)'}</option>` +
-      MOD_META.map(m => `<option value="${m.id}" ${activeMod === m.id ? 'selected' : ''}>${m.icon} ${en ? `Mod ${m.num}: ${m.en}` : `فصل ${faNum(m.num)}: ${m.fa}`}</option>`).join('');
+    sel.innerHTML = `<option value="all">${en ? 'All Chapters (19)' : 'همهٔ فصل‌ها (۱۹)'}</option>` +
+      getModMeta().map(m => `<option value="${m.id}" ${activeMod === m.id ? 'selected' : ''}>${m.icon} ${en ? `Ch ${m.num}: ${m.en}` : `فصل ${faNum(m.num)}: ${m.fa}`}</option>`).join('');
     sel.value = activeMod;
 
     const types = [
       ['all', en ? 'All' : 'همه'],
       ['due', en ? 'Due Now' : 'مرور امروز'],
       ['basic_sciences', en ? 'Basic Sci' : 'علوم پایه'],
-      ['authored', en ? 'Authored' : 'تألیفی'],
       ['summary', en ? 'Summaries' : 'خلاصه‌ها'],
       ['starred', en ? '★ Starred' : '★ نشان‌شده']
     ];
@@ -540,7 +543,7 @@
     const stage = modalEl.querySelector('#fcStage');
     const en = isEnMode();
     if (!allCards.length) {
-      stage.innerHTML = `<div class="fc-loading">${en ? 'Loading 495 bilingual flashcards...' : 'در حال بارگذاری ۴۹۵ فلش‌کارت دوزبانه...'}</div>`;
+      stage.innerHTML = `<div class="fc-loading">${en ? 'Loading 609 bilingual flashcards...' : 'در حال بارگذاری ۶۰۹ فلش‌کارت دوزبانه...'}</div>`;
     }
     ensureAllModulesLoaded()
       .then(() => {

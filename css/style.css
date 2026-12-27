@@ -2047,8 +2047,22 @@ html[data-theme="dark"] .gallery-stage {
   background: var(--accent);
   color: #ffffff;
 }
-.gallery-stage .gallery-nav-btn.prev { right: 0.7rem; }
-.gallery-stage .gallery-nav-btn.next { left: 0.7rem; }
+.gallery-stage .gallery-nav-btn.prev { right: 0.7rem; left: auto; }
+.gallery-stage .gallery-nav-btn.next { left: 0.7rem; right: auto; }
+html[data-lang-mode="en"] .gallery-stage .gallery-nav-btn.prev { left: 0.7rem; right: auto; }
+html[data-lang-mode="en"] .gallery-stage .gallery-nav-btn.next { right: 0.7rem; left: auto; }
+.gallery-nav-btn .nav-chev,
+.lightbox-nav-btn .nav-chev,
+.gallery-mob-btn .nav-chev {
+  display: block;
+  flex-shrink: 0;
+  pointer-events: none;
+}
+html[data-lang-mode="en"] .gallery-nav-btn .nav-chev,
+html[data-lang-mode="en"] .lightbox-nav-btn .nav-chev,
+html[data-lang-mode="en"] .gallery-mob-btn .nav-chev {
+  transform: scaleX(-1);
+}
 .gallery-media {
   cursor: zoom-in;
   width: 100%;

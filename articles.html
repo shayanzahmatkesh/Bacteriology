@@ -411,6 +411,36 @@
     document.querySelectorAll('.art-seg button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
     setLang('fa');
 
+    
+    function formatArtTex(expr) {
+      let s = String(expr || '').trim();
+      s = s.replace(/\frac\{([^{}]+)\}\{([^{}]+)\}/g, '($1)/($2)');
+      for (let k = 0; k < 3; k++) {
+        s = s.replace(/\(?:text|mathrm|mathbf|mathit|textit|textbf|rm|bf)\{([^{}]*)\}/g, '$1');
+      }
+      const map = [
+        ['\rightleftharpoons', '⇌'], ['\rightarrow', '→'], ['\leftarrow', '←'], ['\leftrightarrow', '↔'],
+        ['\Rightarrow', '⇒'], ['\to', '→'], ['\times', '×'], ['\cdot', '·'], ['\pm', '±'],
+        ['\approx', '≈'], ['\leq', '≤'], ['\le', '≤'], ['\geq', '≥'], ['\ge', '≥'],
+        ['\neq', '≠'], ['\ne', '≠'], ['\infty', '∞'], ['\circ', '°'], ['\degree', '°'],
+        ['\mu', 'μ'], ['\alpha', 'α'], ['\beta', 'β'], ['\gamma', 'γ'], ['\delta', 'δ'],
+        ['\Delta', 'Δ'], ['\sigma', 'σ'], ['\omega', 'ω'], ['\pi', 'π'], ['\uparrow', '↑'],
+        ['\downarrow', '↓'], ['\%', '%'], ['\_', '_'], ['\,', ' '], ['\;', ' '], ['\ ', ' ']
+      ];
+      for (const [k, v] of map) s = s.split(k).join(v);
+      s = s.replace(/\^\{([^{}]+)\}/g, '<sup>$1</sup>');
+      s = s.replace(/_\{([^{}]+)\}/g, '<sub>$1</sub>');
+      s = s.replace(/\^([A-Za-z0-9°+\-−])/g, '<sup>$1</sup>');
+      s = s.replace(/_([A-Za-z0-9+\-])/g, '<sub>$1</sub>');
+      s = s.replace(/[{}]/g, '').replace(/\[a-zA-Z]+/g, '');
+      return s.trim();
+    }
+    function renderArtMath(htmlStr) {
+      return String(htmlStr || '')
+        .replace(/\$\$([^$]+)\$\$/g, (_, e) => `<div dir="ltr" style="text-align:center;font-family:Cambria,Georgia,serif;font-weight:600;margin:0.6rem 0">${formatArtTex(e)}</div>`)
+        .replace(/\$([^$\n]{1,180})\$/g, (_, e) => `<span dir="ltr" style="font-family:Cambria,Georgia,serif;font-weight:600">${formatArtTex(e)}</span>`);
+    }
+
     function render(id) {
       if (!articles.length) {
         containerEl.innerHTML = '<p>مقاله‌ای یافت نشد.</p>';
@@ -466,8 +496,8 @@
           <div class="art-tags">${tagsHtml}</div>
         </header>
         <div class="art-body">
-          <div class="lang-fa">${art.htmlFa || ''}</div>
-          ${art.htmlEn ? `<section class="art-en-section lang-en" dir="ltr"><span class="art-en-banner">English Full Text / Translation</span>${art.htmlEn}</section>` : ''}
+          <div class="lang-fa">${renderArtMath(art.htmlFa || '')}</div>
+          ${art.htmlEn ? `<section class="art-en-section lang-en" dir="ltr"><span class="art-en-banner">English Full Text / Translation</span>${renderArtMath(art.htmlEn)}</section>` : ''}
         </div>
       `;
       window.scrollTo({ top: 0, behavior: 'smooth' });
