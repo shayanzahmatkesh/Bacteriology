@@ -1136,14 +1136,14 @@ def _make_inline_fig_html(fig: dict[str, Any], is_diag: bool = False) -> str:
     tag_en = html.escape(fig.get("tagEn") or "")
     cap_en = html.escape(fig.get("captionEn") or "")
     if is_diag:
-        return f'<figure class="inline-fig is-diag"><img src="{src}" alt="{tag}" loading="lazy"/></figure>'
+        return f'<figure class="inline-fig is-diag"><img src="{src}" alt="{tag}" loading="lazy" decoding="async"/></figure>'
     tag_html = f'<span class="lang-fa">{tag}</span>' + (f'<span class="lang-en">{tag_en}</span>' if tag_en else "")
     cap_html = ""
     if cap and cap != tag:
         cap_html = ' — <span class="lang-fa">' + cap + '</span>' + (f'<span class="lang-en">{cap_en}</span>' if cap_en else "")
     return (
         f'<figure class="topic-figure">'
-        f'<img src="{src}" alt="{tag}" loading="lazy"/>'
+        f'<img src="{src}" alt="{tag}" loading="lazy" decoding="async"/>'
         f'<figcaption><strong>{tag_html}</strong>{cap_html}</figcaption>'
         "</figure>"
     )
@@ -1227,53 +1227,49 @@ def attach_curated_figures(
             return t_fa_out, t_en_out
         return t_fa, t_en
 
-    # Priority 1: Verified high-res medical diagrams & micrographs from external catalog
-    for ef in external_by_ch.get(ch_num, []):
-        src_norm = ef["src"].replace("\\", "/")
-        if src_norm in seen_srcs:
-            continue
-        fp = PROJECT_ROOT / src_norm
-        if not fp.exists() or fp.stat().st_size < 5000:
-            continue
-        seen_srcs.add(src_norm)
-        ov = FIGCAP_OVERRIDES.get(src_norm) or {}
-        t_fa = (ov.get("tagFa") or ef.get("tagFa") or "").strip()
-        t_en = (ov.get("tagEn") or ef.get("tagEn") or "").strip()
-        c_fa = (ov.get("captionFa") or ef.get("captionFa") or "").strip()
-        c_en = (ov.get("captionEn") or ef.get("captionEn") or "").strip()
-        if not t_fa or not c_fa:
-            continue
-        t_fa, t_en = _dedup_title(t_fa, t_en)
-        fig_obj = {
-            "src": src_norm,
-            "tagFa": fix_persian_bidi_plain(t_fa),
-            "tagEn": t_en,
-            "captionFa": fix_persian_bidi_plain(c_fa),
-            "captionEn": c_en,
-            "sourceUrl": ef.get("sourceUrl", ""),
-            "attribution": ef.get("attribution", ""),
-            "licenseUrl": ef.get("licenseUrl", ""),
-        }
-        kws = _keywords_from_text(t_fa + " " + t_en, c_fa + " " + c_en, ef.get("keywords"))
-        candidates.append((fig_obj, kws, True))
+    # Professor-only slide & handout figures ONLY (ZERO external Wikimedia/OpenStax/CDC figures!)
+    # Deduplicate visually via perceptual dHash so no repeated slide image appears.
+    seen_hashes: list[list[int]] = []
+    def _dhash_bits(img_path: Path) -> list[int] | None:
+        try:
+            from PIL import Image
+            g = Image.open(img_path).convert("L").resize((9, 9), Image.Resampling.BILINEAR)
+            px = list(g.getdata())
+            bits = []
+            for r in range(8):
+                for c in range(8):
+                    bits.append(1 if px[r*9 + c + 1] > px[r*9 + c] else 0)
+                    bits.append(1 if px[(r+1)*9 + c] > px[r*9 + c] else 0)
+            return bits
+        except Exception:
+            return None
 
-    # Priority 2: STRICTLY verified, topic-matched HQ lecture figures ONLY (ZERO empty/flower/thank-you slides!)
     for f in lecture_cat.get(str(ch_num), []):
         src_norm = f["src"].replace("\\", "/")
         if src_norm in seen_srcs:
             continue
+        fp = PROJECT_ROOT / src_norm
+        if not fp.exists() or fp.stat().st_size < 4000:
+            continue
         topic_raw = (f.get("topic") or "").strip()
         topic_low = topic_raw.lower()
-        if not topic_raw or len(topic_raw) < 6:
-            continue
         if any(bt in topic_low for bt in BAD_SLIDE_TOKENS):
             continue
         if f.get("w", 0) < 320 or f.get("h", 0) < 220:
             continue
-        res = match_slide_figure(topic_raw)
-        if not res:
-            continue
-        t_fa, c_fa, kws = res
+
+        # Direct curated metadata (e.g. ch20 professor handout figures) OR slide_figure_mapper match
+        if f.get("tagFa") and f.get("captionFa"):
+            t_fa = f["tagFa"].strip()
+            c_fa = f["captionFa"].strip()
+            kws = _keywords_from_text(t_fa + " " + f.get("tagEn", ""), c_fa)
+        else:
+            if not topic_raw or len(topic_raw) < 6:
+                continue
+            res = match_slide_figure(topic_raw)
+            if not res:
+                continue
+            t_fa, c_fa, kws = res
         ov = FIGCAP_OVERRIDES.get(src_norm) or {}
         if ov.get("tagFa"):
             t_fa = ov["tagFa"]
@@ -1286,8 +1282,14 @@ def attach_curated_figures(
             t_fa, c_fa = alt
         if not c_fa or len(c_fa.strip()) < 20 or c_fa.strip() == t_fa.strip():
             continue
-        if title_counts.get(t_fa, 0) >= 3:
+        if title_counts.get(t_fa, 0) >= 2:
             continue
+        # Visual perceptual dedup within chapter
+        hbits = _dhash_bits(fp)
+        if hbits is not None and any(sum(a != b for a, b in zip(hbits, ph)) <= 18 for ph in seen_hashes):
+            continue
+        if hbits is not None:
+            seen_hashes.append(hbits)
         seen_srcs.add(src_norm)
 
         topic_en = re.sub(r"\s+", " ", topic_raw).strip()
@@ -1295,8 +1297,8 @@ def attach_curated_figures(
             x.strip() for x in topic_en.split("|")
             if x.strip() and not re.search(FA_RANGE, x)
         ]
-        tag_en = _trim_en(topic_parts[0] if topic_parts else "", 95)
-        cap_en = _trim_en(" | ".join(topic_parts), 220)
+        tag_en = f.get("tagEn") or _trim_en(topic_parts[0] if topic_parts else "", 95)
+        cap_en = f.get("captionEn") or _trim_en(" | ".join(topic_parts), 220)
         t_fa, tag_en = _dedup_title(t_fa, ov.get("tagEn") or tag_en)
         t_fa = t_fa.replace("ي", "ی").replace("ك", "ک").strip().rstrip(":؛،")
         c_fa = c_fa.replace("ي", "ی").replace("ك", "ک").strip()
@@ -1423,16 +1425,11 @@ def main() -> None:
     text = MD_PATH.read_text(encoding="utf-8") if MD_PATH.exists() else ""
     course_sources = json.loads(COURSE_SOURCES_PATH.read_text(encoding="utf-8")) if COURSE_SOURCES_PATH.exists() else {}
     lecture_cat = json.loads(LECTURE_CATALOG_PATH.read_text(encoding="utf-8")) if LECTURE_CATALOG_PATH.exists() else {}
-    ext_list = json.loads(EXTERNAL_CATALOG_PATH.read_text(encoding="utf-8")) if EXTERNAL_CATALOG_PATH.exists() else []
     external_by_ch: dict[int, list[dict[str, Any]]] = {}
-    for ef in ext_list:
-        external_by_ch.setdefault(int(ef["chapter"]), []).append(ef)
-    medbook_by_ch = json.loads(MEDBOOK_MCQS_PATH.read_text(encoding="utf-8")) if MEDBOOK_MCQS_PATH.exists() else {}
+    medbook_by_ch = {}
 
-    if text:
-        raw_chapters = re.split(r"(?=^# (?:فصل |بخش جمع‌بندی))", text, flags=re.M)[1:]
-    else:
-        raw_chapters = [p.read_text(encoding="utf-8") for p in sorted(CANONICAL_CH_DIR.glob("ch*.md"))]
+    # Always build strictly from canonical professor-taught chapters (ch01..ch20)
+    raw_chapters = [p.read_text(encoding="utf-8") for p in sorted(CANONICAL_CH_DIR.glob("ch*.md"))]
     MOD_DIR.mkdir(parents=True, exist_ok=True)
     catalog_entries: dict[str, Any] = {}
     mindmap_data: dict[str, Any] = {}
@@ -1671,19 +1668,20 @@ def main() -> None:
         }
         print(f"  [OK] {file_key} | sec={len(sections):2d} | Q={len(quiz_list):2d} | figs={fig_count:2d} | {title_fa[:52]}")
 
+    ch_total = len(catalog_entries)
     (MOD_DIR / "catalog.js").write_text(
-        "/* Module catalog for lazy loading — 24 Bacteriology Chapters */\n"
+        f"/* Module catalog for lazy loading — {ch_total} Professor-Taught Bacteriology Chapters */\n"
         f"window.PORTAL_MODULES = {json.dumps(catalog_entries, ensure_ascii=False)};\n",
         encoding="utf-8",
     )
     (PROJECT_ROOT / "js" / "mindmap-data.js").write_text(
-        "/* Medical Bacteriology Portal — 24-Chapter Mindmap Data */\n"
+        f"/* Medical Bacteriology Portal — {ch_total}-Chapter Mindmap Data */\n"
         f"window.VIRO_MINDMAPS = {json.dumps(mindmap_data, ensure_ascii=False, indent=2)};\n"
         "window.BACT_MINDMAPS = window.VIRO_MINDMAPS;\n",
         encoding="utf-8",
     )
 
-    print(f"\n[DONE] Built 24 modules | Sections: {total_sec} | MCQs: {total_q} | Curated Figures: {total_figs}")
+    print(f"\n[DONE] Built {ch_total} modules | Sections: {total_sec} | MCQs: {total_q} | Professor Slide/Handout Figures: {total_figs}")
     print(f"[AUDIT] Editorial issues: {len(audit_issues)}")
     for iss in audit_issues[:15]:
         print("  !", iss)

@@ -476,62 +476,6 @@
     "rationaleEn": "Rheumatic fever/glomerulonephritis after S. pyogenes and caseating granuloma in tuberculosis are classic immunopathogenic host responses; the other pairings describe suppurative or toxin-mediated disease."
   },
   {
-    "id": "m5-op-21",
-    "source": "olumpaye",
-    "sectionId": "ch5-s6",
-    "stemFa": "تشخیص آزمایشگاهی بیماری سیفلیس در مرحله اول بیماری (مرحله شانکر) با کدام مورد زیر انجام می‌شود؟ (دندانپزشکی شهریور ۹۴ – قطب تبریز)",
-    "stemEn": "Laboratory diagnosis of primary syphilis (chancre stage) is performed using:",
-    "options": [
-      {
-        "fa": "رنگ‌آمیزی اختصاصی اسیدفست تغییریافته",
-        "en": "Modified acid-fast stain"
-      },
-      {
-        "fa": "مشاهده باکتری با استفاده از میکروسکوپ زمینه تاریک (Dark-field)",
-        "en": "Dark-field microscopy"
-      },
-      {
-        "fa": "کشت در محیط اختصاصی به مدت ۴ هفته",
-        "en": "4-week culture"
-      },
-      {
-        "fa": "فقط رنگ‌آمیزی گرم",
-        "en": "Gram stain alone"
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «مشاهده باکتری با استفاده از میکروسکوپ زمینه تاریک (Dark-field)»\nتحلیل علمی: ترپونما پالیدوم بسیار نازک (کمتر از ۰٫۲ میکرومتر) است، با رنگ‌آمیزی گرم دیده نمی‌شود و در محیط مصنوعی کشت نمی‌گردد. در شانکر سیفلیس اولیه، میکروسکوپ زمینه تاریک که تنها پرتوهای پراکنده از لبهٔ نمونه را می‌بیند حرکت مارپیچی باکتری زنده را نشان می‌دهد و روش استاندارد مرحلهٔ اول است. هیچ‌یک از روش‌های سایر گزینه‌ها این شرایط را فراهم نمی‌کند.\nرد سایر گزینه‌ها:\nالف) «رنگ‌آمیزی اختصاصی اسیدفست تغییریافته» — رنگ‌آمیزی اسیدفست تغییریافته برای میکوباکتری‌ها و نوکاردیا کاربرد دارد و ترپونما با آن قابل شناسایی نیست.\nج) «کشت در محیط اختصاصی به مدت ۴ هفته» — کشت چهار هفته‌ای ممکن نیست؛ T. pallidum در محیط‌های مصنوعی کشت نمی‌شود و این یکی از محدودیت‌های اصول کخ در فصل است.\nد) «فقط رنگ‌آمیزی گرم» — رنگ‌آمیزی گرم به دلیل قطر بسیار کم باکتری آن را نشان نمی‌دهد؛ در سیفلیس اولیه فقط میکروسکوپی زمینه تاریک یا روش مولکولی کاربرد دارد.",
-    "rationaleEn": "Dark-field microscopy is the standard for primary syphilis, showing motile spiral T. pallidum, which is too thin for Gram stain and cannot be cultured."
-  },
-  {
-    "id": "m5-op-22",
-    "source": "olumpaye",
-    "sectionId": "ch5-s7",
-    "stemFa": "کدام‌یک از تست‌های سرولوژیک زیر برای تشخیص سیفلیس اختصاصی‌تر است (از آنتی‌ژن ترپونمایی استفاده می‌کند)؟ (پزشکی اسفند ۹۵ – قطب مشهد؛ دندانپزشکی اسفند ۹۴ – شمال)",
-    "stemEn": "Which test for syphilis is most specific (using treponemal antigen)?",
-    "options": [
-      {
-        "fa": "میکروسکوپ زمینه تاریک",
-        "en": "Dark-field microscopy"
-      },
-      {
-        "fa": "VDRL",
-        "en": "VDRL"
-      },
-      {
-        "fa": "RPR",
-        "en": "RPR"
-      },
-      {
-        "fa": "FTA-ABS",
-        "en": "FTA-ABS"
-      }
-    ],
-    "correctIndex": 3,
-    "rationaleFa": "گزینه صحیح: د — «FTA-ABS»\nتحلیل علمی: FTA-ABS یک آزمون سرولوژیک با آنتی‌ژن ترپونمایی (T. pallidum) و ایمونوفلورسانس غیرمستقیم است که به عنوان آزمون تأییدی اختصاصی سیفلیس استفاده می‌شود. VDRL و RPR با آنتی‌ژن کاردیولیپین (غیرترپونمایی) فقط غربالگری‌اند و در بیماری‌های خودایمنی، بارداری و عفونت‌های دیگر مثبت کاذب می‌دهند. بنابراین گزینه‌ای که با آنتی‌ژن ترپونمایی کار می‌کند FTA-ABS است.\nرد سایر گزینه‌ها:\nالف) «Dark-field Microscopy» — زمینه تاریک آزمون سرولوژیک نیست؛ مشاهدهٔ مستقیم میکروسکوپی باکتری زنده است و در قالب سرولوژی قرار نمی‌گیرد.\nب) «VDRL» — VDRL از آنتی‌ژن کاردیولیپین استفاده می‌کند و غیراختصاصی است.\nج) «RPR» — RPR نیز مانند VDRL غیرترپونمایی است و برای غربالگری به کار می‌رود نه تأیید.",
-    "rationaleEn": "FTA-ABS uses Treponema pallidum antigen and indirect immunofluorescence, making it the specific confirmatory serology; VDRL and RPR use cardiolipin and are non-specific screening tests."
-  },
-  {
     "id": "m5-op-24",
     "source": "olumpaye",
     "sectionId": "ch5-s7",

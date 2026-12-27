@@ -5266,5 +5266,67 @@
       "topic": "ن اسرائيلي ومايسس | Actinomyces israelii | باسيل گرم مثبت مي باشد كه اسيد فاست نيست",
       "sharpness": 39.4
     }
+  ],
+  "20": [
+    {
+      "src": "figures/lectures/ch20/ch20_mycoplasma_p2_01.jpg",
+      "w": 652,
+      "h": 353,
+      "topic": "mycoplasma_morphology_fried_egg",
+      "tagFa": "مورفولوژی پلئومورفیک و کلنی نیمرویی مایکوپلاسما",
+      "tagEn": "Mycoplasma Pleomorphic Morphology & Fried-Egg Colony",
+      "captionFa": "تصویر جزوهٔ استاد از ریخت‌شناسی پلئومورفیک مایکوپلاسما به‌دلیل نبود دیوارهٔ سلولی و نمای کلنی مشخص در محیط کشت.",
+      "captionEn": "Pleomorphic morphology of wall-less Mycoplasma and characteristic colony appearance from course handout."
+    },
+    {
+      "src": "figures/lectures/ch20/ch20_mycoplasma_p2_02.jpg",
+      "w": 454,
+      "h": 517,
+      "topic": "mycoplasma_sterol_membrane",
+      "tagFa": "ساختار سلولی مایکوپلاسما (فاقد دیوارهٔ سلولی و حاوی استرول)",
+      "tagEn": "Wall-Less Mycoplasma Cell Structure with Sterols",
+      "captionFa": "مایکوپلاسماها فاقد دیوارهٔ پپتیدوگلیکانی بوده و غشای سه‌لایهٔ حاوی استرول دارند؛ بنابراین ذاتاً به بتالاکتام‌ها مقاوم‌اند.",
+      "captionEn": "Mycoplasma lacks a peptidoglycan cell wall and incorporates sterols into its plasma membrane, conferring intrinsic beta-lactam resistance."
+    },
+    {
+      "src": "figures/lectures/ch20/ch20_mycoplasma_p3_05.jpg",
+      "w": 611,
+      "h": 758,
+      "topic": "mycoplasma_walking_pneumonia",
+      "tagFa": "پنومونی آتیپیک (Walking Pneumonia) ناشی از مایکوپلاسما پنومونیه",
+      "tagEn": "Atypical (Walking) Pneumonia Caused by Mycoplasma pneumoniae",
+      "captionFa": "تظاهرات ریوی پنومونی آتیپیک ناشی از مایکوپلاسما پنومونیه با درگیری بینابینی نسبت به علائم بالینی خفیف‌تر.",
+      "captionEn": "Pulmonary manifestations of atypical walking pneumonia caused by Mycoplasma pneumoniae."
+    },
+    {
+      "src": "figures/lectures/ch20/ch20_mycoplasma_p3_06.jpg",
+      "w": 396,
+      "h": 499,
+      "topic": "mycoplasma_stevens_johnson",
+      "tagFa": "عارضهٔ پوستی–مخاطی سندرم استیونز–جانسون در عفونت مایکوپلاسما",
+      "tagEn": "Stevens-Johnson Syndrome Complicating Mycoplasma Infection",
+      "captionFa": "تظاهرات خارج‌ریوی عفونت مایکوپلاسما پنومونیه شامل ضایعات تاولی پوست و مخاط دهان (سندرم استیونز–جانسون).",
+      "captionEn": "Extrapulmonary mucocutaneous manifestation (Stevens-Johnson syndrome) associated with Mycoplasma pneumoniae."
+    },
+    {
+      "src": "figures/lectures/ch20/ch20_mycoplasma_p3_04.jpg",
+      "w": 794,
+      "h": 871,
+      "topic": "mycoplasma_cold_agglutinins",
+      "tagFa": "تشخیص آزمایشگاهی مایکوپلاسما و آگلوتینین‌های سرد",
+      "tagEn": "Laboratory Diagnosis of Mycoplasma & Cold Agglutinins",
+      "captionFa": "روش‌های تشخیص بالینی و آزمایشگاهی مایکوپلاسما پنومونیه، تست آگلوتینین سرد و افتراق همولیز داخل‌عروقی.",
+      "captionEn": "Clinical and laboratory diagnostic overview for Mycoplasma pneumoniae including cold agglutinin testing."
+    },
+    {
+      "src": "figures/lectures/ch20/ch20_mycoplasma_p4_07.jpg",
+      "w": 1023,
+      "h": 552,
+      "topic": "mycoplasma_genitalium_pid",
+      "tagFa": "عفونت‌های دستگاه تناسلی ناشی از مایکوپلاسما ژنیتالیوم و اوره‌آپلاسما",
+      "tagEn": "Genital Infections Caused by M. genitalium & Ureaplasma",
+      "captionFa": "درگیری مجاری تناسلی، اورتریت غیرگنوکوکی، سالپنژیت و بیماری التهابی لگن (PID) در عفونت‌های مایکوپلاسمای تناسلی.",
+      "captionEn": "Genital tract infections, non-gonococcal urethritis, salpingitis, and pelvic inflammatory disease caused by genital Mycoplasmas."
+    }
   ]
 }

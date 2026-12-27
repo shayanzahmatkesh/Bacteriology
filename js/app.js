@@ -975,6 +975,9 @@
     wrapChemTokens(target);
     fixBidi(target);
 
+    // Slow-internet optimization: skip downloading 1.8 MB MathJax unless formulas exist!
+    if (!target.querySelector('.mt-formula, .auto-math')) return;
+
     ensureMathJax().then(mj => {
       mathTypesetQueue = mathTypesetQueue.catch(() => {}).then(() => {
         if (!target.isConnected) return;
@@ -1282,19 +1285,16 @@
       const mod = window.PORTAL_MODULES[id];
       const qCount = (mod.quiz || []).length || mod.quizCount || 0;
       const chCount = (mod.data && mod.data.chapters) ? mod.data.chapters.length : (mod.chapterCount || 0);
-      const winter = buildWinterCardDecor(idx);
       const card = document.createElement('article');
-      card.className = `portal-mod-card ${winter.cls}`;
+      card.className = 'portal-mod-card';
       card.setAttribute('data-mod', id);
       card.innerHTML = `
-        ${winter.html}
         <div>
           <div class="pmod-top">
-            <span class="pmod-icon" aria-hidden="true">${mod.icon || giIconMarkup(id)}</span>
+            <span class="pmod-icon" aria-hidden="true">${mod.icon || '🦠'}</span>
             <span class="pmod-status">
-              <span aria-hidden="true">${winter.badgeIcon} </span>
-              <span class="lang-fa">مبحث ${idx + 1}</span>
-              <span class="lang-en">Module ${idx + 1}</span>
+              <span class="lang-fa">فصل ${idx + 1}</span>
+              <span class="lang-en">Chapter ${idx + 1}</span>
             </span>
           </div>
           <h3 class="pmod-title-fa lang-fa">${mod.titleFa}</h3>
@@ -1419,11 +1419,14 @@
       return;
     }
     if (token !== openModuleToken) return; // another module/home was opened meanwhile
-    ensureMathJax().catch(() => {});
-
     const freshMod = window.PORTAL_MODULES[modId] || mod;
     const data = await getModuleData(modId);
     if (!data || token !== openModuleToken) { showModuleLoading(false); return; }
+    // Slow-internet optimization: ONLY load 1.8 MB MathJax if this chapter actually contains LaTeX!
+    const rawBlob = (data.chapters || []).map(c => c.html || '').join(' ');
+    if (/\$\$|\\\(|\\\[|auto-math/.test(rawBlob)) {
+      ensureMathJax().catch(() => {});
+    }
 
     state.activeModId = modId;
     currentData = data;
@@ -1767,7 +1770,7 @@
     ` : '';
     const thumbs = figures.length > 1 ? '<div class="gallery-thumbs">' + figures.map((fig, i) => `
       <button type="button" class="gallery-thumb ${i === 0 ? 'active' : ''}" data-gal-idx="${chIdx},${spIdx},${i}" title="${galleryText(figPlain(fig, 'tag'))}">
-        <img src="${galleryText(resolveFigSrc(fig.src))}" data-orig-src="${galleryText(fig.src)}" alt="${galleryText(figPlain(fig, 'tag')) || i + 1}" loading="lazy">
+        <img src="${galleryText(resolveFigSrc(fig.src))}" data-orig-src="${galleryText(fig.src)}" alt="${galleryText(figPlain(fig, 'tag')) || i + 1}" loading="lazy" decoding="async">
       </button>
     `).join('') + '</div>' : '';
 
@@ -1796,7 +1799,7 @@
         <div class="gallery-stage">
           ${navBtns}
           <div class="gallery-media" data-open-lightbox="${chIdx},${spIdx},0">
-            <img src="${galleryText(resolveFigSrc(f.src))}" data-orig-src="${galleryText(f.src)}" alt="${galleryText(figPlain(f, 'tag'))}" loading="lazy">
+            <img src="${galleryText(resolveFigSrc(f.src))}" data-orig-src="${galleryText(f.src)}" alt="${galleryText(figPlain(f, 'tag'))}" loading="lazy" decoding="async">
           </div>
         </div>
         ${mobileNav}
@@ -3792,100 +3795,6 @@
       updateProg();
     }
 
-    const canvas = $('#snowCanvas');
-    const snowBtn = $('#snowToggleBtn');
-    if (!canvas) return;
-    const ctx = canvas.getContext('2d');
-    if (!ctx) return;
-
-    const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
-    let snowEnabled = localStorage.getItem('bact_snow_mode') !== 'off' && !motionPreference.matches;
-    let rafId = null;
-    const flakes = [];
-
-    const resize = () => {
-      const dpr = Math.min(window.devicePixelRatio || 1, 2);
-      canvas.width = window.innerWidth * dpr;
-      canvas.height = window.innerHeight * dpr;
-      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    };
-    resize();
-    window.addEventListener('resize', resize, { passive: true });
-
-    const count = Math.min(48, Math.max(22, Math.floor(window.innerWidth / 34)));
-    for (let i = 0; i < count; i++) {
-      flakes.push({
-        x: Math.random() * window.innerWidth,
-        y: Math.random() * window.innerHeight,
-        r: 1.4 + Math.random() * 2.8,
-        vy: 0.45 + Math.random() * 0.85,
-        vx: (Math.random() - 0.5) * 0.45,
-        a: 0.25 + Math.random() * 0.55,
-        wobble: Math.random() * Math.PI * 2
-      });
-    }
-
-    let lastFrame = 0;
-    const drawSnow = (now) => {
-      rafId = null;
-      if (!snowEnabled || document.hidden || motionPreference.matches) return;
-      // Snow falls ONLY on the homepage (body.on-home), never distracting inside study chapters!
-      if (!document.body.classList.contains('on-home')) {
-        ctx.clearRect(0, 0, canvas.width, canvas.height);
-        canvas.style.display = 'none';
-        return;
-      }
-      if (canvas.style.display === 'none') canvas.style.display = 'block';
-      ctx.clearRect(0, 0, canvas.width, canvas.height);
-      const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
-      const dt = lastFrame ? Math.min((now - lastFrame) / 16.667, 3) : 1;
-      lastFrame = now;
-      flakes.forEach(f => {
-        f.wobble += 0.014 * dt;
-        f.y += f.vy * dt;
-        f.x += (f.vx + Math.sin(f.wobble) * 0.35) * dt;
-        if (f.y > window.innerHeight + 6) { f.y = -6; f.x = Math.random() * window.innerWidth; }
-        if (f.x > window.innerWidth + 6) f.x = -6;
-        if (f.x < -6) f.x = window.innerWidth + 6;
-        ctx.beginPath();
-        ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
-        ctx.fillStyle = isDark
-          ? `rgba(186, 242, 248, ${f.a * 0.85})`
-          : `rgba(13, 148, 136, ${f.a * 0.34})`;
-        ctx.fill();
-      });
-      rafId = requestAnimationFrame(drawSnow);
-    };
-
-    const syncSnow = () => {
-      const active = snowEnabled && !document.hidden && !motionPreference.matches && document.body.classList.contains('on-home');
-      canvas.style.display = active ? 'block' : 'none';
-      if (snowBtn) {
-        snowBtn.classList.toggle('active', snowEnabled);
-        snowBtn.setAttribute('aria-pressed', String(snowEnabled));
-      }
-      if (active) {
-        if (!rafId) rafId = requestAnimationFrame(drawSnow);
-      } else {
-        if (rafId) { cancelAnimationFrame(rafId); rafId = null; }
-        lastFrame = 0;
-        ctx.clearRect(0, 0, canvas.width, canvas.height);
-      }
-    };
-    document.addEventListener('visibilitychange', syncSnow);
-    window.addEventListener('hashchange', syncSnow);
-    new MutationObserver(syncSnow).observe(document.body, { attributes: true, attributeFilter: ['class'] });
-    motionPreference.addEventListener('change', syncSnow);
-
-    if (snowBtn) {
-      snowBtn.addEventListener('click', () => {
-        snowEnabled = !snowEnabled;
-        localStorage.setItem('bact_snow_mode', snowEnabled ? 'on' : 'off');
-        syncSnow();
-      });
-    }
-    syncSnow();
-
     // 4. Homepage Category Filter
     const catBar = $('#portalCategoryFilter');
     if (catBar) {
@@ -3894,7 +3803,7 @@
         foundations: (n) => n >= 1 && n <= 8,
         'gram-neg':  (n) => (n >= 9 && n <= 10) || n === 13 || (n >= 15 && n <= 17),
         'gram-pos':  (n) => n === 11 || n === 12 || n === 14,
-        special:     (n) => n >= 18 && n <= 24,
+        special:     (n) => n >= 18 && n <= 20,
       };
       catBar.addEventListener('click', (e) => {
         const btn = e.target.closest('.cat-pill');

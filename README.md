@@ -1,27 +1,15 @@
-# Medical Bacteriology Notes
+# پورتال جامع باکتری‌شناسی پزشکی
 
-A web-based study notebook for Medical Bacteriology, compiled from lecture slides, classroom voice recordings, and written notes.
+جزوهٔ تعاملی و دوزبانهٔ (فارسی/انگلیسی) باکتری‌شناسی پزشکی — منطبق بر تدریس **دکتر امید پژند**، گروه میکروب‌شناسی، دانشکدهٔ پزشکی، دانشگاه علوم پزشکی سمنان.
 
-**Instructor:** Dr. Omid Pajand
+- **استاد درس:** دکتر امید پژند (Dr. Omid Pajand)
+- **نویسنده:** شایان زحمت‌کش
+- **کانال تلگرام:** [@semums_med59jozve](https://t.me/semums_med59jozve)
 
-## Course Overview
-
-This repository covers a 19-chapter syllabus divided into two main sections:
-
-- **General Bacteriology:** Core principles, bacterial structure, genetics, physiology, pathogenesis, and antimicrobials.
-- **Systematic Bacteriology:** Major bacterial groups, clinical manifestations, laboratory diagnosis, and treatment.
-
-## Features
-
-- **Consolidated Sources:** Merges lecture slides, audio transcripts, and extra notes into a single organized reference.
-- **Complete Details:** Preserves key clinical points, exceptions, and comparison tables without aggressive summarizing.
-- **Web Interface:** Structured layout designed for straightforward reading and exam review.
-
-## Usage
-
-1. Download or clone this repository.
-2. Open `index.html` in any web browser.
-
-## Disclaimer
-
-These notes are compiled for educational and personal study purposes based on Dr. Omid Pajand's lectures. Please cross-check clinical details with standard reference textbooks.
+## ساختار پورتال (پالایش‌شده صرفاً مطابق تدریس استاد)
+- **۲۰ فصل تدریس‌شدهٔ استاد (`mod01` تا `mod20`):** شامل مبانی، تاریخچه و تاکسونومی، ساختار سلول و رنگ‌آمیزی، رشد و بیوفیلم، استریل‌سازی و بیوسیدها، مکانیسم‌های بیماری‌زایی، ژنتیک، آنتی‌بیوتیک‌ها، فلور نرمال، انتروباکتریاسه (۱ و ۲)، استافیلوکوک، استرپتوکوک و انتروکوک، نایسریا و موراکسلا، باسیل‌های گرم‌مثبت، ویبریو/کمپیلوباکتر/هلیکوباکتر، پسودوموناس/بورخولدریا/اسینتوباکتر، باسیل‌های گرم‌منفی سخت‌رشد، مایکوباکتریوم، کلامیدیاسه و مایکوپلاسما.
+- **مباحث تدریس‌نشده** (اسپیروکت‌ها، ریکتزیاها، بی‌هوازی‌های غیراسپوردار، بخش جمع‌بندی اضافه و زیربخش‌های خارج از اسلاید استاد) به‌طور کامل حذف شده‌اند.
+- **بخش مستقل مقالات علمی استاد (`📑 مقالات`):** هر ۳ مقالهٔ مرجع کلاس (*اسیدهای تیکوئیک*، *مقالهٔ سبک زندگی درون/برون‌سلولی سیلوا ۲۰۱۲* و *مقالهٔ میکروبیوتا در بیماران ICU سیشوویاک ۲۰۲۲*) از متن اصلی جزوه جدا شده و با ترجمهٔ کامل فارسی و متن انگلیسی در بخش مجزا قرار گرفته‌اند.
+- **۲۵۵ شکل برگرفته صرفاً از اسلایدها و جزوات استاد** (بدون تصاویر خارجی، بدون تکرار و فشرده‌سازی‌شده به فرمت JPEG پیش‌رونده با میانگین ۵۸ کیلوبایت برای بارگذاری سریع روی اینترنت کند).
+- **۵۹۲ سؤال آزمون علوم پایه** پالایش‌شده و هم‌راستا با مباحث تدریس‌شدهٔ استاد با پاسخنامهٔ تشریحی دوزبانه.
+- **تم یکپارچهٔ بنفش روشن / تیره** هماهنگ با پورتال‌های فیزیولوژی اعصاب و نوروآناتومی، **فونت خودمیزبان Vazirmatn** (بدون وابستگی به Google Fonts و CDN خارجی)، بارگذاری تنبل ماژول‌ها/مقالات/MathJax، و **تایپوگرافی خوانا و درشت برای گوشی موبایل**.

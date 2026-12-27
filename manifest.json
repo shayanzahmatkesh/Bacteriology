@@ -1,11 +1,11 @@
 {
-  "name": "اطلس جامع باکتری‌شناسی پزشکی | Medical Bacteriology Atlas",
-  "short_name": "اطلس باکتری‌شناسی",
-  "description": "پورتال مرجع و دوزبانه باکتری‌شناسی پزشکی ویژه آزمون علوم پایه — ۲۴ فصل، گالری تصاویر علمی، انیمیشن‌های آموزشی، مایندمپ و بانک ۶۶۸ سؤال تشریحی",
+  "name": "پورتال جامع باکتری‌شناسی پزشکی | Medical Bacteriology Portal",
+  "short_name": "باکتری‌شناسی پزشکی",
+  "description": "پورتال مرجع و دوزبانه باکتری‌شناسی پزشکی مطابق تدریس دکتر امید پژند — ۲۰ فصل آموزشی، مقالات علمی با ترجمه فارسی، شکل‌های اسلاید استاد و بانک سؤالات علوم پایه",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#f7fafa",
-  "theme_color": "#0b7a75",
+  "background_color": "#f7f4ff",
+  "theme_color": "#7c3aed",
   "dir": "rtl",
   "lang": "fa"
 }
