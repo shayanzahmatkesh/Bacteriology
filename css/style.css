@@ -1335,7 +1335,9 @@ html.lightbox-open, body.lightbox-open { overflow: hidden; }
   .markdown-dialog-grid, .quick-nav-grid, .quiz-options, .portal-active-grid { grid-template-columns: 1fr; }
 }
 @media print {
-  .atlas-header, .atlas-sidebar, .spread-add-bar, .block-controls, .chapter-controls, .spread-controls, .atlas-footer, .quick-nav-grid, .quiz-filters, .return-quiz-fab { display: none !important; }
+  .atlas-header, .atlas-sidebar, .spread-add-bar, .block-controls, .chapter-controls, .spread-controls, .atlas-footer, .quick-nav-grid, .quiz-filters, .return-quiz-fab,
+  #snowCanvas, .snow-canvas, .winter-snow-cap, .winter-flake-corner, .portal-pdf-bar, .portal-articles-bar, .fc-modal, .gallery-nav-btn, .gallery-thumbs, .gallery-mobile-nav, .gallery-zoom-btn, .lightbox-overlay, .toast-container { display: none !important; }
+  body.on-home { background: #ffffff !important; background-image: none !important; }
   .atlas-shell { display: block; }
   .atlas-main { padding: 0 !important; }
 }
