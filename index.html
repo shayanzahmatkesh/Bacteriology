@@ -43,6 +43,7 @@
   <meta name="theme-color" content="#0b7a75">
 </head>
 <body class="on-home">
+  <canvas id="snowCanvas" class="snow-canvas" aria-hidden="true"></canvas>
 
   <div class="reading-progress-track" aria-hidden="true">
     <div id="readingProgressBar" class="reading-progress-fill"></div>
@@ -107,10 +108,25 @@
           <button type="button" class="seg-btn" data-theme-switch="dark" title="تیره / Dark">☾</button>
         </div>
 
+        <button id="snowToggleBtn" class="action-pill-btn snow-toggle-btn active" type="button" aria-pressed="true" title="برف / Snow">
+          <span aria-hidden="true">❄️</span>
+          <span class="btn-label lang-fa">برف</span>
+          <span class="btn-label lang-en">Snow</span>
+        </button>
+        <button id="headerFlashcardsBtn" class="action-pill-btn" type="button" data-open-fc="all" title="مرور هوشمند با فلش‌کارت / Flashcards">
+          <span aria-hidden="true">🃏</span>
+          <span class="btn-label lang-fa">فلش‌کارت</span>
+          <span class="btn-label lang-en">Flashcards</span>
+        </button>
         <a id="openArticlesBtn" href="articles.html" target="_blank" rel="noopener noreferrer" class="action-pill-btn articles-nav-btn" title="مقالات علمی استاد و ترجمه فارسی (تب جدید)">
           <span aria-hidden="true">📑</span>
           <span class="btn-label lang-fa">مقالات (۳)</span>
           <span class="btn-label lang-en">Articles (3)</span>
+        </a>
+        <a id="chapterPdfLink" href="exports/chapters/ch01.pdf" target="_blank" rel="noopener noreferrer" class="action-pill-btn module-only-ctrl" title="دانلود و چاپ PDF این فصل">
+          <span aria-hidden="true">🖨️</span>
+          <span class="btn-label lang-fa">PDF / چاپ فصل</span>
+          <span class="btn-label lang-en">Chapter PDF</span>
         </a>
         <button id="toggleStudyBarBtn" class="action-pill-btn module-only-ctrl" type="button" title="ابزارهای مطالعه / Study Tools">
           <span>🖍</span>
@@ -203,28 +219,28 @@
       </div>
 
 
-      <div class="portal-pdf-bar" aria-label="دانلود نسخه‌های PDF جزوه و بانک سؤالات">
+      <div class="portal-pdf-bar" aria-label="دانلود جزوه PDF و فلش‌کارت تعاملی">
         <div class="portal-pdf-head">
           <span class="portal-pdf-icon" aria-hidden="true">📄</span>
           <div>
-            <strong class="lang-fa">دانلود نسخه‌های PDF چاپی و آفلاین (جزوهٔ کامل، جزوهٔ بدون سؤال، بانک سؤالات)</strong>
-            <strong class="lang-en">Download Print-Ready PDF Editions (Complete Guide, Handout Only, Question Bank)</strong>
-            <span class="portal-pdf-sub lang-fa">منطبق ۱۰۰٪ با تدریس دکتر امید پژند • فهرست کلیک‌پذیر، کد QR، فونت وزیرمتن و شماره‌صفحهٔ نهنگ فیروزه‌ای</span>
-            <span class="portal-pdf-sub lang-en">100% aligned with Dr. Omid Pajand's lectures • Clickable TOC, QR code, Vazirmatn &amp; Teal whale page badges</span>
+            <strong class="lang-fa">دانلود جزوهٔ کم‌حجم PDF (بدون سؤالات) و مرور تعاملی با فلش‌کارت</strong>
+            <strong class="lang-en">Download Compact Lecture PDF (No MCQs) &amp; Interactive Flashcards</strong>
+            <span class="portal-pdf-sub lang-fa">۱۹ فصل تدریس‌شدهٔ استاد با ۲۶۷ شکل ارجاع‌داده‌شده در متن • PDF مجزای قابل چاپ برای هر فصل روی کارت همان مبحث</span>
+            <span class="portal-pdf-sub lang-en">19 professor-taught chapters with 267 inline-referenced figures • Per-chapter printable PDFs on every module card</span>
           </div>
         </div>
         <div class="portal-pdf-actions">
-          <a href="exports/bacteriology_complete_guide_fa.pdf" target="_blank" rel="noopener noreferrer" download class="pdf-dl-btn is-primary">
-            <span class="pdf-dl-title"><span class="lang-fa">📘 جزوهٔ کامل + بانک سؤالات و پاسخنامه</span><span class="lang-en">📘 Complete Guide + 590 MCQs</span></span>
-            <span class="pdf-dl-meta"><span class="lang-fa">۲۰ فصل + ۲۷۳ شکل اسلاید + ۵۹۰ سؤال • ۵۳۷ صفحه (۴۵٫۲ MB)</span><span class="lang-en">20 Ch + 273 Figs + 590 MCQs • 537 pp (45.2 MB)</span></span>
+          <a href="exports/bacteriology_handout_fa.pdf" target="_blank" rel="noopener noreferrer" download class="pdf-dl-btn is-primary">
+            <span class="pdf-dl-title"><span class="lang-fa">📘 دانلود PDF جزوهٔ کامل (۱۹ فصل)</span><span class="lang-en">📘 Complete Lecture Handout PDF</span></span>
+            <span class="pdf-dl-meta"><span class="lang-fa">بدون سؤالات علوم پایه • ۲۶۷ شکل اسلاید • ۲۰۷ صفحه (۲۱٫۹ MB)</span><span class="lang-en">19 Chapters • 267 Slide Figures • 207 pp (21.9 MB)</span></span>
           </a>
-          <a href="exports/bacteriology_handout_fa.pdf" target="_blank" rel="noopener noreferrer" download class="pdf-dl-btn">
-            <span class="pdf-dl-title"><span class="lang-fa">📖 جزوهٔ درسی کامل (بدون سؤالات)</span><span class="lang-en">📖 Lecture Handout Only (No MCQs)</span></span>
-            <span class="pdf-dl-meta"><span class="lang-fa">درسنامهٔ ۲۰ فصل + ۲۷۳ شکل + خلاصهٔ شب‌امتحانی • ۳۵۹ صفحه (۳۳٫۵ MB)</span><span class="lang-en">20 Chapters + 273 Slide Figures • 359 pp (33.5 MB)</span></span>
-          </a>
-          <a href="exports/bacteriology_questions_fa.pdf" target="_blank" rel="noopener noreferrer" download class="pdf-dl-btn">
-            <span class="pdf-dl-title"><span class="lang-fa">📝 فقط بانک سؤالات علوم پایه + پاسخنامه</span><span class="lang-en">📝 Basic Sciences Question Bank Only</span></span>
-            <span class="pdf-dl-meta"><span class="lang-fa">۵۹۰ سؤال چهارگزینه‌ای تفکیک‌شده به‌فصل + پاسخ تشریحی • ۱۸۳ صفحه (۱۲٫۱ MB)</span><span class="lang-en">590 Chapter-Sorted MCQs + Rationales • 183 pp (12.1 MB)</span></span>
+          <button type="button" id="openFlashcardsBtn" data-open-fc="all" class="pdf-dl-btn is-fc">
+            <span class="pdf-dl-title"><span class="lang-fa">🃏 فلش‌کارت تعاملی هوشمند (داخل سایت)</span><span class="lang-en">🃏 Native Interactive Flashcards</span></span>
+            <span class="pdf-dl-meta"><span class="lang-fa">مرور ۵۷۱ سؤال علوم پایه + خلاصه‌های شب‌امتحانی با الگوریتم تکرار فاصله‌دار</span><span class="lang-en">571 Basic Sciences MCQs + Exam Summaries (SM-2 Spaced Repetition)</span></span>
+          </button>
+          <a href="exports/bacteriology_articles_fa.pdf" target="_blank" rel="noopener noreferrer" download class="pdf-dl-btn">
+            <span class="pdf-dl-title"><span class="lang-fa">📑 دانلود PDF ترجمهٔ فارسی مقالات</span><span class="lang-en">📑 Translated Persian Articles PDF</span></span>
+            <span class="pdf-dl-meta"><span class="lang-fa">ترجمهٔ کامل ۳ مقالهٔ علمی درس • ۱۱ صفحه (۰٫۶ MB)</span><span class="lang-en">All 3 Course Articles in Persian • 11 pp (0.6 MB)</span></span>
           </a>
         </div>
       </div>
@@ -256,8 +272,8 @@
         <div class="portal-art-pdfs" aria-label="دانلود فایل‌های PDF مقالات">
           <a href="exports/bacteriology_articles_fa.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip is-accent">
             <span>⬇️</span>
-            <span class="lang-fa">PDF ترجمهٔ فارسی هر ۳ مقاله (۱۵ صفحه • ۱٫۰ MB)</span>
-            <span class="lang-en">Translated Persian Articles PDF (15 pp • 1.0 MB)</span>
+            <span class="lang-fa">PDF ترجمهٔ فارسی هر ۳ مقاله (۱۱ صفحه • ۰٫۶ MB)</span>
+            <span class="lang-en">Translated Persian Articles PDF (11 pp • 0.6 MB)</span>
           </a>
           <a href="exports/articles/teichoic_acids_roles.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip">
             <span>📎</span>
@@ -285,7 +301,7 @@
         <span class="lang-en">📚 Medical Bacteriology Thematic Modules</span>
       </h2>
       <span>
-        <span class="lang-fa">۲۰ فصل تدریس‌شدهٔ استاد با شکل‌های اسلاید و بانک سؤالات علوم پایه</span>
+        <span class="lang-fa">۱۹ فصل تدریس‌شدهٔ استاد با شکل‌های اسلاید و بانک سؤالات علوم پایه</span>
         <span class="lang-en">20 professor-taught modules with lecture figures &amp; Basic Sciences MCQs</span>
       </span>
     </div>
@@ -540,5 +556,6 @@ window.PORTAL_MODULES = window.PORTAL_MODULES || {};</script>
   <script src="js/modules/catalog.js"></script>
   <script>window.GI_MODULES = window.GI_MODULES || [];</script>
   <script src="js/app.js"></script>
+  <script src="js/flashcards.js"></script>
 </body>
 </html>

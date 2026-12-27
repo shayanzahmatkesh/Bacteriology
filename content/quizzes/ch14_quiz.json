@@ -136,7 +136,7 @@
       }
     ],
     "correctIndex": 0,
-    "rationaleFa": "گزینه صحیح: الف — «کلستریدیوم تتانی (Clostridium tetani) — توکسوئید (توکسین غیرفعال‌شده)»\nتحلیل علمی: تتانوسپاسمین در نخاع آزادسازی GABA و گلیسین را مهار و فلج اسپاستیک می‌سازد؛ توکسوئید (توکسین غیرفعال‌شده) برای ایمن‌سازی به کار می‌رود.\nرد سایر گزینه‌ها:\nب) «کلستریدیوم بوتولینوم — کپسول» — بوتولینوم فلج شل می‌دهد و کپسول ندارد.\nج) «کلستریدیوم دیفیسیل — اسپور» — دیفیسیل کولیت می‌دهد و اسپور دارد اما نه فلج اسپاستیک.\nد) «کلستریدیوم پرفرنژنس — تاژک» — پرفرنژنس گانگرن گازی و انتریت می‌دهد و تاژک عامل ایفای این سندرم نیست.",
+    "rationaleFa": "گزینه صحیح: الف — «کلستریدیوم تتانی (Clostridium tetani) — توکسوئید (توکسین غیرفعال‌شده)»\nتحلیل علمی: تتانوسپاسمین در نخاع آزادسازی GABA و گلیسین را مهار و فلج اسپاستیک می‌سازد؛ توکسوئید (توکسین غیرفعال‌شده) برای ایمن‌سازی به کار می‌رود.\nرد سایر گزینه‌ها:\nب) «کلستریدیوم بوتولینوم — کپسول» — بوتولینوم فلج شل می‌دهد و کپسول ندارد.\nج) «کلستریدیوم دیفیسیل — اسپور» — دیفیسیل کولیت می‌دهد و اسپور‌دارد اما نه فلج اسپاستیک.\nد) «کلستریدیوم پرفرنژنس — تاژک» — پرفرنژنس گانگرن گازی و انتریت می‌دهد و تاژک عامل ایفای این سندرم نیست.",
     "rationaleEn": "Tetanospasmin blocks spinal inhibitory transmitters; toxoid is used for immunization."
   },
   {
@@ -255,7 +255,7 @@
     "id": "m14-op-10",
     "source": "olumpaye",
     "sectionId": "ch14-s5",
-    "stemFa": "زن بارداری متعاقب مصرف پنیر پاستوریزه‌نشده دچار علائم شبه‌آنفلوانزا و باکتریمی با کوکوباسیل‌های گرم مثبت می‌شود. کدام پاتوژن عامل بیماری است و کدام فاکتور در پاتوژنز آن نقشی ندارد؟ (پزشکی دی ۹۹ و خرداد ۱۴۰۰ – میان‌دوره کشوری)",
+    "stemFa": "زن بارداری متعاقب مصرف پنیر پاستوریزه‌نشده دچار علائم شبه‌آنفلوانزا و باکتریمی با کوکوباسیل‌های گرم‌مثبت می‌شود. کدام پاتوژن عامل بیماری است و کدام فاکتور در پاتوژنز آن نقشی ندارد؟ (پزشکی دی ۹۹ و خرداد ۱۴۰۰ – میان‌دوره کشوری)",
     "stemEn": "A pregnant woman develops flu-like symptoms and Gram-positive coccobacillary bacteremia after eating unpasteurized cheese. Identify the pathogen and the factor NOT involved in its pathogenesis:",
     "options": [
       {
@@ -479,7 +479,7 @@
     "id": "m14-mb-19",
     "source": "olumpaye",
     "sectionId": "ch14-s3",
-    "stemFa": "هر یک از موارد زیر موجب استعداد ابتلای به گانگرن گازی می،شود به غیر از: ( پزشکی ریفرم شهریور۹۸ - قطب آزاد)",
+    "stemFa": "هر یک از موارد زیر موجب استعداد ابتلای به گانگرن گازی می،شود به غیر از: (پزشکی ریفرم شهریور۹۸ - قطب آزاد)",
     "stemEn": "Each of the following predisposes to gas gangrene except: (Medicine, Shahrivar 98 - Azad region)",
     "options": [
       {
@@ -507,7 +507,7 @@
     "id": "m14-mb-20",
     "source": "olumpaye",
     "sectionId": "ch14-s3",
-    "stemFa": "کدام آنتی بیوتیک زیر در درمان کولیت با غشای کاذب (Pseudomembranous colitis) مورد استفاده قرار می گیرد؟ (دندانپزشکی شهریور۹۸ - قطب شیراز)",
+    "stemFa": "کدام آنتی‌بیوتیک زیر در درمان کولیت با غشای کاذب (Pseudomembranous colitis) مورد استفاده قرار می‌گیرد؟ (دندانپزشکی شهریور۹۸ - قطب شیراز)",
     "stemEn": "Which of the following antibiotics is used in the treatment of pseudomembranous colitis? (Dentistry, Shahrivar 98 - Shiraz region)",
     "options": [
       {
@@ -563,7 +563,7 @@
     "id": "m14-mb-22",
     "source": "olumpaye",
     "sectionId": "ch14-s3",
-    "stemFa": "کدام یک از انواع کلستریدیوم ها از آزاد شدن استیل کولین جلوگیری می کند؟ (علوم پایه پزشکی خرداد۱۴۰۰ - میان دوره کشوری)",
+    "stemFa": "کدام‌یک از انواع کلستریدیوم ها از آزاد شدن استیل کولین جلوگیری می‌کند؟ (علوم پایه پزشکی خرداد۱۴۰۰ - میان دوره کشوری)",
     "stemEn": "Which type of Clostridium prevents the release of acetylcholine? (Basic Medical Sciences, Khordad 1400 - National midterm)",
     "options": [
       {
@@ -591,7 +591,7 @@
     "id": "m14-mb-23",
     "source": "olumpaye",
     "sectionId": "ch14-s3",
-    "stemFa": "توکسین کدام یک از باکتریهای زیر در سیناپس های نخاعی موجب غیرفعال شدن واسطه شیمیایی مهارکننده انقباض عضلات می‌شود؟ (علوم پایه دندانپزشکی دی۹۹ -میان دوره کشوری)",
+    "stemFa": "توکسین کدام‌یک از باکتریهای زیر در سیناپس های نخاعی موجب غیرفعال شدن واسطه شیمیایی مهارکننده انقباض عضلات می‌شود؟ (علوم پایه دندانپزشکی دی۹۹ -میان دوره کشوری)",
     "stemEn": "The toxin of which of the following bacteria at spinal synapses inactivates the chemical mediator that inhibits muscle contraction? (Basic Dental Sciences, Dey 99 - National midterm)",
     "options": [
       {
@@ -619,7 +619,7 @@
     "id": "m14-mb-24",
     "source": "olumpaye",
     "sectionId": "ch14-s4",
-    "stemFa": "کدام یک از توکسین های باکتریایی زیر توسط ژن های فاژی رمزگشایی می‌شود؟ (علوم پایه دندانپزشکی اسفند۹۹ - ک شوری)",
+    "stemFa": "کدام‌یک از توکسین‌های باکتریایی زیر توسط ژن های فاژی رمزگشایی می‌شود؟ (علوم پایه دندانپزشکی اسفند۹۹ - ک شوری)",
     "stemEn": "The toxin of which of the following bacteria is encoded by phage genes? (Basic Dental Sciences, Esfand 99 - National)",
     "options": [
       {
@@ -647,7 +647,7 @@
     "id": "m14-mb-25",
     "source": "olumpaye",
     "sectionId": "ch14-s1",
-    "stemFa": "وجود دانه های Volutin خاص کدام گروه از باکتری ها می باشد؟ (علوم پایه پزشکی خرداد۱۴۰۰ - میان دوره کشوری)",
+    "stemFa": "وجود دانه های Volutin خاص کدام گروه از باکتری‌ها می‌باشد؟ (علوم پایه پزشکی خرداد۱۴۰۰ - میان دوره کشوری)",
     "stemEn": "The presence of Volutin granules is characteristic of which group of bacteria? (Basic Medical Sciences, Khordad 1400 - National midterm)",
     "options": [
       {
@@ -668,7 +668,7 @@
       }
     ],
     "correctIndex": 2,
-    "rationaleFa": "گزینه صحیح: ج — «Corynebacteria»\nتحلیل علمی: دانه‌های وولوتین (پلی‌فسفات) از ویژگی‌های کورینه‌باکتریوم‌اند و در رنگ‌آمیزی آلبرت–نایسری نمایان می‌شوند.\nرد سایر گزینه‌ها:\nالف) «Rickettsia» — ریکتزیا دانه وولوتین شاخص ندارد.\nب) «Closteridia» — کلستریدیوم اسپور دارد و دانه وولوتین ویژگی کلاسیک آن نیست.\nد) «Enterobacteria» — انتروباکتریاسه دانه وولوتین ندارد.",
+    "rationaleFa": "گزینه صحیح: ج — «Corynebacteria»\nتحلیل علمی: دانه‌های وولوتین (پلی‌فسفات) از ویژگی‌های کورینه‌باکتریوم‌اند و در رنگ‌آمیزی آلبرت–نایسری نمایان می‌شوند.\nرد سایر گزینه‌ها:\nالف) «Rickettsia» — ریکتزیا دانه وولوتین شاخص ندارد.\nب) «Closteridia» — کلستریدیوم اسپور‌دارد و دانه وولوتین ویژگی کلاسیک آن نیست.\nد) «Enterobacteria» — انتروباکتریاسه دانه وولوتین ندارد.",
     "rationaleEn": "Volutin granules are characteristic of Corynebacteria."
   },
   {

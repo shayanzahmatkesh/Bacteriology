@@ -1276,6 +1276,27 @@
     };
   }
 
+  function buildWinterCardDecor(idx) {
+    const snowPath = (idx % 2 === 0)
+      ? `<path class="snow-fill-shade" d="M0 13 Q35 2 75 11 T155 9 T235 12 T315 8 T400 13 L400 18 Q365 25 330 16 Q295 26 260 17 Q215 24 175 15 Q130 25 90 16 Q45 24 0 17 Z"/>
+         <path class="snow-fill-main" d="M0 11 Q35 0 75 9 T155 7 T235 10 T315 6 T400 11 L400 15 Q365 21 330 13 Q295 22 260 14 Q215 20 175 12 Q130 21 90 13 Q45 20 0 14 Z"/>
+         <path class="snow-icicle" d="M58 17 L62 27 L66 17 Z M188 15 L191 25 L195 15 Z M336 16 L340 27 L344 16 Z"/>`
+      : `<path class="snow-fill-shade" d="M0 12 Q45 3 95 11 T195 8 T295 12 T400 10 L400 17 Q355 24 310 15 Q265 25 220 16 Q170 25 125 15 Q65 24 0 16 Z"/>
+         <path class="snow-fill-main" d="M0 10 Q45 1 95 9 T195 6 T295 10 T400 8 L400 14 Q355 20 310 12 Q265 21 220 13 Q170 21 125 12 Q65 20 0 13 Z"/>
+         <path class="snow-icicle" d="M96 15 L99 26 L103 15 Z M264 17 L268 27 L272 17 Z"/>`;
+    return `
+      <span class="winter-snow-cap" aria-hidden="true">
+        <svg viewBox="0 0 400 30" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">${snowPath}</svg>
+      </span>
+      <span class="winter-flake-corner" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+          <path d="M16 3v26M3 16h26M6.8 6.8l18.4 18.4M25.2 6.8L6.8 25.2"/>
+          <path d="M13 6l3 3 3-3M13 26l3-3 3 3M6 13l3 3-3 3M26 13l-3 3 3 3"/>
+        </svg>
+      </span>
+    `;
+  }
+
   function renderHomepage() {
     const grid = $('#portalModulesGrid');
     if (!grid) return;
@@ -1285,16 +1306,18 @@
       const mod = window.PORTAL_MODULES[id];
       const qCount = (mod.quiz || []).length || mod.quizCount || 0;
       const chCount = (mod.data && mod.data.chapters) ? mod.data.chapters.length : (mod.chapterCount || 0);
+      const chPdfHref = `exports/chapters/ch${String(idx + 1).padStart(2, '0')}.pdf`;
       const card = document.createElement('article');
-      card.className = 'portal-mod-card';
+      card.className = 'portal-mod-card winter-card-snow';
       card.setAttribute('data-mod', id);
       card.innerHTML = `
+        ${buildWinterCardDecor(idx)}
         <div>
           <div class="pmod-top">
             <span class="pmod-icon" aria-hidden="true">${mod.icon || '🦠'}</span>
             <span class="pmod-status">
-              <span class="lang-fa">فصل ${idx + 1}</span>
-              <span class="lang-en">Chapter ${idx + 1}</span>
+              <span class="lang-fa">❄️ فصل ${idx + 1}</span>
+              <span class="lang-en">❄️ Chapter ${idx + 1}</span>
             </span>
           </div>
           <h3 class="pmod-title-fa lang-fa">${mod.titleFa}</h3>
@@ -1331,6 +1354,10 @@
             <span class="lang-fa">📝 آزمون (${qCount})</span>
             <span class="lang-en">📝 Quiz (${qCount})</span>
           </button>
+          <a href="${chPdfHref}" target="_blank" rel="noopener" class="pmod-btn pdf-ch-btn" title="دانلود و چاپ PDF مجزای این فصل">
+            <span class="lang-fa">📄 PDF / چاپ</span>
+            <span class="lang-en">📄 Print PDF</span>
+          </a>
           <a href="mindmap.html?mod=${id}" target="_blank" rel="noopener" class="pmod-btn mindmap-btn" title="باز کردن مایندمپ مبحث در تب جدید">
             <span class="lang-fa">🧠 مایندمپ</span>
             <span class="lang-en">🧠 Mindmap</span>
@@ -1405,6 +1432,11 @@
     const fromPopstate = !!(opts && opts.fromPopstate);
     const mod = window.PORTAL_MODULES[modId];
     if (!mod) return;
+    const chNumMatch = String(modId).match(/\d+/);
+    const chPdfEl = $('#chapterPdfLink');
+    if (chPdfEl && chNumMatch) {
+      chPdfEl.href = `exports/chapters/ch${String(Number(chNumMatch[0])).padStart(2, '0')}.pdf`;
+    }
     if (state.editMode) toggleEditMode(false);
     const token = ++openModuleToken;
     showModuleLoading(true);
@@ -3803,7 +3835,7 @@
         foundations: (n) => n >= 1 && n <= 8,
         'gram-neg':  (n) => (n >= 9 && n <= 10) || n === 13 || (n >= 15 && n <= 17),
         'gram-pos':  (n) => n === 11 || n === 12 || n === 14,
-        special:     (n) => n >= 18 && n <= 20,
+        special:     (n) => n >= 18 && n <= 19,
       };
       catBar.addEventListener('click', (e) => {
         const btn = e.target.closest('.cat-pill');
@@ -3846,6 +3878,75 @@
     }
   }
 
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', () => { init(); });
-  else init();
+  function initSnowfall() {
+    const canvas = $('#snowCanvas');
+    const snowBtn = $('#snowToggleBtn');
+    if (!canvas) return;
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return;
+    const motionPref = window.matchMedia('(prefers-reduced-motion: reduce)');
+    let snowEnabled = localStorage.getItem('bact_snow_mode') !== 'off' && !motionPref.matches;
+    let rafId = null;
+    const flakes = [];
+    const resize = () => {
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      canvas.width = window.innerWidth * dpr;
+      canvas.height = window.innerHeight * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    };
+    resize();
+    window.addEventListener('resize', resize, { passive: true });
+    const count = Math.min(46, Math.max(20, Math.floor(window.innerWidth / 34)));
+    for (let i = 0; i < count; i++) {
+      flakes.push({
+        x: Math.random() * window.innerWidth,
+        y: Math.random() * window.innerHeight,
+        r: 1.4 + Math.random() * 2.6,
+        vy: 0.42 + Math.random() * 0.85,
+        vx: (Math.random() - 0.5) * 0.45,
+        a: 0.35 + Math.random() * 0.5
+      });
+    }
+    const draw = () => {
+      ctx.clearRect(0, 0, window.innerWidth, window.innerHeight);
+      if (!snowEnabled || !document.body.classList.contains('on-home')) {
+        rafId = null;
+        return;
+      }
+      const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+      for (const f of flakes) {
+        f.y += f.vy;
+        f.x += f.vx + Math.sin(f.y * 0.015) * 0.28;
+        if (f.y > window.innerHeight + 6) { f.y = -6; f.x = Math.random() * window.innerWidth; }
+        if (f.x > window.innerWidth + 6) f.x = -6;
+        if (f.x < -6) f.x = window.innerWidth + 6;
+        ctx.beginPath();
+        ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+        ctx.fillStyle = isDark ? `rgba(207, 250, 254, ${f.a * 0.65})` : `rgba(13, 115, 119, ${f.a * 0.32})`;
+        ctx.fill();
+      }
+      rafId = requestAnimationFrame(draw);
+    };
+    const syncBtn = () => {
+      if (!snowBtn) return;
+      snowBtn.classList.toggle('active', snowEnabled);
+      snowBtn.setAttribute('aria-pressed', String(snowEnabled));
+      canvas.style.display = snowEnabled ? '' : 'none';
+      if (snowEnabled && !rafId && document.body.classList.contains('on-home')) rafId = requestAnimationFrame(draw);
+    };
+    if (snowBtn) {
+      snowBtn.addEventListener('click', () => {
+        snowEnabled = !snowEnabled;
+        try { localStorage.setItem('bact_snow_mode', snowEnabled ? 'on' : 'off'); } catch (_) {}
+        syncBtn();
+      });
+    }
+    new MutationObserver(() => {
+      if (snowEnabled && document.body.classList.contains('on-home') && !rafId) rafId = requestAnimationFrame(draw);
+    }).observe(document.body, { attributes: true, attributeFilter: ['class'] });
+    syncBtn();
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', () => { init(); initSnowfall(); });
+  else { init(); initSnowfall(); }
 })();

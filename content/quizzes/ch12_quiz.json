@@ -423,7 +423,7 @@
     "id": "m12-op-16",
     "source": "olumpaye",
     "sectionId": "ch12-s6",
-    "stemFa": "کدام کوکسی گرم مثبت، کاتالاز منفی، بایل-اسکولین مثبت و قادر به رشد در ۶.۵٪ NaCl، یکی از شایع‌ترین عوامل عفونت ادراری بیمارستانی در بخش ICU بوده و اغلب به پنی‌سیلین و ونکومایسین مقاوم است؟ (پزشکی و دندانپزشکی اسفند ۹۷ و شهریور ۹۷ – مشهد و زنجان)",
+    "stemFa": "کدام کوکسی گرم‌مثبت، کاتالاز منفی، بایل-اسکولین مثبت و قادر به رشد در ۶.۵٪ NaCl، یکی از شایع‌ترین عوامل عفونت ادراری بیمارستانی در بخش ICU بوده و اغلب به پنی‌سیلین و ونکومایسین مقاوم است؟ (پزشکی و دندانپزشکی اسفند ۹۷ و شهریور ۹۷ – مشهد و زنجان)",
     "stemEn": "Which Gram-positive, catalase-negative, bile-esculin (+), 6.5% NaCl (+) coccus is a leading cause of ICU nosocomial UTI and often resistant to penicillin and vancomycin?",
     "options": [
       {
@@ -500,7 +500,7 @@
       }
     ],
     "correctIndex": 2,
-    "rationaleFa": "گزینه صحیح: ج — «آمینوگلیکوزیدها (Aminoglycosides)»\nتحلیل علمی: استرپتوکوک‌ها (و انتروکوک‌ها) به دلیل نداشتن زنجیرهٔ انتقال الکترون وابسته به اکسیژن برای ورود فعال دارو، به‌طور ذاتی نسبت به آمینوگلیکوزیدها مانند جنتامایسین و استرپتومایسین در تک‌درمانی مقاوم هستند. در اندوکاردیت، ترکیب یک داروی مهارکنندهٔ دیوارهٔ سلولی با آمینوگلیکوزید سد دیواره را می‌شکند و اثر باکتریوسیدال سینرژیک ایجاد می‌کند. بنابراین تنها گروهی که مقاومت ذاتی در آن مطرح است آمینوگلیکوزیدها هستند.\nرد سایر گزینه‌ها:\nالف) «پنی‌سیلین‌ها» — پنی‌سیلین‌ها داروی اصلی و انتخابی استرپتوکوک گروه A هستند؛ S. pyogenes صد درصد حساس است.\nب) «ماکرولیدها» — ماکرولیدها در برخی سویه‌ها با مقاومت اکتسابی (ژن‌های erm) بی‌اثر می‌شوند، اما مقاومت ذاتی نیست.\nد) «گلیکوپپتیدها» — گلیکوپپتیدها (ونکومایسین) در استرپتوکوک‌ها مؤثرند و مقاومت ذاتی به آن‌ها وجود ندارد.",
+    "rationaleFa": "گزینه صحیح: ج — «آمینوگلیکوزیدها (Aminoglycosides)»\nتحلیل علمی: استرپتوکوک‌ها (و انتروکوک‌ها) به‌دلیل نداشتن زنجیرهٔ انتقال الکترون وابسته به اکسیژن برای ورود فعال دارو، به‌طور ذاتی نسبت به آمینوگلیکوزیدها مانند جنتامایسین و استرپتومایسین در تک‌درمانی مقاوم هستند. در اندوکاردیت، ترکیب یک داروی مهارکنندهٔ دیوارهٔ سلولی با آمینوگلیکوزید سد دیواره را می‌شکند و اثر باکتریوسیدال سینرژیک ایجاد می‌کند. بنابراین تنها گروهی که مقاومت ذاتی در آن مطرح است آمینوگلیکوزیدها هستند.\nرد سایر گزینه‌ها:\nالف) «پنی‌سیلین‌ها» — پنی‌سیلین‌ها داروی اصلی و انتخابی استرپتوکوک گروه A هستند؛ S. pyogenes صد درصد حساس است.\nب) «ماکرولیدها» — ماکرولیدها در برخی سویه‌ها با مقاومت اکتسابی (ژن‌های erm) بی‌اثر می‌شوند، اما مقاومت ذاتی نیست.\nد) «گلیکوپپتیدها» — گلیکوپپتیدها (ونکومایسین) در استرپتوکوک‌ها مؤثرند و مقاومت ذاتی به آن‌ها وجود ندارد.",
     "rationaleEn": "Streptococci are intrinsically resistant to aminoglycosides because they lack an oxygen-dependent electron transport chain for drug uptake; synergy with a cell-wall agent is exploited in endocarditis. Penicillins (GAS is universally susceptible), macrolides (acquired resistance only) and glycopeptides are not intrinsically resisted."
   },
   {
@@ -619,7 +619,7 @@
     "id": "m12-mb-24",
     "source": "olumpaye",
     "sectionId": "ch12-s2",
-    "stemFa": "پروتئین M در پاتوژنز کدام‌یک از استرپتوکوک های زیر نقش مهمی ایفاء می‌کند؟ (پزشکی ریفرم شهریور۹۸ - )مشترک کشوری",
+    "stemFa": "پروتئین M در پاتوژنز کدام‌یک از استرپتوکوک های زیر نقش مهمی ایفاء می‌کند؟ (پزشکی ریفرم شهریور۹۸ -)مشترک کشوری",
     "stemEn": "M protein plays an important role in the pathogenesis of which of the following streptococci? (Medicine refresher, Shahrivar 98 - National common exam)",
     "options": [
       {
@@ -647,7 +647,7 @@
     "id": "m12-mb-25",
     "source": "olumpaye",
     "sectionId": "ch12-s2",
-    "stemFa": "متعاقب عفونت با کدام یک از گونه های استرپتوکوکوس، گلومرولونفریت حاد غیرچرکی ایجاد می‌شود؟ (علوم پایه پزشکی اسفند۹۹ - کشوری)",
+    "stemFa": "متعاقب عفونت با کدام‌یک از گونه‌های استرپتوکوکوس، گلومرولونفریت حاد غیرچرکی ایجاد می‌شود؟ (علوم پایه پزشکی اسفند۹۹ - کشوری)",
     "stemEn": "Acute non-suppurative glomerulonephritis occurs following infection with which Streptococcus species? (Basic Sciences, Medicine, Esfand 99 - National)",
     "options": [
       {
@@ -703,7 +703,7 @@
     "id": "m12-mb-27",
     "source": "olumpaye",
     "sectionId": "ch12-s5",
-    "stemFa": "باکتریمی با کدام‌یک از باکتری های زیر با سرطان کولون مرتبط است؟ (پزشکی شهریور۹۴ - قطب مشهد / پزشکی شهریور۹۳ - قطب شیراز)",
+    "stemFa": "باکتریمی با کدام‌یک از باکتری‌های زیر با سرطان کولون مرتبط است؟ (پزشکی شهریور۹۴ - قطب مشهد / پزشکی شهریور۹۳ - قطب شیراز)",
     "stemEn": "Bacteremia with which of the following bacteria is associated with colon cancer? (Medicine, Shahrivar 94 - Mashhad region / Medicine, Shahrivar 93 - Shiraz region)",
     "options": [
       {
@@ -787,7 +787,7 @@
     "id": "m12-mb-30",
     "source": "olumpaye",
     "sectionId": "ch12-s1",
-    "stemFa": "کدام‌یک از استرپتوکوک های زیر در گروه ویریدانس قرار نمی گیرد؟ (دندانپزشکی شهریور۹۸ - قطب شی راز)",
+    "stemFa": "کدام‌یک از استرپتوکوک های زیر در گروه ویریدانس قرار نمی‌گیرد؟ (دندانپزشکی شهریور۹۸ - قطب شی راز)",
     "stemEn": "Which of the following streptococci is NOT in the viridans group? (Dentistry, Shahrivar 98 - Shiraz region)",
     "options": [
       {
@@ -843,7 +843,7 @@
     "id": "m12-mb-32",
     "source": "olumpaye",
     "sectionId": "ch12-s6",
-    "stemFa": "تمامی ارگانیسم های زیر به عنوان عوامل شایع عفونت،های دستگاه ادراری هستند به‌جز: ( پزشکی ریفرم شهریور۹۸ - قطب تبریز)",
+    "stemFa": "تمامی ارگانیسم های زیر به‌عنوان عوامل شایع عفونت،های دستگاه ادراری هستند به‌جز: (پزشکی ریفرم شهریور۹۸ - قطب تبریز)",
     "stemEn": "All of the following organisms are common causes of urinary tract infection EXCEPT: (Medicine refresher, Shahrivar 98 - Tabriz region)",
     "options": [
       {
