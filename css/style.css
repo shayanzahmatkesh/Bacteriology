@@ -3472,3 +3472,162 @@ html[data-theme="dark"] .portal-mod-card.winter-card-gift.gift-teal {
     font-size: 0.84rem !important;
   }
 }
+
+/* ==================== PORTAL PDF DOWNLOAD BAR (TURQUOISE/TEAL) ==================== */
+.portal-pdf-bar {
+  margin: 1.15rem auto 0.9rem;
+  max-width: 980px;
+  background: linear-gradient(135deg, rgba(13, 115, 119, 0.08), rgba(14, 154, 167, 0.04));
+  border: 1.5px solid rgba(13, 115, 119, 0.24);
+  border-radius: 16px;
+  padding: 1rem 1.15rem;
+  text-align: right;
+  box-shadow: 0 6px 20px rgba(13, 115, 119, 0.07);
+}
+[data-theme="dark"] .portal-pdf-bar {
+  background: linear-gradient(135deg, rgba(46, 196, 201, 0.12), rgba(13, 115, 119, 0.08));
+  border-color: rgba(46, 196, 201, 0.28);
+}
+.portal-pdf-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  margin-bottom: 0.85rem;
+}
+.portal-pdf-icon {
+  font-size: 1.55rem;
+  line-height: 1;
+  flex-shrink: 0;
+}
+.portal-pdf-head strong {
+  display: block;
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--teal-dark, #094447);
+}
+[data-theme="dark"] .portal-pdf-head strong {
+  color: #b2f5ea;
+}
+.portal-pdf-sub {
+  display: block;
+  font-size: 0.83rem;
+  color: var(--text-muted, #47686b);
+  margin-top: 0.18rem;
+}
+.portal-pdf-actions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.65rem;
+}
+.pdf-dl-btn {
+  display: flex;
+  flex-direction: column;
+  gap: 0.22rem;
+  padding: 0.72rem 0.9rem;
+  border-radius: 12px;
+  text-decoration: none;
+  background: var(--surface, #ffffff);
+  border: 1.25px solid rgba(13, 115, 119, 0.25);
+  color: var(--text, #162426);
+  transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+}
+.pdf-dl-btn:hover {
+  transform: translateY(-2px);
+  border-color: #0d7377;
+  box-shadow: 0 6px 16px rgba(13, 115, 119, 0.14);
+}
+.pdf-dl-btn.is-primary {
+  background: linear-gradient(135deg, #0b5a5e, #0d7377);
+  border-color: #0b5a5e;
+  color: #ffffff;
+}
+.pdf-dl-btn.is-primary .pdf-dl-title,
+.pdf-dl-btn.is-primary .pdf-dl-meta {
+  color: #ffffff;
+}
+.pdf-dl-btn.is-primary .pdf-dl-meta {
+  opacity: 0.9;
+}
+.pdf-dl-title {
+  font-size: 0.92rem;
+  font-weight: 800;
+  color: #094447;
+  line-height: 1.4;
+}
+[data-theme="dark"] .pdf-dl-btn {
+  background: rgba(16, 36, 40, 0.9);
+  border-color: rgba(46, 196, 201, 0.28);
+}
+[data-theme="dark"] .pdf-dl-title {
+  color: #ccfbf1;
+}
+.pdf-dl-meta {
+  font-size: 0.78rem;
+  color: var(--text-muted, #47686b);
+  line-height: 1.45;
+}
+.portal-art-pdfs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 0.72rem;
+  padding-top: 0.72rem;
+  border-top: 1px dashed rgba(13, 115, 119, 0.22);
+}
+.art-pdf-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.4rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.81rem;
+  font-weight: 700;
+  text-decoration: none;
+  background: var(--surface, #ffffff);
+  color: #0b5a5e;
+  border: 1px solid rgba(13, 115, 119, 0.28);
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+.art-pdf-chip:hover {
+  background: #e4f4f5;
+  transform: translateY(-1px);
+}
+.art-pdf-chip.is-accent {
+  background: #0d7377;
+  color: #ffffff;
+  border-color: #0d7377;
+}
+.art-pdf-chip.is-accent:hover {
+  background: #09585b;
+}
+[data-theme="dark"] .art-pdf-chip {
+  background: rgba(16, 36, 40, 0.9);
+  color: #99f6e4;
+  border-color: rgba(46, 196, 201, 0.32);
+}
+[data-theme="dark"] .art-pdf-chip.is-accent {
+  background: #0d7377;
+  color: #ffffff;
+}
+@media (max-width: 768px) {
+  .portal-pdf-bar {
+    padding: 0.85rem 0.85rem;
+    margin: 0.95rem 0 0.75rem;
+  }
+  .portal-pdf-actions {
+    grid-template-columns: 1fr;
+  }
+  .pdf-dl-title {
+    font-size: 0.96rem;
+  }
+  .pdf-dl-meta {
+    font-size: 0.83rem;
+  }
+  .art-pdf-chip {
+    width: 100%;
+    justify-content: center;
+    font-size: 0.85rem;
+    padding: 0.5rem 0.8rem;
+  }
+}
+

@@ -56,34 +56,6 @@
     "rationaleEn": "Most human pathogens are neutrophiles, so optimal growth is at pH 6.5-7.5. The acidic and alkaline ranges describe specialized acidophiles or alkaliphiles."
   },
   {
-    "id": "m3-op-3",
-    "source": "olumpaye",
-    "sectionId": "ch3-s5",
-    "stemFa": "باکتری‌های بیماری‌زا از نظر استفاده از منبع کربن و انرژی اکثراً در کدام گروه قرار می‌گیرند؟ (پزشکی و دندانپزشکی اسفند ۹۵ – قطب زنجان؛ و دندانپزشکی شهریور ۱۴۰۰ – کشوری)",
-    "stemEn": "Based on carbon and energy sources, most human pathogenic bacteria are classified as:",
-    "options": [
-      {
-        "fa": "فتوهتروتروف",
-        "en": "Photoheterotrophs"
-      },
-      {
-        "fa": "کمواتوتروف",
-        "en": "Chemoautotrophs"
-      },
-      {
-        "fa": "کموهتروتروف",
-        "en": "Chemoheterotrophs"
-      },
-      {
-        "fa": "فتواتوتروف",
-        "en": "Photoautotrophs"
-      }
-    ],
-    "correctIndex": 2,
-    "rationaleFa": "گزینه صحیح: ج — «کموهتروتروف»\nتحلیل علمی: کموهتروتروف یعنی باکتری انرژی را از اکسیداسیون ترکیبات شیمیایی و کربن را از ترکیبات آلی به دست می‌آورد. بدن انسان و بیشتر محیط‌های کشت معمولی سرشار از ترکیبات آلی مانند گلوکز و اسیدهای آمینه‌اند، بنابراین اکثریت قاطع پاتوژن‌های انسانی در همین گروه تغذیه‌ای قرار می‌گیرند. گروه‌های فتواتوتروف، کمواتوتروف و فتوهتروتروف عمدتاً میکروب‌های محیطی با منابع ویژه نور یا کربن معدنی‌اند.\nرد سایر گزینه‌ها:\nالف) «فتوهتروتروف» — فتوهتروتروف‌ها انرژی را از نور و کربن را از ماده آلی می‌گیرند، مانند برخی باکتری‌های فتوسنتزی غیراکسیژن‌زا، و سبک زندگی غالب پاتوژن‌های انسانی نیستند.\nب) «کمواتوتروف» — کمواتوتروف‌ها انرژی شیمیایی را از اکسیداسیون مواد معدنی می‌گیرند و کربن خود را از دی‌اکسید کربن تثبیت می‌کنند، مانند باکتری‌های نیتریفیکاسیون.\nد) «فتواتوتروف» — فتواتوتروف‌ها انرژی را از نور و کربن را از دی‌اکسید کربن می‌گیرند، مانند سیانوباکتری‌ها، و برای رشد به حضور نور نیاز دارند.",
-    "rationaleEn": "Most human pathogens obtain energy from chemicals and carbon from organic compounds, making them chemoheterotrophs. The other groups use light or inorganic carbon."
-  },
-  {
     "id": "m3-op-4",
     "source": "olumpaye",
     "sectionId": "ch3-s5",

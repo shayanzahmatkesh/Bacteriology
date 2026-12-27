@@ -119,7 +119,7 @@
     "stemEn": "Which option about mycobacteria and mycolic acid is correct? (Basic Sciences)",
     "options": [
       {
-        "fa": "ایزونیازید (INH) از سنتز اسید مایکولیک جلوگیری می‌کند؛ سویه‌های XDR دارای مقاومت دارویی گسترده‌اند؛ و اسید مایکولیک در دیواره Mycobacterium، Nocardia و Corynebacterium یافت می‌شود اما در دیواره Actinomyces israelii وجود ندارد",
+        "fa": "ایزونیازید (INH) از سنتز اسید مایکولیک جلوگیری می‌کند؛ سویه‌های شدیداً مقاوم (MDR) دارای مقاومت دارویی گسترده‌اند؛ و اسید مایکولیک در دیواره Mycobacterium، Nocardia و Corynebacterium یافت می‌شود اما در دیواره Actinomyces israelii وجود ندارد",
         "en": "Isoniazid (INH) inhibits mycolic acid synthesis; XDR strains have extensive drug resistance; and mycolic acid is found in the wall of Mycobacterium, Nocardia and Corynebacterium but is absent from the wall of Actinomyces israelii"
       },
       {
@@ -136,7 +136,7 @@
       }
     ],
     "correctIndex": 0,
-    "rationaleFa": "گزینه صحیح: الف — «ایزونیازید (INH) از سنتز اسید مایکولیک جلوگیری می‌کند؛ سویه‌های XDR دارای مقاومت دارویی گسترده‌اند؛ و اسید مایکولیک در دیواره Mycobacterium، Nocardia و Corynebacterium یافت می‌شود اما در دیواره Actinomyces israelii وجود ندارد»\nتحلیل علمی: ایزونیازید سنتز اسید مایکولیک را مهار می‌کند، سویه‌های XDR مقاومت گسترده دارند و اسیدهای مایکولیک عامل اسیدفست بودن‌اند؛ PPD مثبت به‌تنهایی بیماری فعال را ثابت نمی‌کند.\nرد سایر گزینه‌ها:\nب) «تست جلدی توبرکولین مثبت همیشه نشانه عفونت فعال سل است» — PPD در عفونت نهفته، BCG و NTM هم مثبت می‌شود و نشانهٔ قطعی بیماری فعال نیست.\nج) «درمان تک‌دارویی در سل متداول است» — سل فعال با چند دارو درمان می‌شود و تک‌دارویی مقاومت را می‌پروراند.\nد) «ریفامپین مهارکننده سنتز اسید مایکولیک است» — ریفامپین RNA پلیمراز را مهار می‌کند، نه سنتز مایکولیک.",
+    "rationaleFa": "گزینه صحیح: الف — «ایزونیازید (INH) از سنتز اسید مایکولیک جلوگیری می‌کند؛ سویه‌های شدیداً مقاوم (MDR) دارای مقاومت دارویی گسترده‌اند؛ و اسید مایکولیک در دیواره Mycobacterium، Nocardia و Corynebacterium یافت می‌شود اما در دیواره Actinomyces israelii وجود ندارد»\nتحلیل علمی: ایزونیازید سنتز اسید مایکولیک را مهار می‌کند، سویه‌های شدیداً مقاوم (MDR) مقاومت گسترده دارند و اسیدهای مایکولیک عامل اسیدفست بودن‌اند؛ PPD مثبت به‌تنهایی بیماری فعال را ثابت نمی‌کند.\nرد سایر گزینه‌ها:\nب) «تست جلدی توبرکولین مثبت همیشه نشانه عفونت فعال سل است» — PPD در عفونت نهفته، BCG و NTM هم مثبت می‌شود و نشانهٔ قطعی بیماری فعال نیست.\nج) «درمان تک‌دارویی در سل متداول است» — سل فعال با چند دارو درمان می‌شود و تک‌دارویی مقاومت را می‌پروراند.\nد) «ریفامپین مهارکننده سنتز اسید مایکولیک است» — ریفامپین RNA پلیمراز را مهار می‌کند، نه سنتز مایکولیک.",
     "rationaleEn": "INH blocks mycolic acid synthesis; XDR implies extensive resistance; mycolic acids cause acid-fastness."
   },
   {
@@ -452,7 +452,7 @@
     "source": "olumpaye",
     "sectionId": "ch18-s15",
     "stemFa": "میکروب سل از بدن بیماری جدا شده است. آزمایشات حساسیت میکروب به داروهای ضد سل انجام گرفته است. کارشناس آزمایشگاه گزارش نتیجه را به پزشک معالج این گونه نوشته است: MDR TB نمونه میکروب جدا شده به کدام یک از داروهای زیر حتماً مقاوم می‌باشد؟ (علوم پایه پزشکی اسفند۹۹ - کشوری)",
-    "stemEn": "The tuberculosis microbe has been isolated from a patient's body. Drug susceptibility tests of the microbe to anti-tuberculosis drugs have been performed. The laboratory expert wrote the result report to the attending physician as follows: MDR TB. The isolated microbe is definitely resistant to which of the following drugs? (Basic Medical Sciences, Esfand 99 - National)",
+    "stemEn": "The tuberculosis microbe has been isolated from a patient's body. Drug susceptibility tests of the microbe to anti-tuberculosis drugs have been performed. The laboratory ePCR wrote the result report to the attending physician as follows: MDR TB. The isolated microbe is definitely resistant to which of the following drugs? (Basic Medical Sciences, Esfand 99 - National)",
     "options": [
       {
         "fa": "Ethionamid",
