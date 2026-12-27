@@ -211,14 +211,6 @@
       "mpix": 0.44
     },
     {
-      "src": "figures/lectures/ch02/fig_043.jpg",
-      "w": 460,
-      "h": 620,
-      "topic": "Spore staining | Insert picture",
-      "sharpness": 71.3,
-      "mpix": 0.29
-    },
-    {
       "src": "figures/lectures/ch02/fig_007.jpg",
       "w": 804,
       "h": 424,
@@ -393,6 +385,16 @@
       "topic": "",
       "sharpness": 32.5,
       "mpix": 0.2
+    },
+    {
+      "src": "figures/lectures/ch02/fig_043.jpg",
+      "w": 460,
+      "h": 620,
+      "topic": "Bacterial Endospore Staining",
+      "tagFa": "رنگ‌آمیزی اختصاصی اندوسپور باکتری",
+      "tagEn": "Bacterial Endospore Staining",
+      "captionFa": "نمای میکروسکوپی رنگ‌آمیزی اندوسپور از اسلاید استاد؛ اسپورها با مالاکیت سبز و سلول‌های رویشی با سافرانین قرمز رنگ می‌گیرند.",
+      "captionEn": "Microscopic view of endospore staining from the course lecture slides."
     }
   ],
   "3": [
@@ -541,20 +543,22 @@
       "mpix": 0.46
     },
     {
-      "src": "figures/lectures/ch03/fig_012.jpg",
-      "w": 1000,
-      "h": 668,
-      "topic": "Bacterial culture",
-      "sharpness": 45.8,
-      "mpix": 0.67
-    },
-    {
       "src": "figures/lectures/ch03/fig_001.jpg",
       "w": 440,
       "h": 596,
       "topic": "Grouping of the bacteria | Gram staining: Gram+ , Gram –",
       "sharpness": 57.0,
       "mpix": 0.26
+    },
+    {
+      "src": "figures/lectures/ch03/fig_012.jpg",
+      "w": 1000,
+      "h": 668,
+      "topic": "Bacterial Culture and Colony Growth",
+      "tagFa": "کشت باکتری و رشد کلنی‌ها روی محیط کشت",
+      "tagEn": "Bacterial Culture and Colony Growth",
+      "captionFa": "نمای رشد کلنی‌های باکتریایی روی محیط کشت جامد در اسلاید مبحث رشد باکتری‌ها.",
+      "captionEn": "Bacterial colony growth on solid agar culture medium from lecture slides."
     }
   ],
   "4": [
@@ -647,14 +651,6 @@
       "mpix": 0.21
     },
     {
-      "src": "figures/lectures/ch04/fig_003.jpg",
-      "w": 817,
-      "h": 1089,
-      "topic": "Autoclave | Please look at the video regarding the check of Autoclave effectiveness by bioindicators https://www.youtube.com/watch?v=wcr21Ue",
-      "sharpness": 36.0,
-      "mpix": 0.89
-    },
-    {
       "src": "figures/lectures/ch04/fig_020.jpg",
       "w": 1200,
       "h": 386,
@@ -709,6 +705,16 @@
       "topic": "Physical sterilant : radiation | Gamma irradiation: The major method in use for radiation sterilization Disposables elements: Plastic syring",
       "sharpness": 34.7,
       "mpix": 0.15
+    },
+    {
+      "src": "figures/lectures/ch04/fig_003.jpg",
+      "w": 817,
+      "h": 1089,
+      "topic": "Moist Heat Sterilization (Autoclave)",
+      "tagFa": "استریل‌سازی با بخار تحت فشار (اتوکلاو)",
+      "tagEn": "Moist Heat Sterilization (Autoclave)",
+      "captionFa": "دستگاه اتوکلاو و اصول استریل‌سازی با بخار اشباع تحت فشار (۱۲۱ درجهٔ سانتی‌گراد، ۱۵ psi) از اسلاید استاد.",
+      "captionEn": "Autoclave steam sterilization under pressure from the biocides lecture slides."
     }
   ],
   "5": [
@@ -1983,14 +1989,6 @@
       "mpix": 0.59
     },
     {
-      "src": "figures/lectures/ch09/fig_026.jpg",
-      "w": 685,
-      "h": 482,
-      "topic": "Virulence factors of UPEC",
-      "sharpness": 61.2,
-      "mpix": 0.33
-    },
-    {
       "src": "figures/lectures/ch09/fig_010.jpg",
       "w": 500,
       "h": 348,
@@ -2141,6 +2139,16 @@
       "topic": "2. Bacteremia with Focal Lesions | This is associated commonly with S. choleraesuis but may be caused by any salmonella serotype Following o",
       "sharpness": 26.5,
       "mpix": 0.31
+    },
+    {
+      "src": "figures/lectures/ch09/fig_026.jpg",
+      "w": 685,
+      "h": 482,
+      "topic": "Virulence Factors of Uropathogenic E. coli (UPEC)",
+      "tagFa": "فاکتورهای ویرولانس اشرشیا کلای اوروپاتوژنیک (UPEC)",
+      "tagEn": "Virulence Factors of Uropathogenic E. coli (UPEC)",
+      "captionFa": "نقش فیمبریهٔ نوع ۱ و P، کپسول، همولیزین و سیدروفورها در عفونت ادراری ناشی از UPEC از اسلاید استاد.",
+      "captionEn": "Virulence factors of uropathogenic E. coli (UPEC) from Enterobacteriaceae slides."
     }
   ],
   "10": [
@@ -2287,6 +2295,16 @@
       "topic": "Clostridium difficile | An anaerobe, C. difficile produces yellow, groundglass colonies on Cycloserine-Cefoxitin-Fructose Agar (CCFA). Cultu",
       "sharpness": 26.7,
       "mpix": 0.33
+    },
+    {
+      "src": "figures/lectures/ch10/fig_shigella_path.jpg",
+      "w": 1000,
+      "h": 433,
+      "topic": "Pathogenesis of Shigella",
+      "tagFa": "پاتوژنز و تهاجم سلولی جنس شیگلا (Shigella)",
+      "tagEn": "Pathogenesis of Shigella",
+      "captionFa": "ورود شیگلا از طریق سلول‌های M پلاک پیر، فرار از فاگوزوم، انتشار سلول‌به‌سلول و تخریب مخاط روده.",
+      "captionEn": "Shigella pathogenesis: M-cell invasion, phagosomal escape, and cell-to-cell spread."
     }
   ],
   "11": [
@@ -2927,14 +2945,6 @@
       "mpix": 0.81
     },
     {
-      "src": "figures/lectures/ch13/fig_033.jpg",
-      "w": 1196,
-      "h": 574,
-      "topic": "Virulence factors",
-      "sharpness": 69.1,
-      "mpix": 0.69
-    },
-    {
       "src": "figures/lectures/ch13/fig_038.jpg",
       "w": 979,
       "h": 590,
@@ -3005,14 +3015,6 @@
       "topic": "Gonococci ferment only glucose Gonococci(clinical specimens): small colonies, piliated bacteria Opaque and transparent variants of both the ",
       "sharpness": 60.6,
       "mpix": 0.59
-    },
-    {
-      "src": "figures/lectures/ch13/fig_045.jpg",
-      "w": 782,
-      "h": 334,
-      "topic": "Identification",
-      "sharpness": 71.4,
-      "mpix": 0.26
     },
     {
       "src": "figures/lectures/ch13/fig_004.jpg",
@@ -3165,6 +3167,26 @@
       "topic": "",
       "sharpness": 35.7,
       "mpix": 0.25
+    },
+    {
+      "src": "figures/lectures/ch13/fig_033.jpg",
+      "w": 1000,
+      "h": 479,
+      "topic": "Neisseria Virulence Factors",
+      "tagFa": "فاکتورهای ویرولانس نایسریا (پیلی، LOS و IgA پروتئاز)",
+      "tagEn": "Neisseria Virulence Factors",
+      "captionFa": "عوامل حدت کلیدی نایسریا شامل پیلی، پروتئین‌های غشای خارجی (Opa/Por)، لیپوالیگوساکارید و پروتئاز IgA1.",
+      "captionEn": "Key virulence factors of Neisseria species from lecture slides."
+    },
+    {
+      "src": "figures/lectures/ch13/fig_045.jpg",
+      "w": 782,
+      "h": 334,
+      "topic": "Laboratory Identification of Neisseria",
+      "tagFa": "تشخیص آزمایشگاهی و افتراق گونه‌های نایسریا",
+      "tagEn": "Laboratory Identification of Neisseria",
+      "captionFa": "آزمون‌های افتراقی تخمیر قندها (گلوکز، مالتوز، ساکارز)، تست اکسیداز و کشت روی محیط تایر–مارتین.",
+      "captionEn": "Laboratory identification and sugar fermentation differentiation of Neisseria."
     }
   ],
   "14": [
@@ -3297,14 +3319,6 @@
       "mpix": 0.74
     },
     {
-      "src": "figures/lectures/ch14/fig_089.jpg",
-      "w": 1200,
-      "h": 927,
-      "topic": "Pathogenesis",
-      "sharpness": 52.6,
-      "mpix": 1.11
-    },
-    {
       "src": "figures/lectures/ch14/fig_103.jpg",
       "w": 867,
       "h": 591,
@@ -3393,14 +3407,6 @@
       "mpix": 0.59
     },
     {
-      "src": "figures/lectures/ch14/fig_058.jpg",
-      "w": 543,
-      "h": 420,
-      "topic": "Lysogenic conversion",
-      "sharpness": 71.6,
-      "mpix": 0.23
-    },
-    {
       "src": "figures/lectures/ch14/fig_090.jpg",
       "w": 638,
       "h": 745,
@@ -3439,14 +3445,6 @@
       "topic": "Lactobacillus an important role in the health of the female vaginal tract, protect from urogenital infections. Bacterial vaginosis: disrupte",
       "sharpness": 53.9,
       "mpix": 0.64
-    },
-    {
-      "src": "figures/lectures/ch14/fig_048.jpg",
-      "w": 441,
-      "h": 463,
-      "topic": "Pseudomembranous colitis",
-      "sharpness": 68.5,
-      "mpix": 0.2
     },
     {
       "src": "figures/lectures/ch14/fig_011.jpg",
@@ -3601,14 +3599,6 @@
       "mpix": 0.17
     },
     {
-      "src": "figures/lectures/ch14/fig_009.jpg",
-      "w": 616,
-      "h": 500,
-      "topic": "Virulence factors",
-      "sharpness": 50.1,
-      "mpix": 0.31
-    },
-    {
       "src": "figures/lectures/ch14/fig_021.jpg",
       "w": 645,
       "h": 610,
@@ -3737,14 +3727,6 @@
       "mpix": 0.26
     },
     {
-      "src": "figures/lectures/ch14/fig_098.jpg",
-      "w": 857,
-      "h": 531,
-      "topic": "Umbrella zone of growth",
-      "sharpness": 28.4,
-      "mpix": 0.46
-    },
-    {
       "src": "figures/lectures/ch14/fig_025.jpg",
       "w": 617,
       "h": 485,
@@ -3777,20 +3759,72 @@
       "mpix": 0.24
     },
     {
-      "src": "figures/lectures/ch14/fig_071.jpg",
-      "w": 640,
-      "h": 480,
-      "topic": "Loffler medium",
-      "sharpness": 16.6,
-      "mpix": 0.31
-    },
-    {
       "src": "figures/lectures/ch14/fig_113.jpg",
       "w": 500,
       "h": 354,
       "topic": "Localized form: The most common E rhusiopathiae; erysipeloid. on the fingers by direct inoculation at the site of a cut or abrasion (seal fi",
       "sharpness": 18.4,
       "mpix": 0.18
+    },
+    {
+      "src": "figures/lectures/ch14/fig_048.jpg",
+      "w": 441,
+      "h": 463,
+      "topic": "Pseudomembranous Colitis (C. difficile)",
+      "tagFa": "کولیت سودوممبرانوس ناشی از کلستریدیوئیدس دیفیسیل",
+      "tagEn": "Pseudomembranous Colitis (C. difficile)",
+      "captionFa": "نمای آندوسکوپیک پلاک‌های زردرنگ غشای کاذب در مخاط کولون در اثر توکسین‌های A و B کلستریدیوئیدس دیفیسیل.",
+      "captionEn": "Endoscopic appearance of pseudomembranous colitis caused by Clostridioides difficile."
+    },
+    {
+      "src": "figures/lectures/ch14/fig_058.jpg",
+      "w": 543,
+      "h": 420,
+      "topic": "Lysogenic Conversion in Corynebacterium diphtheriae",
+      "tagFa": "تبدیل لیزوژنیک و تولید توکسین دیفتری توسط بتا-فاژ",
+      "tagEn": "Lysogenic Conversion in Corynebacterium diphtheriae",
+      "captionFa": "کدشدن ژن tox توسط باکتریوفاژ بتا در کورینه‌باکتریوم دیفتری و مهار سنتز پروتئین (EF-2).",
+      "captionEn": "Beta-phage lysogenic conversion and diphtheria toxin production."
+    },
+    {
+      "src": "figures/lectures/ch14/fig_071.jpg",
+      "w": 640,
+      "h": 480,
+      "topic": "Loeffler Medium & Metachromatic Granules",
+      "tagFa": "محیط کشت لوفلر و گرانول‌های متاکروماتیک دیفتری",
+      "tagEn": "Loeffler Medium & Metachromatic Granules",
+      "captionFa": "کشت کورینه‌باکتریوم دیفتری روی محیط سرم لوفلر برای بررسی ریخت‌شناسی و گرانول‌های بابس–ارنست.",
+      "captionEn": "Growth of Corynebacterium diphtheriae on Loeffler serum medium."
+    },
+    {
+      "src": "figures/lectures/ch14/fig_098.jpg",
+      "w": 857,
+      "h": 531,
+      "topic": "Umbrella Zone of Growth (Listeria monocytogenes)",
+      "tagFa": "الگوی حرکت چتری (Umbrella Motility) لیستریا مونوسیتوژنز",
+      "tagEn": "Umbrella Zone of Growth (Listeria monocytogenes)",
+      "captionFa": "رشد چتری مشخص لیستریا مونوسیتوژنز در محیط نیمه‌جامد در دمای ۲۵ درجهٔ سانتی‌گراد (حرکت غلتان).",
+      "captionEn": "Characteristic umbrella-shaped motility zone of Listeria monocytogenes at room temperature."
+    },
+    {
+      "src": "figures/lectures/ch14/fig_009.jpg",
+      "w": 616,
+      "h": 500,
+      "topic": "Bacillus anthracis Virulence Factors",
+      "tagFa": "فاکتورهای ویرولانس باسیلوس آنتراسیس (کپسول پلی-D-گلوتامات و توکسین‌ها)",
+      "tagEn": "Bacillus anthracis Virulence Factors",
+      "captionFa": "نقش پلاسمیدهای pXO1 (آنتی‌ژن محافظ، عامل ادم و عامل کشنده) و pXO2 (کپسول پروتئینی) در سیاه‌زخم.",
+      "captionEn": "Bacillus anthracis virulence plasmids pXO1 and pXO2 and anthrax toxin."
+    },
+    {
+      "src": "figures/lectures/ch14/fig_089.jpg",
+      "w": 1000,
+      "h": 772,
+      "topic": "Intracellular Pathogenesis of Listeria monocytogenes",
+      "tagFa": "مکانیسم پاتوژنز و انتشار داخل‌سلولی لیستریا مونوسیتوژنز",
+      "tagEn": "Intracellular Pathogenesis of Listeria monocytogenes",
+      "captionFa": "فرار لیستریا از فاگوزوم با لیستریولیزین O و حرکت با دم اکتینی بین سلول‌های میزبان.",
+      "captionEn": "Listeria monocytogenes intracellular survival, listeriolysin O, and actin-based motility."
     }
   ],
   "15": [
@@ -3833,14 +3867,6 @@
       "topic": "",
       "sharpness": 72.5,
       "mpix": 0.81
-    },
-    {
-      "src": "figures/lectures/ch15/fig_002.jpg",
-      "w": 1200,
-      "h": 718,
-      "topic": "History of cholera",
-      "sharpness": 70.3,
-      "mpix": 0.86
     },
     {
       "src": "figures/lectures/ch15/fig_036.jpg",
@@ -4249,6 +4275,16 @@
       "topic": "Physiology | Facultatively anaerobic Curved rods (comma-shaped) Motile with polar flagellum Oxidase positive All species of Vibrio require s",
       "sharpness": 33.2,
       "mpix": 0.26
+    },
+    {
+      "src": "figures/lectures/ch15/fig_002.jpg",
+      "w": 1000,
+      "h": 598,
+      "topic": "History & Epidemiology of Cholera",
+      "tagFa": "تاریخچه و همه‌گیری‌شناسی وبا (ویبریو کلرا)",
+      "tagEn": "History & Epidemiology of Cholera",
+      "captionFa": "نقشه و تاریخچهٔ پاندمی‌های وبا و ارتباط آن با آب آلوده در اسلاید استاد.",
+      "captionEn": "Historical epidemiology of cholera pandemics from the Vibrios lecture slides."
     }
   ],
   "16": [
@@ -4978,32 +5014,11 @@
       "sharpness": 55.6
     },
     {
-      "src": "figures/lectures/ch06/gen_s04_02.jpg",
-      "w": 1200,
-      "h": 628,
-      "topic": "",
-      "sharpness": 70.3
-    },
-    {
-      "src": "figures/lectures/ch06/gen_s05_03.jpg",
-      "w": 1200,
-      "h": 1168,
-      "topic": "",
-      "sharpness": 61.9
-    },
-    {
       "src": "figures/lectures/ch06/gen_s07_04.jpg",
       "w": 728,
       "h": 546,
       "topic": "Terminology Proteins are polypeptides composed of amino acids. The character of that particular protein, is determined b",
       "sharpness": 65.0
-    },
-    {
-      "src": "figures/lectures/ch06/gen_s09_05.jpg",
-      "w": 1200,
-      "h": 459,
-      "topic": "",
-      "sharpness": 71.5
     },
     {
       "src": "figures/lectures/ch06/gen_s09_06.jpg",
@@ -5090,18 +5105,51 @@
       "sharpness": 51.0
     },
     {
-      "src": "figures/lectures/ch06/gen_s28_18.jpg",
-      "w": 657,
-      "h": 888,
-      "topic": "",
-      "sharpness": 71.0
-    },
-    {
       "src": "figures/lectures/ch06/gen_s33_19.jpg",
       "w": 1100,
       "h": 1336,
       "topic": "Thank you for your attention",
       "sharpness": 45.7
+    },
+    {
+      "src": "figures/lectures/ch06/gen_s04_02.jpg",
+      "w": 1000,
+      "h": 523,
+      "topic": "Bacterial DNA & Nucleotide Structure",
+      "tagFa": "ساختار مولکول DNA و نوکلئوتیدها در باکتری",
+      "tagEn": "Bacterial DNA & Nucleotide Structure",
+      "captionFa": "ساختار دو رشته‌ای DNA، پیوندهای فسفودی‌استر و جفت‌بازها در اسلایدهای ژنتیک باکتری استاد.",
+      "captionEn": "Double-stranded DNA and nucleotide architecture from Bacterial Genetics slides."
+    },
+    {
+      "src": "figures/lectures/ch06/gen_s05_03.jpg",
+      "w": 1000,
+      "h": 973,
+      "topic": "RNA Architecture & Gene Expression",
+      "tagFa": "ساختار RNA و بیان ژن در پروکاریوت‌ها",
+      "tagEn": "RNA Architecture & Gene Expression",
+      "captionFa": "مقایسهٔ ساختار RNA و نقش آن در رونویسی و ترجمهٔ باکتریایی از اسلاید ژنتیک استاد.",
+      "captionEn": "RNA structure and prokaryotic gene expression from Bacterial Genetics slides."
+    },
+    {
+      "src": "figures/lectures/ch06/gen_s09_05.jpg",
+      "w": 1000,
+      "h": 382,
+      "topic": "Bacterial Chromosome & Extrachromosomal DNA",
+      "tagFa": "کروموزوم حلقوی باکتری و DNA خارج کروموزومی",
+      "tagEn": "Bacterial Chromosome & Extrachromosomal DNA",
+      "captionFa": "سازمان‌یابی ژنوم باکتری و تفاوت کروموزوم اصلی با پلاسمیدهای حلقوی کوچک.",
+      "captionEn": "Organization of the bacterial chromosome and extrachromosomal plasmid DNA."
+    },
+    {
+      "src": "figures/lectures/ch06/gen_s28_18.jpg",
+      "w": 657,
+      "h": 888,
+      "topic": "Horizontal Gene Transfer via Conjugation",
+      "tagFa": "انتقال افقی ژن از طریق کانجوگیشن (پیلی جنسی)",
+      "tagEn": "Horizontal Gene Transfer via Conjugation",
+      "captionFa": "انتقال یک‌طرفهٔ پلاسمید F از سلول دهنده به گیرنده از طریق پیلی جنسی در اسلاید ژنتیک استاد.",
+      "captionEn": "Bacterial conjugation and F-plasmid transfer via sex pilus."
     }
   ],
   "18": [

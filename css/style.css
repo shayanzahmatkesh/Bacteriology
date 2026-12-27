@@ -3201,205 +3201,13 @@ html[data-theme="dark"] .portal-mod-card.winter-card-gift.gift-teal {
 }
 
 
-/* ===== باکتری‌شناسی پزشکی: Light-Purple Theme بنفش روشن (light + dark) ===== */
-:root{
-  --bg-page:#f7f4ff; --bg-canvas:#fbfaff; --surface-card:#ffffff; --surface-subtle:#f5f3ff;
-  --surface-hover:#ede9fe; --surface-elevated:rgba(251,250,255,.96);
-  --text-primary:#2e1065; --text-secondary:#4c2a85; --text-muted:#7c6aa8; --text-inverse:#faf8ff;
-  --border-subtle:#ddd6fe; --border-strong:#c4b5fd; --divider-line:rgba(124,58,237,.16);
-  --accent-primary:#7c3aed; --accent-primary-hover:#6d28d9; --accent-primary-soft:rgba(124,58,237,.09);
-  --accent-crimson-grad:linear-gradient(135deg,#a78bfa 0%,#6d28d9 100%);
-  --accent-violet:#8b5cf6; --accent-violet-soft:rgba(139,92,246,.11);
-  --accent-rose:#6d28d9; --accent-rose-soft:rgba(109,40,217,.10);
-  --accent-emerald:#7c3aed; --accent-emerald-soft:rgba(124,58,237,.10);
-  --accent:#7c3aed; --accent-strong:#5b21b6; --accent-lavender:#a78bfa; --accent-soft:rgba(124,58,237,.08);
-  --surface-paper:#fbfaff; --hairline:rgba(91,33,182,.10); --hairline-strong:rgba(124,58,237,.28);
-  --editorial-shadow:0 1px 2px rgba(91,33,182,.05),0 8px 24px -12px rgba(124,58,237,.16);
-  --editorial-shadow-hover:0 2px 6px rgba(91,33,182,.07),0 16px 32px -12px rgba(124,58,237,.26);
-  --search-hit-bg:#ddd6fe; --search-hit-text:#2e1065; --search-hit-active-bg:#7c3aed; --search-hit-active-text:#fff;
-  --shadow-xs:0 1px 2px rgba(91,33,182,.07); --shadow-sm:0 3px 10px rgba(91,33,182,.09);
-  --shadow-md:0 10px 26px rgba(91,33,182,.13); --shadow-lg:0 20px 50px rgba(91,33,182,.20);
-}
-html[data-theme="dark"],[data-theme="dark"]{
-  --bg-page:#17102a; --bg-canvas:#1f1638; --surface-card:#271d47; --surface-subtle:#34265c;
-  --surface-hover:#433172; --surface-elevated:rgba(36,16,27,.96);
-  --text-primary:#ede9fe; --text-secondary:#ddd6fe; --text-muted:#b7a8e0; --text-inverse:#17102a;
-  --border-subtle:#433172; --border-strong:#6d5aa8; --divider-line:rgba(167,139,250,.18);
-  --accent-primary:#a78bfa; --accent-primary-hover:#c4b5fd; --accent-primary-soft:rgba(167,139,250,.16);
-  --accent-crimson-grad:linear-gradient(135deg,#c4b5fd 0%,#7c3aed 100%);
-  --accent-violet:#a78bfa; --accent-violet-soft:rgba(167,139,250,.13);
-  --accent-rose:#c4b5fd; --accent-rose-soft:rgba(196,181,253,.15);
-  --accent-emerald:#c4b5fd; --accent-emerald-soft:rgba(196,181,253,.13);
-  --accent:#a78bfa; --accent-strong:#c4b5fd; --accent-lavender:#c4b5fd; --accent-soft:rgba(167,139,250,.12);
-  --surface-paper:#17102a; --hairline:rgba(237,233,254,.09); --hairline-strong:rgba(167,139,250,.30);
-  --search-hit-bg:rgba(124,58,237,.40); --search-hit-text:#ede9fe; --search-hit-active-bg:#a78bfa; --search-hit-active-text:#17102a;
-}
-/* Designed light-purple background: soft lavender gradients + delicate snowflake lattice */
-body{background-color:var(--surface-paper);}
-body.on-home{
-  background-color:#f7f4ff;
-  background-image:
-    radial-gradient(ellipse 90% 55% at 50% -10%, rgba(167,139,250,.22), transparent 65%),
-    radial-gradient(circle at 88% 16%, rgba(221,214,254,.55), transparent 42%),
-    radial-gradient(circle at 10% 74%, rgba(196,181,253,.28), transparent 48%),
-    radial-gradient(circle at 78% 88%, rgba(196,181,253,.20), transparent 40%),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cg fill='none' stroke='%237c3aed' stroke-opacity='0.06' stroke-width='1'%3E%3Cpath d='M80 18v124M18 80h124M36 36l88 88M124 36l-88 88'/%3E%3Ccircle cx='80' cy='80' r='16'/%3E%3C/g%3E%3C/svg%3E");
-  background-attachment:fixed;
-}
-html[data-theme="dark"] body.on-home{
-  background-color:#17102a;
-  background-image:
-    radial-gradient(ellipse 90% 55% at 50% -10%, rgba(124,58,237,.22), transparent 65%),
-    radial-gradient(circle at 85% 20%, rgba(167,139,250,.12), transparent 40%),
-    radial-gradient(circle at 12% 80%, rgba(109,40,217,.14), transparent 45%),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cg fill='none' stroke='%23c4b5fd' stroke-opacity='0.055' stroke-width='1'%3E%3Cpath d='M80 18v124M18 80h124M36 36l88 88M124 36l-88 88'/%3E%3Ccircle cx='80' cy='80' r='16'/%3E%3C/g%3E%3C/svg%3E");
-}
-.portal-hero::before{background:linear-gradient(90deg,#c4b5fd,#8b5cf6,#6d28d9);}
-.atlas-header{background:rgba(251,250,255,.92)!important;}
-html[data-theme="dark"] .atlas-header{background:rgba(23,16,42,.92)!important;}
-.cat-pill.active{box-shadow:0 4px 12px rgba(124,58,237,.28);}
-html[data-theme="dark"] .cat-pill.active{color:#2e1065;}
-.tg-credit-pill:hover{background:rgba(124,58,237,.14)!important;}
-.portal-mod-card.winter-card-snow{border-color:var(--border-subtle);}
-.winter-snow-cap .snow-fill-main{fill:#f5f3ff;}
-.winter-snow-cap .snow-fill-shade{fill:#ddd6fe;}
-.winter-snow-cap .snow-icicle{fill:#c4b5fd;opacity:.75;}
-html[data-theme="dark"] .winter-snow-cap .snow-fill-main{fill:#ede9fe;}
-html[data-theme="dark"] .winter-snow-cap .snow-fill-shade{fill:#c4b5fd;}
-html[data-theme="dark"] .winter-snow-cap .snow-icicle{fill:#a78bfa;opacity:.8;}
-::selection{background:#ddd6fe;color:#4c1d95;}
-
-/* ===== Gallery / lightbox navigation chevrons (direction-correct) =====
-   Markup always carries the RTL convention: prev = right-pointing chevron
-   (m9 18 6-6-6-6) placed at inset-inline-start, next = left-pointing
-   (m15 18-6-6 6-6) at inset-inline-end. In RTL that is prev-right /
-   next-left; in LTR the logical positions swap AND the chevrons mirror,
-   so prev sits left pointing left and next sits right pointing right.
-   SVG (not text glyphs) avoids bidi mirroring of ‹ ›. */
-.nav-chevron { display: block; width: 18px; height: 18px; flex-shrink: 0; pointer-events: none; }
-.lightbox-nav-btn .nav-chevron { width: 22px; height: 22px; }
-.gallery-mob-btn .nav-chevron { width: 15px; height: 15px; }
-html[dir="ltr"] .nav-chevron { transform: scaleX(-1); }
-.gallery-nav-btn:focus-visible, .gallery-mob-btn:focus-visible, .lightbox-nav-btn:focus-visible {
-  outline: 2px solid var(--accent-primary); outline-offset: 2px;
-}
-
-/* ===== Missing English translation: dev warning only =====
-   warnMissingEnglishBlocks() (js/app.js) flags blocks lacking a non-empty
-   .lang-en counterpart with data-missing-english and logs a console
-   warning. Persian text is NEVER shown as an EN-mode fallback; the
-   outline below appears only in editor/dev mode so gaps get fixed
-   before release. Completely empty blocks leave no blank space. */
-body.edit-mode [data-missing-english] {
-  outline: 2px dashed #dc2626; outline-offset: 2px;
-}
-.is-empty-block { display: none !important; }
-
-
-/* ==========================================================================
-   باکتری‌شناسی پزشکی / Neuroanatomy — shell overrides (authoritative, last)
-   Palette: primary #7C3AED, #8B5CF6, #A78BFA, #C4B5FD, #DDD6FE, #EDE9FE,
-   #F5F3FF, page #FBFAFF, white #FFFFFF; body text charcoal #18181F.
-   ========================================================================== */
-:root{
-  --text-primary:#18181F;          /* charcoal body text, not dark purple */
-  --text-secondary:#3F3F46;
-  --text-muted:#6D6390;
-  --search-hit-text:#18181F;
-}
-body, .blk-paragraph, .blk-list, .callout, .blk-callout,
-.note-box, .clinical-box, .reference-box, .atlas-table td { color:#18181F; }
-html[data-theme="dark"] body, html[data-theme="dark"] .blk-paragraph,
-html[data-theme="dark"] .blk-list, html[data-theme="dark"] .callout,
-html[data-theme="dark"] .blk-callout, html[data-theme="dark"] .note-box,
-html[data-theme="dark"] .clinical-box, html[data-theme="dark"] .reference-box,
-html[data-theme="dark"] .atlas-table td { color:var(--text-primary); }
-
-/* English terms in parentheses / bidi isolates never break across lines */
-bdi, bdi[dir="ltr"], bdi[dir="rtl"] { unicode-bidi:isolate; white-space:nowrap; }
-
-/* ---- Minimal light-purple boxes: نکته/Note · بالینی/Clinical · رفرنس/Reference ----
-   Authoring: <div class="blk-callout" data-style="note|clinical|reference">,
-   or raw <div class="note-box|clinical-box|reference-box"><div class="box-title">…
-   (js/app.js maps the raw classes to the same data-style values).
-   An empty title auto-labels itself per language mode; a written title wins. */
-.blk-callout, .note-box, .clinical-box, .reference-box {
-  padding:.8rem 1rem; margin:.9rem 0; border-radius:var(--radius-sm);
-  border:1px solid #DDD6FE; border-inline-start:4px solid #8B5CF6;
-  background:#F5F3FF; line-height:1.85; font-size:.94rem;
-}
-.blk-callout[data-style="note"], .note-box {
-  background:#F5F3FF; border-color:#DDD6FE; border-inline-start-color:#8B5CF6;
-}
-.blk-callout[data-style="clinical"], .clinical-box {
-  background:#EDE9FE; border-color:#C4B5FD; border-inline-start:4px solid #7C3AED;
-}
-.blk-callout[data-style="reference"], .reference-box {
-  background:#FFFFFF; border-color:#DDD6FE; border-inline-start:4px dotted #A78BFA;
-  font-size:.88rem;
-}
-.blk-callout[data-style="exam"], .exam-tip-box {
-  background:#FBFAFF; border-color:#DDD6FE; border-inline-start:4px solid #6D28D9;
-}
-.blk-callout[data-style="warning"], .warning-box {
-  background:#FFFFFF; border-color:#C4B5FD; border-inline-start:4px dashed #7C3AED;
-}
-.olumpaye-box { background:#F5F3FF; border-color:#DDD6FE; }
-html[data-theme="dark"] .blk-callout, html[data-theme="dark"] .note-box,
-html[data-theme="dark"] .clinical-box, html[data-theme="dark"] .reference-box,
-html[data-theme="dark"] .exam-tip-box, html[data-theme="dark"] .warning-box,
-html[data-theme="dark"] .olumpaye-box {
-  background:var(--surface-subtle); border-color:var(--border-subtle);
-}
-.blk-callout-title, .note-box .box-title, .clinical-box .box-title,
-.reference-box .box-title { font-weight:800; color:#5B21B6; margin-bottom:.3rem; }
-html[data-theme="dark"] .blk-callout-title, html[data-theme="dark"] .box-title { color:#C4B5FD; }
-.blk-callout-title:empty::before, .box-title:empty::before { content:"نکته"; }
-html[data-lang-mode="en"] .blk-callout[data-style="note"] .blk-callout-title:empty::before,
-html[data-lang-mode="en"] .note-box .box-title:empty::before { content:"Note"; }
-html[data-lang-mode="en"] .blk-callout[data-style="clinical"] .blk-callout-title:empty::before,
-html[data-lang-mode="en"] .clinical-box .box-title:empty::before { content:"Clinical"; }
-html[data-lang-mode="en"] .blk-callout[data-style="reference"] .blk-callout-title:empty::before,
-html[data-lang-mode="en"] .reference-box .box-title:empty::before { content:"Reference"; }
-html[data-lang-mode="fa"] .blk-callout[data-style="clinical"] .blk-callout-title:empty::before,
-html[data-lang-mode="fa"] .clinical-box .box-title:empty::before { content:"بالینی"; }
-html[data-lang-mode="fa"] .blk-callout[data-style="reference"] .blk-callout-title:empty::before,
-html[data-lang-mode="fa"] .reference-box .box-title:empty::before { content:"رفرنس"; }
-html[data-lang-mode="bilingual"] .blk-callout[data-style="note"] .blk-callout-title:empty::before,
-html[data-lang-mode="bilingual"] .note-box .box-title:empty::before { content:"نکته · Note"; }
-html[data-lang-mode="bilingual"] .blk-callout[data-style="clinical"] .blk-callout-title:empty::before,
-html[data-lang-mode="bilingual"] .clinical-box .box-title:empty::before { content:"بالینی · Clinical"; }
-html[data-lang-mode="bilingual"] .blk-callout[data-style="reference"] .blk-callout-title:empty::before,
-html[data-lang-mode="bilingual"] .reference-box .box-title:empty::before { content:"رفرنس · Reference"; }
-
-/* ---- Tables: every table styled, headers distinct (atlas-table + bare) ---- */
-.atlas-table th, .med-table thead th, table.atlas-table thead th {
-  background:#EDE9FE; color:#18181F; font-weight:800;
-  border-bottom:2px solid #7C3AED; text-align:start;
-}
-.atlas-table th .lang-en { color:#5B21B6; }
-.atlas-table tbody tr:nth-child(even) td { background:#FBFAFF; }
-html[data-theme="dark"] .atlas-table th, html[data-theme="dark"] .med-table thead th {
-  background:var(--surface-subtle); color:var(--text-primary);
-  border-bottom-color:#A78BFA;
-}
-html[data-theme="dark"] .atlas-table tbody tr:nth-child(even) td { background:rgba(167,139,250,.06); }
-
-/* No Persian fallback in EN mode is structural: .lang-fa is display:none in
-   EN mode (above) and warnMissingEnglishBlocks() only flags gaps in dev —
-   Persian text is never substituted for a missing English counterpart. */
-
-
-/* ===== PDF Downloads Bar (Royal Violet Theme) ===== */
-
-
-
-/* ===== STANDALONE PROFESSOR ARTICLES BAR & READER MODAL ===== */
+/* ===== STANDALONE PROFESSOR ARTICLES BAR (Turquoise / Teal Theme) ===== */
 .articles-nav-btn {
   background: var(--accent-primary-soft);
   color: var(--accent-primary);
   border-color: var(--border-strong);
   font-weight: 700;
+  text-decoration: none;
 }
 .articles-nav-btn:hover {
   background: var(--accent-primary);
@@ -3411,7 +3219,7 @@ html[data-theme="dark"] .atlas-table tbody tr:nth-child(even) td { background:rg
   border: 1.5px solid var(--border-subtle);
   border-radius: 16px;
   padding: 1rem 1.15rem;
-  box-shadow: var(--editorial-shadow);
+  box-shadow: var(--shadow-sm);
   display: flex;
   flex-direction: column;
   gap: 0.85rem;
@@ -3422,26 +3230,12 @@ html[data-theme="dark"] .atlas-table tbody tr:nth-child(even) td { background:rg
   align-items: flex-start;
   gap: 0.75rem;
 }
-.portal-articles-icon {
-  font-size: 1.65rem;
-  line-height: 1;
-  flex-shrink: 0;
-}
-.portal-articles-info strong {
-  display: block;
-  font-size: 0.98rem;
-  font-weight: 800;
-  color: var(--text-primary);
-}
-.portal-articles-sub {
-  display: block;
-  font-size: 0.84rem;
-  color: var(--text-muted);
-  margin-top: 0.18rem;
-}
+.portal-articles-icon { font-size: 1.65rem; line-height: 1; flex-shrink: 0; }
+.portal-articles-info strong { display: block; font-size: 0.98rem; font-weight: 800; color: var(--text-primary); }
+.portal-articles-sub { display: block; font-size: 0.84rem; color: var(--text-muted); margin-top: 0.18rem; }
 .portal-articles-actions {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(215px, 1fr));
   gap: 0.65rem;
 }
 .art-pill-btn {
@@ -3449,13 +3243,13 @@ html[data-theme="dark"] .atlas-table tbody tr:nth-child(even) td { background:rg
   flex-direction: column;
   align-items: flex-start;
   gap: 0.18rem;
-  padding: 0.7rem 0.95rem;
+  padding: 0.72rem 0.95rem;
   border-radius: 12px;
   border: 1.5px solid var(--border-subtle);
   background: var(--surface-subtle);
   color: var(--text-primary);
+  text-decoration: none;
   font-family: inherit;
-  cursor: pointer;
   text-align: start;
   transition: transform 140ms ease, border-color 140ms ease, background 140ms ease, box-shadow 140ms ease;
 }
@@ -3466,224 +3260,14 @@ html[data-theme="dark"] .atlas-table tbody tr:nth-child(even) td { background:rg
   box-shadow: var(--shadow-xs);
 }
 .art-pill-btn.is-primary {
-  background: linear-gradient(135deg, #7c3aed 0%, #5b21b6 100%);
-  border-color: #6d28d9;
+  background: linear-gradient(135deg, #0d7377 0%, #09585b 100%);
+  border-color: #0b666a;
   color: #fff;
 }
-.art-pill-btn.is-primary:hover {
-  filter: brightness(1.06);
-}
-.art-pill-title {
-  font-size: 0.92rem;
-  font-weight: 800;
-}
-.art-pill-meta {
-  font-size: 0.77rem;
-  opacity: 0.84;
-}
+.art-pill-btn.is-primary:hover { filter: brightness(1.07); }
+.art-pill-title { font-size: 0.92rem; font-weight: 800; }
+.art-pill-meta { font-size: 0.77rem; opacity: 0.85; }
 
-/* Articles Reader Modal */
-.articles-modal {
-  position: fixed;
-  inset: 0;
-  z-index: 1100;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 1rem;
-}
-.articles-modal.hidden { display: none !important; }
-.articles-backdrop {
-  position: absolute;
-  inset: 0;
-  background: rgba(23, 16, 42, 0.62);
-  backdrop-filter: blur(4px);
-}
-.articles-shell {
-  position: relative;
-  z-index: 1;
-  width: min(980px, 100%);
-  max-height: 92vh;
-  background: var(--surface-card);
-  border: 1.5px solid var(--border-subtle);
-  border-radius: 18px;
-  box-shadow: var(--shadow-lg);
-  display: flex;
-  flex-direction: column;
-  overflow: hidden;
-}
-.articles-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.8rem;
-  padding: 0.9rem 1.2rem;
-  background: var(--surface-subtle);
-  border-bottom: 1px solid var(--border-subtle);
-  flex-wrap: wrap;
-}
-.articles-header-title {
-  display: flex;
-  align-items: center;
-  gap: 0.7rem;
-}
-.articles-header-title h2 {
-  margin: 0;
-  font-size: 1.05rem;
-  font-weight: 800;
-  color: var(--text-primary);
-}
-.articles-sub {
-  margin: 0.12rem 0 0;
-  font-size: 0.8rem;
-  color: var(--text-muted);
-}
-.articles-header-actions {
-  display: flex;
-  align-items: center;
-  gap: 0.55rem;
-}
-.articles-tabs {
-  display: flex;
-  gap: 0.5rem;
-  padding: 0.65rem 1.1rem;
-  background: var(--bg-canvas);
-  border-bottom: 1px solid var(--border-subtle);
-  overflow-x: auto;
-  -webkit-overflow-scrolling: touch;
-}
-.articles-tab {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.45rem;
-  padding: 0.48rem 0.85rem;
-  border-radius: 10px;
-  border: 1.5px solid var(--border-subtle);
-  background: var(--surface-card);
-  color: var(--text-secondary);
-  font-family: inherit;
-  font-size: 0.84rem;
-  font-weight: 700;
-  cursor: pointer;
-  white-space: nowrap;
-  flex-shrink: 0;
-}
-.articles-tab.active {
-  background: var(--accent-primary);
-  border-color: var(--accent-primary);
-  color: #fff;
-}
-.art-tab-num {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 22px;
-  height: 22px;
-  border-radius: 50%;
-  background: rgba(124, 58, 237, 0.14);
-  font-size: 0.78rem;
-  font-weight: 800;
-}
-.articles-tab.active .art-tab-num {
-  background: rgba(255, 255, 255, 0.24);
-}
-.articles-body {
-  padding: 1.25rem 1.4rem 1.8rem;
-  overflow-y: auto;
-  flex: 1;
-}
-.articles-loading {
-  text-align: center;
-  padding: 2.5rem 1rem;
-  color: var(--text-muted);
-  font-weight: 700;
-}
-.art-meta-card {
-  background: var(--surface-subtle);
-  border: 1.5px solid var(--border-subtle);
-  border-inline-start: 4px solid var(--accent-primary);
-  border-radius: 14px;
-  padding: 1rem 1.15rem;
-  margin-bottom: 1.3rem;
-}
-.art-meta-top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.6rem;
-  flex-wrap: wrap;
-  margin-bottom: 0.55rem;
-}
-.art-badge {
-  display: inline-block;
-  padding: 0.22rem 0.65rem;
-  border-radius: 999px;
-  background: var(--accent-primary);
-  color: #fff;
-  font-size: 0.78rem;
-  font-weight: 800;
-}
-.art-jump-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  padding: 0.32rem 0.75rem;
-  border-radius: 999px;
-  border: 1px solid var(--border-strong);
-  background: var(--surface-card);
-  color: var(--accent-primary);
-  font-family: inherit;
-  font-size: 0.8rem;
-  font-weight: 700;
-  cursor: pointer;
-}
-.art-jump-btn:hover { background: var(--accent-primary); color: #fff; }
-.art-title-fa {
-  margin: 0 0 0.35rem;
-  font-size: 1.15rem;
-  font-weight: 900;
-  color: var(--text-primary);
-  line-height: 1.55;
-}
-.art-title-en {
-  margin: 0 0 0.55rem;
-  font-size: 0.92rem;
-  font-family: var(--font-en);
-  color: var(--text-secondary);
-  font-weight: 600;
-}
-.art-citation {
-  font-size: 0.8rem;
-  font-family: var(--font-en);
-  color: var(--text-muted);
-  line-height: 1.6;
-}
-.art-citation a { color: var(--accent-primary); text-decoration: underline; }
-.art-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem;
-  margin-top: 0.65rem;
-}
-.art-tag {
-  padding: 0.2rem 0.6rem;
-  border-radius: 999px;
-  background: var(--surface-card);
-  border: 1px solid var(--border-subtle);
-  font-size: 0.76rem;
-  font-weight: 700;
-  color: var(--text-secondary);
-}
-.art-content p, .art-content li {
-  font-size: 1.02rem;
-  line-height: 1.9;
-}
-.art-en-wrap {
-  margin-top: 1.4rem;
-  padding-top: 1.1rem;
-  border-top: 1.5px dashed var(--border-subtle);
-  font-family: var(--font-en);
-}
 
 /* Native Emoji Module Icon Polish */
 .pmod-icon {

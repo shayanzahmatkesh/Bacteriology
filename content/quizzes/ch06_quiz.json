@@ -420,34 +420,6 @@
     "rationaleEn": "Generalized transduction packages random host DNA during the lytic cycle, whereas specialized transduction transfers only prophage-flanking genes after faulty excision during lysogeny."
   },
   {
-    "id": "m6-op-16",
-    "source": "olumpaye",
-    "sectionId": "ch6-s5",
-    "stemFa": "در تنظیم بیان ژن‌های اپران لاکتوز (lac Operon) در باکتری‌ها، نقش مولکول لاکتوز چیست؟ (جمع‌بندی علوم پایه – اپران لاکتوز)",
-    "stemEn": "In the regulation of the bacterial lac operon, what is the role of lactose?",
-    "options": [
-      {
-        "fa": "به عنوان مهارکننده به اپراتور متصل می‌شود",
-        "en": "Binds the operator as a repressor"
-      },
-      {
-        "fa": "به عنوان القاگر (Inducer) به پروتئین مهارکننده متصل شده و آن را غیرفعال می‌کند",
-        "en": "Acts as an inducer that binds and inactivates the repressor protein"
-      },
-      {
-        "fa": "مستقیماً به RNA پلیمراز متصل شده و آن را تخریب می‌کند",
-        "en": "Directly degrades RNA polymerase"
-      },
-      {
-        "fa": "ژن ترانسپوزاز را فعال می‌سازد",
-        "en": "Activates transposase"
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «به عنوان القاگر (Inducer) به پروتئین مهارکننده متصل شده و آن را غیرفعال می‌کند»\nتحلیل علمی: در اپران لاکتوز، مهارکنندهٔ LacI در غیاب لاکتوز به اپراتور چسبیده و رونویسی را مهار می‌کند. لاکتوز به‌صورت ایزومر آلولاکتوز به‌عنوان القاگر به مهارکننده متصل شده و با تغییر ساختار آن را از اپراتور جدا می‌کند تا RNA پلیمراز رونویسی کند. در فقدان گلوکز، کمپلکس CAP-cAMP این بیان را به حداکثر می‌رساند.\nرد سایر گزینه‌ها:\nالف) «به عنوان مهارکننده به اپراتور متصل می‌شود» — به اپراتور مهارکنندهٔ LacI متصل می‌شود، نه خود لاکتوز.\nج) «مستقیماً به RNA پلیمراز متصل شده و آن را تخریب می‌کند» — لاکتوز RNA پلیمراز را تخریب نمی‌کند؛ فقط مهارکننده را غیرفعال می‌سازد.\nد) «ژن ترانسپوزاز را فعال می‌سازد» — ژن ترانسپوزاز در این اپران وجود ندارد و تنظیم آن به ترانسپوزیشن مربوط نیست.",
-    "rationaleEn": "Lactose (allolactose) acts as an inducer: it binds the LacI repressor and releases it from the operator, allowing RNA polymerase to transcribe the lac operon."
-  },
-  {
     "id": "m6-mb-17",
     "source": "olumpaye",
     "sectionId": "ch6-s4",
