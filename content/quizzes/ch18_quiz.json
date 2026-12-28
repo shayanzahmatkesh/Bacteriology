@@ -1,758 +1,785 @@
 [
-  {
-    "id": "m18-op-1",
-    "source": "olumpaye",
-    "sectionId": "ch18-s2",
-    "stemFa": "کدام مورد درباره ساختار دیواره و عوامل بیماری‌زایی Mycobacterium tuberculosis نادرست است؟ (پزشکی و دندانپزشکی شهریور ۹۵، ۹۸ و خرداد ۱۴۰۰ – کشوری، تهران، اصفهان، شمال)",
-    "stemEn": "Which statement about M. tuberculosis cell wall and virulence is FALSE?",
-    "options": [
-      {
-        "fa": "خاصیت اسیدفست به‌دلیل وجود اسیدهای مایکولیک در دیواره است",
-        "en": "Mycolic acids confer acid-fastness"
-      },
-      {
-        "fa": "فاکتور طنابی (Cord factor) مهاجرت لکوسیت‌ها را مهار می‌کند و سولفاتیدها مانع اتصال فاگوزوم و لیزوزوم می‌شوند",
-        "en": "Cord factor inhibits leukocyte migration & sulfatides block phagolysosome fusion"
-      },
-      {
-        "fa": "در دیواره سلولی دارای لیپوپلی‌ساکارید (اندوتوکسین) و ترشح‌کننده اگزوتوکسین است",
-        "en": "Contains LPS (endotoxin) and secretes exotoxin"
-      },
-      {
-        "fa": "برای رنگ‌آمیزی میکروسکوپی از زیل–نلسون، کینیون یا فلورسنت استفاده می‌شود (و از رنگ‌آمیزی فونتانا استفاده نمی‌شود)",
-        "en": "Stained by Ziehl-Neelsen/Kinyoun/Auramine (NOT Fontana)"
-      }
-    ],
-    "correctIndex": 2,
-    "rationaleFa": "گزینه صحیح: ج — «در دیواره سلولی دارای لیپوپلی‌ساکارید (اندوتوکسین) و ترشح‌کننده اگزوتوکسین است»\nتحلیل علمی: گزارهٔ نادرست این است که مایکوباکتریوم LPS و اگزوتوکسین داشته باشد؛ دیوارهٔ آن‌ها مایکولیک و فاقد لیپوپلی‌ساکارید کلاسیک است و اگزوتوکسین ترشح نمی‌کنند و نکروز پنیری از ایمنی سلولی میزبان می‌آید.\nرد سایر گزینه‌ها:\nالف) «خاصیت اسیدفست به‌دلیل وجود اسیدهای مایکولیک در دیواره است» — اسیدهای مایکولیک عامل اسیدفست بودن‌اند و این گزاره درست است.\nب) «فاکتور طنابی (Cord factor) مهاجرت لکوسیت‌ها را مهار می‌کند و سولفاتیدها مانع اتصال فاگوزوم و لیزوزوم می‌شوند» — کورد فاکتور مهاجرت لکوسیت را مهار و سولفاتیدها فاگولیزوزوم را مهار می‌کنند و این گزاره درست است.\nد) «برای رنگ‌آمیزی میکروسکوپی از زیل–نلسون، کینیون یا فلورسنت استفاده می‌شود (و از رنگ‌آمیزی فونتانا استفاده نمی‌شود)» — زیل–نلسون، کینیون و اورامین برای مایکوباکتریوم به کار می‌روند و فونتانا (نقره) برای اسپیروکت است، پس این گزاره درست است.",
-    "rationaleEn": "Mycobacteria lack LPS and exotoxins; caseous necrosis is immune-mediated."
-  },
-  {
-    "id": "m18-op-2",
-    "source": "olumpaye",
-    "sectionId": "ch18-s25",
-    "stemFa": "ماهیت واکسن BCG چیست و در کدام شکل بیماری سل، تست پوستی PPD منفی (آنرژی) می‌شود؟ (پزشکی و دندانپزشکی اسفند ۹۳، شهریور ۹۵ و ۱۴۰۰ – کشوری، شمال، اهواز)",
-    "stemEn": "What is the BCG vaccine, and in which form of TB is the PPD skin test negative (anergy)?",
-    "options": [
-      {
-        "fa": "M. tuberculosis کشته‌شده — سل کلیوی",
-        "en": "Killed M. tuberculosis; renal TB"
-      },
-      {
-        "fa": "M. bovis زنده و ضعیف‌شده — سل ارزنی (میلیاری) و بیماری‌های سرکوب‌کننده ایمنی",
-        "en": "Live attenuated M. bovis; miliary TB and immunosuppression"
-      },
-      {
-        "fa": "مشتق خالص پروتئینی — سل ریوی",
-        "en": "PPD; pulmonary TB"
-      },
-      {
-        "fa": "مایکولیک اسید دیواره — سل جلدی",
-        "en": "Mycolic acid; cutaneous TB"
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «M. bovis زنده و ضعیف‌شده — سل ارزنی (میلیاری) و بیماری‌های سرکوب‌کننده ایمنی»\nتحلیل علمی: BCG از مایکوباکتریوم بوویس زندهٔ ضعیف‌شده ساخته می‌شود؛ در سل میلیاری/منتشر و در نقص ایمنی شدید (مثل HIV پیشرفته) پاسخ PPD ممکن است منفی باشد (آنرژی) زیرا ایمنی سلولی تضعیف شده است.\nرد سایر گزینه‌ها:\nالف) «M. tuberculosis کشته‌شده — سل کلیوی» — BCG از M. tuberculosis کشته‌شده نیست و سل کلیوی مختص این انرژی نیست.\nج) «مشتق خالص پروتئینی — سل ریوی» — مشتق خالص پروتئینی (PPD) آنتی‌ژن تست است، نه واکسن؛ سل ریوی هم معمولاً PPD مثبت دارد.\nد) «مایکولیک اسید دیواره — سل جلدی» — اسید مایکولیک جزء دیواره است و واکسن نیست؛ سل جلدی هم بیان‌گر انرژی نیست.",
-    "rationaleEn": "BCG is live attenuated M. bovis; PPD may be negative (anergy) in miliary TB and immunosuppression."
-  },
-  {
-    "id": "m18-op-3",
-    "source": "olumpaye",
-    "sectionId": "ch18-s15",
-    "stemFa": "کدام دارو از سنتز اسید مایکولیک جلوگیری می‌کند، کدام دارو خط اول نیست، و تعریف MDR-TB (که معمولاً با جهش ایجاد می‌شود) چیست؟ (پزشکی و دندانپزشکی شهریور ۹۵، ۹۷، خرداد ۱۴۰۰ – کشوری، تهران، مشهد، زنجان، اهواز)",
-    "stemEn": "Which drug inhibits mycolic acid synthesis, which is NOT first-line, and what defines MDR-TB?",
-    "options": [
-      {
-        "fa": "ریفامپین — اتامبوتول — مقاومت به استرپتومایسین",
-        "en": "Rifampin; ethambutol; streptomycin resistance"
-      },
-      {
-        "fa": "ایزونیازید (INH) — اتیونامید (خط اول نیست) — مقاومت همزمان به ایزونیازید و ریفامپین",
-        "en": "Isoniazid (INH); ethionamide (not 1st-line); resistance to both INH and rifampin"
-      },
-      {
-        "fa": "پیرازینامید — ریفامپین — مقاومت به کینولون‌ها",
-        "en": "Pyrazinamide; rifampin; fluoroquinolone resistance"
-      },
-      {
-        "fa": "اتامبوتول — ایزونیازید — مقاومت به همه داروها",
-        "en": "Ethambutol; INH; pan-resistance"
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «ایزونیازید (INH) — اتیونامید (خط اول نیست) — مقاومت همزمان به ایزونیازید و ریفامپین»\nتحلیل علمی: ایزونیازید با مهار KatG-dependent و InhA از سنتز اسید مایکولیک جلوگیری می‌کند؛ اتیونامید داروی خط دوم است و MDR-TB یعنی مقاومت هم‌زمان به ایزونیازید و ریفامپین.\nرد سایر گزینه‌ها:\nالف) «ریفامپین — اتامبوتول — مقاومت به استرپتومایسین» — ریفامپین RNA پلیمراز را مهار می‌کند نه سنتز مایکولیک؛ اتامبوتول خط اول است و تعریف MDR فقط استرپتومایسین نیست.\nج) «پیرازینامید — ریفامپین — مقاومت به کینولون‌ها» — پیرازینامید در pH اسیدی و محیط ماکروفاژ عمل می‌کند، نه با مهار سنتز مایکولیک؛ تعریف MDR مقاومت به کینولون نیست.\nد) «اتامبوتول — ایزونیازید — مقاومت به همه داروها» — اتامبوتول خط اول است، ایزونیازید سنتز مایکولیک را مهار می‌کند نه تعریف MDR، و MDR مقاومت به «همه داروها» نیست.",
-    "rationaleEn": "INH inhibits mycolic acid synthesis; ethionamide is second-line; MDR is resistance to INH plus rifampin."
-  },
-  {
-    "id": "m18-op-4",
-    "source": "olumpaye",
-    "sectionId": "ch18-s25",
-    "stemFa": "کدام گزینه درباره Mycobacterium leprae و بیماری جذام صحیح است؟ (دندانپزشکی شهریور ۹۵، اسفند ۹۶، ۹۷، شهریور ۹۸ و دی ۹۹ – کشوری، اصفهان، اهواز، تبریز، شیراز)",
-    "stemEn": "Which statement about M. leprae and leprosy is TRUE?",
-    "options": [
-      {
-        "fa": "در محیط‌های کشت باکتریایی معمولی به کندی رشد می‌کند",
-        "en": "Grows slowly on standard agar"
-      },
-      {
-        "fa": "در فرم لپروماتوز تست لپرومین مثبت و تعداد باسیل اندک است",
-        "en": "Lepromatous leprosy has (+) lepromin & few bacilli"
-      },
-      {
-        "fa": "در محیط‌های کشت باکتریایی غیرزنده رشد نمی‌کند (فقط در پاشنه پای موش و آرمادیلو)؛ در فرم توبرکلوئید ایمنی سلولی قوی، تست لپرومین مثبت و تعداد باسیل کم است؛ درمان با داپسون (+ ریفامپین) انجام می‌شود",
-        "en": "Cannot grow on cell-free media (grows in mouse footpad/armadillo); tuberculoid form has strong CMI, (+) lepromin, & few bacilli; treated with dapsone (+ rifampin)"
-      },
-      {
-        "fa": "تست سرولوژی روش قطعی تشخیص جذام است",
-        "en": "Serology is diagnostic"
-      }
-    ],
-    "correctIndex": 2,
-    "rationaleFa": "گزینه صحیح: ج — «در محیط‌های کشت باکتریایی غیرزنده رشد نمی‌کند (فقط در پاشنه پای موش و آرمادیلو)؛ در فرم توبرکلوئید ایمنی سلولی قوی، تست لپرومین مثبت و تعداد باسیل کم است؛ درمان با داپسون (+ ریفامپین) انجام می‌شود»\nتحلیل علمی: M. leprae در محیط مصنوعی کشت نمی‌شود و فقط در موش (پاشنه پا) و آرمادیلو تکثیر می‌شود؛ در فرم توبرکلوئید ایمنی سلولی قوی است و در فرم لپروماتوز ایمنی ضعیف و بار باسیل بالاست.\nرد سایر گزینه‌ها:\nالف) «در محیط‌های کشت باکتریایی معمولی به کندی رشد می‌کند» — M. leprae روی محیط کشت باکتریایی معمولی رشد نمی‌کند، پس این گزاره غلط است.\nب) «در فرم لپروماتوز تست لپرومین مثبت و تعداد باسیل اندک است» — در لپروماتوز تست لپرومین منفی و تعداد باسیل زیاد است، برعکس این گزاره.\nد) «تست سرولوژی روش قطعی تشخیص جذام است» — تشخیص جذام بر اساس اسمیر اسیدفست، هیستوپاتولوژی و PCR است و سرولوژی قطعی نیست.",
-    "rationaleEn": "M. leprae is unculturable; TT has strong cellular immunity, LL has weak immunity and high bacillary load."
-  },
-  {
-    "id": "m18-op-5",
-    "source": "olumpaye",
-    "sectionId": "ch18-s25",
-    "stemFa": "کدام گزینه درباره مایکوباکتریوم‌ها و اسید مایکولیک صحیح است؟ (علوم پایه)",
-    "stemEn": "Which option about mycobacteria and mycolic acid is correct? (Basic Sciences)",
-    "options": [
-      {
-        "fa": "ایزونیازید (INH) از سنتز اسید مایکولیک جلوگیری می‌کند؛ سویه‌های شدیداً مقاوم (MDR) دارای مقاومت دارویی گسترده‌اند؛ و اسید مایکولیک در دیواره Mycobacterium، Nocardia و Corynebacterium یافت می‌شود اما در دیواره Actinomyces israelii وجود ندارد",
-        "en": "Isoniazid (INH) inhibits mycolic acid synthesis; XDR strains have extensive drug resistance; and mycolic acid is found in the wall of Mycobacterium, Nocardia and Corynebacterium but is absent from the wall of Actinomyces israelii"
-      },
-      {
-        "fa": "تست جلدی توبرکولین مثبت همیشه نشانه عفونت فعال سل است",
-        "en": "A positive tuberculin skin test is always a sign of active tuberculosis infection"
-      },
-      {
-        "fa": "درمان تک‌دارویی در سل متداول است",
-        "en": "Single-drug therapy is common in tuberculosis"
-      },
-      {
-        "fa": "ریفامپین مهارکننده سنتز اسید مایکولیک است",
-        "en": "Rifampin is an inhibitor of mycolic acid synthesis"
-      }
-    ],
-    "correctIndex": 0,
-    "rationaleFa": "گزینه صحیح: الف — «ایزونیازید (INH) از سنتز اسید مایکولیک جلوگیری می‌کند؛ سویه‌های شدیداً مقاوم (MDR) دارای مقاومت دارویی گسترده‌اند؛ و اسید مایکولیک در دیواره Mycobacterium، Nocardia و Corynebacterium یافت می‌شود اما در دیواره Actinomyces israelii وجود ندارد»\nتحلیل علمی: ایزونیازید سنتز اسید مایکولیک را مهار می‌کند، سویه‌های شدیداً مقاوم (MDR) مقاومت گسترده دارند و اسیدهای مایکولیک عامل اسیدفست بودن‌اند؛ PPD مثبت به‌تنهایی بیماری فعال را ثابت نمی‌کند.\nرد سایر گزینه‌ها:\nب) «تست جلدی توبرکولین مثبت همیشه نشانه عفونت فعال سل است» — PPD در عفونت نهفته، BCG و NTM هم مثبت می‌شود و نشانهٔ قطعی بیماری فعال نیست.\nج) «درمان تک‌دارویی در سل متداول است» — سل فعال با چند دارو درمان می‌شود و تک‌دارویی مقاومت را می‌پروراند.\nد) «ریفامپین مهارکننده سنتز اسید مایکولیک است» — ریفامپین RNA پلیمراز را مهار می‌کند، نه سنتز مایکولیک.",
-    "rationaleEn": "INH blocks mycolic acid synthesis; XDR implies extensive resistance; mycolic acids cause acid-fastness."
-  },
-  {
-    "id": "m18-mb-6",
-    "source": "olumpaye",
-    "sectionId": "ch18-s25",
-    "stemFa": "کدام‌یک از آنتی‌بیوتیک های زیر یک آنالوگ رقابتی است؟ (علوم پایه دندانپزشکی اسفند ۹۹ - کشوری)",
-    "stemEn": "Which of the following antibiotics is a competitive analog? (Basic Dental Sciences, Esfand 99 - National)",
-    "options": [
-      {
-        "fa": "سفیکسیم",
-        "en": "Cefixime"
-      },
-      {
-        "fa": "ایزونیازید",
-        "en": "Isoniazid"
-      },
-      {
-        "fa": "ونکومایسین",
-        "en": "Vancomycin"
-      },
-      {
-        "fa": "لین زوالید",
-        "en": "Linezolid"
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «ایزونیازید»\nتحلیل علمی: ایزونیازید آنالوگ ساختاری نیاسین/پیریدوکسین است و به‌عنوان آنتاگونیست رقابتی در مسیر سنتز اسید مایکولیک عمل می‌کند.\nرد سایر گزینه‌ها:\nالف) «سفیکسیم» — سفیکسیم یک سفالوسپورین بتالاکتام است که به PBPها متصل می‌شود، نه آنالوگ رقابتی متابولیک.\nج) «ونکومایسین» — ونکومایسین با اتصال به پیش‌ساز پپتیدوگلیکان (D-Ala-D-Ala) عمل می‌کند و آنالوگ رقابتی متابولیت نیست.\nد) «لین زوالید» — لینزولید به rRNA 23S متصل و سنتز پروتئین را مهار می‌کند.",
-    "rationaleEn": "Isoniazid is a competitive analog along the mycolic acid pathway."
-  },
-  {
-    "id": "m18-mb-7",
-    "source": "olumpaye",
-    "sectionId": "ch18-s25",
-    "stemFa": "کدام‌یک از آنتی‌بیوتیک های ضد توبرکل وزی زیر از سنتز مایکولیک اسید جلوگیری می‌کند؟ (علوم پایه دندانپزشکی خرداد۱۴۰۰ - میان دوره کشوری)",
-    "stemEn": "Which of the following antituberculosis antibiotics inhibits mycolic acid synthesis? (Basic Dental Sciences, Khordad 1400 - National midterm)",
-    "options": [
-      {
-        "fa": "Isoniazid",
-        "en": "Isoniazid"
-      },
-      {
-        "fa": "Streptomycin",
-        "en": "Streptomycin"
-      },
-      {
-        "fa": "Rifampin",
-        "en": "Rifampin"
-      },
-      {
-        "fa": "Ethambutol",
-        "en": "Ethambutol"
-      }
-    ],
-    "correctIndex": 0,
-    "rationaleFa": "گزینه صحیح: الف — «Isoniazid»\nتحلیل علمی: ایزونیازید (INH) با مهار InhA و KatG از سنتز اسید مایکولیک جلوگیری می‌کند.\nرد سایر گزینه‌ها:\nب) «Streptomycin» — استرپتومایسین به rRNA 30S متصل و ترجمه را مهار می‌کند.\nج) «Rifampin» — ریفامپین RNA پلیمراز وابسته به DNA را مهار می‌کند.\nد) «Ethambutol» — اتامبوتول سنتز آرابینوگالاکتان را مهار می‌کند.",
-    "rationaleEn": "Isoniazid inhibits mycolic acid synthesis."
-  },
-  {
-    "id": "m18-mb-8",
-    "source": "olumpaye",
-    "sectionId": "ch18-s25",
-    "stemFa": "کدام‌یک از آنتی‌بیوتیک های زیر در pH پایین بر علیه مایکوباکتریوم توبرکلوزیس موثر واقع می‌شود؟ (علوم پایه پزشکی خرداد۱۴۰۰ - میان دوره کشوری)",
-    "stemEn": "Which of the following antibiotics is effective against Mycobacterium tuberculosis at low pH? (Basic Medical Sciences, Khordad 1400 - National midterm)",
-    "options": [
-      {
-        "fa": "اتیونامید",
-        "en": "Ethionamide"
-      },
-      {
-        "fa": "اتامبوتول",
-        "en": "Ethambutol"
-      },
-      {
-        "fa": "ایزونیازید",
-        "en": "Isoniazid"
-      },
-      {
-        "fa": "پیرازین آمید",
-        "en": "Pyrazinamide"
-      }
-    ],
-    "correctIndex": 3,
-    "rationaleFa": "گزینه صحیح: د — «پیرازین آمید»\nتحلیل علمی: پیرازینامید در محیط اسیدی (pH پایین داخل ماکروفاژ و کانون‌های التهابی) فعال شده و علیه باسیل‌های خفته مؤثر است.\nرد سایر گزینه‌ها:\nالف) «اتیونامید» — اتیونامید داروی خط دوم است و در pH پایین ویژگی شاخص پیرازینامید را ندارد.\nب) «اتامبوتول» — اتامبوتول در pH فیزیولوژیک اثر می‌کند، نه به‌ویژه pH پایین.\nج) «ایزونیازید» — ایزونیازید بیشتر در pH خنثی و علیه باسیل‌های در حال تکثیر فعال است.",
-    "rationaleEn": "Pyrazinamide is uniquely active at acidic pH."
-  },
-  {
-    "id": "m18-mb-9",
-    "source": "olumpaye",
-    "sectionId": "ch18-s1",
-    "stemFa": "مایکو باکتریوم از نظر تاکسونومی به کدام‌یک از جنس های زیر نزدیک است؟ (علوم پایه دندانپزشکی دی۹۹ -میان دوره کشوری)",
-    "stemEn": "Taxonomically, Mycobacterium is closest to which of the following genera? (Basic Dental Sciences, Dey 99 - National midterm)",
-    "options": [
-      {
-        "fa": "Helicobacter",
-        "en": "Helicobacter"
-      },
-      {
-        "fa": "Treponema",
-        "en": "Treponema"
-      },
-      {
-        "fa": "Nocardia",
-        "en": "Nocardia"
-      },
-      {
-        "fa": "Mycoplasma",
-        "en": "Mycoplasma"
-      }
-    ],
-    "correctIndex": 2,
-    "rationaleFa": "گزینه صحیح: ج — «Nocardia»\nتحلیل علمی: مایکوباکتریوم و نوکاردیا هر دو اکتینومایست‌های هوازی رشته‌ای با دیوارهٔ غنی از لیپید و اسیدفست نسبی‌اند و در تاکسونومی نزدیک‌اند.\nرد سایر گزینه‌ها:\nالف) «Helicobacter» — هلیکوباکتر باسیل گرم‌منفی خمیده و میکروآئروفیل گوارشی است.\nب) «Treponema» — ترپونما اسپیروکت غیرقابل کشت با ژنوم کوچک است.\nد) «Mycoplasma» — مایکوپلاسما فاقد دیواره و گرم‌معذب است.",
-    "rationaleEn": "Mycobacterium is taxonomically closest to Nocardia."
-  },
-  {
-    "id": "m18-mb-10",
-    "source": "olumpaye",
-    "sectionId": "ch18-s14",
-    "stemFa": "کدام‌یک از موارد زیر، در مورد تست پوستی توبرکولین صحیح است؟ (پزشکی شهریور ۹۵ -)مشترک کشوری",
-    "stemEn": "Which of the following is correct about the tuberculin skin test? (Medicine, Shahrivar 95 - National joint)",
-    "options": [
-      {
-        "fa": "مثبت شدن آن، نش انگر قطعی عفونت نهفته نیست.",
-        "en": "Its becoming positive is not a definitive indicator of latent infection."
-      },
-      {
-        "fa": "در صورت عفونت سل فعال، این تست قطعاً مثبت می‌شود.",
-        "en": "In the case of active tuberculosis infection, this test definitely becomes positive."
-      },
-      {
-        "fa": "بلافاصله پس از عفونی شدن با عامل بیماری سل، این تست مثبت می‌شود.",
-        "en": "Immediately after becoming infected with the tuberculosis agent, this test becomes positive."
-      },
-      {
-        "fa": "واکنش بیماران ایدز نسبت به تست پوستی توبرکولین، قوی تر است.",
-        "en": "The reaction of AIDS patients to the tuberculin skin test is stronger."
-      }
-    ],
-    "correctIndex": 0,
-    "rationaleFa": "گزینه صحیح: الف — «مثبت شدن آن، نش انگر قطعی عفونت نهفته نیست.»\nتحلیل علمی: PPD مثبت فقط نشانهٔ حساسیت ایمنی به آنتی‌ژن‌های مایکوباکتریایی است و عفونت نهفته، NTM یا BCG هم آن را مثبت می‌کنند؛ بنابراین مثبت شدن آن عفونت نهفته را قطعی نمی‌کند.\nرد سایر گزینه‌ها:\nب) «در صورت عفونت سل فعال، این تست قطعاً مثبت می‌شود.» — در بیماری فعالImmunocompromised یا میلیاری، تست ممکن است منفی بماند و قطعاً مثبت نیست.\nج) «بلافاصله پس از عفونی شدن با عامل بیماری سل، این تست مثبت می‌شود.» — تبدیل تست چند هفته پس از عفونت رخ می‌دهد، نه فوراً.\nد) «واکنش بیماران ایدز نسبت به تست پوستی توبرکولین، قوی تر است.» — در مبتلایان HIV پاسخ ضعیف‌تر یا منفی است، نه قوی‌تر.",
-    "rationaleEn": "A positive PPD does not prove latent infection; it reflects mycobacterial sensitization."
-  },
-  {
-    "id": "m18-mb-11",
-    "source": "olumpaye",
-    "sectionId": "ch18-s25",
-    "stemFa": "محیط کشت اختصاصی جهت کشت مایکوباکتریوم توبرکلوزیس کدام است؟ (دندانپزشکی اسفند۹۷ - مشترک کشوری)",
-    "stemEn": "What is the specific culture medium for culturing Mycobacterium tuberculosis? (Dentistry, Esfand 97 - National joint)",
-    "options": [
-      {
-        "fa": "لوونشتین جانسون",
-        "en": "Löwenstein-Jensen"
-      },
-      {
-        "fa": "ائوزین متیلنبلو",
-        "en": "Eosin methylene blue"
-      },
-      {
-        "fa": "بورده ژانکو",
-        "en": "Bordet-Gengou"
-      },
-      {
-        "fa": "تینسدال",
-        "en": "Tinsdale"
-      }
-    ],
-    "correctIndex": 0,
-    "rationaleFa": "گزینه صحیح: الف — «لوونشتین جانسون»\nتحلیل علمی: لوونشتاین–ینسن محیط تخم‌مرغ‌محور سبز مالات است که مایکوباکتریوم‌ها را از سایر باکتری‌ها جدا می‌کند و استاندارد سنتی کشت سل است.\nرد سایر گزینه‌ها:\nب) «ائوزین متیلنبلو» — ائوزین متیلن‌بلو (EMB) محیط انتخابی گرم‌منفی‌ها (کلبسیلا و...) است.\nج) «بورده ژانکو» — بورد-ژانگو محیط کشت بوردتلا است.\nد) «تینسدال» — تینسدال لیزات خون است، نه محیط کشت اختصاصی осل.",
-    "rationaleEn": "Lowenstein-Jensen is the classic mycobacterial medium."
-  },
-  {
-    "id": "m18-mb-12",
-    "source": "olumpaye",
-    "sectionId": "ch18-s14",
-    "stemFa": "کدام‌یک از موارد زیر در ارتباط با تستPPD غلط است؟(پزشکی اسفند۹۷ - قطب آزاد)",
-    "stemEn": "Which of the following is incorrect regarding the PPD test? (Medicine, Esfand 97 - Azad region)",
-    "options": [
-      {
-        "fa": "برای انجام تست، آنتی‌ژن PPD به صورت داخل جلدی در پوست ساعد دست تزریق می‌شود.",
-        "en": "To perform the test, the PPD antigen is injected intradermally into the skin of the forearm."
-      },
-      {
-        "fa": "تزریق آنتی‌ژن در اعماق پوست موجب واکنش مثبت کاذب می‌شود.",
-        "en": "Injection of the antigen deep into the skin causes a false-positive reaction."
-      },
-      {
-        "fa": "وجود اندوراسیون بالاتر از۱۵ میلی متر، مثبت در نظر گرفته می‌شود.",
-        "en": "An induration greater than 15 mm is considered positive."
-      },
-      {
-        "fa": "بعد از تزریق واکسن BCG، تست PPD مثبت می‌شود.",
-        "en": "After BCG vaccination, the PPD test becomes positive."
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «تزریق آنتی‌ژن در اعماق پوست موجب واکنش مثبت کاذب می‌شود.»\nتحلیل علمی: تزریق PPD باید داخل‌جلدی (intradermal) انجام شود؛ تزریق عمقی‌تر باعث واکنش غیرقابل تفسیر یا منفی کاذب می‌شود، نه مثبت کاذب. سایر گزاره‌ها درست‌اند.\nرد سایر گزینه‌ها:\nالف) «برای انجام تست، آنتی‌ژن PPD به صورت داخل جلدی در پوست ساعد دست تزریق می‌شود.» — تزریق داخل‌جلدی در سطح قدامی ساعد درست است.\nج) «وجود اندوراسیون بالاتر از۱۵ میلی متر، مثبت در نظر گرفته می‌شود.» — اندوراسیون بیش از ۱۵ میلی‌متر در افراد سالم بدون ریسک مثبت تلقی می‌شود (آستانه‌ها بر حسب ریسک ۵/۱۰/۱۵ است).\nد) «بعد از تزریق واکسن BCG، تست PPD مثبت می‌شود.» — BCG می‌تواند PPD را مثبت کند و این گزاره درست است.",
-    "rationaleEn": "PPD must be given intradermally; deep injection does not cause a false-positive reaction."
-  },
-  {
-    "id": "m18-mb-13",
-    "source": "olumpaye",
-    "sectionId": "ch18-s5",
-    "stemFa": "در کلینیک های دندانپزشکی، کدام‌یک از باکتری‌های زیر در انتقال عفونت بیش ترین اهمیت را دا رد؟ (دندانپزشکی اسفند۹۷ - قطب شمال)",
-    "stemEn": "In dental clinics, which of the following bacteria is most important in the transmission of infection? (Dentistry, Esfand 97 - Northern region)",
-    "options": [
-      {
-        "fa": "لژیونلا پنوموفیلا",
-        "en": "Legionella pneumophila"
-      },
-      {
-        "fa": "بروسلا ملی تنسیس",
-        "en": "Brucella melitensis"
-      },
-      {
-        "fa": "لیستریا مونوسیتوژنز",
-        "en": "Listeria monocytogenes"
-      },
-      {
-        "fa": "مایکوباکتریوم توبرکلوزیس",
-        "en": "Mycobacterium tuberculosis"
-      }
-    ],
-    "correctIndex": 3,
-    "rationaleFa": "گزینه صحیح: د — «مایکوباکتریوم توبرکلوزیس»\nتحلیل علمی: در محیط دندانپزشکی، مایکوباکتریوم توبرکلوزیس با قطرک‌های تنفسی بیمار قابل انتقال است و مهم‌ترین خطر عفونی برای کارکنان و بیماران محسوب می‌شود.\nرد سایر گزینه‌ها:\nالف) «لژیونلا پنوموفیلا» — لژیونلا از آئروسل آب است و انتقال انسان‌به‌انسان در دندانپزشکی کلاسیک مطرح نیست.\nب) «بروسلا ملی تنسیس» — بروسلا به‌دلیل تماس شغلی کشاورزی/لبنیات شیوع دارد، نه انتقال روتین در کلینیک دندان.\nج) «لیستریا مونوسیتوژنز» — لیستریا غذازاد است و کمتر از سل انتقال تنفسی محیطی دارد.",
-    "rationaleEn": "M. tuberculosis is the major transmissible airborne pathogen in dental settings."
-  },
-  {
-    "id": "m18-mb-14",
-    "source": "olumpaye",
-    "sectionId": "ch18-s25",
-    "stemFa": "،اگر در کشت خون بیمار مبتلا به سندرم ایدز، باسیل اسید فست شناسایی شود محتمل ترین گزینه کدام باکتری است؟ (دندانپزشکی شهریور۹۸ - قطب تبریز)",
-    "stemEn": "If an acid-fast bacillus is identified in the blood culture of a patient with AIDS, which bacterium is the most likely option? (Dentistry, Shahrivar 98 - Tabriz region)",
-    "options": [
-      {
-        "fa": "اکتینوم ایسین اسرائیلی",
-        "en": "Actinomyces israelii"
-      },
-      {
-        "fa": "باسیلوس آنتراسیس",
-        "en": "Bacillus anthracis"
-      },
-      {
-        "fa": "لیستریا منوسایتوژنز",
-        "en": "Listeria monocytogenes"
-      },
-      {
-        "fa": "مایکوباکتریوم آویوم کمپلکس",
-        "en": "Mycobacterium avium complex"
-      }
-    ],
-    "correctIndex": 3,
-    "rationaleFa": "گزینه صحیح: د — «مایکوباکتریوم آویوم کمپلکس»\nتحلیل علمی: در بیمار مبتلا به AIDS با کشت خون اسیدفست مثبت، مایکوباکتریوم آویوم کمپلکس (MAC) شایع‌ترین علت بیماری منتشر است.\nرد سایر گزینه‌ها:\nالف) «اکتینوم ایسین اسرائیلی» — اکتینومایسس اسیدفست ضعیف/منفی و عامل آبسه موضعی است، نه باسیلیمی منتشر در AIDS.\nب) «باسیلوس آنتراسیس» — باسیلوس آنتراسیس اسپوردار و غیراسیدفست است (زیل–نلسون منفی).\nج) «لیستریا منوسایتوژنز» — لیستریا باسیل گرم‌مثبت و اسیدفست منفی است.",
-    "rationaleEn": "MAC is the most likely acid-fast blood isolate in advanced AIDS."
-  },
-  {
-    "id": "m18-mb-15",
-    "source": "olumpaye",
-    "sectionId": "ch18-s4",
-    "stemFa": "زمان تولیدمثل (Generation time) کدام‌یک از باکتری‌های زیر طولانی‌تر است؟ (علوم پایه دندانپزشکی اسفند۹۹ - کشوری)",
-    "stemEn": "The generation time of which of the following bacteria is the longest? (Basic Dental Sciences, Esfand 99 - National)",
-    "options": [
-      {
-        "fa": "مایکوباکتریوم توبرکلوزیس",
-        "en": "Mycobacterium tuberculosis"
-      },
-      {
-        "fa": "کلبسیلا پنومونیه",
-        "en": "Klebsiella pneumoniae"
-      },
-      {
-        "fa": "فرانسیسلا تولارنسیس",
-        "en": "Francisella tularensis"
-      },
-      {
-        "fa": "نیسریا مننژیتیدیس",
-        "en": "Neisseria meningitidis"
-      }
-    ],
-    "correctIndex": 0,
-    "rationaleFa": "گزینه صحیح: الف — «مایکوباکتریوم توبرکلوزیس»\nتحلیل علمی: زمان تولید نسل مایکوباکتریوم توبرکلوزیس حدود ۱۵ تا ۲۰ ساعت است که بسیار طولانی‌تر از کلبسیلا، فرانسیسلا و نایسریا (دقیقه تا چند ساعت) است.\nرد سایر گزینه‌ها:\nب) «کلبسیلا پنومونیه» — کلبسیلا در حد ۲۰ تا ۳۰ دقیقه تکثیر می‌شود.\nج) «فرانسیسلا تولارنسیس» — فرانسیسلا حدود ۲ تا ۴ ساعت زمان نسل دارد.\nد) «نیسریا مننژیتیدیس» — نایسریا حدود ۴۰ تا ۶۰ دقیقه تکثیر می‌شود.",
-    "rationaleEn": "M. tuberculosis has the longest generation time (~15-20 h)."
-  },
-  {
-    "id": "m18-mb-16",
-    "source": "olumpaye",
-    "sectionId": "ch18-s16",
-    "stemFa": "واکسن BCG از سویه‌های کدام مایکوباکتریوم تهیه می‌شود؟ (علوم پایه پزشکی اسفند ۹۹ - کشوری)",
-    "stemEn": "BCG vaccine is prepared from strains of which Mycobacterium? (Basic Medical Sciences, Esfand 99 - National)",
-    "options": [
-      {
-        "fa": "توبرکولوزیس",
-        "en": "Mycobacterium tuberculosis"
-      },
-      {
-        "fa": "پاراتوبرکولوزیس",
-        "en": "Mycobacterium paratuberculosis"
-      },
-      {
-        "fa": "آویوم",
-        "en": "Mycobacterium avium"
-      },
-      {
-        "fa": "بوویس",
-        "en": "Mycobacterium bovis"
-      }
-    ],
-    "correctIndex": 3,
-    "rationaleFa": "گزینه صحیح: د — «بوویس»\nتحلیل علمی: BCG از سویهٔ ضعیف‌شدهٔ M. bovis (پس از پاساژ طولانی) تهیه می‌شود.\nرد سایر گزینه‌ها:\nالف) «توبرکولوزیس» — M. tuberculosis خود عامل بیماری است و واکسن زندهٔ ضعیف‌شده از آن ساخته نمی‌شود.\nب) «پاراتوبرکولوزیس» — M. paratuberculosis عامل بیماری یوهن در دام است و واکسن BCG نیست.\nج) «آویوم» — M. avium از NTMهاست و واکسن BCG نیست.",
-    "rationaleEn": "BCG derives from attenuated M. bovis."
-  },
-  {
-    "id": "m18-mb-17",
-    "source": "olumpaye",
-    "sectionId": "ch18-s15",
-    "stemFa": "میکروب سل از بدن بیماری جدا شده است. آزمایشات حساسیت میکروب به داروهای ضد سل انجام گرفته است. کارشناس آزمایشگاه گزارش نتیجه را به پزشک معالج این گونه نوشته است: MDR TB نمونه میکروب جدا شده به کدام‌یک از داروهای زیر حتماً مقاوم می‌باشد؟ (علوم پایه پزشکی اسفند۹۹ - کشوری)",
-    "stemEn": "The tuberculosis microbe has been isolated from a patient's body. Drug susceptibility tests of the microbe to anti-tuberculosis drugs have been performed. The laboratory ePCR wrote the result report to the attending physician as follows: MDR TB. The isolated microbe is definitely resistant to which of the following drugs? (Basic Medical Sciences, Esfand 99 - National)",
-    "options": [
-      {
-        "fa": "Ethionamid",
-        "en": "Ethionamid"
-      },
-      {
-        "fa": "Levofloxacin",
-        "en": "Levofloxacin"
-      },
-      {
-        "fa": "Amikacin",
-        "en": "Amikacin"
-      },
-      {
-        "fa": "Rifampicin",
-        "en": "Rifampicin"
-      }
-    ],
-    "correctIndex": 3,
-    "rationaleFa": "گزینه صحیح: د — «Rifampicin»\nتحلیل علمی: تعریف MDR-TB مقاومت هم‌زمان به حداقل ایزونیازید و ریفامپین است؛ در فهرست گزینه‌ها ریفامپیسین داروی کلیدی تعیین‌کننده این تعریف است.\nرد سایر گزینه‌ها:\nالف) «Ethionamid» — اتیونامید داروی خط دوم است و مقاومت به آن تعریف MDR را نمی‌سازد.\nب) «Levofloxacin» — لووفلوکساسین از فلوروکینولون‌های خط دوم درمان سل است و مقاومت به آن تعریف MDR را نمی‌سازد.\nج) «Amikacin» — آمیکاسین نیز از داروهای خط دوم است و مقاومت به آن MDR را تعریف نمی‌کند.",
-    "rationaleEn": "MDR-TB is defined by resistance to at least isoniazid and rifampin."
-  },
-  {
-    "id": "m18-mb-18",
-    "source": "olumpaye",
-    "sectionId": "ch18-s2",
-    "stemFa": "اسید فست بودن مایکوباکتریوم ها بدلیل وجود کدام ساختار باکتری است؟ (علوم پایه دندانپزشکی خرداد۱۴۰۰ - میان دوره کشوری)",
-    "stemEn": "The acid-fastness of mycobacteria is due to the presence of which bacterial structure? (Basic Dental Sciences, Khordad 1400 - National midterm)",
-    "options": [
-      {
-        "fa": "پپتیدوگلیکان",
-        "en": "Peptidoglycan"
-      },
-      {
-        "fa": "مشتق خالص پروتئینی",
-        "en": "Pure protein derivative"
-      },
-      {
-        "fa": "اسید های مایکولیک",
-        "en": "Mycolic acids"
-      },
-      {
-        "fa": "کپسول ضخیم",
-        "en": "Thick capsule"
-      }
-    ],
-    "correctIndex": 2,
-    "rationaleFa": "گزینه صحیح: ج — «اسید های مایکولیک»\nتحلیل علمی: اسیدفست بودن به‌دلیل اسیدهای مایکولیک بلند و شاخه‌دار دیواره است که رنگ کاربول‌فوشین را در حضور اسید-الکل نگه می‌دارند.\nرد سایر گزینه‌ها:\nالف) «پپتیدوگلیکان» — پپتیدوگلیکان در همه باکتری‌های دیواره‌دار هست و عامل اسیدفست نیست.\nب) «مشتق خالص پروتئینی» — مشتق خالص پروتئینی (PPD) آنتی‌ژن تست است، نه ساختار دیواره.\nد) «کپسول ضخیم» — کپسول ضخیم در مقاومت به خشکی و فاگوسیتوز نقش دارد اما اسیدفست‌بودن از مایکولیک است.",
-    "rationaleEn": "Mycolic acids confer acid-fastness."
-  },
-  {
-    "id": "m18-mb-19",
-    "source": "olumpaye",
-    "sectionId": "ch18-s14",
-    "stemFa": "اگر بعد از۴۸ ساعت، سفتی یا آندوراسیون زیر جلدی تست PPD بیشتر از۱۰ میلی متر باشد، تفسیر شما از نتیجه آزمایش چیست؟ (علوم پایه دندانپزشکی دی۹۹ -میان دوره کشوری)",
-    "stemEn": "If after 48 hours the subcutaneous induration of the PPD test is more than 10 mm, what is your interpretation of the test result? (Basic Dental Sciences, Dey 99 - National midterm)",
-    "options": [
-      {
-        "fa": "واکنش آلرژیک",
-        "en": "Allergic reaction"
-      },
-      {
-        "fa": "مشکوک",
-        "en": "Suspicious"
-      },
-      {
-        "fa": "منفی",
-        "en": "Negative"
-      },
-      {
-        "fa": "مثبت",
-        "en": "Positive"
-      }
-    ],
-    "correctIndex": 3,
-    "rationaleFa": "گزینه صحیح: د — «مثبت»\nتحلیل علمی: در افراد با ریسک پایین، اندوراسیون ۱۰ میلی‌متر یا بیشتر پس از ۴۸ تا ۷۲ ساعت مثبت تلقی می‌شود (آستانه ۵/۱۰/۱۵ بر حسب ریسک).\nرد سایر گزینه‌ها:\nالف) «واکنش آلرژیک» — واکنش آلرژیک آنافیلاکتیک نیست و رد تشخیصی PPD محسوب نمی‌شود.\nب) «مشکوک» — «مشکوک» در تفسیر استاندارد PPD مطرح نیست؛ آستانه‌های تعیین‌شده وجود دارد.\nج) «منفی» — ۱۰ میلی‌متر ≥ آستانه در گروه‌های کم‌خطر است و منفی نیست.",
-    "rationaleEn": "Induration ≥10 mm in a low-risk person is a positive PPD."
-  },
-  {
-    "id": "m18-mb-20",
-    "source": "olumpaye",
-    "sectionId": "ch18-s3",
-    "stemFa": "برای مشاهده میکروسکوپی مایکوباکتریوم توبرکلوزیس کدام تکنیک رنگ آمیزی استفاده نمی‌شود؟ (علوم پایه پزشکی اسفند۱۴۰۰ - کشوری)",
-    "stemEn": "Which staining technique is NOT used for microscopic observation of Mycobacterium tuberculosis? (Basic Medical Sciences, Esfand 1400 - National)",
-    "options": [
-      {
-        "fa": "Ziehl-Neelsen",
-        "en": "Ziehl-Neelsen"
-      },
-      {
-        "fa": "Kinyoun",
-        "en": "Kinyoun"
-      },
-      {
-        "fa": "Fluorecsence",
-        "en": "Fluorecsence"
-      },
-      {
-        "fa": "Fontana",
-        "en": "Fontana"
-      }
-    ],
-    "correctIndex": 3,
-    "rationaleFa": "گزینه صحیح: د — «Fontana»\nتحلیل علمی: فونتانا رنگ‌آمیزی نقره برای اسپیروکت‌ها و برخی ساختارهای دیگر است و برای مایکوباکتریوم استفاده نمی‌شود؛ زیل–نلسون، کینیون و فلورسنت (اورامین) روش‌های استانداردند.\nرد سایر گزینه‌ها:\nالف) «Ziehl-Neelsen» — زیل–نلسون رنگ‌آمیزی استاندارد اسیدفست است.\nب) «Kinyoun» — کینیون نسخهٔ سرد اسیدفست است.\nج) «Fluorecsence» — اورامین فلورسنت برای اسکرین نمونه‌های پرحجم کاربرد دارد.",
-    "rationaleEn": "Fontana silver stain is for spirochetes, not mycobacteria."
-  },
-  {
-    "id": "m18-mb-21",
-    "source": "olumpaye",
-    "sectionId": "ch18-s4",
-    "stemFa": "تمام موارد ذکر شده از خصوصیات باسیل جذام است به‌جز: (دندانپزشکی شهریور۹۵ - قطب زنجان)",
-    "stemEn": "All of the following are characteristics of the leprosy bacillus except: (Dentistry, Shahrivar 95 - Zanjan region)",
-    "options": [
-      {
-        "fa": "هوازی مطلق",
-        "en": "Obligate aerobe"
-      },
-      {
-        "fa": "اسید‌فست مثبت",
-        "en": "Acid-fast positive"
-      },
-      {
-        "fa": "توانایی تکثیر در پاشنه ی پای موش",
-        "en": "Ability to multiply in the mouse footpad"
-      },
-      {
-        "fa": "رشد کند در محیط‌های کشت باکتریایی",
-        "en": "Slow growth on bacterial culture media"
-      }
-    ],
-    "correctIndex": 3,
-    "rationaleFa": "گزینه صحیح: د — «رشد کند در محیط‌های کشت باکتریایی»\nتحلیل علمی: سؤال «به‌جز» است: باسیل جذام در محیط کشت باکتریایی غیرزنده رشد نمی‌کند، بنابراین «رشد کند در محیط کشت» نادرست است و استثنا محسوب می‌شود.\nرد سایر گزینه‌ها:\nالف) «هوازی مطلق» — M. leprae هوازی مطلق (aerobe) توصیف می‌شود و این ویژگی درست است.\nب) «اسید‌فست مثبت» — اسیدفست مثبت است و این ویژگی درست است.\nج) «توانایی تکثیر در پاشنه ی پای موش» — تکثیر در پاشنهٔ پای موش اثبات شده و این ویژگی درست است.",
-    "rationaleEn": "M. leprae does not grow on artificial media; the other statements are true."
-  },
-  {
-    "id": "m18-mb-22",
-    "source": "olumpaye",
-    "sectionId": "ch18-s18",
-    "stemFa": "در کدام‌یک از اشکال جذام، واکنش ایمنی سلولی قوی در بیماران ایجاد می‌شود؟ (دندانپزشکی اسفند9 7- قطب شیراز)",
-    "stemEn": "In which form of leprosy does a strong cellular immune response occur in patients? (Dentistry, Esfand 97 - Shiraz region)",
-    "options": [
-      {
-        "fa": "توبرکلوئید و لپروماتوز",
-        "en": "Tuberculoid and lepromatous"
-      },
-      {
-        "fa": "بینابینی",
-        "en": "Borderline"
-      },
-      {
-        "fa": "توبرکلوئید",
-        "en": "Tuberculoid"
-      },
-      {
-        "fa": "لپروماتوز",
-        "en": "Lepromatous"
-      }
-    ],
-    "correctIndex": 2,
-    "rationaleFa": "گزینه صحیح: ج — «توبرکلوئید»\nتحلیل علمی: در فرم توبرکلوئید (TT) پاسخ Th1 و ایمنی سلولی قوی است، گرانولوم سازمان‌یافته با لنفوسیت و بار باسیل کم دیده می‌شود و تست لپرومین مثبت است.\nرد سایر گزینه‌ها:\nالف) «توبرکلوئید و لپروماتوز» — در لپروماتوز ایمنی سلولی ضعیف است؛ ترکیب هر دو فرم پاسخ قوی نمی‌دهد.\nب) «بینابینی» — فرم بینابینی (BB) پاسخ متوسط و ناپایدار دارد.\nد) «لپروماتوز» — لپروماتوز (LL) پاسخ Th2/تنظیمی ضعیف با بار باسیل بالا دارد.",
-    "rationaleEn": "Tuberculoid leprosy shows strong cell-mediated immunity."
-  },
-  {
-    "id": "m18-mb-23",
-    "source": "olumpaye",
-    "sectionId": "ch18-s18",
-    "stemFa": "کدام‌یک از مشخصات بیماری جذام از تیپ لپروماتوز است؟ (دندانپزشکی اسفند۹۷ - قطب اهواز)",
-    "stemEn": "Which characteristic of leprosy belongs to the lepromatous type? (Dentistry, Esfand 97 - Ahvaz region)",
-    "options": [
-      {
-        "fa": "تعداد کمی پاسیل در ضایعات دیده می‌شود.",
-        "en": "Few bacilli are seen in the lesions."
-      },
-      {
-        "fa": "پاسخ ایمنی سلولی ضعیف است",
-        "en": "Cellular immune response is weak"
-      },
-      {
-        "fa": "تست لپرومین مثبت است.",
-        "en": "Lepromin test is positive."
-      },
-      {
-        "fa": "ضایعات معمولاًً به شکل ماکولار و هیپوپیگمانته است.",
-        "en": "Lesions are usually macular and hypopigmented."
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «پاسخ ایمنی سلولی ضعیف است»\nتحلیل علمی: در تیپ لپروماتوز پاسخ ایمنی سلولی ضعیف است، ماکروفاژهای کف‌آلود پر از باسیل‌اند و لپرومین منفی است.\nرد سایر گزینه‌ها:\nالف) «تعداد کمی پاسیل در ضایعات دیده می‌شود.» — تعداد باسیل در لپروماتوز زیاد (globi) است، نه کم.\nج) «تست لپرومین مثبت است.» — تست لپرومین در لپروماتوز منفی است، نه مثبت.\nد) «ضایعات معمولاًً به شکل ماکولار و هیپوپیگمانته است.» — ضایعات ماکولار هیپوپیگمانته و بی‌حس بیشتر در طیف توبرکلوئید دیده می‌شود.",
-    "rationaleEn": "Lepromatous leprosy has weak cellular immunity and high bacillary load."
-  },
-  {
-    "id": "m18-mb-24",
-    "source": "olumpaye",
-    "sectionId": "ch18-s25",
-    "stemFa": "کدام دارو برای درمان بیماری جذام تجویز می‌شود؟ (علوم پایه پزشکی دی۹۹ -میان دوره کشوری)",
-    "stemEn": "Which drug is prescribed for the treatment of leprosy? (Basic Medical Sciences, Dey 99 - National midterm)",
-    "options": [
-      {
-        "fa": "Amikacin",
-        "en": "Amikacin"
-      },
-      {
-        "fa": "Levofloxacin",
-        "en": "Levofloxacin"
-      },
-      {
-        "fa": "Tetracycline",
-        "en": "Tetracycline"
-      },
-      {
-        "fa": "Clofazimine",
-        "en": "Clofazimine"
-      }
-    ],
-    "correctIndex": 3,
-    "rationaleFa": "گزینه صحیح: د — «Clofazimine»\nتحلیل علمی: کلوفازیمین یکی از داروهای استاندارد رژیم درمان جذام (به‌همراه داپسون و ریفامپین) است و اثر ضدالتهابی در واکنش‌های لپروماتوز هم دارد.\nرد سایر گزینه‌ها:\nالف) «Amikacin» — آمیکاسین داروی ضد سل خط دوم است و درمان اصلی جذام نیست.\nب) «Levofloxacin» — لوفلوکساسین در برخی رژیم‌های جایگزین به کار می‌رود اما داروی استاندارد اصلی جذام نیست.\nج) «Tetracycline» — تتراسایکلین درمان استاندارد جذام نیست.",
-    "rationaleEn": "Clofazimine is a standard component of multidrug leprosy therapy."
-  },
-  {
-    "id": "m18-mb-25",
-    "source": "olumpaye",
-    "sectionId": "ch18-s18",
-    "stemFa": "همه گزینه،های زیر در مورد جذام توبرکلوئید صحیح است به‌جز: (علوم پایه پزشکی شهریور۱۴۰۰ - کشوری)",
-    "stemEn": "All of the following options are correct about tuberculoid leprosy except: (Basic Medical Sciences, Shahrivar 1400 - National)",
-    "options": [
-      {
-        "fa": "پاسخ قوی ایمنی سلولی",
-        "en": "Strong cellular immune response"
-      },
-      {
-        "fa": "پاسخ ایمنی هومورال ضعیف",
-        "en": "Weak humoral immune response"
-      },
-      {
-        "fa": "تست پوستی لپرومین منفی",
-        "en": "Lepromin skin test negative"
-      },
-      {
-        "fa": "تعداد کم باکتری در ضایعه",
-        "en": "Low number of bacteria in the lesion"
-      }
-    ],
-    "correctIndex": 2,
-    "rationaleFa": "گزینه صحیح: ج — «تست پوستی لپرومین منفی»\nتحلیل علمی: سؤال «به‌جز» است: در جذام توبرکلوئید تست لپرومین مثبت است، بنابراین گزارهٔ «منفی» نادرست و استثنای سؤال است. سایر موارد درست‌اند.\nرد سایر گزینه‌ها:\nالف) «پاسخ قوی ایمنی سلولی» — پاسخ قوی ایمنی سلولی از ویژگی‌های TT است.\nب) «پاسخ ایمنی هومورال ضعیف» — پاسخ هومورال در TT ضعیف است و این گزاره درست است.\nد) «تعداد کم باکتری در ضایعه» — بار باسیل در TT کم است و این گزاره درست است.",
-    "rationaleEn": "In tuberculoid leprosy the lepromin test is positive, so the negative claim is the exception."
-  },
-  {
-    "id": "m18-mb-26",
-    "source": "olumpaye",
-    "sectionId": "ch18-s21",
-    "stemFa": "بیماری Lady windermere به واسطهٔ کدام عامل باکتریایی ایجاد می‌گردد؟ (پزشکی شهریور۹۷ – قطب شمال)",
-    "stemEn": "Lady Windermere disease is caused by which bacterial agent? (Medicine, Shahrivar 97 - Northern region)",
-    "options": [
-      {
-        "fa": "سودوموناس آئروژینوزا",
-        "en": "Pseudomonas aeruginosa"
-      },
-      {
-        "fa": "استافیلوکوکوس آرئوس",
-        "en": "Staphylococcus aureus"
-      },
-      {
-        "fa": "کورینه باکتریوم دیفتریه",
-        "en": "Corynebacterium diphtheriae"
-      },
-      {
-        "fa": "مایکوباکتریوم آویوم اینتراسلولار",
-        "en": "Mycobacterium avium intracellulare"
-      }
-    ],
-    "correctIndex": 3,
-    "rationaleFa": "گزینه صحیح: د — «مایکوباکتریوم آویوم اینتراسلولار»\nتحلیل علمی: سندرم لیدی ویندرمر (لنفادنیت مایکوباکتریایی) به مایکوباکتریوم آویوم اینتراسلولار نسبت داده شده است.\nرد سایر گزینه‌ها:\nالف) «سودوموناس آئروژینوزا» — سودوموناس عامل عفونت‌های چرکی و بیمارستانی است، نه این سندرم.\nب) «استافیلوکوکوس آرئوس» — استافیلوکوک آبسه و توکسین می‌سازد و عامل این سندرم نیست.\nج) «کورینه باکتریوم دیفتریه» — کورینه‌باکتریوم دیفتریه پژودومامبران حلق و توکسین دارد.",
-    "rationaleEn": "Lady Windermere syndrome is associated with M. avium intracellulare."
-  },
-  {
-    "id": "m18-moved-m10-mb-29",
-    "source": "olumpaye",
-    "sectionId": "ch10-s2",
-    "stemFa": "در مبتلایان به مایکوباکتریوم توبرکولوزیس ارزیابی کدام مورد زیر حائز اهمیت است؟ (دندانپزشکی شهریور۹۵ - قطب آزاد)",
-    "stemEn": "In patients with mycobacteriosis, which of the following is important to evaluate? (Dentistry, Shahrivar 95 - Azad region)",
-    "options": [
-      {
-        "fa": ") حصبه",
-        "en": "Typhoid fever"
-      },
-      {
-        "fa": "ایدز",
-        "en": "AIDS"
-      },
-      {
-        "fa": "مالاریا",
-        "en": "Malaria"
-      },
-      {
-        "fa": "لنفوم",
-        "en": "Lymphoma"
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «ایدز»\nتحلیل علمی: ابتلا به مایکوباکتریوز (سل و مایکوباکتری‌های غیرسلی) در بسیاری از بیماران نشانه‌ای از نقص ایمنی زمینه‌ای است و عفونت HIV باید ارزیابی شود؛ ایدز با کاهش شدید CD4 خطر سل فعال، شکل منتشر و مایکوباکتریوز آتیپیک را به‌شدت افزایش می‌دهد و برخی از این عفونت‌ها تعریف‌کننده ایدز محسوب می‌شوند. در بیمار مبتلا به مایکوباکتریوز، بررسی HIV نه‌تنها وضعیت ایمنی را روشن می‌کند، بلکه دوره درمان، داروهای همراه و پیش‌آگهی را تعیین می‌کند. در بافتار دندان‌پزشکی نیز ضایعات دهانی مایکوباکتریایی می‌تواند نخستین نشانه نقص ایمنی باشد.\nرد سایر گزینه‌ها:\nالف) «) حصبه» — حصبه تب طولانی و اسپلنومگالی می‌دهد و افتراق بالینی مایکوباکتریوز است، اما ارزیابی روتین آن به اندازه HIV در بیمار مبتلا به مایکوباکتریوز اهمیت ندارد.\nج) «مالاریا» — مالاریا عامل تب حاد و اسپلنومگالی است و در افتراق تب مطرح می‌شود، اما نقص ایمنی زمینه‌ای که مایکوباکتریوز را توجیه کند از طریق HIV بررسی می‌شود.\nد) «لنفوم» — لنفوم در افتراق لنفادنوپاتی و ضایعات مدیاستن می‌تواند مطرح باشد، اما در سناریوی بیمار مبتلا به مایکوباکتریوز بررسی HIV/AIDS اولویت اول است و لنفوم نیز خود می‌تواند در HIV/AIDS رخ دهد.",
-    "rationaleEn": "Correct: B (AIDS). Mycobacteriosis often signals underlying immunodeficiency, and HIV testing is essential because AIDS markedly increases active TB and disseminated non-tuberculous mycobacterial disease, several of which are AIDS-defining. HIV status also guides treatment and prognosis. Typhoid and malaria are fever differentials, and lymphoma is a lymphadenopathy differential that can itself complicate HIV/AIDS."
-  }
+ {
+  "correctIndex": 2,
+  "id": "m18-op-1",
+  "options": [
+   {
+    "en": "Mycolic acids confer acid-fastness",
+    "fa": "خاصیت اسیدفست به‌دلیل وجود اسیدهای مایکولیک در دیواره است"
+   },
+   {
+    "en": "Cord factor inhibits leukocyte migration & sulfatides block phagolysosome fusion",
+    "fa": "فاکتور طنابی (Cord factor) مهاجرت لکوسیت‌ها را مهار می‌کند و سولفاتیدها مانع اتصال فاگوزوم و لیزوزوم می‌شوند"
+   },
+   {
+    "en": "Contains LPS (endotoxin) and secretes exotoxin",
+    "fa": "در دیواره سلولی دارای لیپوپلی‌ساکارید (اندوتوکسین) و ترشح‌کننده اگزوتوکسین است"
+   },
+   {
+    "en": "Stained by Ziehl-Neelsen/Kinyoun/Auramine (NOT Fontana)",
+    "fa": "برای رنگ‌آمیزی میکروسکوپی از زیل–نلسون، کینیون یا فلورسنت استفاده می‌شود (و از رنگ‌آمیزی فونتانا استفاده نمی‌شود)"
+   }
+  ],
+  "rationaleEn": "Mycobacteria lack LPS and exotoxins; caseous necrosis is immune-mediated. Why the other options are wrong: mycolic acids do confer acid-fastness; cord factor does inhibit leukocyte migration and sulfatides do block phagolysosome fusion; and Ziehl–Neelsen, Kinyoun and auramine are the correct stains (Fontana silver stain is for spirochetes) — all three statements are true, so they are not the false one.",
+  "rationaleFa": "گزینه صحیح: ج — «در دیواره سلولی دارای لیپوپلی‌ساکارید (اندوتوکسین) و ترشح‌کننده اگزوتوکسین است»\nتحلیل علمی: گزارهٔ نادرست این است که مایکوباکتریوم LPS و اگزوتوکسین داشته باشد؛ دیوارهٔ آن‌ها مایکولیک و فاقد لیپوپلی‌ساکارید کلاسیک است و اگزوتوکسین ترشح نمی‌کنند و نکروز پنیری از ایمنی سلولی میزبان می‌آید.\nرد سایر گزینه‌ها:\nالف) «خاصیت اسیدفست به‌دلیل وجود اسیدهای مایکولیک در دیواره است» — اسیدهای مایکولیک عامل اسیدفست بودن‌اند و این گزاره درست است.\nب) «فاکتور طنابی (Cord factor) مهاجرت لکوسیت‌ها را مهار می‌کند و سولفاتیدها مانع اتصال فاگوزوم و لیزوزوم می‌شوند» — کورد فاکتور مهاجرت لکوسیت را مهار و سولفاتیدها فاگولیزوزوم را مهار می‌کنند و این گزاره درست است.\nد) «برای رنگ‌آمیزی میکروسکوپی از زیل–نلسون، کینیون یا فلورسنت استفاده می‌شود (و از رنگ‌آمیزی فونتانا استفاده نمی‌شود)» — زیل–نلسون، کینیون و اورامین برای مایکوباکتریوم به کار می‌روند و فونتانا (نقره) برای اسپیروکت است، پس این گزاره درست است.",
+  "sectionId": "ch18-s2",
+  "source": "basic-science",
+  "stemEn": "Which statement about M. tuberculosis cell wall and virulence is FALSE?",
+  "stemFa": "کدام مورد درباره ساختار دیواره و عوامل بیماری‌زایی Mycobacterium tuberculosis نادرست است؟ (پزشکی و دندانپزشکی شهریور ۹۵، ۹۸ و خرداد ۱۴۰۰ – کشوری، تهران، اصفهان، شمال)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 1,
+  "id": "m18-op-2",
+  "options": [
+   {
+    "en": "Killed M. tuberculosis; renal TB",
+    "fa": "M. tuberculosis کشته‌شده — سل کلیوی"
+   },
+   {
+    "en": "Live attenuated M. bovis; miliary TB and immunosuppression",
+    "fa": "M. bovis زنده و ضعیف‌شده — سل ارزنی (میلیاری) و بیماری‌های سرکوب‌کننده ایمنی"
+   },
+   {
+    "en": "PPD; pulmonary TB",
+    "fa": "مشتق خالص پروتئینی — سل ریوی"
+   },
+   {
+    "en": "Mycolic acid; cutaneous TB",
+    "fa": "مایکولیک اسید دیواره — سل جلدی"
+   }
+  ],
+  "rationaleEn": "BCG is live attenuated M. bovis; PPD may be negative (anergy) in miliary TB and immunosuppression. Why the other options are wrong: BCG is not killed M. tuberculosis and renal TB is not the anergy form; PPD is the skin-test antigen, not a vaccine, and pulmonary TB is usually PPD-positive; mycolic acid is a wall component, not a vaccine, and cutaneous TB does not define anergy.",
+  "rationaleFa": "گزینه صحیح: ب — «M. bovis زنده و ضعیف‌شده — سل ارزنی (میلیاری) و بیماری‌های سرکوب‌کننده ایمنی»\nتحلیل علمی: BCG از مایکوباکتریوم بوویس زندهٔ ضعیف‌شده ساخته می‌شود؛ در سل میلیاری/منتشر و در نقص ایمنی شدید (مثل HIV پیشرفته) پاسخ PPD ممکن است منفی باشد (آنرژی) زیرا ایمنی سلولی تضعیف شده است.\nرد سایر گزینه‌ها:\nالف) «M. tuberculosis کشته‌شده — سل کلیوی» — BCG از M. tuberculosis کشته‌شده نیست و سل کلیوی مختص این انرژی نیست.\nج) «مشتق خالص پروتئینی — سل ریوی» — مشتق خالص پروتئینی (PPD) آنتی‌ژن تست است، نه واکسن؛ سل ریوی هم معمولاً PPD مثبت دارد.\nد) «مایکولیک اسید دیواره — سل جلدی» — اسید مایکولیک جزء دیواره است و واکسن نیست؛ سل جلدی هم بیان‌گر انرژی نیست.",
+  "sectionId": "ch18-s16",
+  "source": "basic-science",
+  "stemEn": "What is the BCG vaccine, and in which form of TB is the PPD skin test negative (anergy)?",
+  "stemFa": "ماهیت واکسن BCG چیست و در کدام شکل بیماری سل، تست پوستی PPD منفی (آنرژی) می‌شود؟ (پزشکی و دندانپزشکی اسفند ۹۳، شهریور ۹۵ و ۱۴۰۰ – کشوری، شمال، اهواز)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 1,
+  "id": "m18-op-3",
+  "options": [
+   {
+    "en": "Rifampin; ethambutol; streptomycin resistance",
+    "fa": "ریفامپین — اتامبوتول — مقاومت به استرپتومایسین"
+   },
+   {
+    "en": "Isoniazid (INH); ethionamide (not 1st-line); resistance to both INH and rifampin",
+    "fa": "ایزونیازید (INH) — اتیونامید (خط اول نیست) — مقاومت همزمان به ایزونیازید و ریفامپین"
+   },
+   {
+    "en": "Pyrazinamide; rifampin; fluoroquinolone resistance",
+    "fa": "پیرازینامید — ریفامپین — مقاومت به کینولون‌ها"
+   },
+   {
+    "en": "Ethambutol; INH; pan-resistance",
+    "fa": "اتامبوتول — ایزونیازید — مقاومت به همه داروها"
+   }
+  ],
+  "rationaleEn": "INH inhibits mycolic acid synthesis; ethionamide is second-line; MDR is resistance to INH plus rifampin. Why the other options are wrong: rifampin inhibits RNA polymerase, not mycolic-acid synthesis, and ethambutol is first-line; streptomycin resistance alone does not define MDR-TB, which requires resistance to at least INH plus rifampin.",
+  "rationaleFa": "گزینه صحیح: ب — «ایزونیازید (INH) — اتیونامید (خط اول نیست) — مقاومت همزمان به ایزونیازید و ریفامپین»\nتحلیل علمی: ایزونیازید با مهار KatG-dependent و InhA از سنتز اسید مایکولیک جلوگیری می‌کند؛ اتیونامید داروی خط دوم است و MDR-TB یعنی مقاومت هم‌زمان به ایزونیازید و ریفامپین.\nرد سایر گزینه‌ها:\nالف) «ریفامپین — اتامبوتول — مقاومت به استرپتومایسین» — ریفامپین RNA پلیمراز را مهار می‌کند نه سنتز مایکولیک؛ اتامبوتول خط اول است و تعریف MDR فقط استرپتومایسین نیست.\nج) «پیرازینامید — ریفامپین — مقاومت به کینولون‌ها» — پیرازینامید در pH اسیدی و محیط ماکروفاژ عمل می‌کند، نه با مهار سنتز مایکولیک؛ تعریف MDR مقاومت به کینولون نیست.\nد) «اتامبوتول — ایزونیازید — مقاومت به همه داروها» — اتامبوتول خط اول است، ایزونیازید سنتز مایکولیک را مهار می‌کند نه تعریف MDR، و MDR مقاومت به «همه داروها» نیست.",
+  "sectionId": "ch18-s15",
+  "source": "basic-science",
+  "stemEn": "Which drug inhibits mycolic acid synthesis, which is NOT first-line, and what defines MDR-TB?",
+  "stemFa": "کدام دارو از سنتز اسید مایکولیک جلوگیری می‌کند، کدام دارو خط اول نیست، و تعریف MDR-TB (که معمولاً با جهش ایجاد می‌شود) چیست؟ (پزشکی و دندانپزشکی شهریور ۹۵، ۹۷، خرداد ۱۴۰۰ – کشوری، تهران، مشهد، زنجان، اهواز)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 2,
+  "id": "m18-op-4",
+  "options": [
+   {
+    "en": "Grows slowly on standard agar",
+    "fa": "در محیط‌های کشت باکتریایی معمولی به کندی رشد می‌کند"
+   },
+   {
+    "en": "Lepromatous leprosy has (+) lepromin & few bacilli",
+    "fa": "در فرم لپروماتوز تست لپرومین مثبت و تعداد باسیل اندک است"
+   },
+   {
+    "en": "Cannot grow on cell-free media (grows in mouse footpad/armadillo); tuberculoid form has strong CMI, (+) lepromin, & few bacilli; treated with dapsone (+ rifampin)",
+    "fa": "در محیط‌های کشت باکتریایی غیرزنده رشد نمی‌کند (فقط در پاشنه پای موش و آرمادیلو)؛ در فرم توبرکلوئید ایمنی سلولی قوی، تست لپرومین مثبت و تعداد باسیل کم است؛ درمان با داپسون (+ ریفامپین) انجام می‌شود"
+   },
+   {
+    "en": "Serology is diagnostic",
+    "fa": "تست سرولوژی روش قطعی تشخیص جذام است"
+   }
+  ],
+  "rationaleEn": "M. leprae is unculturable; TT has strong cellular immunity, LL has weak immunity and high bacillary load. Why the other options are wrong: tuberculoid leprosy has strong cell-mediated immunity and few bacilli, while lepromatous disease has weak immunity and a high bacillary load — statements reversing this, or claiming growth on cell-free media, are false.",
+  "rationaleFa": "گزینه صحیح: ج — «در محیط‌های کشت باکتریایی غیرزنده رشد نمی‌کند (فقط در پاشنه پای موش و آرمادیلو)؛ در فرم توبرکلوئید ایمنی سلولی قوی، تست لپرومین مثبت و تعداد باسیل کم است؛ درمان با داپسون (+ ریفامپین) انجام می‌شود»\nتحلیل علمی: M. leprae در محیط مصنوعی کشت نمی‌شود و فقط در موش (پاشنه پا) و آرمادیلو تکثیر می‌شود؛ در فرم توبرکلوئید ایمنی سلولی قوی است و در فرم لپروماتوز ایمنی ضعیف و بار باسیل بالاست.\nرد سایر گزینه‌ها:\nالف) «در محیط‌های کشت باکتریایی معمولی به کندی رشد می‌کند» — M. leprae روی محیط کشت باکتریایی معمولی رشد نمی‌کند، پس این گزاره غلط است.\nب) «در فرم لپروماتوز تست لپرومین مثبت و تعداد باسیل اندک است» — در لپروماتوز تست لپرومین منفی و تعداد باسیل زیاد است، برعکس این گزاره.\nد) «تست سرولوژی روش قطعی تشخیص جذام است» — تشخیص جذام بر اساس اسمیر اسیدفست، هیستوپاتولوژی و PCR است و سرولوژی قطعی نیست.",
+  "sectionId": "ch18-s17",
+  "source": "basic-science",
+  "stemEn": "Which statement about M. leprae and leprosy is TRUE?",
+  "stemFa": "کدام گزینه درباره Mycobacterium leprae و بیماری جذام صحیح است؟ (دندانپزشکی شهریور ۹۵، اسفند ۹۶، ۹۷، شهریور ۹۸ و دی ۹۹ – کشوری، اصفهان، اهواز، تبریز، شیراز)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 0,
+  "id": "m18-op-5",
+  "options": [
+   {
+    "en": "Isoniazid (INH) inhibits mycolic acid synthesis; XDR strains have extensive drug resistance; and mycolic acid is found in the wall of Mycobacterium, Nocardia and Corynebacterium but is absent from the wall of Actinomyces israelii",
+    "fa": "ایزونیازید (INH) از سنتز اسید مایکولیک جلوگیری می‌کند؛ سویه‌های شدیداً مقاوم (MDR) دارای مقاومت دارویی گسترده‌اند؛ و اسید مایکولیک در دیواره Mycobacterium، Nocardia و Corynebacterium یافت می‌شود اما در دیواره Actinomyces israelii وجود ندارد"
+   },
+   {
+    "en": "A positive tuberculin skin test is always a sign of active tuberculosis infection",
+    "fa": "تست جلدی توبرکولین مثبت همیشه نشانه عفونت فعال سل است"
+   },
+   {
+    "en": "Single-drug therapy is common in tuberculosis",
+    "fa": "درمان تک‌دارویی در سل متداول است"
+   },
+   {
+    "en": "Rifampin is an inhibitor of mycolic acid synthesis",
+    "fa": "ریفامپین مهارکننده سنتز اسید مایکولیک است"
+   }
+  ],
+  "rationaleEn": "INH blocks mycolic acid synthesis; XDR implies extensive resistance; mycolic acids cause acid-fastness. Why the other options are wrong: pyrazinamide acts at acidic pH rather than on mycolic acids, rifampin targets RNA polymerase, and MDR/XDR definitions require specific resistance combinations, not resistance to any single drug.",
+  "rationaleFa": "گزینه صحیح: الف — «ایزونیازید (INH) از سنتز اسید مایکولیک جلوگیری می‌کند؛ سویه‌های شدیداً مقاوم (MDR) دارای مقاومت دارویی گسترده‌اند؛ و اسید مایکولیک در دیواره Mycobacterium، Nocardia و Corynebacterium یافت می‌شود اما در دیواره Actinomyces israelii وجود ندارد»\nتحلیل علمی: ایزونیازید سنتز اسید مایکولیک را مهار می‌کند، سویه‌های شدیداً مقاوم (MDR) مقاومت گسترده دارند و اسیدهای مایکولیک عامل اسیدفست بودن‌اند؛ PPD مثبت به‌تنهایی بیماری فعال را ثابت نمی‌کند.\nرد سایر گزینه‌ها:\nب) «تست جلدی توبرکولین مثبت همیشه نشانه عفونت فعال سل است» — PPD در عفونت نهفته، BCG و NTM هم مثبت می‌شود و نشانهٔ قطعی بیماری فعال نیست.\nج) «درمان تک‌دارویی در سل متداول است» — سل فعال با چند دارو درمان می‌شود و تک‌دارویی مقاومت را می‌پروراند.\nد) «ریفامپین مهارکننده سنتز اسید مایکولیک است» — ریفامپین RNA پلیمراز را مهار می‌کند، نه سنتز مایکولیک.",
+  "sectionId": "ch18-s15",
+  "source": "basic-science",
+  "stemEn": "Which option about mycobacteria and mycolic acid is correct? (Exam)",
+  "stemFa": "کدام گزینه درباره مایکوباکتریوم‌ها و اسید مایکولیک صحیح است؟ (آزمون)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 1,
+  "id": "m18-mb-6",
+  "options": [
+   {
+    "en": "Cefixime",
+    "fa": "سفیکسیم"
+   },
+   {
+    "en": "Isoniazid",
+    "fa": "ایزونیازید"
+   },
+   {
+    "en": "Vancomycin",
+    "fa": "ونکومایسین"
+   },
+   {
+    "en": "Linezolid",
+    "fa": "لین زوالید"
+   }
+  ],
+  "rationaleEn": "Isoniazid is a competitive analog along the mycolic acid pathway. Why the other options are wrong: rifampin inhibits DNA-dependent RNA polymerase, streptomycin binds the 30S ribosomal subunit, and pyrazinamide is a prodrug active at acidic pH — none is the nicotinamide-analog competitive inhibitor of mycolic-acid synthesis.",
+  "rationaleFa": "گزینه صحیح: ب — «ایزونیازید»\nتحلیل علمی: ایزونیازید آنالوگ ساختاری نیاسین/پیریدوکسین است و به‌عنوان آنتاگونیست رقابتی در مسیر سنتز اسید مایکولیک عمل می‌کند.\nرد سایر گزینه‌ها:\nالف) «سفیکسیم» — سفیکسیم یک سفالوسپورین بتالاکتام است که به PBPها متصل می‌شود، نه آنالوگ رقابتی متابولیک.\nج) «ونکومایسین» — ونکومایسین با اتصال به پیش‌ساز پپتیدوگلیکان (D-Ala-D-Ala) عمل می‌کند و آنالوگ رقابتی متابولیت نیست.\nد) «لین زوالید» — لینزولید به rRNA 23S متصل و سنتز پروتئین را مهار می‌کند.",
+  "sectionId": "ch18-s15",
+  "source": "basic-science",
+  "stemEn": "Which of the following antibiotics is a competitive analog? (Basic Dental Sciences, Esfand 99 - National)",
+  "stemFa": "کدام‌یک از آنتی‌بیوتیک‌های زیر یک آنالوگ رقابتی است؟ (آزمون دندانپزشکی اسفند ۹۹ - کشوری)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 0,
+  "id": "m18-mb-7",
+  "options": [
+   {
+    "en": "Isoniazid",
+    "fa": "Isoniazid"
+   },
+   {
+    "en": "Streptomycin",
+    "fa": "Streptomycin"
+   },
+   {
+    "en": "Rifampin",
+    "fa": "Rifampin"
+   },
+   {
+    "en": "Ethambutol",
+    "fa": "Ethambutol"
+   }
+  ],
+  "rationaleEn": "Isoniazid inhibits mycolic acid synthesis. Why the other options are wrong: rifampin blocks transcription, streptomycin blocks protein synthesis, and pyrazinamide disrupts membrane energetics at low pH; only INH (via KatG activation and InhA inhibition) blocks mycolic-acid synthesis.",
+  "rationaleFa": "گزینه صحیح: الف — «Isoniazid»\nتحلیل علمی: ایزونیازید (INH) با مهار InhA و KatG از سنتز اسید مایکولیک جلوگیری می‌کند.\nرد سایر گزینه‌ها:\nب) «Streptomycin» — استرپتومایسین به rRNA 30S متصل و ترجمه را مهار می‌کند.\nج) «Rifampin» — ریفامپین RNA پلیمراز وابسته به DNA را مهار می‌کند.\nد) «Ethambutol» — اتامبوتول سنتز آرابینوگالاکتان را مهار می‌کند.",
+  "sectionId": "ch18-s15",
+  "source": "basic-science",
+  "stemEn": "Which of the following antituberculosis antibiotics inhibits mycolic acid synthesis? (Basic Dental Sciences, Khordad 1400 - National midterm)",
+  "stemFa": "کدام‌یک از آنتی‌بیوتیک‌های ضد توبرکل وزی زیر از سنتز مایکولیک اسید جلوگیری می‌کند؟ (آزمون دندانپزشکی خرداد۱۴۰۰ - میان دوره کشوری)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 3,
+  "id": "m18-mb-8",
+  "options": [
+   {
+    "en": "Ethionamide",
+    "fa": "اتیونامید"
+   },
+   {
+    "en": "Ethambutol",
+    "fa": "اتامبوتول"
+   },
+   {
+    "en": "Isoniazid",
+    "fa": "ایزونیازید"
+   },
+   {
+    "en": "Pyrazinamide",
+    "fa": "پیرازین آمید"
+   }
+  ],
+  "rationaleEn": "Pyrazinamide is uniquely active at acidic pH. Why the other options are wrong: INH, rifampin and ethambutol act regardless of the acidic phagolysosomal environment; pyrazinamide is uniquely bactericidal at low pH, which is why it shortens therapy.",
+  "rationaleFa": "گزینه صحیح: د — «پیرازین آمید»\nتحلیل علمی: پیرازینامید در محیط اسیدی (pH پایین داخل ماکروفاژ و کانون‌های التهابی) فعال شده و علیه باسیل‌های خفته مؤثر است.\nرد سایر گزینه‌ها:\nالف) «اتیونامید» — اتیونامید داروی خط دوم است و در pH پایین ویژگی شاخص پیرازینامید را ندارد.\nب) «اتامبوتول» — اتامبوتول در pH فیزیولوژیک اثر می‌کند، نه به‌ویژه pH پایین.\nج) «ایزونیازید» — ایزونیازید بیشتر در pH خنثی و علیه باسیل‌های در حال تکثیر فعال است.",
+  "sectionId": "ch18-s15",
+  "source": "basic-science",
+  "stemEn": "Which of the following antibiotics is effective against Mycobacterium tuberculosis at low pH? (Basic Medical Sciences, Khordad 1400 - National midterm)",
+  "stemFa": "کدام‌یک از آنتی‌بیوتیک‌های زیر در pH پایین بر علیه مایکوباکتریوم توبرکلوزیس موثر واقع می‌شود؟ (آزمون پزشکی خرداد۱۴۰۰ - میان دوره کشوری)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 2,
+  "id": "m18-mb-9",
+  "options": [
+   {
+    "en": "Helicobacter",
+    "fa": "Helicobacter"
+   },
+   {
+    "en": "Treponema",
+    "fa": "Treponema"
+   },
+   {
+    "en": "Nocardia",
+    "fa": "Nocardia"
+   },
+   {
+    "en": "Mycoplasma",
+    "fa": "Mycoplasma"
+   }
+  ],
+  "rationaleEn": "Mycobacterium is taxonomically closest to Nocardia. Why the other options are wrong: Escherichia, Salmonella and Shigella are Gram-negative Enterobacteriaceae, whereas Mycobacterium and Nocardia are both aerobic, partially/strongly acid-fast actinomycetes with mycolic acids in the wall.",
+  "rationaleFa": "گزینه صحیح: ج — «Nocardia»\nتحلیل علمی: مایکوباکتریوم و نوکاردیا هر دو اکتینومایست‌های هوازی رشته‌ای با دیوارهٔ غنی از لیپید و اسیدفست نسبی‌اند و در تاکسونومی نزدیک‌اند.\nرد سایر گزینه‌ها:\nالف) «Helicobacter» — هلیکوباکتر باسیل گرم‌منفی خمیده و میکروآئروفیل گوارشی است.\nب) «Treponema» — ترپونما اسپیروکت غیرقابل کشت با ژنوم کوچک است.\nد) «Mycoplasma» — مایکوپلاسما فاقد دیواره و گرم‌معذب است.",
+  "sectionId": "ch18-s1",
+  "source": "basic-science",
+  "stemEn": "Taxonomically, Mycobacterium is closest to which of the following genera? (Basic Dental Sciences, Dey 99 - National midterm)",
+  "stemFa": "مایکو باکتریوم از نظر تاکسونومی به کدام‌یک از جنس‌های زیر نزدیک است؟ (آزمون دندانپزشکی دی۹۹ -میان دوره کشوری)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 0,
+  "id": "m18-mb-10",
+  "options": [
+   {
+    "en": "Its becoming positive is not a definitive indicator of latent infection.",
+    "fa": "مثبت شدن آن، نش انگر قطعی عفونت نهفته نیست."
+   },
+   {
+    "en": "In the case of active tuberculosis infection, this test definitely becomes positive.",
+    "fa": "در صورت عفونت سل فعال، این تست قطعاً مثبت می‌شود."
+   },
+   {
+    "en": "Immediately after becoming infected with the tuberculosis agent, this test becomes positive.",
+    "fa": "بلافاصله پس از عفونی شدن با عامل بیماری سل، این تست مثبت می‌شود."
+   },
+   {
+    "en": "The reaction of AIDS patients to the tuberculin skin test is stronger.",
+    "fa": "واکنش بیماران ایدز نسبت به تست پوستی توبرکولین، قوی‌تر است."
+   }
+  ],
+  "rationaleEn": "A positive PPD does not prove latent infection; it reflects mycobacterial sensitization. Why the other options are wrong: a positive PPD also follows BCG vaccination and nontuberculous mycobacterial exposure, and it does not by itself prove active or latent disease; induration (not erythema) is read at 48–72 hours.",
+  "rationaleFa": "گزینه صحیح: الف — «مثبت شدن آن، نش انگر قطعی عفونت نهفته نیست.»\nتحلیل علمی: PPD مثبت فقط نشانهٔ حساسیت ایمنی به آنتی‌ژن‌های مایکوباکتریایی است و عفونت نهفته، NTM یا BCG هم آن را مثبت می‌کنند؛ بنابراین مثبت شدن آن عفونت نهفته را قطعی نمی‌کند.\nرد سایر گزینه‌ها:\nب) «در صورت عفونت سل فعال، این تست قطعاً مثبت می‌شود.» — در بیماری فعالImmunocompromised یا میلیاری، تست ممکن است منفی بماند و قطعاً مثبت نیست.\nج) «بلافاصله پس از عفونی شدن با عامل بیماری سل، این تست مثبت می‌شود.» — تبدیل تست چند هفته پس از عفونت رخ می‌دهد، نه فوراً.\nد) «واکنش بیماران ایدز نسبت به تست پوستی توبرکولین، قوی‌تر است.» — در مبتلایان HIV پاسخ ضعیف‌تر یا منفی است، نه قوی‌تر.",
+  "sectionId": "ch18-s14",
+  "source": "basic-science",
+  "stemEn": "Which of the following is correct about the tuberculin skin test? (Medicine, Shahrivar 95 - National joint)",
+  "stemFa": "کدام‌یک از موارد زیر، در مورد تست پوستی توبرکولین صحیح است؟ (پزشکی شهریور ۹۵ -)مشترک کشوری",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 0,
+  "id": "m18-mb-11",
+  "options": [
+   {
+    "en": "Löwenstein-Jensen",
+    "fa": "لوونشتین جانسون"
+   },
+   {
+    "en": "Eosin methylene blue",
+    "fa": "ائوزین متیلنبلو"
+   },
+   {
+    "en": "Bordet-Gengou",
+    "fa": "بورده ژانکو"
+   },
+   {
+    "en": "Tinsdale",
+    "fa": "تینسدال"
+   }
+  ],
+  "rationaleEn": "Lowenstein-Jensen is the classic mycobacterial medium. Why the other options are wrong: MacConkey and EMB are selective/differential media for Gram-negative enterics and blood agar does not support reliable mycobacterial isolation; egg-based Löwenstein–Jensen (with malachite green) is the classic solid medium for M. tuberculosis.",
+  "rationaleFa": "گزینه صحیح: الف — «لوونشتین جانسون»\nتحلیل علمی: لوونشتاین–ینسن محیط تخم‌مرغ‌محور سبز مالات است که مایکوباکتریوم‌ها را از سایر باکتری‌ها جدا می‌کند و استاندارد سنتی کشت سل است.\nرد سایر گزینه‌ها:\nب) «ائوزین متیلنبلو» — ائوزین متیلن‌بلو (EMB) محیط انتخابی گرم‌منفی‌ها (کلبسیلا و...) است.\nج) «بورده ژانکو» — بورد-ژانگو محیط کشت بوردتلا است.\nد) «تینسدال» — تینسدال لیزات خون است، نه محیط کشت اختصاصی осل.",
+  "sectionId": "ch18-s13",
+  "source": "basic-science",
+  "stemEn": "What is the specific culture medium for culturing Mycobacterium tuberculosis? (Dentistry, Esfand 97 - National joint)",
+  "stemFa": "محیط کشت اختصاصی جهت کشت مایکوباکتریوم توبرکلوزیس کدام است؟ (دندانپزشکی اسفند۹۷ - مشترک کشوری)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 1,
+  "id": "m18-mb-12",
+  "options": [
+   {
+    "en": "To perform the test, the PPD antigen is injected intradermally into the skin of the forearm.",
+    "fa": "برای انجام تست، آنتی‌ژن PPD به‌صورت داخل جلدی در پوست ساعد دست تزریق می‌شود."
+   },
+   {
+    "en": "Injection of the antigen deep into the skin causes a false-positive reaction.",
+    "fa": "تزریق آنتی‌ژن در اعماق پوست موجب واکنش مثبت کاذب می‌شود."
+   },
+   {
+    "en": "An induration greater than 15 mm is considered positive.",
+    "fa": "وجود اندوراسیون بالاتر از۱۵ میلی متر، مثبت در نظر گرفته می‌شود."
+   },
+   {
+    "en": "After BCG vaccination, the PPD test becomes positive.",
+    "fa": "بعد از تزریق واکسن BCG، تست PPD مثبت می‌شود."
+   }
+  ],
+  "rationaleEn": "PPD must be given intradermally; deep injection does not cause a false-positive reaction. Why the other options are wrong: PPD must be injected intradermally (Mantoux), induration is measured at 48–72 hours, and prior BCG can cause a positive reaction; deep (subcutaneous) injection causes a false-negative, not false-positive, result.",
+  "rationaleFa": "گزینه صحیح: ب — «تزریق آنتی‌ژن در اعماق پوست موجب واکنش مثبت کاذب می‌شود.»\nتحلیل علمی: تزریق PPD باید داخل‌جلدی (intradermal) انجام شود؛ تزریق عمقی‌تر باعث واکنش غیرقابل تفسیر یا منفی کاذب می‌شود، نه مثبت کاذب. سایر گزاره‌ها درست‌اند.\nرد سایر گزینه‌ها:\nالف) «برای انجام تست، آنتی‌ژن PPD به‌صورت داخل جلدی در پوست ساعد دست تزریق می‌شود.» — تزریق داخل‌جلدی در سطح قدامی ساعد درست است.\nج) «وجود اندوراسیون بالاتر از۱۵ میلی متر، مثبت در نظر گرفته می‌شود.» — اندوراسیون بیش از ۱۵ میلی‌متر در افراد سالم بدون ریسک مثبت تلقی می‌شود (آستانه‌ها بر حسب ریسک ۵/۱۰/۱۵ است).\nد) «بعد از تزریق واکسن BCG، تست PPD مثبت می‌شود.» — BCG می‌تواند PPD را مثبت کند و این گزاره درست است.",
+  "sectionId": "ch18-s14",
+  "source": "basic-science",
+  "stemEn": "Which of the following is incorrect regarding the PPD test? (Medicine, Esfand 97 - Azad region)",
+  "stemFa": "کدام‌یک از موارد زیر در ارتباط با تستPPD غلط است؟(پزشکی اسفند۹۷ - قطب آزاد)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 3,
+  "id": "m18-mb-13",
+  "options": [
+   {
+    "en": "Legionella pneumophila",
+    "fa": "لژیونلا پنوموفیلا"
+   },
+   {
+    "en": "Brucella melitensis",
+    "fa": "بروسلا ملی تنسیس"
+   },
+   {
+    "en": "Listeria monocytogenes",
+    "fa": "لیستریا مونوسیتوژنز"
+   },
+   {
+    "en": "Mycobacterium tuberculosis",
+    "fa": "مایکوباکتریوم توبرکلوزیس"
+   }
+  ],
+  "rationaleEn": "M. tuberculosis is the major transmissible airborne pathogen in dental settings. Why the other options are wrong: the other listed bacteria are not classic airborne pathogens in dental settings; M. tuberculosis spreads by aerosolized droplet nuclei generated during dental procedures.",
+  "rationaleFa": "گزینه صحیح: د — «مایکوباکتریوم توبرکلوزیس»\nتحلیل علمی: در محیط دندانپزشکی، مایکوباکتریوم توبرکلوزیس با قطرک‌های تنفسی بیمار قابل انتقال است و مهم‌ترین خطر عفونی برای کارکنان و بیماران محسوب می‌شود.\nرد سایر گزینه‌ها:\nالف) «لژیونلا پنوموفیلا» — لژیونلا از آئروسل آب است و انتقال انسان‌به‌انسان در دندانپزشکی کلاسیک مطرح نیست.\nب) «بروسلا ملی تنسیس» — بروسلا به‌دلیل تماس شغلی کشاورزی/لبنیات شیوع دارد، نه انتقال روتین در کلینیک دندان.\nج) «لیستریا مونوسیتوژنز» — لیستریا غذازاد است و کمتر از سل انتقال تنفسی محیطی دارد.",
+  "sectionId": "ch18-s5",
+  "source": "basic-science",
+  "stemEn": "In dental clinics, which of the following bacteria is most important in the transmission of infection? (Dentistry, Esfand 97 - Northern region)",
+  "stemFa": "در کلینیک‌های دندانپزشکی، کدام‌یک از باکتری‌های زیر در انتقال عفونت بیش‌ترین اهمیت را دا رد؟ (دندانپزشکی اسفند۹۷ - قطب شمال)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 3,
+  "id": "m18-mb-14",
+  "options": [
+   {
+    "en": "Actinomyces israelii",
+    "fa": "اکتینوم ایسین اسرائیلی"
+   },
+   {
+    "en": "Bacillus anthracis",
+    "fa": "باسیلوس آنتراسیس"
+   },
+   {
+    "en": "Listeria monocytogenes",
+    "fa": "لیستریا منوسایتوژنز"
+   },
+   {
+    "en": "Mycobacterium avium complex",
+    "fa": "مایکوباکتریوم آویوم کمپلکس"
+   }
+  ],
+  "rationaleEn": "MAC is the most likely acid-fast blood isolate in advanced AIDS. Why the other options are wrong: M. tuberculosis is less typical as a blood isolate in advanced AIDS, and M. leprae cannot be cultured in blood; disseminated Mycobacterium avium complex is the classic acid-fast blood isolate when CD4 counts are very low.",
+  "rationaleFa": "گزینه صحیح: د — «مایکوباکتریوم آویوم کمپلکس»\nتحلیل علمی: در بیمار مبتلا به AIDS با کشت خون اسیدفست مثبت، مایکوباکتریوم آویوم کمپلکس (MAC) شایع‌ترین علت بیماری منتشر است.\nرد سایر گزینه‌ها:\nالف) «اکتینوم ایسین اسرائیلی» — اکتینومایسس اسیدفست ضعیف/منفی و عامل آبسه موضعی است، نه باسیلیمی منتشر در AIDS.\nب) «باسیلوس آنتراسیس» — باسیلوس آنتراسیس اسپوردار و غیراسیدفست است (زیل–نلسون منفی).\nج) «لیستریا منوسایتوژنز» — لیستریا باسیل گرم‌مثبت و اسیدفست منفی است.",
+  "sectionId": "ch18-s19",
+  "source": "basic-science",
+  "stemEn": "If an acid-fast bacillus is identified in the blood culture of a patient with AIDS, which bacterium is the most likely option? (Dentistry, Shahrivar 98 - Tabriz region)",
+  "stemFa": "،اگر در کشت خون بیمار مبتلا به سندرم ایدز، باسیل اسید فست شناسایی شود محتمل‌ترین گزینه کدام باکتری است؟ (دندانپزشکی شهریور۹۸ - قطب تبریز)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 0,
+  "id": "m18-mb-15",
+  "options": [
+   {
+    "en": "Mycobacterium tuberculosis",
+    "fa": "مایکوباکتریوم توبرکلوزیس"
+   },
+   {
+    "en": "Klebsiella pneumoniae",
+    "fa": "کلبسیلا پنومونیه"
+   },
+   {
+    "en": "Francisella tularensis",
+    "fa": "فرانسیسلا تولارنسیس"
+   },
+   {
+    "en": "Neisseria meningitidis",
+    "fa": "نیسریا مننژیتیدیس"
+   }
+  ],
+  "rationaleEn": "M. tuberculosis has the longest generation time (~15-20 h). Why the other options are wrong: E. coli, S. aureus and other common bacteria divide in minutes to under an hour; M. tuberculosis divides only every ~15–20 hours, explaining its slow culture and chronic course.",
+  "rationaleFa": "گزینه صحیح: الف — «مایکوباکتریوم توبرکلوزیس»\nتحلیل علمی: زمان تولید نسل مایکوباکتریوم توبرکلوزیس حدود ۱۵ تا ۲۰ ساعت است که بسیار طولانی‌تر از کلبسیلا، فرانسیسلا و نایسریا (دقیقه تا چند ساعت) است.\nرد سایر گزینه‌ها:\nب) «کلبسیلا پنومونیه» — کلبسیلا در حد ۲۰ تا ۳۰ دقیقه تکثیر می‌شود.\nج) «فرانسیسلا تولارنسیس» — فرانسیسلا حدود ۲ تا ۴ ساعت زمان نسل دارد.\nد) «نیسریا مننژیتیدیس» — نایسریا حدود ۴۰ تا ۶۰ دقیقه تکثیر می‌شود.",
+  "sectionId": "ch18-s4",
+  "source": "basic-science",
+  "stemEn": "The generation time of which of the following bacteria is the longest? (Basic Dental Sciences, Esfand 99 - National)",
+  "stemFa": "زمان تولیدمثل (Generation time) کدام‌یک از باکتری‌های زیر طولانی‌تر است؟ (آزمون دندانپزشکی اسفند۹۹ - کشوری)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 3,
+  "id": "m18-mb-16",
+  "options": [
+   {
+    "en": "Mycobacterium tuberculosis",
+    "fa": "توبرکولوزیس"
+   },
+   {
+    "en": "Mycobacterium paratuberculosis",
+    "fa": "پاراتوبرکولوزیس"
+   },
+   {
+    "en": "Mycobacterium avium",
+    "fa": "آویوم"
+   },
+   {
+    "en": "Mycobacterium bovis",
+    "fa": "بوویس"
+   }
+  ],
+  "rationaleEn": "BCG derives from attenuated M. bovis. Why the other options are wrong: BCG was derived by serial passage attenuation of M. bovis, not from M. tuberculosis, M. leprae or M. avium.",
+  "rationaleFa": "گزینه صحیح: د — «بوویس»\nتحلیل علمی: BCG از سویهٔ ضعیف‌شدهٔ M. bovis (پس از پاساژ طولانی) تهیه می‌شود.\nرد سایر گزینه‌ها:\nالف) «توبرکولوزیس» — M. tuberculosis خود عامل بیماری است و واکسن زندهٔ ضعیف‌شده از آن ساخته نمی‌شود.\nب) «پاراتوبرکولوزیس» — M. paratuberculosis عامل بیماری یوهن در دام است و واکسن BCG نیست.\nج) «آویوم» — M. avium از NTMهاست و واکسن BCG نیست.",
+  "sectionId": "ch18-s16",
+  "source": "basic-science",
+  "stemEn": "BCG vaccine is prepared from strains of which Mycobacterium? (Basic Medical Sciences, Esfand 99 - National)",
+  "stemFa": "واکسن BCG از سویه‌های کدام مایکوباکتریوم تهیه می‌شود؟ (آزمون پزشکی اسفند ۹۹ - کشوری)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 3,
+  "id": "m18-mb-17",
+  "options": [
+   {
+    "en": "Ethionamid",
+    "fa": "Ethionamid"
+   },
+   {
+    "en": "Levofloxacin",
+    "fa": "Levofloxacin"
+   },
+   {
+    "en": "Amikacin",
+    "fa": "Amikacin"
+   },
+   {
+    "en": "Rifampicin",
+    "fa": "Rifampicin"
+   }
+  ],
+  "rationaleEn": "MDR-TB is defined by resistance to at least isoniazid and rifampin. Why the other options are wrong: resistance to INH alone is not MDR-TB, and ethambutol/pyrazinamide resistance does not define it; MDR-TB requires resistance to at least INH plus rifampin, so rifampin resistance on top of INH resistance is the defining finding.",
+  "rationaleFa": "گزینه صحیح: د — «Rifampicin»\nتحلیل علمی: تعریف MDR-TB مقاومت هم‌زمان به حداقل ایزونیازید و ریفامپین است؛ در فهرست گزینه‌ها ریفامپیسین داروی کلیدی تعیین‌کننده این تعریف است.\nرد سایر گزینه‌ها:\nالف) «Ethionamid» — اتیونامید داروی خط دوم است و مقاومت به آن تعریف MDR را نمی‌سازد.\nب) «Levofloxacin» — لووفلوکساسین از فلوروکینولون‌های خط دوم درمان سل است و مقاومت به آن تعریف MDR را نمی‌سازد.\nج) «Amikacin» — آمیکاسین نیز از داروهای خط دوم است و مقاومت به آن MDR را تعریف نمی‌کند.",
+  "sectionId": "ch18-s15",
+  "source": "basic-science",
+  "stemEn": "The tuberculosis microbe has been isolated from a patient's body. Drug susceptibility tests of the microbe to anti-tuberculosis drugs have been performed. The laboratory ePCR wrote the result report to the attending physician as follows: MDR TB. The isolated microbe is definitely resistant to which of the following drugs? (Basic Medical Sciences, Esfand 99 - National)",
+  "stemFa": "میکروب سل از بدن بیماری جدا شده است. آزمایشات حساسیت میکروب به داروهای ضد سل انجام گرفته است. کارشناس آزمایشگاه گزارش نتیجه را به پزشک معالج این گونه نوشته است: MDR TB نمونه میکروب جدا شده به کدام‌یک از داروهای زیر حتماً مقاوم می‌باشد؟ (آزمون پزشکی اسفند۹۹ - کشوری)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 2,
+  "id": "m18-mb-18",
+  "options": [
+   {
+    "en": "Peptidoglycan",
+    "fa": "پپتیدوگلیکان"
+   },
+   {
+    "en": "Pure protein derivative",
+    "fa": "مشتق خالص پروتئینی"
+   },
+   {
+    "en": "Mycolic acids",
+    "fa": "اسید‌های مایکولیک"
+   },
+   {
+    "en": "Thick capsule",
+    "fa": "کپسول ضخیم"
+   }
+  ],
+  "rationaleEn": "Mycolic acids confer acid-fastness. Why the other options are wrong: peptidoglycan, LPS and capsule do not retain carbol fuchsin against acid-alcohol decolorization; the long-chain mycolic acids of the waxy wall confer acid-fastness.",
+  "rationaleFa": "گزینه صحیح: ج — «اسید‌های مایکولیک»\nتحلیل علمی: اسیدفست بودن به‌دلیل اسیدهای مایکولیک بلند و شاخه‌دار دیواره است که رنگ کاربول‌فوشین را در حضور اسید-الکل نگه می‌دارند.\nرد سایر گزینه‌ها:\nالف) «پپتیدوگلیکان» — پپتیدوگلیکان در همه باکتری‌های دیواره‌دار هست و عامل اسیدفست نیست.\nب) «مشتق خالص پروتئینی» — مشتق خالص پروتئینی (PPD) آنتی‌ژن تست است، نه ساختار دیواره.\nد) «کپسول ضخیم» — کپسول ضخیم در مقاومت به خشکی و فاگوسیتوز نقش دارد اما اسیدفست‌بودن از مایکولیک است.",
+  "sectionId": "ch18-s2",
+  "source": "basic-science",
+  "stemEn": "The acid-fastness of mycobacteria is due to the presence of which bacterial structure? (Basic Dental Sciences, Khordad 1400 - National midterm)",
+  "stemFa": "اسید فست بودن مایکوباکتریوم‌ها بدلیل وجود کدام ساختار باکتری است؟ (آزمون دندانپزشکی خرداد۱۴۰۰ - میان دوره کشوری)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 3,
+  "id": "m18-mb-19",
+  "options": [
+   {
+    "en": "Allergic reaction",
+    "fa": "واکنش آلرژیک"
+   },
+   {
+    "en": "Suspicious",
+    "fa": "مشکوک"
+   },
+   {
+    "en": "Negative",
+    "fa": "منفی"
+   },
+   {
+    "en": "Positive",
+    "fa": "مثبت"
+   }
+  ],
+  "rationaleEn": "Induration ≥10 mm in a low-risk person is a positive PPD. Why the other options are wrong: induration ≥10 mm in a person without special risk factors meets the positivity cutoff (≥5 mm for the highest-risk groups, ≥15 mm for low-risk); it is not negative or borderline.",
+  "rationaleFa": "گزینه صحیح: د — «مثبت»\nتحلیل علمی: در افراد با ریسک پایین، اندوراسیون ۱۰ میلی‌متر یا بیشتر پس از ۴۸ تا ۷۲ ساعت مثبت تلقی می‌شود (آستانه ۵/۱۰/۱۵ بر حسب ریسک).\nرد سایر گزینه‌ها:\nالف) «واکنش آلرژیک» — واکنش آلرژیک آنافیلاکتیک نیست و رد تشخیصی PPD محسوب نمی‌شود.\nب) «مشکوک» — «مشکوک» در تفسیر استاندارد PPD مطرح نیست؛ آستانه‌های تعیین‌شده وجود دارد.\nج) «منفی» — ۱۰ میلی‌متر ≥ آستانه در گروه‌های کم‌خطر است و منفی نیست.",
+  "sectionId": "ch18-s14",
+  "source": "basic-science",
+  "stemEn": "If after 48 hours the subcutaneous induration of the PPD test is more than 10 mm, what is your interpretation of the test result? (Basic Dental Sciences, Dey 99 - National midterm)",
+  "stemFa": "اگر بعد از۴۸ ساعت، سفتی یا آندوراسیون زیر جلدی تست PPD بیشتر از۱۰ میلی متر باشد، تفسیر شما از نتیجه آزمایش چیست؟ (آزمون دندانپزشکی دی۹۹ -میان دوره کشوری)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 3,
+  "id": "m18-mb-20",
+  "options": [
+   {
+    "en": "Ziehl-Neelsen",
+    "fa": "Ziehl-Neelsen"
+   },
+   {
+    "en": "Kinyoun",
+    "fa": "Kinyoun"
+   },
+   {
+    "en": "Fluorecsence",
+    "fa": "Fluorecsence"
+   },
+   {
+    "en": "Fontana",
+    "fa": "Fontana"
+   }
+  ],
+  "rationaleEn": "Fontana silver stain is for spirochetes, not mycobacteria. Why the other options are wrong: Ziehl–Neelsen, Kinyoun (cold acid-fast) and auramine fluorochrome are all used for mycobacteria; Fontana silver impregnation stains spirochetes, not M. tuberculosis.",
+  "rationaleFa": "گزینه صحیح: د — «Fontana»\nتحلیل علمی: فونتانا رنگ‌آمیزی نقره برای اسپیروکت‌ها و برخی ساختارهای دیگر است و برای مایکوباکتریوم استفاده نمی‌شود؛ زیل–نلسون، کینیون و فلورسنت (اورامین) روش‌های استانداردند.\nرد سایر گزینه‌ها:\nالف) «Ziehl-Neelsen» — زیل–نلسون رنگ‌آمیزی استاندارد اسیدفست است.\nب) «Kinyoun» — کینیون نسخهٔ سرد اسیدفست است.\nج) «Fluorecsence» — اورامین فلورسنت برای اسکرین نمونه‌های پرحجم کاربرد دارد.",
+  "sectionId": "ch18-s3",
+  "source": "basic-science",
+  "stemEn": "Which staining technique is NOT used for microscopic observation of Mycobacterium tuberculosis? (Basic Medical Sciences, Esfand 1400 - National)",
+  "stemFa": "برای مشاهده میکروسکوپی مایکوباکتریوم توبرکلوزیس کدام تکنیک رنگ آمیزی استفاده نمی‌شود؟ (آزمون پزشکی اسفند۱۴۰۰ - کشوری)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 3,
+  "id": "m18-mb-21",
+  "options": [
+   {
+    "en": "Obligate aerobe",
+    "fa": "هوازی مطلق"
+   },
+   {
+    "en": "Acid-fast positive",
+    "fa": "اسید‌فست مثبت"
+   },
+   {
+    "en": "Ability to multiply in the mouse footpad",
+    "fa": "توانایی تکثیر در پاشنه ی پای موش"
+   },
+   {
+    "en": "Slow growth on bacterial culture media",
+    "fa": "رشد کند در محیط‌های کشت باکتریایی"
+   }
+  ],
+  "rationaleEn": "M. leprae does not grow on artificial media; the other statements are true. Why the other options are wrong: M. leprae is acid-fast, prefers cooler tissues, and grows in mouse footpads/armadillos; the exception is growth on artificial bacterial media, which it cannot do at all.",
+  "rationaleFa": "گزینه صحیح: د — «رشد کند در محیط‌های کشت باکتریایی»\nتحلیل علمی: سؤال «به‌جز» است: باسیل جذام در محیط کشت باکتریایی غیرزنده رشد نمی‌کند، بنابراین «رشد کند در محیط کشت» نادرست است و استثنا محسوب می‌شود.\nرد سایر گزینه‌ها:\nالف) «هوازی مطلق» — M. leprae هوازی مطلق (aerobe) توصیف می‌شود و این ویژگی درست است.\nب) «اسید‌فست مثبت» — اسیدفست مثبت است و این ویژگی درست است.\nج) «توانایی تکثیر در پاشنه ی پای موش» — تکثیر در پاشنهٔ پای موش اثبات شده و این ویژگی درست است.",
+  "sectionId": "ch18-s4",
+  "source": "basic-science",
+  "stemEn": "All of the following are characteristics of the leprosy bacillus except: (Dentistry, Shahrivar 95 - Zanjan region)",
+  "stemFa": "تمام موارد ذکر شده از خصوصیات باسیل جذام است به‌جز: (دندانپزشکی شهریور۹۵ - قطب زنجان)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 2,
+  "id": "m18-mb-22",
+  "options": [
+   {
+    "en": "Tuberculoid and lepromatous",
+    "fa": "توبرکلوئید و لپروماتوز"
+   },
+   {
+    "en": "Borderline",
+    "fa": "بینابینی"
+   },
+   {
+    "en": "Tuberculoid",
+    "fa": "توبرکلوئید"
+   },
+   {
+    "en": "Lepromatous",
+    "fa": "لپروماتوز"
+   }
+  ],
+  "rationaleEn": "Tuberculoid leprosy shows strong cell-mediated immunity. Why the other options are wrong: lepromatous and borderline-lepromatous forms have weak/absent cellular immunity with many bacilli; tuberculoid leprosy shows the strong Th1 cellular response with well-formed granulomas.",
+  "rationaleFa": "گزینه صحیح: ج — «توبرکلوئید»\nتحلیل علمی: در فرم توبرکلوئید (TT) پاسخ Th1 و ایمنی سلولی قوی است، گرانولوم سازمان‌یافته با لنفوسیت و بار باسیل کم دیده می‌شود و تست لپرومین مثبت است.\nرد سایر گزینه‌ها:\nالف) «توبرکلوئید و لپروماتوز» — در لپروماتوز ایمنی سلولی ضعیف است؛ ترکیب هر دو فرم پاسخ قوی نمی‌دهد.\nب) «بینابینی» — فرم بینابینی (BB) پاسخ متوسط و ناپایدار دارد.\nد) «لپروماتوز» — لپروماتوز (LL) پاسخ Th2/تنظیمی ضعیف با بار باسیل بالا دارد.",
+  "sectionId": "ch18-s18",
+  "source": "basic-science",
+  "stemEn": "In which form of leprosy does a strong cellular immune response occur in patients? (Dentistry, Esfand 97 - Shiraz region)",
+  "stemFa": "در کدام‌یک از اشکال جذام، واکنش ایمنی سلولی قوی در بیماران ایجاد می‌شود؟ (دندانپزشکی اسفند9 7- قطب شیراز)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 1,
+  "id": "m18-mb-23",
+  "options": [
+   {
+    "en": "Few bacilli are seen in the lesions.",
+    "fa": "تعداد کمی پاسیل در ضایعات دیده می‌شود."
+   },
+   {
+    "en": "Cellular immune response is weak",
+    "fa": "پاسخ ایمنی سلولی ضعیف است"
+   },
+   {
+    "en": "Lepromin test is positive.",
+    "fa": "تست لپرومین مثبت است."
+   },
+   {
+    "en": "Lesions are usually macular and hypopigmented.",
+    "fa": "ضایعات معمولاًً به شکل ماکولار و هیپوپیگمانته است."
+   }
+  ],
+  "rationaleEn": "Lepromatous leprosy has weak cellular immunity and high bacillary load. Why the other options are wrong: few bacilli, positive lepromin test and well-demarcated anesthetic plaques belong to tuberculoid disease; lepromatous leprosy has weak cellular immunity and a high bacillary load.",
+  "rationaleFa": "گزینه صحیح: ب — «پاسخ ایمنی سلولی ضعیف است»\nتحلیل علمی: در تیپ لپروماتوز پاسخ ایمنی سلولی ضعیف است، ماکروفاژهای کف‌آلود پر از باسیل‌اند و لپرومین منفی است.\nرد سایر گزینه‌ها:\nالف) «تعداد کمی پاسیل در ضایعات دیده می‌شود.» — تعداد باسیل در لپروماتوز زیاد (globi) است، نه کم.\nج) «تست لپرومین مثبت است.» — تست لپرومین در لپروماتوز منفی است، نه مثبت.\nد) «ضایعات معمولاًً به شکل ماکولار و هیپوپیگمانته است.» — ضایعات ماکولار هیپوپیگمانته و بی‌حس بیشتر در طیف توبرکلوئید دیده می‌شود.",
+  "sectionId": "ch18-s18",
+  "source": "basic-science",
+  "stemEn": "Which characteristic of leprosy belongs to the lepromatous type? (Dentistry, Esfand 97 - Ahvaz region)",
+  "stemFa": "کدام‌یک از مشخصات بیماری جذام از تیپ لپروماتوز است؟ (دندانپزشکی اسفند۹۷ - قطب اهواز)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 3,
+  "id": "m18-mb-24",
+  "options": [
+   {
+    "en": "Amikacin",
+    "fa": "Amikacin"
+   },
+   {
+    "en": "Levofloxacin",
+    "fa": "Levofloxacin"
+   },
+   {
+    "en": "Tetracycline",
+    "fa": "Tetracycline"
+   },
+   {
+    "en": "Clofazimine",
+    "fa": "Clofazimine"
+   }
+  ],
+  "rationaleEn": "Clofazimine is a standard component of multidrug leprosy therapy. Why the other options are wrong: INH, rifampin-based TB regimens alone and pyrazinamide are not leprosy therapy; WHO multidrug therapy for leprosy uses rifampin, dapsone and clofazimine.",
+  "rationaleFa": "گزینه صحیح: د — «Clofazimine»\nتحلیل علمی: کلوفازیمین یکی از داروهای استاندارد رژیم درمان جذام (به‌همراه داپسون و ریفامپین) است و اثر ضدالتهابی در واکنش‌های لپروماتوز هم دارد.\nرد سایر گزینه‌ها:\nالف) «Amikacin» — آمیکاسین داروی ضد سل خط دوم است و درمان اصلی جذام نیست.\nب) «Levofloxacin» — لوفلوکساسین در برخی رژیم‌های جایگزین به کار می‌رود اما داروی استاندارد اصلی جذام نیست.\nج) «Tetracycline» — تتراسایکلین درمان استاندارد جذام نیست.",
+  "sectionId": "ch18-s18",
+  "source": "basic-science",
+  "stemEn": "Which drug is prescribed for the treatment of leprosy? (Basic Medical Sciences, Dey 99 - National midterm)",
+  "stemFa": "کدام دارو برای درمان بیماری جذام تجویز می‌شود؟ (آزمون پزشکی دی۹۹ -میان دوره کشوری)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 2,
+  "id": "m18-mb-25",
+  "options": [
+   {
+    "en": "Strong cellular immune response",
+    "fa": "پاسخ قوی ایمنی سلولی"
+   },
+   {
+    "en": "Weak humoral immune response",
+    "fa": "پاسخ ایمنی هومورال ضعیف"
+   },
+   {
+    "en": "Lepromin skin test negative",
+    "fa": "تست پوستی لپرومین منفی"
+   },
+   {
+    "en": "Low number of bacteria in the lesion",
+    "fa": "تعداد کم باکتری در ضایعه"
+   }
+  ],
+  "rationaleEn": "In tuberculoid leprosy the lepromin test is positive, so the negative claim is the exception. Why the other options are wrong: tuberculoid leprosy does show few bacilli, strong cellular immunity and well-demarcated lesions; the exception is the lepromin test, which is positive (not negative) in tuberculoid disease.",
+  "rationaleFa": "گزینه صحیح: ج — «تست پوستی لپرومین منفی»\nتحلیل علمی: سؤال «به‌جز» است: در جذام توبرکلوئید تست لپرومین مثبت است، بنابراین گزارهٔ «منفی» نادرست و استثنای سؤال است. سایر موارد درست‌اند.\nرد سایر گزینه‌ها:\nالف) «پاسخ قوی ایمنی سلولی» — پاسخ قوی ایمنی سلولی از ویژگی‌های TT است.\nب) «پاسخ ایمنی هومورال ضعیف» — پاسخ هومورال در TT ضعیف است و این گزاره درست است.\nد) «تعداد کم باکتری در ضایعه» — بار باسیل در TT کم است و این گزاره درست است.",
+  "sectionId": "ch18-s18",
+  "source": "basic-science",
+  "stemEn": "All of the following options are correct about tuberculoid leprosy except: (Basic Medical Sciences, Shahrivar 1400 - National)",
+  "stemFa": "همه گزینه،های زیر در مورد جذام توبرکلوئید صحیح است به‌جز: (آزمون پزشکی شهریور۱۴۰۰ - کشوری)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 3,
+  "id": "m18-mb-26",
+  "options": [
+   {
+    "en": "Pseudomonas aeruginosa",
+    "fa": "سودوموناس آئروژینوزا"
+   },
+   {
+    "en": "Staphylococcus aureus",
+    "fa": "استافیلوکوکوس آرئوس"
+   },
+   {
+    "en": "Corynebacterium diphtheriae",
+    "fa": "کورینه باکتریوم دیفتریه"
+   },
+   {
+    "en": "Mycobacterium avium intracellulare",
+    "fa": "مایکوباکتریوم آویوم اینتراسلولار"
+   }
+  ],
+  "rationaleEn": "Lady Windermere syndrome is associated with M. avium intracellulare. Why the other options are wrong: M. tuberculosis causes classic cavitary TB and M. kansasii/M. marinum cause different syndromes; Lady Windermere syndrome (nodular bronchiectasis in older women) is associated with Mycobacterium avium complex (M. avium intracellulare).",
+  "rationaleFa": "گزینه صحیح: د — «مایکوباکتریوم آویوم اینتراسلولار»\nتحلیل علمی: سندرم لیدی ویندرمر (لنفادنیت مایکوباکتریایی) به مایکوباکتریوم آویوم اینتراسلولار نسبت داده شده است.\nرد سایر گزینه‌ها:\nالف) «سودوموناس آئروژینوزا» — سودوموناس عامل عفونت‌های چرکی و بیمارستانی است، نه این سندرم.\nب) «استافیلوکوکوس آرئوس» — استافیلوکوک آبسه و توکسین می‌سازد و عامل این سندرم نیست.\nج) «کورینه باکتریوم دیفتریه» — کورینه‌باکتریوم دیفتریه پژودومامبران حلق و توکسین دارد.",
+  "sectionId": "ch18-s19",
+  "source": "basic-science",
+  "stemEn": "Lady Windermere disease is caused by which bacterial agent? (Medicine, Shahrivar 97 - Northern region)",
+  "stemFa": "بیماری Lady windermere به واسطهٔ کدام عامل باکتریایی ایجاد می‌گردد؟ (پزشکی شهریور۹۷ – قطب شمال)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 1,
+  "id": "m18-moved-m10-mb-29",
+  "options": [
+   {
+    "en": "Typhoid fever",
+    "fa": ") حصبه"
+   },
+   {
+    "en": "AIDS",
+    "fa": "ایدز"
+   },
+   {
+    "en": "Malaria",
+    "fa": "مالاریا"
+   },
+   {
+    "en": "Lymphoma",
+    "fa": "لنفوم"
+   }
+  ],
+  "rationaleEn": "Correct: B (AIDS). Mycobacteriosis often signals underlying immunodeficiency, and HIV testing is essential because AIDS markedly increases active TB and disseminated non-tuberculous mycobacterial disease, several of which are AIDS-defining. HIV status also guides treatment and prognosis. Typhoid and malaria are fever differentials, and lymphoma is a lymphadenopathy differential that can itself complicate HIV/AIDS.",
+  "rationaleFa": "گزینه صحیح: ب — «ایدز»\nتحلیل علمی: ابتلا به مایکوباکتریوز (سل و مایکوباکتری‌های غیرسلی) در بسیاری از بیماران نشانه‌ای از نقص ایمنی زمینه‌ای است و عفونت HIV باید ارزیابی شود؛ ایدز با کاهش شدید CD4 خطر سل فعال، شکل منتشر و مایکوباکتریوز آتیپیک را به‌شدت افزایش می‌دهد و برخی از این عفونت‌ها تعریف‌کننده ایدز محسوب می‌شوند. در بیمار مبتلا به مایکوباکتریوز، بررسی HIV نه‌تنها وضعیت ایمنی را روشن می‌کند، بلکه دوره درمان، داروهای همراه و پیش‌آگهی را تعیین می‌کند. در بافتار دندان‌پزشکی نیز ضایعات دهانی مایکوباکتریایی می‌تواند نخستین نشانه نقص ایمنی باشد.\nرد سایر گزینه‌ها:\nالف) «) حصبه» — حصبه تب طولانی و اسپلنومگالی می‌دهد و افتراق بالینی مایکوباکتریوز است، اما ارزیابی روتین آن به اندازه HIV در بیمار مبتلا به مایکوباکتریوز اهمیت ندارد.\nج) «مالاریا» — مالاریا عامل تب حاد و اسپلنومگالی است و در افتراق تب مطرح می‌شود، اما نقص ایمنی زمینه‌ای که مایکوباکتریوز را توجیه کند از طریق HIV بررسی می‌شود.\nد) «لنفوم» — لنفوم در افتراق لنفادنوپاتی و ضایعات مدیاستن می‌تواند مطرح باشد، اما در سناریوی بیمار مبتلا به مایکوباکتریوز بررسی HIV/AIDS اولویت اول است و لنفوم نیز خود می‌تواند در HIV/AIDS رخ دهد.",
+  "sectionId": "ch18-s12",
+  "source": "basic-science",
+  "stemEn": "In patients with mycobacteriosis, which of the following is important to evaluate? (Dentistry, Shahrivar 95 - Azad region)",
+  "stemFa": "در مبتلایان به مایکوباکتریوم توبرکولوزیس ارزیابی کدام مورد زیر حائز اهمیت است؟ (دندانپزشکی شهریور۹۵ - قطب آزاد)",
+  "type": "basic-science"
+ }
 ]

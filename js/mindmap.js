@@ -1,12 +1,12 @@
 /* ==========================================================================
    MEDICAL BACTERIOLOGY PORTAL — INTERACTIVE MINDMAP ENGINE (js/mindmap.js)
    Supports Zoom/Pan, Collapse/Expand, History API, and Dual-Mode Export
-   (Python Flask API -> Pre-built Static A4 Landscape Exports fallback)
+   (Python Flask API -> Pre-built Static A4 Portrait Exports fallback)
    ========================================================================== */
 (function () {
   'use strict';
 
-  const STORAGE_PREFIX = 'viro_public_';
+  const STORAGE_PREFIX = 'bact_public_';
   const maps = window.BACT_MINDMAPS || {};
   const orderedIds = Object.keys(maps).sort((a, b) => (maps[a].order || 0) - (maps[b].order || 0));
 
@@ -314,7 +314,7 @@
       }
     }
 
-    // 2. Fallback to pre-built static A4 landscape export
+    // 2. Fallback to pre-built static A4 portrait export
     triggerDownload(staticPath, filename);
     showToast(state.langMode === 'en' ? `Downloading ${filename}…` : `دانلود فایل آمادهٔ ${filename} آغاز شد ✓`);
   }

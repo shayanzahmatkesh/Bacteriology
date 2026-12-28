@@ -1,702 +1,582 @@
 [
-  {
-    "id": "m14-op-1",
-    "source": "olumpaye",
-    "sectionId": "ch14-s2",
-    "stemFa": "کدام‌یک از اجزای ویرولانس Bacillus anthracis باعث فعال شدن آنزیم آدنیلات سیکلاز (و افزایش cAMP) می‌شود؟ (دندانپزشکی شهریور ۹۷ – قطب اصفهان)",
-    "stemEn": "Which virulence component of B. anthracis activates adenylate cyclase?",
-    "options": [
-      {
-        "fa": "Protective antigen (PA)",
-        "en": "PA"
-      },
-      {
-        "fa": "Edema toxin (PA + EF)",
-        "en": "Edema toxin (PA + EF)"
-      },
-      {
-        "fa": "Lethal toxin (PA + LF)",
-        "en": "Lethal toxin"
-      },
-      {
-        "fa": "Endotoxin",
-        "en": "Endotoxin"
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «Edema toxin (PA + EF)»\nتحلیل علمی: ادماتوکسین از آنتی‌ژن محافظ (PA) و فاکتور ادم (EF) ساخته می‌شود؛ EF یک آدنیلات سیکلاز وابسته به کالمودولین است که cAMP را افزایش می‌دهد.\nرد سایر گزینه‌ها:\nالف) «Protective antigen (PA)» — PA فقط جزء اتصال و انتقال است و خودش فعالیت آدنیلات سیکلازی ندارد.\nج) «Lethal toxin (PA + LF)» — لتال توکسین (PA+LF) پروتئاز MAPKK است و cAMP را افزایش نمی‌دهد.\nد) «Endotoxin» — آتراسیس اندوتوکسین LPS ندارد (گرم‌مثبت است).",
-    "rationaleEn": "Edema toxin (PA+EF) is the adenylate cyclase."
-  },
-  {
-    "id": "m14-op-2",
-    "source": "olumpaye",
-    "sectionId": "ch14-s2",
-    "stemFa": "کدام مورد، شایع‌ترین فرم بالینی آنتراکس (سیاه‌زخم) در انسان است و کپسول عامل آن چه جنسی دارد؟ (علوم پایه دندانپزشکی آبان ۱۴۰۰ – کشوری)",
-    "stemEn": "What is the most common clinical form of anthrax, and what is its capsule composed of?",
-    "options": [
-      {
-        "fa": "تنفسی — پلی‌ساکاریدی",
-        "en": "Inhalation; polysaccharide"
-      },
-      {
-        "fa": "جلدی (Cutaneous anthrax) — پلی‌پپتیدی (پلی-D-گلوتامیک اسید)",
-        "en": "Cutaneous (~95%); polypeptide (poly-D-glutamic acid)"
-      },
-      {
-        "fa": "تزریقی — لیپیدی",
-        "en": "Injection; lipid"
-      },
-      {
-        "fa": "گوارشی — اسید هیالورونیک",
-        "en": "GI; hyaluronic acid"
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «جلدی (Cutaneous anthrax) — پلی‌پپتیدی (پلی-D-گلوتامیک اسید)»\nتحلیل علمی: شایع‌ترین فرم انسانی آنتراکس، جلدی است و کپسول آن پلی-D-گلوتامیک اسید (پلی‌پپتیدی) است.\nرد سایر گزینه‌ها:\nالف) «تنفسی — پلی‌ساکاریدی» — فرم تنفسی نادر اما کشنده‌تر است؛ کپسول هم پلی‌ساکاریدی نیست.\nج) «تزریقی — لیپیدی» — فرم تزریقی نادر است و کپسول لیپیدی نیست.\nد) «گوارشی — اسید هیالورونیک» — فرم گوارشی نادر است و کپسول اسید هیالورونیک نیست.",
-    "rationaleEn": "Cutaneous anthrax is most common; the capsule is poly-D-glutamic acid."
-  },
-  {
-    "id": "m14-op-3",
-    "source": "olumpaye",
-    "sectionId": "ch14-s2",
-    "stemFa": "مسمومیت غذایی ناشی از مصرف برنج پخته‌شده همراه با علائم اسهال و استفراغ (با دوره کمون کوتاه ۱–۵ ساعته) مربوط به کدام میکروب است؟ (علوم پایه پزشکی اسفند ۹۹ و شهریور ۱۴۰۰ – کشوری)",
-    "stemEn": "Food poisoning from cooked rice with rapid-onset vomiting/diarrhea is caused by:",
-    "options": [
-      {
-        "fa": "Clostridium difficile",
-        "en": "C. difficile"
-      },
-      {
-        "fa": "Clostridium perfringens",
-        "en": "C. perfringens"
-      },
-      {
-        "fa": "باسیلوس سرئوس (Bacillus cereus)",
-        "en": "Bacillus cereus"
-      },
-      {
-        "fa": "Staphylococcus epidermidis",
-        "en": "S. epidermidis"
-      }
-    ],
-    "correctIndex": 2,
-    "rationaleFa": "گزینه صحیح: ج — «باسیلوس سرئوس (Bacillus cereus)»\nتحلیل علمی: مسمومیت با برنج پخته و دورهٔ کمون کوتاه ۱–۵ ساعت با استفراغ، مربوط به توکسین سرولاید باسیلوس سرئوس (فرم استفراغی) است.\nرد سایر گزینه‌ها:\nالف) «Clostridium difficile» — دیفیسیل در مصرف آنتی‌بیوتیک و کولیت کاذب مطرح است، نه برنج و ۱–۵ ساعت.\nب) «Clostridium perfringens» — پرفرنژنس با گوشت و دورهٔ ۸–۱۶ ساعت و اسهال آبکی مطرح است.\nد) «Staphylococcus epidermidis» — استاف اپیدرمیدیس فلور پوست است و مسمومیت غذایی کلاسیک نمی‌دهد.",
-    "rationaleEn": "Rice-associated 1-5 h vomiting is B. cereus emetic food poisoning."
-  },
-  {
-    "id": "m14-op-4",
-    "source": "olumpaye",
-    "sectionId": "ch14-s3",
-    "stemFa": "کدام‌یک از توکسین‌های زیر از آزاد شدن استیل‌کولین (ACh) در پایانه پیش‌سیناپسی جلوگیری کرده و منجر به فلج شل می‌شود؟ (دندانپزشکی شهریور ۹۵ – اصفهان و کرمان؛ پزشکی ۱۴۰۰)",
-    "stemEn": "Which toxin blocks acetylcholine (ACh) release at the neuromuscular junction, causing flaccid paralysis?",
-    "options": [
-      {
-        "fa": "توکسین تتانواسپاسمین",
-        "en": "Tetanospasmin"
-      },
-      {
-        "fa": "توکسین بوتولینوم (Clostridium botulinum)",
-        "en": "Botulinum toxin (C. botulinum)"
-      },
-      {
-        "fa": "توکسین دیفتری",
-        "en": "Diphtheria toxin"
-      },
-      {
-        "fa": "توکسین بوردتلا پرتوسیس",
-        "en": "Pertussis toxin"
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «توکسین بوتولینوم (Clostridium botulinum)»\nتحلیل علمی: توکسین بوتولینوم آزادسازی استیل‌کولین در پایانهٔ پیش‌سیناپسی حرکتی را مهار و فلج شل می‌دهد.\nرد سایر گزینه‌ها:\nالف) «توکسین تتانواسپاسمین» — تتانوسپاسمین آزادسازی گابا/گلیسین در نخاع را مهار و فلج اسپاستیک می‌دهد.\nج) «توکسین دیفتری» — توکسین دیفتری EF-2 را غیرفعال و سنتز پروتئین را متوقف می‌کند.\nد) «توکسین بوردتلا پرتوسیس» — توکسین پرتوسیس بر مسیر cAMP و لنفوسیتوز اثر دارد و فلج شل نمی‌دهد.",
-    "rationaleEn": "Botulinum toxin blocks ACh release and causes flaccid paralysis."
-  },
-  {
-    "id": "m14-op-5",
-    "source": "olumpaye",
-    "sectionId": "ch14-s3",
-    "stemFa": "توکسین کدام باکتری در سیناپس‌های نخاعی موجب مهار آزادسازی واسطه‌های شیمیایی مهارکننده انقباض عضلات (GABA و گلایسین) و ایجاد فلج اسپاستیک می‌شود؟ (و از کدام جزء آن برای ساخت واکسن استفاده می‌شود؟) (علوم پایه دندانپزشکی دی ۹۹ و اسفند ۹۹ – کشوری)",
-    "stemEn": "Which bacterium's toxin blocks inhibitory GABA and glycine release, causing spastic paralysis, and what is its vaccine made from?",
-    "options": [
-      {
-        "fa": "کلستریدیوم تتانی (Clostridium tetani) — توکسوئید (توکسین غیرفعال‌شده)",
-        "en": "Clostridium tetani — toxoid (inactivated toxin)"
-      },
-      {
-        "fa": "کلستریدیوم بوتولینوم — کپسول",
-        "en": "C. botulinum; capsule"
-      },
-      {
-        "fa": "کلستریدیوم دیفیسیل — اسپور",
-        "en": "C. difficile; spore"
-      },
-      {
-        "fa": "کلستریدیوم پرفرنژنس — تاژک",
-        "en": "C. perfringens; flagella"
-      }
-    ],
-    "correctIndex": 0,
-    "rationaleFa": "گزینه صحیح: الف — «کلستریدیوم تتانی (Clostridium tetani) — توکسوئید (توکسین غیرفعال‌شده)»\nتحلیل علمی: تتانوسپاسمین در نخاع آزادسازی GABA و گلیسین را مهار و فلج اسپاستیک می‌سازد؛ توکسوئید (توکسین غیرفعال‌شده) برای ایمن‌سازی به کار می‌رود.\nرد سایر گزینه‌ها:\nب) «کلستریدیوم بوتولینوم — کپسول» — بوتولینوم فلج شل می‌دهد و کپسول ندارد.\nج) «کلستریدیوم دیفیسیل — اسپور» — دیفیسیل کولیت می‌دهد و اسپور‌دارد اما نه فلج اسپاستیک.\nد) «کلستریدیوم پرفرنژنس — تاژک» — پرفرنژنس گانگرن گازی و انتریت می‌دهد و تاژک عامل ایفای این سندرم نیست.",
-    "rationaleEn": "Tetanospasmin blocks spinal inhibitory transmitters; toxoid is used for immunization."
-  },
-  {
-    "id": "m14-op-6",
-    "source": "olumpaye",
-    "sectionId": "ch14-s3",
-    "stemFa": "شایع‌ترین عامل عفونت‌های هیستوتوکسیک کلستریدیایی (گانگرن گازی) و عامل بیماری انتریت نکروزان (Necrotizing enteritis) کدام است؟ (علوم پایه دندانپزشکی اسفند ۹۹ – کشوری)",
-    "stemEn": "Which organism is the most common cause of clostridial gas gangrene and necrotizing enteritis?",
-    "options": [
-      {
-        "fa": "Bacillus anthracis",
-        "en": "B. anthracis"
-      },
-      {
-        "fa": "Clostridium tetani",
-        "en": "C. tetani"
-      },
-      {
-        "fa": "Bacteroides fragilis",
-        "en": "B. fragilis"
-      },
-      {
-        "fa": "کلستریدیوم پرفرنژنس (Clostridium perfringens)",
-        "en": "Clostridium perfringens"
-      }
-    ],
-    "correctIndex": 3,
-    "rationaleFa": "گزینه صحیح: د — «کلستریدیوم پرفرنژنس (Clostridium perfringens)»\nتحلیل علمی: کلستریدیوم پرفرنژنس شایع‌ترین عامل گانگرن گازی (هیستوتوکسیک) و انتریت نکروزان (نوع C، پیگ‌بل) است.\nرد سایر گزینه‌ها:\nالف) «Bacillus anthracis» — آتراسیس هوازی است و گانگرن گازی نمی‌دهد.\nب) «Clostridium tetani» — تتانی توکسین عصبی می‌سازد، نه گانگرن گازی.\nج) «Bacteroides fragilis» — باکتروئیدس بی‌هوازی است اما گانگرن گازی کلستریدیایی نمی‌سازد.",
-    "rationaleEn": "C. perfringens causes gas gangrene and necrotizing enteritis."
-  },
-  {
-    "id": "m14-op-7",
-    "source": "olumpaye",
-    "sectionId": "ch14-s3",
-    "stemFa": "در بیمار مبتلا به اسهال و کولیت با غشای کاذب متعاقب مصرف طولانی‌مدت کلیندامایسین، تشخیص و درمان انتخابی کدام است؟ (پزشکی اسفند ۹۴، ۹۹ و دندانپزشکی ۹۵ تا ۹۸ – کشوری)",
-    "stemEn": "In pseudomembranous colitis after prolonged clindamycin, what is the diagnostic test and treatment of choice?",
-    "options": [
-      {
-        "fa": "کشت خون — آمپی‌سیلین",
-        "en": "Blood culture; ampicillin"
-      },
-      {
-        "fa": "تشخیص توکسین Clostridium difficile در مدفوع — ونکومایسین خوراکی (یا مترونیدازول؛ و پیوند مدفوع در موارد عودکننده)",
-        "en": "Stool C. difficile toxin detection; oral vancomycin (or metronidazole; FMT for recurrent cases)"
-      },
-      {
-        "fa": "تیتر آنتی‌بادی سرم — سفالکسین",
-        "en": "Serum antibodies; cephalexin"
-      },
-      {
-        "fa": "کشت ادرار — کلیندامایسین",
-        "en": "Urine culture; clindamycin"
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «تشخیص توکسین Clostridium difficile در مدفوع — ونکومایسین خوراکی (یا مترونیدازول؛ و پیوند مدفوع در موارد عودکننده)»\nتحلیل علمی: کولیت کاذب غشایی پس از کلیندامایسین با تشخیص توکسین C. difficile در مدفوع و درمان با ونکومایسین خوراکی (یا مترونیدازول و در موارد مقاوم پیوند مدفوع) مدیریت می‌شود.\nرد سایر گزینه‌ها:\nالف) «کشت خون — آمپی‌سیلین» — کشت خون در این بیماری معمولاً منفی است و آمپی‌سیلین درمان نیست.\nج) «تیتر آنتی‌بادی سرم — سفالکسین» — تیتر آنتی‌بادی سرم کارایی ندارد و سفالکسین در تشدید بیماری نقش دارد.\nد) «کشت ادرار — کلیندامایسین» — کشت ادرار بی‌ربط است و کلیندامایسین عامل خطر است، نه درمان.",
-    "rationaleEn": "C. difficile toxin detection; oral vancomycin or metronidazole (FMT for recurrence)."
-  },
-  {
-    "id": "m14-op-8",
-    "source": "olumpaye",
-    "sectionId": "ch14-s4",
-    "stemFa": "مکانیسم عمل توکسین دیفتری (Corynebacterium diphtheriae) مشابه کدام توکسین زیر است؟ (دندانپزشکی شهریور ۹۴ و اسفند ۹۵ – اصفهان، همدان، کرمان)",
-    "stemEn": "The mechanism of diphtheria toxin is identical to which other toxin?",
-    "options": [
-      {
-        "fa": "توکسین LT اشرشیاکلای",
-        "en": "ETEC LT"
-      },
-      {
-        "fa": "اگزوتوکسین A سودوموناس آئروژینوزا (غیرفعال‌کردن EF-2 توسط زیرواحد A)",
-        "en": "Pseudomonas aeruginosa exotoxin A (inactivating EF-2 via subunit A)"
-      },
-      {
-        "fa": "توکسین آلفای کلستریدیوم پرفرنژنس",
-        "en": "C. perfringens alpha toxin"
-      },
-      {
-        "fa": "توکسین کلرا",
-        "en": "Cholera toxin"
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «اگزوتوکسین A سودوموناس آئروژینوزا (غیرفعال‌کردن EF-2 توسط زیرواحد A)»\nتحلیل علمی: توکسین دیفتری با ADP-ریبوزیلاسیون EF-2 سنتز پروتئین را مهار می‌کند؛ اگزوتوکسین A سودوموناس نیز دقیقاً همین مکانیسم را دارد.\nرد سایر گزینه‌ها:\nالف) «توکسین LT اشرشیاکلای» — توکسین LT اشریشیا Gs را ADP-ریبوزیل و cAMP را زیاد می‌کند، نه EF-2.\nج) «توکسین آلفای کلستریدیوم پرفرنژنس» — آلفا-توکسین پرفرنژنس فسفولیپاز C است.\nد) «توکسین کلرا» — توکسین وبا Gs را ADP-ریبوزیل می‌کند، نه EF-2.",
-    "rationaleEn": "Diphtheria toxin and Pseudomonas exotoxin A both ADP-ribosylate EF-2."
-  },
-  {
-    "id": "m14-op-9",
-    "source": "olumpaye",
-    "sectionId": "ch14-s4",
-    "stemFa": "کدام مورد در مورد دیفتری و تشخیص قطعی Corynebacterium diphtheriae صحیح است؟ (دندانپزشکی شهریور ۹۴، ۹۵ و ۹۸ – اصفهان، شهید بهشتی، اهواز، آزاد)",
-    "stemEn": "Which is TRUE regarding diphtheria and its definitive diagnosis?",
-    "options": [
-      {
-        "fa": "محیط لوفلر و تینسدال/تلوریت برای کشت به کار می‌روند؛ باکتری به خون تهاجم نمی‌کند؛ تشخیص قطعی با مشاهده غشای کاذب، کشت و تست توکسینوژن (تست الک / PCR) است",
-        "en": "Loeffler & tellurite/Tinsdale media are used; bacteria do NOT invade blood; definitive diagnosis requires pseudomembrane + culture + toxigenicity test (Elek/PCR)"
-      },
-      {
-        "fa": "باکتری از طریق خون به قلب و اعصاب می‌رود",
-        "en": "Bacteremia carries bacteria to heart/nerves"
-      },
-      {
-        "fa": "گیرنده‌های توکسین فقط در کلیه و کبد وجود دارند",
-        "en": "Receptors only in kidney/liver"
-      },
-      {
-        "fa": "واکسن DPT حاوی باکتری زنده ضعیف‌شده دیفتری است",
-        "en": "DPT contains live attenuated C. diphtheriae"
-      }
-    ],
-    "correctIndex": 0,
-    "rationaleFa": "گزینه صحیح: الف — «محیط لوفلر و تینسدال/تلوریت برای کشت به کار می‌روند؛ باکتری به خون تهاجم نمی‌کند؛ تشخیص قطعی با مشاهده غشای کاذب، کشت و تست توکسینوژن (تست الک / PCR) است»\nتحلیل علمی: برای کشت دیفتری از لوفلر و تینسدال/تلوریت استفاده می‌شود؛ باکتری معمولاً به خون تهاجم نمی‌کند و تشخیص قطعی با اثبات تولید توکسین (Elek یا PCR ژن tox) است.\nرد سایر گزینه‌ها:\nب) «باکتری از طریق خون به قلب و اعصاب می‌رود» — باکتری موضعی می‌ماند و آسیب قلب/اعصاب از توکسین است، نه تهاجم خونی.\nج) «گیرنده‌های توکسین فقط در کلیه و کبد وجود دارند» — گیرنده‌ها در قلب و اعصاب فراوان‌اند، نه فقط کلیه و کبد.\nد) «واکسن DPT حاوی باکتری زنده ضعیف‌شده دیفتری است» — واکسن DPT حاوی توکسوئید است، نه باکتری زنده.",
-    "rationaleEn": "Diphtheria diagnosis: culture on Loeffler/tellurite plus toxigenicity testing."
-  },
-  {
-    "id": "m14-op-10",
-    "source": "olumpaye",
-    "sectionId": "ch14-s5",
-    "stemFa": "زن بارداری متعاقب مصرف پنیر پاستوریزه‌نشده دچار علائم شبه‌آنفلوانزا و باکتریمی با کوکوباسیل‌های گرم‌مثبت می‌شود. کدام پاتوژن عامل بیماری است و کدام فاکتور در پاتوژنز آن نقشی ندارد؟ (پزشکی دی ۹۹ و خرداد ۱۴۰۰ – میان‌دوره کشوری)",
-    "stemEn": "A pregnant woman develops flu-like symptoms and Gram-positive coccobacillary bacteremia after eating unpasteurized cheese. Identify the pathogen and the factor NOT involved in its pathogenesis:",
-    "options": [
-      {
-        "fa": "Brucella melitensis — سیدروفور",
-        "en": "B. melitensis; siderophore"
-      },
-      {
-        "fa": "Listeria monocytogenes — اگزوتوکسین کلاسیک نقشی ندارد (اینترنالین، لیستریولیزین O و ActA نقش دارند)",
-        "en": "Listeria monocytogenes; exotoxin (internalin, LLO, and ActA ARE involved)"
-      },
-      {
-        "fa": "Erysipelothrix rhusiopathiae — کپسول",
-        "en": "E. rhusiopathiae; capsule"
-      },
-      {
-        "fa": "Corynebacterium diphtheriae — توکسین دیفتری",
-        "en": "C. diphtheriae; toxin"
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «Listeria monocytogenes — اگزوتوکسین کلاسیک نقشی ندارد (اینترنالین، لیستریولیزین O و ActA نقش دارند)»\nتحلیل علمی: لیستریا مونوسیتوژنز با پنیر غیرپاستوریزه، علائم شبه‌آنفلوانزا و باکتریمی در بارداری مطرح است؛ اگزوتوکسین کلاسیک ندارد و اینترنالین، لیستریولیزین O و ActA نقش اصلی دارند.\nرد سایر گزینه‌ها:\nالف) «Brucella melitensis — سیدروفور» — بروسلا از لبنیات و دام منتقل می‌شود اما کوکوباسیل گرم‌مثبت نیست و سیدروفور فاکتور کلیدی نیست.\nج) «Erysipelothrix rhusiopathiae — کپسول» — اریزیپلوتریکس از ماهی/خوک و زخم پوستی اریزیپلوئید می‌دهد و کپسول ندارد.\nد) «Corynebacterium diphtheriae — توکسین دیفتری» — دیفتری با پژودوممبران حلق و توکسین است، نه باکتریمی پس از پنیر.",
-    "rationaleEn": "Listeria: unpasteurized cheese, bacteremia in pregnancy; no classic exotoxin."
-  },
-  {
-    "id": "m14-op-11",
-    "source": "olumpaye",
-    "sectionId": "ch14-s4",
-    "stemFa": "کدام جفت از باکتری و تابلوی بالینی/تشخیصی به درستی مطابقت دارد؟ (علوم پایه – گونه‌های غیر دیفتری کورینه‌باکتریوم و اریزیپلوتریکس)",
-    "stemEn": "Which organism–clinical/diagnostic pair is CORRECT?",
-    "options": [
-      {
-        "fa": "C. minutissimum — سیستیت قلیایی مقاوم به درمان",
-        "en": "C. minutissimum — alkaline-encrusted cystitis"
-      },
-      {
-        "fa": "C. minutissimum — اریتراسما با فلورسانس قرمز مرجانی زیر لامپ وود",
-        "en": "C. minutissimum — erythrasma with coral-red fluorescence under Wood's lamp"
-      },
-      {
-        "fa": "Erysipelothrix rhusiopathiae — کاتالاز مثبت و ضایعه چرکی",
-        "en": "E. rhusiopathiae — catalase (+) purulent lesion"
-      },
-      {
-        "fa": "C. urealyticum — آکنه ولگاریس",
-        "en": "C. urealyticum — acne vulgaris"
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «C. minutissimum — اریتراسما با فلورسانس قرمز مرجانی زیر لامپ وود»\nتحلیل علمی: کورینه‌باکتریوم مینوتیسیموم عامل اریتراسما است که با فلورسانس مرجانی-قرمز زیر لامپ وود تشخیص داده می‌شود.\nرد سایر گزینه‌ها:\nالف) «C. minutissimum — سیستیت قلیایی مقاوم به درمان» — سیستیت قلیایی مقاوم به درمان از کورینه‌باکتریوم اوره‌آلیتیکوم است، نه مینوتیسیموم.\nج) «Erysipelothrix rhusiopathiae — کاتالاز مثبت و ضایعه چرکی» — اریزیپلوتریکس کاتالاز منفی است و ضایعهٔ آن اریزیپلوئید است، نه چرکی.\nد) «C. urealyticum — آکنه ولگاریس» — C. urealyticum سیستیت قلیایی می‌دهد، نه آکنه (آکنه از Cutibacterium acnes است).",
-    "rationaleEn": "C. minutissimum causes erythrasma with coral-red fluorescence under Wood lamp."
-  },
-  {
-    "id": "m14-mb-12",
-    "source": "olumpaye",
-    "sectionId": "ch14-s1",
-    "stemFa": "لوگل+کمپلکس کریستال ویوله (Crystal violet-lodine (Lugol)) در رنگ آمیزی گرم از کدام باکتری زیر خارج می‌شود؟(علوم پایه پزشکی اسفند۱۴۰۰ - کشوری)",
-    "stemEn": "The crystal violet-iodine (Lugol) complex is expelled from which of the following bacteria during Gram staining? (Basic Medical Sciences, Esfand 1400 - National)",
-    "options": [
-      {
-        "fa": "استافیلوکوکوس اورئوس",
-        "en": "Staphylococcus aureus"
-      },
-      {
-        "fa": "اشریشیا کلی",
-        "en": "Escherichia coli"
-      },
-      {
-        "fa": "استرپتوکوکوس پیوژنز",
-        "en": "Streptococcus pyogenes"
-      },
-      {
-        "fa": "باسیلوس سرئوس",
-        "en": "Bacillus cereus"
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «اشریشیا کلی»\nتحلیل علمی: در رنگ‌آمیزی گرم، کمپلکس کریستال ویوله-ید از باکتری گرم‌منفی (اشریشیا کلی) با حل‌شدن لایهٔ لیپیدی در الکل خارج و رنگ سافرانین جایگزین می‌شود.\nرد سایر گزینه‌ها:\nالف) «استافیلوکوکوس اورئوس» — استاف گرم‌مثبت است و کمپلکس را نگه می‌دارد (بنفش).\nج) «استرپتوکوکوس پیوژنز» — استرپتوکوک گرم‌مثبت است و کمپلکس را نگه می‌دارد.\nد) «باسیلوس سرئوس» — باسیلوس سرئوس گرم‌مثبت است و کمپلکس را نگه می‌دارد.",
-    "rationaleEn": "Crystal violet-iodine is washed out of Gram-negative E. coli."
-  },
-  {
-    "id": "m14-mb-14",
-    "source": "olumpaye",
-    "sectionId": "ch14-s1",
-    "stemFa": "ساختار قندی کتوداکسی اکتانوتیک اسید KDO در ساختمان کدام باکتری زیر قرار دارد؟ (دندانپزشکی شهریور۹۷ - قطب مشهد)",
-    "stemEn": "The KDO (ketodeoxyoctanoic acid) sugar structure is present in the structure of which of the following bacteria? (Dentistry, Shahrivar 97 - Mashhad region)",
-    "options": [
-      {
-        "fa": "استافیلوکوکوس اورئوس",
-        "en": "Staphylococcus aureus"
-      },
-      {
-        "fa": "استرپتوکوکوس پنومونیه",
-        "en": "Streptococcus pneumoniae"
-      },
-      {
-        "fa": "سالمونلا تیفی موریوم",
-        "en": "Salmonella typhimurium"
-      },
-      {
-        "fa": "لیستریا مونوسینوژنز",
-        "en": "Listeria monocytogenes"
-      }
-    ],
-    "correctIndex": 2,
-    "rationaleFa": "گزینه صحیح: ج — «سالمونلا تیفی موریوم»\nتحلیل علمی: KDO (کتوداکسی اکتانوتیک اسید) در لیپوپلی‌ساکارید غشای خارجی باکتری‌های گرم‌منفی مانند سالمونلا تیفی‌موریوم وجود دارد.\nرد سایر گزینه‌ها:\nالف) «استافیلوکوکوس اورئوس» — استاف گرم‌مثبت است و LPS/KDO ندارد.\nب) «استرپتوکوکوس پنومونیه» — پنوموکوک گرم‌مثبت است و KDO ندارد.\nد) «لیستریا مونوسینوژنز» — لیستریا گرم‌مثبت است و KDO ندارد.",
-    "rationaleEn": "KDO is part of LPS in Gram-negative bacteria such as S. typhimurium."
-  },
-  {
-    "id": "m14-mb-15",
-    "source": "olumpaye",
-    "sectionId": "ch14-s5",
-    "stemFa": "کدام باکتری عامل سببی مننژیت اپیدمیک است؟ (دندانپزشکی شهریور۹۸ - قطب زنجان)",
-    "stemEn": "Which bacterium is the causative agent of epidemic meningitis? (Dentistry, Shahrivar 98 - Zanjan region)",
-    "options": [
-      {
-        "fa": "لیستریا مونوسایتوژنز",
-        "en": "Listeria monocytogenes"
-      },
-      {
-        "fa": "نایسریا مننژیتیدیس",
-        "en": "Neisseria meningitidis"
-      },
-      {
-        "fa": "اشرشیا کلای K1",
-        "en": "Escherichia coli K1"
-      },
-      {
-        "fa": "استرپتوکوکوس آگالاکتیه",
-        "en": "Streptococcus agalactiae"
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «نایسریا مننژیتیدیس»\nتحلیل علمی: اپیدمی مننژیت با نایسریا مننژیتیدیس (به‌ویژه در جمعیت متراکم) رخ می‌دهد.\nرد سایر گزینه‌ها:\nالف) «لیستریا مونوسایتوژنز» — لیستریا مننژیت نوزادی/فرصت‌طلب می‌دهد اما اپیدمیک نیست.\nج) «اشرشیا کلای K1» — اشریشیا کلی K1 در نوزادان است.\nد) «استرپتوکوکوس آگالاکتیه» — استرپتوکوک آگالاکتیه در نوزادان است.",
-    "rationaleEn": "N. meningitidis causes epidemic meningitis."
-  },
-  {
-    "id": "m14-mb-16",
-    "source": "olumpaye",
-    "sectionId": "ch14-s2",
-    "stemFa": "کدام مورد، شایع ترین فرم آنتراکس می‌باشد؟ (علوم پایه دندانپزشکی آبان۱۴۰۰ - کشوری)",
-    "stemEn": "Which of the following is the most common form of anthrax? (Basic Dental Sciences, Aban 1400 - National)",
-    "options": [
-      {
-        "fa": "تنفسی",
-        "en": "Respiratory"
-      },
-      {
-        "fa": "جلدی",
-        "en": "Cutaneous"
-      },
-      {
-        "fa": "تزریقی",
-        "en": "Injectional"
-      },
-      {
-        "fa": "گوارشی",
-        "en": "Gastrointestinal"
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «جلدی»\nتحلیل علمی: شایع‌ترین فرم آنتراکس در انسان فرم جلدی است (بیش از ۹۵٪ موارد) که با پاپول خارشی، سپس وزیکول و در نهایت اولسر نکروتیک با اسکار سیاه مشخص می‌شود؛ فرم تنفسی نادر اما کشنده‌تر است و فرم گوارشی/تزریقی هم نادرند. تشخیص و درمان زودهنگام جلدی با سیپروفلوکساسین یا داکسی‌سایکلین معمولاً مؤثر است.\nرد سایر گزینه‌ها:\nالف) «تنفسی» — فرم تنفسی (استنشاق اسپور) نادر است اما با مرگ‌ومیر بالا؛ شایع‌ترین فرم نیست.\nج) «تزریقی» — فرم تزریقی در مصرف‌کنندگان مواد تزریقی آلوده دیده می‌شود و نادر است.\nد) «گوارشی» — فرم گوارشی پس از مصرف گوشت آلودهٔ ناپخته رخ می‌دهد و نادر است.",
-    "rationaleEn": "Cutaneous anthrax is the most common human form (>95%); respiratory anthrax is rare but far more lethal, and ingestional/injection forms are uncommon."
-  },
-  {
-    "id": "m14-mb-17",
-    "source": "olumpaye",
-    "sectionId": "ch14-s3",
-    "stemFa": "هر یک از موارد زیر موجب پیشگیری از ابتلا به بیماری کزاز می‌شود به غیر از(: پزشکی اسفند۹۷ - قطب آزاد)",
-    "stemEn": "Each of the following prevents tetanus except: (Medicine, Esfand 97 - Azad region)",
-    "options": [
-      {
-        "fa": "تزریق واکسن دوگانه (DT) به مادران حامله یا در هنگام ازدواج",
-        "en": "Injection of the diphtheria-tetanus (DT) vaccine into pregnant mothers or at the time of marriage"
-      },
-      {
-        "fa": "قطع کردن بندناف به روش استریل",
-        "en": "Sterile cutting of the umbilical cord"
-      },
-      {
-        "fa": "تزریق آمپول تتابولین در موارد له شدگی بافت همراه با آلودگی به خاک",
-        "en": "Injection of tetabulin in cases of tissue crush injury with soil contamination"
-      },
-      {
-        "fa": "تجویز واکسن MMR به شیرخواران در9 ماهگی و۱۵ ماهگی",
-        "en": "Administration of MMR vaccine to infants at 9 months and 15 months of age"
-      }
-    ],
-    "correctIndex": 3,
-    "rationaleFa": "گزینه صحیح: د — «تجویز واکسن MMR به شیرخواران در9 ماهگی و۱۵ ماهگی»\nتحلیل علمی: سؤال «به‌جز» است: واکسن MMR مربوط به سرخک/اوریون/سرخجه است و از کزاز پیشگیری نمی‌کند؛ DT در بارداری، بریدن استریل بند ناف و تتابولین در زخم آلوده واقعاً پیشگیرنده‌اند.\nرد سایر گزینه‌ها:\nالف) «تزریق واکسن دوگانه (DT) به مادران حامله یا در هنگام ازدواج» — واکسن DT در بارداری آنتی‌بادی منتقل می‌کند و پیشگیری است.\nب) «قطع کردن بندناف به روش استریل» — بریدن استریل بند ناف از کزاز نوزادی پیشگیری می‌کند.\nج) «تزریق آمپول تتابولین در موارد له شدگی بافت همراه با آلودگی به خاک» — ایمونوگلوبولین تetanus در زخم‌های آلوده پیشگیری است.",
-    "rationaleEn": "MMR does not prevent tetanus."
-  },
-  {
-    "id": "m14-mb-18",
-    "source": "olumpaye",
-    "sectionId": "ch14-s3",
-    "stemFa": "بیماری پیگ بل توسط کدام کلستریدیوم ایجاد می‌شود؟ (دندانپزشکی اسفند۹۷ - مشترک کشوری)",
-    "stemEn": "انتریت نکروزان disease is caused by which Clostridium? (Dentistry, Esfand 97 - National joint)",
-    "options": [
-      {
-        "fa": "دیفیسیل",
-        "en": "C. difficile"
-      },
-      {
-        "fa": "بوتولینوم",
-        "en": "C. botulinum"
-      },
-      {
-        "fa": "پرفرینجنس",
-        "en": "C. perfringens"
-      },
-      {
-        "fa": "تتانی",
-        "en": "C. tetani"
-      }
-    ],
-    "correctIndex": 2,
-    "rationaleFa": "گزینه صحیح: ج — «پرفرینجنس»\nتحلیل علمی: بیماری پیگ‌بل (انتریت نکروزان) از کلستریدیوم پرفرنژنس نوع C است.\nرد سایر گزینه‌ها:\nالف) «دیفیسیل» — دیفیسیل کولیت کاذب غشایی می‌دهد.\nب) «بوتولینوم» — بوتولینوم فلج شل و بوتولیسم می‌دهد.\nد) «تتانی» — تتانی فلج اسپاستیک می‌دهد.",
-    "rationaleEn": "Pig-bel is caused by C. perfringens type C."
-  },
-  {
-    "id": "m14-mb-19",
-    "source": "olumpaye",
-    "sectionId": "ch14-s3",
-    "stemFa": "هر یک از موارد زیر موجب استعداد ابتلای به گانگرن گازی می،شود به غیر از: (پزشکی ریفرم شهریور۹۸ - قطب آزاد)",
-    "stemEn": "Each of the following predisposes to gas gangrene except: (Medicine, Shahrivar 98 - Azad region)",
-    "options": [
-      {
-        "fa": "ترومای همراه با قطع شریان",
-        "en": "Trauma with arterial transection"
-      },
-      {
-        "fa": "افزایش پتانسیل اکسیداسیون- احیاء",
-        "en": "Increased oxidation-reduction potential"
-      },
-      {
-        "fa": "زخم های آلوده به خاک",
-        "en": "Soil-contaminated wounds"
-      },
-      {
-        "fa": "جراحت همراه با له شدگی بافت",
-        "en": "Injury with tissue crush"
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «افزایش پتانسیل اکسیداسیون- احیاء»\nتحلیل علمی: سؤال «به‌جز» است: گانگرن گازی در محیط بی‌هوازی با پتانسیل اکسیداسیون-احیای پایین رشد می‌کند؛ «افزایش پتانسیل اکسیداسیون-احیاء» آمادگی نمی‌آورد.\nرد سایر گزینه‌ها:\nالف) «ترومای همراه با قطع شریان» — قطع شریان ایسکمی و بی‌هوازی می‌سازد.\nج) «زخم های آلوده به خاک» — زخم آلوده به خاک منبع اسپور است.\nد) «جراحت همراه با له شدگی بافت» — له‌شدگی بافت محیط بی‌هوازی فراهم می‌کند.",
-    "rationaleEn": "Increased redox potential does not predispose to gas gangrene; anaerobic low redox does."
-  },
-  {
-    "id": "m14-mb-20",
-    "source": "olumpaye",
-    "sectionId": "ch14-s3",
-    "stemFa": "کدام آنتی‌بیوتیک زیر در درمان کولیت با غشای کاذب (Pseudomembranous colitis) مورد استفاده قرار می‌گیرد؟ (دندانپزشکی شهریور۹۸ - قطب شیراز)",
-    "stemEn": "Which of the following antibiotics is used in the treatment of pseudomembranous colitis? (Dentistry, Shahrivar 98 - Shiraz region)",
-    "options": [
-      {
-        "fa": "آمپی سیلین",
-        "en": "Ampicillin"
-      },
-      {
-        "fa": "ونگومایسین",
-        "en": "Vancomycin"
-      },
-      {
-        "fa": "کلیندامایسین",
-        "en": "Clindamycin"
-      },
-      {
-        "fa": "فلوروکیتولون",
-        "en": "Fluoroquinolone"
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «ونگومایسین»\nتحلیل علمی: ونکومایسین خوراکی درمان استاندارد کولیت کاذب غشایی ناشی از C. difficile است (مترونیدازول جایگزین).\nرد سایر گزینه‌ها:\nالف) «آمپی سیلین» — آمپی‌سیلین می‌تواند عامل خطر باشد، نه درمان.\nج) «کلیندامایسین» — کلیندامایسین از عوامل خطر مهم است.\nد) «فلوروکیتولون» — فلوروکینولون‌ها هم از عوامل خطرند و درمان استاندارد نیستند.",
-    "rationaleEn": "Oral vancomycin treats C. difficile pseudomembranous colitis."
-  },
-  {
-    "id": "m14-mb-21",
-    "source": "olumpaye",
-    "sectionId": "ch14-s3",
-    "stemFa": "عامل بیماریNecrotizing enteritis کدام باکتری زیر می‌باشد؟ (علوم پایه دندانپزشکی اسفند۹۹ - کشوری)",
-    "stemEn": "Which of the following bacteria is the causative agent of necrotizing enteritis? (Basic Dental Sciences, Esfand 99 - National)",
-    "options": [
-      {
-        "fa": "Bacillus anthracis",
-        "en": "Bacillus anthracis"
-      },
-      {
-        "fa": "Clostridium tetani",
-        "en": "Clostridium tetani"
-      },
-      {
-        "fa": "Bacteriodes fragilis",
-        "en": "Bacteriodes fragilis"
-      },
-      {
-        "fa": "Clostridium perfringens",
-        "en": "Clostridium perfringens"
-      }
-    ],
-    "correctIndex": 3,
-    "rationaleFa": "گزینه صحیح: د — «Clostridium perfringens»\nتحلیل علمی: انتریت نکروزان از کلستریدیوم پرفرنژنس است.\nرد سایر گزینه‌ها:\nالف) «Bacillus anthracis» — آتراسیس سیاه‌زخم می‌دهد.\nب) «Clostridium tetani» — تتانی کزاز می‌دهد.\nج) «Bacteriodes fragilis» — باکتروئیدس گانگرن گازی نمی‌دهد.",
-    "rationaleEn": "Necrotizing enteritis is caused by C. perfringens."
-  },
-  {
-    "id": "m14-mb-22",
-    "source": "olumpaye",
-    "sectionId": "ch14-s3",
-    "stemFa": "کدام‌یک از انواع کلستریدیوم ها از آزاد شدن استیل کولین جلوگیری می‌کند؟ (علوم پایه پزشکی خرداد۱۴۰۰ - میان دوره کشوری)",
-    "stemEn": "Which type of Clostridium prevents the release of acetylcholine? (Basic Medical Sciences, Khordad 1400 - National midterm)",
-    "options": [
-      {
-        "fa": "C. tetani",
-        "en": "C. tetani"
-      },
-      {
-        "fa": "C. botulinum",
-        "en": "C. botulinum"
-      },
-      {
-        "fa": "C. perferingens",
-        "en": "C. perferingens"
-      },
-      {
-        "fa": "C. difficile",
-        "en": "C. difficile"
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «C. botulinum»\nتحلیل علمی: بوتولینوم آزادسازی استیل‌کولین را مهار می‌کند.\nرد سایر گزینه‌ها:\nالف) «C. tetani» — تتانی آزادسازی گابا/گلیسین را مهار می‌کند.\nج) «C. perferingens» — پرفرنژنس توکسین‌های نکروزان/همولیتیک می‌سازد.\nد) «C. difficile» — دیفیسیل توکسین‌های A/B می‌سازد.",
-    "rationaleEn": "Botulinum toxin blocks acetylcholine release."
-  },
-  {
-    "id": "m14-mb-23",
-    "source": "olumpaye",
-    "sectionId": "ch14-s3",
-    "stemFa": "توکسین کدام‌یک از باکتریهای زیر در سیناپس های نخاعی موجب غیرفعال شدن واسطه شیمیایی مهارکننده انقباض عضلات می‌شود؟ (علوم پایه دندانپزشکی دی۹۹ -میان دوره کشوری)",
-    "stemEn": "The toxin of which of the following bacteria at spinal synapses inactivates the chemical mediator that inhibits muscle contraction? (Basic Dental Sciences, Dey 99 - National midterm)",
-    "options": [
-      {
-        "fa": "کلستریدیوم تت انی",
-        "en": "Clostridium tetani"
-      },
-      {
-        "fa": "کلستریدیوم بوتولینوم",
-        "en": "Clostridium botulinum"
-      },
-      {
-        "fa": "دیفتری",
-        "en": "Corynebacterium diphtheriae"
-      },
-      {
-        "fa": "شیگلا",
-        "en": "Shigella"
-      }
-    ],
-    "correctIndex": 0,
-    "rationaleFa": "گزینه صحیح: الف — «کلستریدیوم تت انی»\nتحلیل علمی: تتانی در سیناپس‌های نخاعی آزادسازی واسطه‌های مهارکننده را غیرفعال می‌کند.\nرد سایر گزینه‌ها:\nب) «کلستریدیوم بوتولینوم» — بوتولینوم آزادسازی ACh را در پایانه حرکتی مهار می‌کند.\nج) «دیفتری» — دیفتری سنتز پروتئین را در سلول مهار می‌کند.\nد) «شیگلا» — شیگلا توکسین شیگا می‌سازد که rRNA را غیرفعال می‌کند.",
-    "rationaleEn": "Tetanospasmin blocks inhibitory transmitter release in the spinal cord."
-  },
-  {
-    "id": "m14-mb-24",
-    "source": "olumpaye",
-    "sectionId": "ch14-s4",
-    "stemFa": "کدام‌یک از توکسین‌های باکتریایی زیر توسط ژن های فاژی رمزگشایی می‌شود؟ (علوم پایه دندانپزشکی اسفند۹۹ - ک شوری)",
-    "stemEn": "The toxin of which of the following bacteria is encoded by phage genes? (Basic Dental Sciences, Esfand 99 - National)",
-    "options": [
-      {
-        "fa": "تتانوسپاسمین",
-        "en": "Tetanospasmin"
-      },
-      {
-        "fa": "انتروتوکسین اشریشیا کولای",
-        "en": "E. coli enterotoxin"
-      },
-      {
-        "fa": "توکسین آنتراسیس",
-        "en": "Anthrax toxin"
-      },
-      {
-        "fa": "اگزوتوکسین دیفتری",
-        "en": "Diphtheria exotoxin"
-      }
-    ],
-    "correctIndex": 3,
-    "rationaleFa": "گزینه صحیح: د — «اگزوتوکسین دیفتری»\nتحلیل علمی: ژن tox اگزوتوکسین دیفتری روی فاژ بتا قرار دارد و با تبدیل لیزوژنیک بیان می‌شود.\nرد سایر گزینه‌ها:\nالف) «تتانوسپاسمین» — تتانوسپاسمین روی پلاسمید است، نه فاژ.\nب) «انتروتوکسین اشریشیا کولای» — انتروتوکسین اشریشیا روی پلاسمید/کروموزوم است، نه فاژ.\nج) «توکسین آنتراسیس» — توکسین آنتراسیس روی پلاسمید pXO1 است.",
-    "rationaleEn": "Diphtheria toxin is phage-encoded."
-  },
-  {
-    "id": "m14-mb-25",
-    "source": "olumpaye",
-    "sectionId": "ch14-s1",
-    "stemFa": "وجود دانه های Volutin خاص کدام گروه از باکتری‌ها می‌باشد؟ (علوم پایه پزشکی خرداد۱۴۰۰ - میان دوره کشوری)",
-    "stemEn": "The presence of Volutin granules is characteristic of which group of bacteria? (Basic Medical Sciences, Khordad 1400 - National midterm)",
-    "options": [
-      {
-        "fa": "Rickettsia",
-        "en": "Rickettsia"
-      },
-      {
-        "fa": "Closteridia",
-        "en": "Closteridia"
-      },
-      {
-        "fa": "Corynebacteria",
-        "en": "Corynebacteria"
-      },
-      {
-        "fa": "Enterobacteria",
-        "en": "Enterobacteria"
-      }
-    ],
-    "correctIndex": 2,
-    "rationaleFa": "گزینه صحیح: ج — «Corynebacteria»\nتحلیل علمی: دانه‌های وولوتین (پلی‌فسفات) از ویژگی‌های کورینه‌باکتریوم‌اند و در رنگ‌آمیزی آلبرت–نایسری نمایان می‌شوند.\nرد سایر گزینه‌ها:\nالف) «Rickettsia» — ریکتزیا دانه وولوتین شاخص ندارد.\nب) «Closteridia» — کلستریدیوم اسپور‌دارد و دانه وولوتین ویژگی کلاسیک آن نیست.\nد) «Enterobacteria» — انتروباکتریاسه دانه وولوتین ندارد.",
-    "rationaleEn": "Volutin granules are characteristic of Corynebacteria."
-  },
-  {
-    "id": "m14-mb-26",
-    "source": "olumpaye",
-    "sectionId": "ch14-s4",
-    "stemFa": "ژن کدکننده سم اگزوتوکسین دیفتری از طریق کدام‌یک از مسیرهای زیر توسط باکتری کسب می‌شود؟ (علوم پایه دندانپزشکی آبان۱۴۰۰ - کشوری)",
-    "stemEn": "Through which of the following routes does the bacterium acquire the gene encoding diphtheria exotoxin? (Basic Dental Sciences, Aban 1400 - National)",
-    "options": [
-      {
-        "fa": "Transposion",
-        "en": "Transposion"
-      },
-      {
-        "fa": "Translocation",
-        "en": "Translocation"
-      },
-      {
-        "fa": "ترارسانی (ترانسداکشن)",
-        "en": "Transduction"
-      },
-      {
-        "fa": "تراریختی (ترانسفورماسیون)",
-        "en": "Transformation"
-      }
-    ],
-    "correctIndex": 2,
-    "rationaleFa": "گزینه صحیح: ج — «ترارسانی (ترانسداکشن)»\nتحلیل علمی: ژن توکسین دیفتری با ترانسداکشن (واسطهٔ فاژ) به باکتری منتقل می‌شود.\nرد سایر گزینه‌ها:\nالف) «Transposion» — ترانسپوزیشن جابه‌جایی عنصر متحرک است و ژن tox را وارد نمی‌کند.\nب) «Translocation» — ترانسلوکیشن اصطلاح جابه‌جایی کروموزومی است، نه انتقال ژن فاژی.\nد) «Transformation» — ترانسفورماسیون جذب DNA برهنه است و در این مورد مکانیسم کلاسیک نیست.",
-    "rationaleEn": "The diphtheria toxin gene is acquired by transduction."
-  }
+ {
+  "correctIndex": 1,
+  "id": "m14-op-1",
+  "options": [
+   {
+    "en": "PA",
+    "fa": "Protective antigen (PA)"
+   },
+   {
+    "en": "Edema toxin (PA + EF)",
+    "fa": "Edema toxin (PA + EF)"
+   },
+   {
+    "en": "Lethal toxin",
+    "fa": "Lethal toxin (PA + LF)"
+   },
+   {
+    "en": "Endotoxin",
+    "fa": "Endotoxin"
+   }
+  ],
+  "rationaleEn": "Correct answer: B — \"Edema toxin (PA + EF)\"\nExplanation: Edema toxin (PA+EF) is the adenylate cyclase.\nWhy the other options are wrong:\nA) \"PA\" — PA is only the binding and translocation component and itself has no adenylate-cyclase activity.\nC) \"Lethal toxin\" — Lethal toxin (PA+LF) is a MAPKK protease and does not raise cAMP.\nD) \"Endotoxin\" — Anthracis has no LPS endotoxin (it is Gram-positive).",
+  "rationaleFa": "گزینه صحیح: ب — «Edema toxin (PA + EF)»\nتحلیل علمی: ادماتوکسین از آنتی‌ژن محافظ (PA) و فاکتور ادم (EF) ساخته می‌شود؛ EF یک آدنیلات سیکلاز وابسته به کالمودولین است که cAMP را افزایش می‌دهد.\nرد سایر گزینه‌ها:\nالف) «Protective antigen (PA)» — PA فقط جزء اتصال و انتقال است و خودش فعالیت آدنیلات سیکلازی ندارد.\nج) «Lethal toxin (PA + LF)» — لتال توکسین (PA+LF) پروتئاز MAPKK است و cAMP را افزایش نمی‌دهد.\nد) «Endotoxin» — آنتراسیس اندوتوکسین LPS ندارد (گرم‌مثبت است).",
+  "sectionId": "ch14-s2",
+  "source": "basic-science",
+  "stemEn": "Which virulence component of B. anthracis activates adenylate cyclase?",
+  "stemFa": "کدام‌یک از اجزای ویرولانس Bacillus anthracis باعث فعال شدن آنزیم آدنیلات سیکلاز (و افزایش cAMP) می‌شود؟ (دندانپزشکی شهریور ۹۷ – قطب اصفهان)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 1,
+  "id": "m14-op-2",
+  "options": [
+   {
+    "en": "Inhalation; polysaccharide",
+    "fa": "تنفسی — پلی‌ساکاریدی"
+   },
+   {
+    "en": "Cutaneous (~95%); polypeptide (poly-D-glutamic acid)",
+    "fa": "جلدی (Cutaneous anthrax) — پلی‌پپتیدی (پلی-D-گلوتامیک اسید)"
+   },
+   {
+    "en": "Injection; lipid",
+    "fa": "تزریقی — لیپیدی"
+   },
+   {
+    "en": "GI; hyaluronic acid",
+    "fa": "گوارشی — اسید هیالورونیک"
+   }
+  ],
+  "rationaleEn": "Correct answer: B — \"Cutaneous (~95%); polypeptide (poly-D-glutamic acid)\"\nExplanation: Cutaneous anthrax is most common; the capsule is poly-D-glutamic acid.\nWhy the other options are wrong:\nA) \"Inhalation; polysaccharide\" — The inhalational form is rare but more lethal; the capsule is also not polysaccharide.\nC) \"Injection; lipid\" — The injection form is rare and the capsule is not lipid.\nD) \"GI; hyaluronic acid\" — The GI form is rare and the capsule is not hyaluronic acid.",
+  "rationaleFa": "گزینه صحیح: ب — «جلدی (Cutaneous anthrax) — پلی‌پپتیدی (پلی-D-گلوتامیک اسید)»\nتحلیل علمی: شایع‌ترین فرم انسانی آنتراکس، جلدی است و کپسول آن پلی-D-گلوتامیک اسید (پلی‌پپتیدی) است.\nرد سایر گزینه‌ها:\nالف) «تنفسی — پلی‌ساکاریدی» — فرم تنفسی نادر اما کشنده‌تر است؛ کپسول هم پلی‌ساکاریدی نیست.\nج) «تزریقی — لیپیدی» — فرم تزریقی نادر است و کپسول لیپیدی نیست.\nد) «گوارشی — اسید هیالورونیک» — فرم گوارشی نادر است و کپسول اسید هیالورونیک نیست.",
+  "sectionId": "ch14-s2",
+  "source": "basic-science",
+  "stemEn": "What is the most common clinical form of anthrax, and what is its capsule composed of?",
+  "stemFa": "کدام مورد، شایع‌ترین فرم بالینی آنتراکس (سیاه‌زخم) در انسان است و کپسول عامل آن چه جنسی دارد؟ (آزمون دندانپزشکی آبان ۱۴۰۰ – کشوری)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 2,
+  "id": "m14-op-3",
+  "options": [
+   {
+    "en": "C. difficile",
+    "fa": "Clostridium difficile"
+   },
+   {
+    "en": "C. perfringens",
+    "fa": "Clostridium perfringens"
+   },
+   {
+    "en": "Bacillus cereus",
+    "fa": "باسیلوس سرئوس (Bacillus cereus)"
+   },
+   {
+    "en": "S. epidermidis",
+    "fa": "Staphylococcus epidermidis"
+   }
+  ],
+  "rationaleEn": "Correct answer: C — \"Bacillus cereus\"\nExplanation: Rice-associated 1-5 h vomiting is B. cereus emetic food poisoning.\nWhy the other options are wrong:\nA) \"C. difficile\" — Difficile figures in antibiotic use and pseudomembranous colitis, not rice and 1–5 hours.\nB) \"C. perfringens\" — Perfringens figures with meat, an 8–16 hour incubation and watery diarrhea.\nD) \"S. epidermidis\" — Staph. epidermidis is skin flora and does not cause classic food poisoning.",
+  "rationaleFa": "گزینه صحیح: ج — «باسیلوس سرئوس (Bacillus cereus)»\nتحلیل علمی: مسمومیت با برنج پخته و دورهٔ کمون کوتاه ۱–۵ ساعت با استفراغ، مربوط به توکسین سرولاید باسیلوس سرئوس (فرم استفراغی) است.\nرد سایر گزینه‌ها:\nالف) «Clostridium difficile» — دیفیسیل در مصرف آنتی‌بیوتیک و کولیت کاذب مطرح است، نه برنج و ۱–۵ ساعت.\nب) «Clostridium perfringens» — پرفرنژنس با گوشت و دورهٔ ۸–۱۶ ساعت و اسهال آبکی مطرح است.\nد) «Staphylococcus epidermidis» — استاف اپیدرمیدیس فلور پوست است و مسمومیت غذایی کلاسیک نمی‌دهد.",
+  "sectionId": "ch14-s2",
+  "source": "basic-science",
+  "stemEn": "Food poisoning from cooked rice with rapid-onset vomiting/diarrhea is caused by:",
+  "stemFa": "مسمومیت غذایی ناشی از مصرف برنج پخته‌شده همراه با علائم اسهال و استفراغ (با دوره کمون کوتاه ۱–۵ ساعته) مربوط به کدام میکروب است؟ (آزمون پزشکی اسفند ۹۹ و شهریور ۱۴۰۰ – کشوری)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 1,
+  "id": "m14-op-4",
+  "options": [
+   {
+    "en": "Tetanospasmin",
+    "fa": "توکسین تتانواسپاسمین"
+   },
+   {
+    "en": "Botulinum toxin (C. botulinum)",
+    "fa": "توکسین بوتولینوم (Clostridium botulinum)"
+   },
+   {
+    "en": "Diphtheria toxin",
+    "fa": "توکسین دیفتری"
+   },
+   {
+    "en": "Pertussis toxin",
+    "fa": "توکسین بوردتلا پرتوسیس"
+   }
+  ],
+  "rationaleEn": "Correct answer: B — \"Botulinum toxin (C. botulinum)\"\nExplanation: Botulinum toxin blocks ACh release and causes flaccid paralysis.\nWhy the other options are wrong:\nA) \"Tetanospasmin\" — Tetanospasmin inhibits GABA/glycine release in the spinal cord and causes spastic paralysis.\nC) \"Diphtheria toxin\" — Diphtheria toxin inactivates EF-2 and stops protein synthesis.\nD) \"Pertussis toxin\" — Pertussis toxin acts on the cAMP pathway and lymphocytosis and does not cause flaccid paralysis.",
+  "rationaleFa": "گزینه صحیح: ب — «توکسین بوتولینوم (Clostridium botulinum)»\nتحلیل علمی: توکسین بوتولینوم آزادسازی استیل‌کولین در پایانهٔ پیش‌سیناپسی حرکتی را مهار و فلج شل می‌دهد.\nرد سایر گزینه‌ها:\nالف) «توکسین تتانواسپاسمین» — تتانوسپاسمین آزادسازی گابا/گلیسین در نخاع را مهار و فلج اسپاستیک می‌دهد.\nج) «توکسین دیفتری» — توکسین دیفتری EF-2 را غیرفعال و سنتز پروتئین را متوقف می‌کند.\nد) «توکسین بوردتلا پرتوسیس» — توکسین پرتوسیس بر مسیر cAMP و لنفوسیتوز اثر دارد و فلج شل نمی‌دهد.",
+  "sectionId": "ch14-s3",
+  "source": "basic-science",
+  "stemEn": "Which toxin blocks acetylcholine (ACh) release at the neuromuscular junction, causing flaccid paralysis?",
+  "stemFa": "کدام‌یک از توکسین‌های زیر از آزاد شدن استیل‌کولین (ACh) در پایانه پیش‌سیناپسی جلوگیری کرده و منجر به فلج شل می‌شود؟ (دندانپزشکی شهریور ۹۵ – اصفهان و کرمان؛ پزشکی ۱۴۰۰)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 0,
+  "id": "m14-op-5",
+  "options": [
+   {
+    "en": "Clostridium tetani — toxoid (inactivated toxin)",
+    "fa": "کلستریدیوم تتانی (Clostridium tetani) — توکسوئید (توکسین غیرفعال‌شده)"
+   },
+   {
+    "en": "C. botulinum; capsule",
+    "fa": "کلستریدیوم بوتولینوم — کپسول"
+   },
+   {
+    "en": "C. difficile; spore",
+    "fa": "کلستریدیوم دیفیسیل — اسپور"
+   },
+   {
+    "en": "C. perfringens; flagella",
+    "fa": "کلستریدیوم پرفرنژنس — تاژک"
+   }
+  ],
+  "rationaleEn": "Correct answer: A — \"Clostridium tetani — toxoid (inactivated toxin)\"\nExplanation: Tetanospasmin blocks spinal inhibitory transmitters; toxoid is used for immunization.\nWhy the other options are wrong:\nB) \"C. botulinum; capsule\" — Botulinum causes flaccid paralysis and has no capsule.\nC) \"C. difficile; spore\" — Difficile causes colitis and forms spores, but not spastic paralysis.\nD) \"C. perfringens; flagella\" — Perfringens causes gas gangrene and enteritis, and flagella are not the agent of this syndrome.",
+  "rationaleFa": "گزینه صحیح: الف — «کلستریدیوم تتانی (Clostridium tetani) — توکسوئید (توکسین غیرفعال‌شده)»\nتحلیل علمی: تتانوسپاسمین در نخاع آزادسازی GABA و گلیسین را مهار و فلج اسپاستیک می‌سازد؛ توکسوئید (توکسین غیرفعال‌شده) برای ایمن‌سازی به کار می‌رود.\nرد سایر گزینه‌ها:\nب) «کلستریدیوم بوتولینوم — کپسول» — بوتولینوم فلج شل می‌دهد و کپسول ندارد.\nج) «کلستریدیوم دیفیسیل — اسپور» — دیفیسیل کولیت می‌دهد و اسپور‌دارد اما نه فلج اسپاستیک.\nد) «کلستریدیوم پرفرنژنس — تاژک» — پرفرنژنس گانگرن گازی و انتریت می‌دهد و تاژک عامل ایفای این سندرم نیست.",
+  "sectionId": "ch14-s3",
+  "source": "basic-science",
+  "stemEn": "Which bacterium's toxin blocks inhibitory GABA and glycine release, causing spastic paralysis, and what is its vaccine made from?",
+  "stemFa": "توکسین کدام باکتری در سیناپس‌های نخاعی موجب مهار آزادسازی واسطه‌های شیمیایی مهارکننده انقباض عضلات (GABA و گلایسین) و ایجاد فلج اسپاستیک می‌شود؟ (و از کدام جزء آن برای ساخت واکسن استفاده می‌شود؟) (آزمون دندانپزشکی دی ۹۹ و اسفند ۹۹ – کشوری)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 3,
+  "id": "m14-op-6",
+  "options": [
+   {
+    "en": "B. anthracis",
+    "fa": "Bacillus anthracis"
+   },
+   {
+    "en": "C. tetani",
+    "fa": "Clostridium tetani"
+   },
+   {
+    "en": "B. fragilis",
+    "fa": "Bacteroides fragilis"
+   },
+   {
+    "en": "Clostridium perfringens",
+    "fa": "کلستریدیوم پرفرنژنس (Clostridium perfringens)"
+   }
+  ],
+  "rationaleEn": "Correct answer: D — \"Clostridium perfringens\"\nExplanation: C. perfringens causes gas gangrene and necrotizing enteritis.\nWhy the other options are wrong:\nA) \"B. anthracis\" — Anthracis is aerobic and does not cause gas gangrene.\nB) \"C. tetani\" — Tetani makes a neurotoxin, not gas gangrene.\nC) \"B. fragilis\" — Bacteroides is anaerobic but does not produce clostridial gas gangrene.",
+  "rationaleFa": "گزینه صحیح: د — «کلستریدیوم پرفرنژنس (Clostridium perfringens)»\nتحلیل علمی: کلستریدیوم پرفرنژنس شایع‌ترین عامل گانگرن گازی (هیستوتوکسیک) و انتریت نکروزان (نوع C، پیگ‌بل) است.\nرد سایر گزینه‌ها:\nالف) «Bacillus anthracis» — آنتراسیس هوازی است و گانگرن گازی نمی‌دهد.\nب) «Clostridium tetani» — تتانی توکسین عصبی می‌سازد، نه گانگرن گازی.\nج) «Bacteroides fragilis» — باکتروئیدس بی‌هوازی است اما گانگرن گازی کلستریدیایی نمی‌سازد.",
+  "sectionId": "ch14-s3",
+  "source": "basic-science",
+  "stemEn": "Which organism is the most common cause of clostridial gas gangrene and necrotizing enteritis?",
+  "stemFa": "شایع‌ترین عامل عفونت‌های هیستوتوکسیک کلستریدیایی (گانگرن گازی) و عامل بیماری انتریت نکروزان (Necrotizing enteritis) کدام است؟ (آزمون دندانپزشکی اسفند ۹۹ – کشوری)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 1,
+  "id": "m14-op-7",
+  "options": [
+   {
+    "en": "Blood culture; ampicillin",
+    "fa": "کشت خون — آمپی‌سیلین"
+   },
+   {
+    "en": "Stool C. difficile toxin detection; oral vancomycin (or metronidazole; FMT for recurrent cases)",
+    "fa": "تشخیص توکسین Clostridium difficile در مدفوع — ونکومایسین خوراکی (یا مترونیدازول؛ و پیوند مدفوع در موارد عودکننده)"
+   },
+   {
+    "en": "Serum antibodies; cephalexin",
+    "fa": "تیتر آنتی‌بادی سرم — سفالکسین"
+   },
+   {
+    "en": "Urine culture; clindamycin",
+    "fa": "کشت ادرار — کلیندامایسین"
+   }
+  ],
+  "rationaleEn": "Correct answer: B — \"Stool C. difficile toxin detection; oral vancomycin (or metronidazole; FMT for recurrent cases)\"\nExplanation: C. difficile toxin detection; oral vancomycin or metronidazole (FMT for recurrence).\nWhy the other options are wrong:\nA) \"Blood culture; ampicillin\" — Blood culture is usually negative in this disease and ampicillin is not treatment.\nC) \"Serum antibodies; cephalexin\" — Serum antibody titer is useless and cephalexin can worsen the disease.\nD) \"Urine culture; clindamycin\" — Urine culture is irrelevant and clindamycin is a risk factor, not treatment.",
+  "rationaleFa": "گزینه صحیح: ب — «تشخیص توکسین Clostridium difficile در مدفوع — ونکومایسین خوراکی (یا مترونیدازول؛ و پیوند مدفوع در موارد عودکننده)»\nتحلیل علمی: کولیت کاذب غشایی پس از کلیندامایسین با تشخیص توکسین C. difficile در مدفوع و درمان با ونکومایسین خوراکی (یا مترونیدازول و در موارد مقاوم پیوند مدفوع) مدیریت می‌شود.\nرد سایر گزینه‌ها:\nالف) «کشت خون — آمپی‌سیلین» — کشت خون در این بیماری معمولاً منفی است و آمپی‌سیلین درمان نیست.\nج) «تیتر آنتی‌بادی سرم — سفالکسین» — تیتر آنتی‌بادی سرم کارایی ندارد و سفالکسین در تشدید بیماری نقش دارد.\nد) «کشت ادرار — کلیندامایسین» — کشت ادرار بی‌ربط است و کلیندامایسین عامل خطر است، نه درمان.",
+  "sectionId": "ch14-s3",
+  "source": "basic-science",
+  "stemEn": "In pseudomembranous colitis after prolonged clindamycin, what is the diagnostic test and treatment of choice?",
+  "stemFa": "در بیمار مبتلا به اسهال و کولیت با غشای کاذب متعاقب مصرف طولانی‌مدت کلیندامایسین، تشخیص و درمان انتخابی کدام است؟ (پزشکی اسفند ۹۴، ۹۹ و دندانپزشکی ۹۵ تا ۹۸ – کشوری)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 1,
+  "id": "m14-op-8",
+  "options": [
+   {
+    "en": "ETEC LT",
+    "fa": "توکسین LT اشرشیاکلای"
+   },
+   {
+    "en": "Pseudomonas aeruginosa exotoxin A (inactivating EF-2 via subunit A)",
+    "fa": "اگزوتوکسین A سودوموناس آئروژینوزا (غیرفعال‌کردن EF-2 توسط زیرواحد A)"
+   },
+   {
+    "en": "C. perfringens alpha toxin",
+    "fa": "توکسین آلفای کلستریدیوم پرفرنژنس"
+   },
+   {
+    "en": "Cholera toxin",
+    "fa": "توکسین کلرا"
+   }
+  ],
+  "rationaleEn": "Correct answer: B — \"Pseudomonas aeruginosa exotoxin A (inactivating EF-2 via subunit A)\"\nExplanation: Diphtheria toxin and Pseudomonas exotoxin A both ADP-ribosylate EF-2.\nWhy the other options are wrong:\nA) \"ETEC LT\" — E. coli LT toxin ADP-ribosylates Gs and raises cAMP, not EF-2.\nC) \"C. perfringens alpha toxin\" — Perfringens alpha toxin is phospholipase C.\nD) \"Cholera toxin\" — Cholera toxin ADP-ribosylates Gs, not EF-2.",
+  "rationaleFa": "گزینه صحیح: ب — «اگزوتوکسین A سودوموناس آئروژینوزا (غیرفعال‌کردن EF-2 توسط زیرواحد A)»\nتحلیل علمی: توکسین دیفتری با ADP-ریبوزیلاسیون EF-2 سنتز پروتئین را مهار می‌کند؛ اگزوتوکسین A سودوموناس نیز دقیقاً همین مکانیسم را دارد.\nرد سایر گزینه‌ها:\nالف) «توکسین LT اشرشیاکلای» — توکسین LT اشریشیا Gs را ADP-ریبوزیل و cAMP را زیاد می‌کند، نه EF-2.\nج) «توکسین آلفای کلستریدیوم پرفرنژنس» — آلفا-توکسین پرفرنژنس فسفولیپاز C است.\nد) «توکسین کلرا» — توکسین وبا Gs را ADP-ریبوزیل می‌کند، نه EF-2.",
+  "sectionId": "ch14-s4",
+  "source": "basic-science",
+  "stemEn": "The mechanism of diphtheria toxin is identical to which other toxin?",
+  "stemFa": "مکانیسم عمل توکسین دیفتری (Corynebacterium diphtheriae) مشابه کدام توکسین زیر است؟ (دندانپزشکی شهریور ۹۴ و اسفند ۹۵ – اصفهان، همدان، کرمان)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 0,
+  "id": "m14-op-9",
+  "options": [
+   {
+    "en": "Loeffler & tellurite/Tinsdale media are used; bacteria do NOT invade blood; definitive diagnosis requires pseudomembrane + culture + toxigenicity test (Elek/PCR)",
+    "fa": "محیط لوفلر و تینسدال/تلوریت برای کشت به کار می‌روند؛ باکتری به خون تهاجم نمی‌کند؛ تشخیص قطعی با مشاهده غشای کاذب، کشت و تست توکسینوژن (تست الک / PCR) است"
+   },
+   {
+    "en": "Bacteremia carries bacteria to heart/nerves",
+    "fa": "باکتری از طریق خون به قلب و اعصاب می‌رود"
+   },
+   {
+    "en": "Receptors only in kidney/liver",
+    "fa": "گیرنده‌های توکسین فقط در کلیه و کبد وجود دارند"
+   },
+   {
+    "en": "DPT contains live attenuated C. diphtheriae",
+    "fa": "واکسن DPT حاوی باکتری زنده ضعیف‌شده دیفتری است"
+   }
+  ],
+  "rationaleEn": "Correct answer: A — \"Loeffler & tellurite/Tinsdale media are used; bacteria do NOT invade blood; definitive diagnosis requires pseudomembrane + culture + toxigenicity test (Elek/PCR)\"\nExplanation: Diphtheria diagnosis: culture on Loeffler/tellurite plus toxigenicity testing.\nWhy the other options are wrong:\nB) \"Bacteremia carries bacteria to heart/nerves\" — The bacterium stays local and heart/nerve damage is from toxin, not bloodstream invasion.\nC) \"Receptors only in kidney/liver\" — Receptors are abundant in heart and nerves, not only kidney and liver.\nD) \"DPT contains live attenuated C. diphtheriae\" — The DPT vaccine contains toxoid, not live bacteria.",
+  "rationaleFa": "گزینه صحیح: الف — «محیط لوفلر و تینسدال/تلوریت برای کشت به کار می‌روند؛ باکتری به خون تهاجم نمی‌کند؛ تشخیص قطعی با مشاهده غشای کاذب، کشت و تست توکسینوژن (تست الک / PCR) است»\nتحلیل علمی: برای کشت دیفتری از لوفلر و تینسدال/تلوریت استفاده می‌شود؛ باکتری معمولاً به خون تهاجم نمی‌کند و تشخیص قطعی با اثبات تولید توکسین (Elek یا PCR ژن tox) است.\nرد سایر گزینه‌ها:\nب) «باکتری از طریق خون به قلب و اعصاب می‌رود» — باکتری موضعی می‌ماند و آسیب قلب/اعصاب از توکسین است، نه تهاجم خونی.\nج) «گیرنده‌های توکسین فقط در کلیه و کبد وجود دارند» — گیرنده‌ها در قلب و اعصاب فراوان‌اند، نه فقط کلیه و کبد.\nد) «واکسن DPT حاوی باکتری زنده ضعیف‌شده دیفتری است» — واکسن DPT حاوی توکسوئید است، نه باکتری زنده.",
+  "sectionId": "ch14-s4",
+  "source": "basic-science",
+  "stemEn": "Which is TRUE regarding diphtheria and its definitive diagnosis?",
+  "stemFa": "کدام مورد در مورد دیفتری و تشخیص قطعی Corynebacterium diphtheriae صحیح است؟ (دندانپزشکی شهریور ۹۴، ۹۵ و ۹۸ – اصفهان، شهید بهشتی، اهواز، آزاد)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 1,
+  "id": "m14-op-10",
+  "options": [
+   {
+    "en": "B. melitensis; siderophore",
+    "fa": "Brucella melitensis — سیدروفور"
+   },
+   {
+    "en": "Listeria monocytogenes; exotoxin (internalin, LLO, and ActA ARE involved)",
+    "fa": "Listeria monocytogenes — اگزوتوکسین کلاسیک نقشی ندارد (اینترنالین، لیستریولیزین O و ActA نقش دارند)"
+   },
+   {
+    "en": "E. rhusiopathiae; capsule",
+    "fa": "Erysipelothrix rhusiopathiae — کپسول"
+   },
+   {
+    "en": "C. diphtheriae; toxin",
+    "fa": "Corynebacterium diphtheriae — توکسین دیفتری"
+   }
+  ],
+  "rationaleEn": "Correct answer: B — \"Listeria monocytogenes; exotoxin (internalin, LLO, and ActA ARE involved)\"\nExplanation: Listeria: unpasteurized cheese, bacteremia in pregnancy; no classic exotoxin.\nWhy the other options are wrong:\nA) \"B. melitensis; siderophore\" — Brucella is transmitted from dairy and livestock but is not a Gram-positive coccobacillus, and siderophore is not the key factor.\nC) \"E. rhusiopathiae; capsule\" — Erysipelothrix comes from fish/pigs and causes the skin lesion erysipeloid, and it has no capsule.\nD) \"C. diphtheriae; toxin\" — Diphtheria presents with pharyngeal pseudomembrane and toxin, not bacteremia after cheese.",
+  "rationaleFa": "گزینه صحیح: ب — «Listeria monocytogenes — اگزوتوکسین کلاسیک نقشی ندارد (اینترنالین، لیستریولیزین O و ActA نقش دارند)»\nتحلیل علمی: لیستریا مونوسیتوژنز با پنیر غیرپاستوریزه، علائم شبه‌آنفلوانزا و باکتریمی در بارداری مطرح است؛ اگزوتوکسین کلاسیک ندارد و اینترنالین، لیستریولیزین O و ActA نقش اصلی دارند.\nرد سایر گزینه‌ها:\nالف) «Brucella melitensis — سیدروفور» — بروسلا از لبنیات و دام منتقل می‌شود اما کوکوباسیل گرم‌مثبت نیست و سیدروفور فاکتور کلیدی نیست.\nج) «Erysipelothrix rhusiopathiae — کپسول» — اریزیپلوتریکس از ماهی/خوک و زخم پوستی اریزیپلوئید می‌دهد و کپسول ندارد.\nد) «Corynebacterium diphtheriae — توکسین دیفتری» — دیفتری با پژودوممبران حلق و توکسین است، نه باکتریمی پس از پنیر.",
+  "sectionId": "ch14-s5",
+  "source": "basic-science",
+  "stemEn": "A pregnant woman develops flu-like symptoms and Gram-positive coccobacillary bacteremia after eating unpasteurized cheese. Identify the pathogen and the factor NOT involved in its pathogenesis:",
+  "stemFa": "زن بارداری متعاقب مصرف پنیر پاستوریزه‌نشده دچار علائم شبه‌آنفلوانزا و باکتریمی با کوکوباسیل‌های گرم‌مثبت می‌شود. کدام پاتوژن عامل بیماری است و کدام فاکتور در پاتوژنز آن نقشی ندارد؟ (پزشکی دی ۹۹ و خرداد ۱۴۰۰ – میان‌دوره کشوری)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 1,
+  "id": "m14-op-11",
+  "options": [
+   {
+    "en": "C. minutissimum — alkaline-encrusted cystitis",
+    "fa": "C. minutissimum — سیستیت قلیایی مقاوم به درمان"
+   },
+   {
+    "en": "C. minutissimum — erythrasma with coral-red fluorescence under Wood's lamp",
+    "fa": "C. minutissimum — اریتراسما با فلورسانس قرمز مرجانی زیر لامپ وود"
+   },
+   {
+    "en": "E. rhusiopathiae — catalase (+) purulent lesion",
+    "fa": "Erysipelothrix rhusiopathiae — کاتالاز مثبت و ضایعه چرکی"
+   },
+   {
+    "en": "C. urealyticum — acne vulgaris",
+    "fa": "C. urealyticum — آکنه ولگاریس"
+   }
+  ],
+  "rationaleEn": "Correct answer: B — \"C. minutissimum — erythrasma with coral-red fluorescence under Wood's lamp\"\nExplanation: C. minutissimum causes erythrasma with coral-red fluorescence under Wood lamp.\nWhy the other options are wrong:\nA) \"C. minutissimum — alkaline-encrusted cystitis\" — Alkaline-encrusted cystitis is from Corynebacterium urealyticum, not minutissimum.\nC) \"E. rhusiopathiae — catalase (+) purulent lesion\" — Erysipelothrix is catalase-negative and its lesion is erysipeloid, not purulent.\nD) \"C. urealyticum — acne vulgaris\" — C. urealyticum causes alkaline cystitis, not acne (acne is from Cutibacterium acnes).",
+  "rationaleFa": "گزینه صحیح: ب — «C. minutissimum — اریتراسما با فلورسانس قرمز مرجانی زیر لامپ وود»\nتحلیل علمی: کورینه‌باکتریوم مینوتیسیموم عامل اریتراسما است که با فلورسانس مرجانی-قرمز زیر لامپ وود تشخیص داده می‌شود.\nرد سایر گزینه‌ها:\nالف) «C. minutissimum — سیستیت قلیایی مقاوم به درمان» — سیستیت قلیایی مقاوم به درمان از کورینه‌باکتریوم اوره‌آلیتیکوم است، نه مینوتیسیموم.\nج) «Erysipelothrix rhusiopathiae — کاتالاز مثبت و ضایعه چرکی» — اریزیپلوتریکس کاتالاز منفی است و ضایعهٔ آن اریزیپلوئید است، نه چرکی.\nد) «C. urealyticum — آکنه ولگاریس» — C. urealyticum سیستیت قلیایی می‌دهد، نه آکنه (آکنه از Cutibacterium acnes است).",
+  "sectionId": "ch14-s4",
+  "source": "basic-science",
+  "stemEn": "Which organism–clinical/diagnostic pair is CORRECT?",
+  "stemFa": "کدام جفت از باکتری و تابلوی بالینی/تشخیصی به درستی مطابقت دارد؟ (آزمون – گونه‌های غیر دیفتری کورینه‌باکتریوم و اریزیپلوتریکس)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 1,
+  "id": "m14-mb-16",
+  "options": [
+   {
+    "en": "Respiratory",
+    "fa": "تنفسی"
+   },
+   {
+    "en": "Cutaneous",
+    "fa": "جلدی"
+   },
+   {
+    "en": "Injectional",
+    "fa": "تزریقی"
+   },
+   {
+    "en": "Gastrointestinal",
+    "fa": "گوارشی"
+   }
+  ],
+  "rationaleEn": "Cutaneous anthrax is the most common human form (>95%); respiratory anthrax is rare but far more lethal, and ingestional/injection forms are uncommon.",
+  "rationaleFa": "گزینه صحیح: ب — «جلدی»\nتحلیل علمی: شایع‌ترین فرم آنتراکس در انسان فرم جلدی است (بیش از ۹۵٪ موارد) که با پاپول خارشی، سپس وزیکول و در نهایت اولسر نکروتیک با اسکار سیاه مشخص می‌شود؛ فرم تنفسی نادر اما کشنده‌تر است و فرم گوارشی/تزریقی هم نادرند. تشخیص و درمان زودهنگام جلدی با سیپروفلوکساسین یا داکسی‌سایکلین معمولاً مؤثر است.\nرد سایر گزینه‌ها:\nالف) «تنفسی» — فرم تنفسی (استنشاق اسپور) نادر است اما با مرگ‌ومیر بالا؛ شایع‌ترین فرم نیست.\nج) «تزریقی» — فرم تزریقی در مصرف‌کنندگان مواد تزریقی آلوده دیده می‌شود و نادر است.\nد) «گوارشی» — فرم گوارشی پس از مصرف گوشت آلودهٔ ناپخته رخ می‌دهد و نادر است.",
+  "sectionId": "ch14-s2",
+  "source": "basic-science",
+  "stemEn": "Which of the following is the most common form of anthrax? (Basic Dental Sciences, Aban 1400 - National)",
+  "stemFa": "کدام مورد، شایع‌ترین فرم آنتراکس است؟ (آزمون دندانپزشکی آبان ۱۴۰۰ - کشوری)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 3,
+  "id": "m14-mb-17",
+  "options": [
+   {
+    "en": "Injection of the diphtheria-tetanus (DT) vaccine into pregnant mothers or at the time of marriage",
+    "fa": "تزریق واکسن دوگانه (DT) به مادران حامله یا در هنگام ازدواج"
+   },
+   {
+    "en": "Sterile cutting of the umbilical cord",
+    "fa": "قطع کردن بندناف به روش استریل"
+   },
+   {
+    "en": "Injection of tetabulin in cases of tissue crush injury with soil contamination",
+    "fa": "تزریق آمپول تتابولین در موارد له‌شدگی بافت همراه با آلودگی به خاک"
+   },
+   {
+    "en": "Administration of MMR vaccine to infants at 9 months and 15 months of age",
+    "fa": "تجویز واکسن MMR به شیرخواران در ۹ ماهگی و ۱۵ ماهگی"
+   }
+  ],
+  "rationaleEn": "Correct answer: D — \"Administration of MMR vaccine to infants at 9 months and 15 months of age\"\nExplanation: MMR does not prevent tetanus.\nWhy the other options are wrong:\nA) \"Injection of the diphtheria-tetanus (DT) vaccine into pregnant mothers or at the time of marriage\" — DT vaccine in pregnancy transfers antibody and is preventive.\nB) \"Sterile cutting of the umbilical cord\" — Sterile cord cutting prevents neonatal tetanus.\nC) \"Injection of tetabulin in cases of tissue crush injury with soil contamination\" — Tetanus immunoglobulin in contaminated wounds is preventive.",
+  "rationaleFa": "گزینه صحیح: د — «تجویز واکسن MMR به شیرخواران در ۹ ماهگی و ۱۵ ماهگی»\nتحلیل علمی: سؤال «به‌جز» است: واکسن MMR مربوط به سرخک/اوریون/سرخجه است و از کزاز پیشگیری نمی‌کند؛ DT در بارداری، بریدن استریل بند ناف و تتابولین در زخم آلوده واقعاً پیشگیرنده‌اند.\nرد سایر گزینه‌ها:\nالف) «تزریق واکسن دوگانه (DT) به مادران حامله یا در هنگام ازدواج» — واکسن DT در بارداری آنتی‌بادی منتقل می‌کند و پیشگیری است.\nب) «قطع کردن بندناف به روش استریل» — بریدن استریل بند ناف از کزاز نوزادی پیشگیری می‌کند.\nج) «تزریق آمپول تتابولین در موارد له‌شدگی بافت همراه با آلودگی به خاک» — ایمونوگلوبولین تetanus در زخم‌های آلوده پیشگیری است.",
+  "sectionId": "ch14-s3",
+  "source": "basic-science",
+  "stemEn": "Each of the following prevents tetanus except: (Medicine, Esfand 97 - Azad region)",
+  "stemFa": "هر یک از موارد زیر موجب پیشگیری از ابتلا به بیماری کزاز می‌شود به‌غیراز: (پزشکی اسفند ۹۷ – قطب آزاد)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 1,
+  "id": "m14-mb-19",
+  "options": [
+   {
+    "en": "Trauma with arterial transection",
+    "fa": "ترومای همراه با قطع شریان"
+   },
+   {
+    "en": "Increased oxidation-reduction potential",
+    "fa": "افزایش پتانسیل اکسیداسیون–احیا"
+   },
+   {
+    "en": "Soil-contaminated wounds",
+    "fa": "زخم‌های آلوده به خاک"
+   },
+   {
+    "en": "Injury with tissue crush",
+    "fa": "جراحت همراه با له‌شدگی بافت"
+   }
+  ],
+  "rationaleEn": "Correct answer: B — \"Increased oxidation-reduction potential\"\nExplanation: Increased redox potential does not predispose to gas gangrene; anaerobic low redox does.\nWhy the other options are wrong:\nA) \"Trauma with arterial transection\" — Arterial transection creates ischemia and anaerobiosis.\nC) \"Soil-contaminated wounds\" — Soil-contaminated wounds are a source of spores.\nD) \"Injury with tissue crush\" — Tissue crush provides an anaerobic environment.",
+  "rationaleFa": "گزینه صحیح: ب — «افزایش پتانسیل اکسیداسیون–احیا»\nتحلیل علمی: سؤال «به‌جز» است: گانگرن گازی در محیط بی‌هوازی با پتانسیل اکسیداسیون-احیای پایین رشد می‌کند؛ «افزایش پتانسیل اکسیداسیون-احیاء» آمادگی نمی‌آورد.\nرد سایر گزینه‌ها:\nالف) «ترومای همراه با قطع شریان» — قطع شریان ایسکمی و بی‌هوازی می‌سازد.\nج) «زخم‌های آلوده به خاک» — زخم آلوده به خاک منبع اسپور است.\nد) «جراحت همراه با له‌شدگی بافت» — له‌شدگی بافت محیط بی‌هوازی فراهم می‌کند.",
+  "sectionId": "ch14-s3",
+  "source": "basic-science",
+  "stemEn": "Each of the following predisposes to gas gangrene except: (Medicine, Shahrivar 98 - Azad region)",
+  "stemFa": "هر یک از موارد زیر موجب استعداد ابتلای به گانگرن گازی می‌شود به غیر از: (پزشکی ریفرم شهریور ۹۸ - قطب آزاد)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 1,
+  "id": "m14-mb-20",
+  "options": [
+   {
+    "en": "Ampicillin",
+    "fa": "آمپی‌سیلین"
+   },
+   {
+    "en": "Vancomycin",
+    "fa": "ونکومایسین"
+   },
+   {
+    "en": "Clindamycin",
+    "fa": "کلیندامایسین"
+   },
+   {
+    "en": "Fluoroquinolone",
+    "fa": "فلوروکینولون"
+   }
+  ],
+  "rationaleEn": "Correct answer: B — \"Vancomycin\"\nExplanation: Oral vancomycin treats C. difficile pseudomembranous colitis.\nWhy the other options are wrong:\nA) \"Ampicillin\" — Ampicillin can be a risk factor, not treatment.\nC) \"Clindamycin\" — Clindamycin is an important risk factor.\nD) \"Fluoroquinolone\" — Fluoroquinolones are also risk factors and are not standard treatment.",
+  "rationaleFa": "گزینه صحیح: ب — «ونکومایسین»\nتحلیل علمی: ونکومایسین خوراکی درمان استاندارد کولیت کاذب غشایی ناشی از C. difficile است (مترونیدازول جایگزین).\nرد سایر گزینه‌ها:\nالف) «آمپی‌سیلین» — آمپی‌سیلین می‌تواند عامل خطر باشد، نه درمان.\nج) «کلیندامایسین» — کلیندامایسین از عوامل خطر مهم است.\nد) «فلوروکینولون» — فلوروکینولون‌ها هم از عوامل خطرند و درمان استاندارد نیستند.",
+  "sectionId": "ch14-s3",
+  "source": "basic-science",
+  "stemEn": "Which of the following antibiotics is used in the treatment of pseudomembranous colitis? (Dentistry, Shahrivar 98 - Shiraz region)",
+  "stemFa": "کدام آنتی‌بیوتیک زیر در درمان کولیت با غشای کاذب (Pseudomembranous colitis) مورد استفاده قرار می‌گیرد؟ (دندانپزشکی شهریور ۹۸ - قطب شیراز)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 3,
+  "id": "m14-mb-21",
+  "options": [
+   {
+    "en": "Bacillus anthracis",
+    "fa": "Bacillus anthracis"
+   },
+   {
+    "en": "Clostridium tetani",
+    "fa": "Clostridium tetani"
+   },
+   {
+    "en": "Bacteroides fragilis",
+    "fa": "Bacteroides fragilis"
+   },
+   {
+    "en": "Clostridium perfringens",
+    "fa": "Clostridium perfringens"
+   }
+  ],
+  "rationaleEn": "Correct answer: D — \"Clostridium perfringens\"\nExplanation: Necrotizing enteritis is caused by C. perfringens.\nWhy the other options are wrong:\nA) \"Bacillus anthracis\" — Anthracis causes anthrax.\nB) \"Clostridium tetani\" — Tetani causes tetanus.\nC) \"Bacteroides fragilis\" — Bacteroides does not cause gas gangrene.",
+  "rationaleFa": "گزینه صحیح: د — «Clostridium perfringens»\nتحلیل علمی: انتریت نکروزان از کلستریدیوم پرفرنژنس است.\nرد سایر گزینه‌ها:\nالف) «Bacillus anthracis» — آنتراسیس سیاه‌زخم می‌دهد.\nب) «Clostridium tetani» — تتانی کزاز می‌دهد.\nج) «Bacteroides fragilis» — باکتروئیدس گانگرن گازی نمی‌دهد.",
+  "sectionId": "ch14-s3",
+  "source": "basic-science",
+  "stemEn": "Which of the following bacteria is the causative agent of necrotizing enteritis? (Basic Dental Sciences, Esfand 99 - National)",
+  "stemFa": "عامل بیماری Necrotizing enteritis کدام باکتری زیر است؟ (آزمون دندانپزشکی اسفند ۹۹ - کشوری)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 1,
+  "id": "m14-mb-22",
+  "options": [
+   {
+    "en": "C. tetani",
+    "fa": "C. tetani"
+   },
+   {
+    "en": "C. botulinum",
+    "fa": "C. botulinum"
+   },
+   {
+    "en": "C. perferingens",
+    "fa": "C. perferingens"
+   },
+   {
+    "en": "C. difficile",
+    "fa": "C. difficile"
+   }
+  ],
+  "rationaleEn": "Correct answer: B — \"C. botulinum\"\nExplanation: Botulinum toxin blocks acetylcholine release.\nWhy the other options are wrong:\nA) \"C. tetani\" — Tetani inhibits GABA/glycine release.\nC) \"C. perferingens\" — Perfringens makes necrotizing/hemolytic toxins.\nD) \"C. difficile\" — Difficile makes toxins A/B.",
+  "rationaleFa": "گزینه صحیح: ب — «C. botulinum»\nتحلیل علمی: بوتولینوم آزادسازی استیل‌کولین را مهار می‌کند.\nرد سایر گزینه‌ها:\nالف) «C. tetani» — تتانی آزادسازی گابا/گلیسین را مهار می‌کند.\nج) «C. perferingens» — پرفرنژنس توکسین‌های نکروزان/همولیتیک می‌سازد.\nد) «C. difficile» — دیفیسیل توکسین‌های A/B می‌سازد.",
+  "sectionId": "ch14-s3",
+  "source": "basic-science",
+  "stemEn": "Which type of Clostridium prevents the release of acetylcholine? (Basic Medical Sciences, Khordad 1400 - National midterm)",
+  "stemFa": "کدام‌یک از انواع کلستریدیوم‌ها از آزاد شدن استیل‌کولین جلوگیری می‌کند؟ (آزمون پزشکی خرداد ۱۴۰۰ - میان دوره کشوری)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 0,
+  "id": "m14-mb-23",
+  "options": [
+   {
+    "en": "Clostridium tetani",
+    "fa": "کلستریدیوم تتانی"
+   },
+   {
+    "en": "Clostridium botulinum",
+    "fa": "کلستریدیوم بوتولینوم"
+   },
+   {
+    "en": "Corynebacterium diphtheriae",
+    "fa": "دیفتری"
+   },
+   {
+    "en": "Shigella",
+    "fa": "شیگلا"
+   }
+  ],
+  "rationaleEn": "Correct answer: A — \"Clostridium tetani\"\nExplanation: Tetanospasmin blocks inhibitory transmitter release in the spinal cord.\nWhy the other options are wrong:\nB) \"Clostridium botulinum\" — Botulinum inhibits ACh release at the motor end plate.\nC) \"Corynebacterium diphtheriae\" — Diphtheria inhibits protein synthesis in the cell.\nD) \"Shigella\" — Shigella makes Shiga toxin, which inactivates rRNA.",
+  "rationaleFa": "گزینه صحیح: الف — «کلستریدیوم تتانی»\nتحلیل علمی: تتانی در سیناپس‌های نخاعی آزادسازی واسطه‌های مهارکننده را غیرفعال می‌کند.\nرد سایر گزینه‌ها:\nب) «کلستریدیوم بوتولینوم» — بوتولینوم آزادسازی ACh را در پایانه حرکتی مهار می‌کند.\nج) «دیفتری» — دیفتری سنتز پروتئین را در سلول مهار می‌کند.\nد) «شیگلا» — شیگلا توکسین شیگا می‌سازد که rRNA را غیرفعال می‌کند.",
+  "sectionId": "ch14-s3",
+  "source": "basic-science",
+  "stemEn": "The toxin of which of the following bacteria at spinal synapses inactivates the chemical mediator that inhibits muscle contraction? (Basic Dental Sciences, Dey 99 - National midterm)",
+  "stemFa": "توکسین کدام‌یک از باکتری‌های زیر در سیناپس‌های نخاعی موجب غیرفعال شدن واسطه شیمیایی مهارکننده انقباض عضلات می‌شود؟ (آزمون دندانپزشکی دی۹۹ -میان دوره کشوری)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 3,
+  "id": "m14-mb-24",
+  "options": [
+   {
+    "en": "Tetanospasmin",
+    "fa": "تتانوسپاسمین"
+   },
+   {
+    "en": "E. coli enterotoxin",
+    "fa": "انتروتوکسین اشریشیا کولای"
+   },
+   {
+    "en": "Anthrax toxin",
+    "fa": "توکسین آنتراسیس"
+   },
+   {
+    "en": "Diphtheria exotoxin",
+    "fa": "اگزوتوکسین دیفتری"
+   }
+  ],
+  "rationaleEn": "Correct answer: D — \"Diphtheria exotoxin\"\nExplanation: Diphtheria toxin is phage-encoded.\nWhy the other options are wrong:\nA) \"Tetanospasmin\" — Tetanospasmin is plasmid-encoded, not phage.\nB) \"E. coli enterotoxin\" — E. coli enterotoxin is plasmid/chromosome-encoded, not phage.\nC) \"Anthrax toxin\" — Anthrax toxin is on plasmid pXO1.",
+  "rationaleFa": "گزینه صحیح: د — «اگزوتوکسین دیفتری»\nتحلیل علمی: ژن tox اگزوتوکسین دیفتری روی فاژ بتا قرار دارد و با تبدیل لیزوژنیک بیان می‌شود.\nرد سایر گزینه‌ها:\nالف) «تتانوسپاسمین» — تتانوسپاسمین روی پلاسمید است، نه فاژ.\nب) «انتروتوکسین اشریشیا کولای» — انتروتوکسین اشریشیا روی پلاسمید/کروموزوم است، نه فاژ.\nج) «توکسین آنتراسیس» — توکسین آنتراسیس روی پلاسمید pXO1 است.",
+  "sectionId": "ch14-s4",
+  "source": "basic-science",
+  "stemEn": "The toxin of which of the following bacteria is encoded by phage genes? (Basic Dental Sciences, Esfand 99 - National)",
+  "stemFa": "کدام‌یک از توکسین‌های باکتریایی زیر توسط ژن‌های فاژی رمزگشایی می‌شود؟ (آزمون دندانپزشکی اسفند ۹۹ - کشوری)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 2,
+  "id": "m14-mb-26",
+  "options": [
+   {
+    "en": "Transposition",
+    "fa": "Transposition"
+   },
+   {
+    "en": "Translocation",
+    "fa": "Translocation"
+   },
+   {
+    "en": "Transduction",
+    "fa": "ترارسانی (ترانسداکشن)"
+   },
+   {
+    "en": "Transformation",
+    "fa": "تراریختی (ترانسفورماسیون)"
+   }
+  ],
+  "rationaleEn": "Correct answer: C — \"Transduction\"\nExplanation: The diphtheria toxin gene is acquired by transduction.\nWhy the other options are wrong:\nA) \"Transposition\" — Transposition is mobile-element movement and does not introduce the tox gene.\nB) \"Translocation\" — Translocation is a chromosomal-rearrangement term, not phage gene transfer.\nD) \"Transformation\" — Transformation is naked-DNA uptake and is not the classic mechanism here.",
+  "rationaleFa": "گزینه صحیح: ج — «ترارسانی (ترانسداکشن)»\nتحلیل علمی: ژن توکسین دیفتری با ترانسداکشن (واسطهٔ فاژ) به باکتری منتقل می‌شود.\nرد سایر گزینه‌ها:\nالف) «Transposition» — ترانسپوزیشن جابه‌جایی عنصر متحرک است و ژن tox را وارد نمی‌کند.\nب) «Translocation» — ترانسلوکیشن اصطلاح جابه‌جایی کروموزومی است، نه انتقال ژن فاژی.\nد) «Transformation» — ترانسفورماسیون جذب DNA برهنه است و در این مورد مکانیسم کلاسیک نیست.",
+  "sectionId": "ch14-s4",
+  "source": "basic-science",
+  "stemEn": "Through which of the following routes does the bacterium acquire the gene encoding diphtheria exotoxin? (Basic Dental Sciences, Aban 1400 - National)",
+  "stemFa": "ژن کدکننده سم اگزوتوکسین دیفتری از طریق کدام‌یک از مسیرهای زیر توسط باکتری کسب می‌شود؟ (آزمون دندانپزشکی آبان ۱۴۰۰ - کشوری)",
+  "type": "basic-science"
+ }
 ]

@@ -1,18 +1,18 @@
 /* Native In-Browser Spaced-Repetition Flashcard Studio (SM-2 + localStorage)
-   Powers ALL 571 Basic Sciences MCQs + exam-night summary cards (19 Bacteriology chapters) with zero external apps. */
+   Powers ALL chapter MCQs (basic-science + authored) + exam-night summary cards (19 Bacteriology chapters) with zero external apps. */
 (function () {
   'use strict';
 
   const STORAGE_KEY = 'bact_native_fc_v1';
   const OPT_FA = ['الف', 'ب', 'ج', 'د', 'هـ'];
   const OPT_EN = ['A', 'B', 'C', 'D', 'E'];
-  const MOD_COUNT = 19;
+  const MOD_NUMS = [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19];
+  const MOD_COUNT = MOD_NUMS.length;
     function getModMeta() {
-    return Array.from({ length: MOD_COUNT }, (_, i) => {
-      const num = i + 1;
+    return MOD_NUMS.map((num) => {
       const id = 'mod' + String(num).padStart(2, '0');
       const pm = (window.PORTAL_MODULES && (window.PORTAL_MODULES['mod' + num] || window.PORTAL_MODULES[id]))
-        || (window.GI_MODULES || []).find(m => m && Number(m.number) === num)
+        || (window.BACT_MODULES || []).find(m => m && Number(m.number) === num)
         || {};
       return {
         id,
@@ -61,7 +61,7 @@
 
   function ensureModuleScript(modNum) {
     const fileId = 'mod' + String(modNum).padStart(2, '0');
-    const modObj = (window.GI_MODULES || []).find(m => m && (m.id === fileId || Number(m.number) === modNum));
+    const modObj = (window.BACT_MODULES || []).find(m => m && (m.id === fileId || Number(m.number) === modNum));
     if (modObj) {
       loadedMods.add(fileId);
       return Promise.resolve(modObj);
@@ -71,7 +71,7 @@
       sc.src = `js/modules/${fileId}.js`;
       sc.async = true;
       sc.onload = () => {
-        const found = (window.GI_MODULES || []).find(m => m && (m.id === fileId || Number(m.number) === modNum));
+        const found = (window.BACT_MODULES || []).find(m => m && (m.id === fileId || Number(m.number) === modNum));
         if (found) loadedMods.add(fileId);
         resolve(found || null);
       };
@@ -83,7 +83,7 @@
   function ensureAllModulesLoaded() {
     if (allCards.length > 0 && loadedMods.size === MOD_COUNT) return Promise.resolve(allCards);
     if (loadingPromise) return loadingPromise;
-    loadingPromise = Promise.all(Array.from({ length: MOD_COUNT }, (_, i) => ensureModuleScript(i + 1)))
+    loadingPromise = Promise.all(MOD_NUMS.map((num) => ensureModuleScript(num)))
       .then(mods => {
         const cards = [];
         mods.forEach(mod => {
@@ -403,8 +403,8 @@
       ? 'Interactive Bacteriology Flashcards (Spaced Repetition)'
       : 'فلش‌کارت تعاملی باکتری‌شناسی پزشکی';
     modalEl.querySelector('.fc-subtitle').textContent = en
-      ? '571 Basic Sciences MCQs + Exam-Night Summary Cards (19 Chapters) • SM-2 progress saved locally'
-      : '۵۷۱ سؤال علوم پایه + کارت‌های خلاصهٔ شب‌امتحانی (۱۹ فصل) • ذخیرهٔ خودکار پیشرفت در مرورگر';
+      ? '473 MCQs (463 basic-science + 10 authored) + Exam-Night Summary Cards (19 Chapters) • SM-2 progress saved locally'
+      : '۴۷۳ سؤال (۴۶۳ امتحانی + ۱۰ تألیفی) + کارت‌های خلاصهٔ شب‌امتحانی (۱۹ فصل) • ذخیرهٔ خودکار پیشرفت در مرورگر';
 
     const sel = modalEl.querySelector('#fcModSelect');
     sel.innerHTML = `<option value="all">${en ? 'All Chapters (19)' : 'همهٔ فصل‌ها (۱۹)'}</option>` +
@@ -414,7 +414,7 @@
     const types = [
       ['all', en ? 'All' : 'همه'],
       ['due', en ? 'Due Now' : 'مرور امروز'],
-      ['basic_sciences', en ? 'Basic Sci' : 'علوم پایه'],
+      ['basic_sciences', en ? 'Exam' : 'امتحانی'],
       ['summary', en ? 'Summaries' : 'خلاصه‌ها'],
       ['starred', en ? '★ Starred' : '★ نشان‌شده']
     ];
@@ -451,7 +451,7 @@
     const typeBadge = c.kind === 'summary'
       ? `<span class="fc-badge is-sum">${en ? 'Summary' : 'خلاصهٔ شب‌امتحانی'}</span>`
       : c.qType === 'basic_sciences'
-        ? `<span class="fc-badge is-bs">${en ? 'Basic Sciences' : 'علوم پایه'}</span>`
+        ? `<span class="fc-badge is-bs">${en ? 'Exam' : 'امتحانی'}</span>`
         : `<span class="fc-badge">${en ? 'Authored MCQ' : 'سؤال تألیفی'}</span>`;
 
     const counterTxt = en ? `${cursor + 1} / ${deck.length}` : `${faNum(cursor + 1)} از ${faNum(deck.length)}`;
@@ -532,6 +532,7 @@
           <button type="button" class="fc-nav-btn is-primary" id="fcFlipBtn">${en ? '↻ Show Answer (Space)' : '↻ نمایش پاسخ (Space)'}</button>
           <button type="button" class="fc-nav-btn" id="fcNextBtn">${en ? 'Next →' : 'بعدی ←'}</button>
         </div>`;
+    if (window.BACT_typesetMath) window.BACT_typesetMath(stage);
   }
 
   function openStudio(modId, type) {

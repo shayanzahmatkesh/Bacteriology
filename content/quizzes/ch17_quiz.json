@@ -1,674 +1,466 @@
 [
-  {
-    "id": "m17-op-1",
-    "source": "olumpaye",
-    "sectionId": "ch17-s1",
-    "stemFa": "کدام باکتری شایع‌ترین علت مننژیت باکتریایی کودکان ۵ ماهه تا ۵ ساله و اپی‌گلوتیت حاد است و مهم‌ترین فاکتور ویرولانس آن چیست (و کدام فاکتور در آن وجود ندارد؟)? (پزشکی و دندانپزشکی شهریور ۹۴، اسفند ۹۵ و خرداد ۱۴۰۰ – کشوری، اهواز، همدان، آزاد)",
-    "stemEn": "Which organism is the #1 cause of bacterial meningitis in children (5 mo–5 yr) and acute epiglottitis, and what is its key virulence factor (and what does it LACK)?",
-    "options": [
-      {
-        "fa": "H. parainfluenzae — اگزوتوکسین",
-        "en": "H. parainfluenzae; exotoxin"
-      },
-      {
-        "fa": "Haemophilus influenzae تیپ b (Hib) — کپسول پلی‌ریبیـتول فسفات (PRP)؛ فاقد اگزوتوکسین است",
-        "en": "H. influenzae type b (Hib); PRP capsule (lacks exotoxin)"
-      },
-      {
-        "fa": "Bordetella pertussis — پروتئاز IgA",
-        "en": "B. pertussis; IgA protease"
-      },
-      {
-        "fa": "Neisseria meningitidis — کپسول پلی‌گلوتامیک",
-        "en": "N. meningitidis; polyglutamic capsule"
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «Haemophilus influenzae تیپ b (Hib) — کپسول پلی‌ریبیـتول فسفات (PRP)؛ فاقد اگزوتوکسین است»\nتحلیل علمی: پیش از گسترش واکسیناسیون، Hib شایع‌ترین علت مننژیت چرکی باکتریایی کودکان ۵ ماهه تا ۵ ساله و عامل اپی‌گلوتیت حاد بود، زیرا آنتی‌بادی مادری پس از ۲ تا ۳ ماهگی افت می‌کند و پاسخ کودک به پلی‌ساکارید کپسولی ناکارآمد است. مهم‌ترین فاکتور ویرولانس آن کپسول پلی‌ساکاریدی PRP است که با مهار فاگوسیتوز وابسته به کمپلمان، بقا در جریان خون و مننژها را ممکن می‌سازد. H. influenzae هیچ اگزوتوکسینی تولید نمی‌کند و آسیب آن از لیپواولیگوساکارید (LOS)، پروتئاز IgA1 و پروتئین‌های غشای خارجی ناشی می‌شود. کپسول با آزمون تورم کپسولی کوئلونگ شناسایی می‌شود و واکسن کونژوگهٔ PRP-پروتئین بروز مننژیت را بیش از $95\\%$ کاهش داده است.\nرد سایر گزینه‌ها:\nالف) «H. parainfluenzae — اگزوتوکسین» — این گونه فقط به فاکتور V نیاز دارد، از فلور دهان است و در چارچوب HACEK اندوکاردیت ایجاد می‌کند؛ عامل مننژیت کودکان یا اپی‌گلوتیت نیست و هیچ گونهٔ هموفیلوس اگزوتوکسین نمی‌سازد.\nج) «Bordetella pertussis — پروتئاز IgA» — بوردتلا عامل سیاه‌سرفه است نه مننژیت یا اپی‌گلوتیت؛ فاکتورهای اصلی آن سم پرتوسیس، آدنیلات سیکلاز، سیتوتوکسین نای و ادهزین‌های FHA و پرتاکتین هستند.\nد) «Neisseria meningitidis — کپسول پلی‌گلوتامیک» — مننگوکوک در سنین بالاتر و در همه‌گیری‌ها مننژیت می‌دهد و اپی‌گلوتیت ایجاد نمی‌کند؛ کپسول آن پلی‌ساکارید است، نه پلی‌گلوتامیک (کپسول پلی-گاما-D-گلوتامیک به باسیلوس آنتراسیس تعلق دارد).",
-    "rationaleEn": "Correct: B. Hib, with its PRP polysaccharide capsule, was the leading cause of bacterial meningitis in children aged 5 months to 5 years and of acute epiglottitis before vaccination. H. influenzae produces no exotoxin; its virulence depends on the capsule, LOS (endotoxin), IgA1 protease and outer-membrane proteins. H. parainfluenzae, B. pertussis and N. meningitidis do not fit the clinical picture, and the meningococcal capsule is polysaccharidic, not polyglutamic acid."
-  },
-  {
-    "id": "m17-op-2",
-    "source": "olumpaye",
-    "sectionId": "ch17-s2",
-    "stemFa": "کدام باکتری گرم‌منفی پاتوژن اختصاصی انسان است، متابولیسم هوازی دارد و توکسین آن باعث لنفوسیتوز شدید می‌شود (بدون اینکه سایتوتوکسین واکوئل‌ساز داشته باشد)؟ (پزشکی شهریور ۹۳، ۹۵، ۹۷ و اسفند ۹۴ – تهران، مشهد، زنجان، تبریز)",
-    "stemEn": "Which strictly human aerobic Gram-negative pathogen causes marked lymphocytosis via its toxin (and lacks vacuolating cytotoxin)?",
-    "options": [
-      {
-        "fa": "لژیونلا پنوموفیلا",
-        "en": "L. pneumophila"
-      },
-      {
-        "fa": "بروسلا آبورتوس",
-        "en": "B. abortus"
-      },
-      {
-        "fa": "هموفیلوس آنفلوانزا",
-        "en": "H. influenzae"
-      },
-      {
-        "fa": "بوردتلا پرتوسیس (Bordetella pertussis)",
-        "en": "Bordetella pertussis"
-      }
-    ],
-    "correctIndex": 3,
-    "rationaleFa": "گزینه صحیح: د — «بوردتلا پرتوسیس (Bordetella pertussis)»\nتحلیل علمی: بوردتلا پرتوسیس کوکوباسیل گرم‌منفی هوازی اجباری و پاتوژن اختصاصی انسان، بدون مخزن حیوانی و ناقل بندپاست. سم پرتوسیس با ADP-ریبوزیلاسیون زیرواحد آلفای پروتئین G مهاری ($G_{i\\alpha}$) مسیر مهارکننده را از کار می‌اندازد و با افزایش درون‌سلولی $\\mathrm{cAMP}$ از خروج لنفوسیت‌ها از عروق جلوگیری می‌کند؛ نتیجه آن لنفوسیتوز مطلق شدید، هیپرانسولینمی و حساسیت به هیستامین است. این باکتری فاقد سایتوتوکسین واکوئل‌ساز است و آسیب آن از سم پرتوسیس، آدنیلات سیکلاز (ACT)، سیتوتوکسین نای (TCT) و سم درمونکروتیک ناشی می‌شود.\nرد سایر گزینه‌ها:\nالف) «لژیونلا پنوموفیلا» — لژیونلا پاتوژن آبزی محیطی با مخزن آمیب و بیوفیلم است، نه پاتوژن اختصاصی انسان؛ داخل ماکروفاژ تکثیر می‌شود، سم پرتوسیس ندارد و پنومونی لژیونر یا تب پونتیاک می‌دهد.\nب) «بروسلا آبورتوس» — بروسلا زئونوز داخل‌سلولی مشترک انسان و دام است و انسان میزبان اصلی آن نیست؛ تب مواج و درگیری RES می‌دهد، به $\\mathrm{CO}_2$ نیاز دارد و لنفوسیتوز ناشی از سم پرتوسیس ایجاد نمی‌کند.\nج) «هموفیلوس آنفلوانزا» — هموفیلوس انسان‌اختصاصی است اما بی‌هوازی اختیاری است و هیچ اگزوتوکسینی ندارد؛ بیماری آن از کپسول PRP و LOS است و لنفوسیتوز شدید نمی‌دهد.",
-    "rationaleEn": "Correct: D. B. pertussis is an obligate aerobic, human-restricted Gram-negative coccobacillus with no animal reservoir. Pertussis toxin ADP-ribosylates G_i-alpha and raises cAMP, producing marked lymphocytosis, and the organism lacks a vacuolating cytotoxin. Legionella, Brucella and Haemophilus differ in reservoir, oxygen requirement and toxin profile."
-  },
-  {
-    "id": "m17-op-3",
-    "source": "olumpaye",
-    "sectionId": "ch17-s3",
-    "stemFa": "درباره بروسلوز (Brucellosis) کدام گزینه صحیح است؟ (پزشکی و دندانپزشکی اسفند ۹۷، شهریور ۹۷ و ۹۸ – تهران، مشهد، تبریز، زنجان، آزاد)",
-    "stemEn": "Which statement about brucellosis is TRUE?",
-    "options": [
-      {
-        "fa": "واکسیناسیون انسان مهم‌ترین راه کنترل بیماری است",
-        "en": "Human vaccination is key"
-      },
-      {
-        "fa": "عامل سقط جنین در انسان است و در خاک و آب آزادانه زندگی می‌کند",
-        "en": "Causes human abortion & lives freely in soil/water"
-      },
-      {
-        "fa": "با تب نوسانی (Undulant fever) مشخص می‌شود؛ با کشت خون و مغز استخوان در محیط کاستاندا تشخیص داده می‌شود؛ درمان انتخابی داکسی‌سیکلین + ریفامپین به مدت ۶ هفته است",
-        "en": "Presents with undulant fever; diagnosed via blood/bone marrow culture (Castaneda); treated with doxycycline + rifampin for 6 weeks"
-      },
-      {
-        "fa": "نمونه ادرار بهترین نمونه برای کشت و جداسازی آن است",
-        "en": "Urine culture is optimal"
-      }
-    ],
-    "correctIndex": 2,
-    "rationaleFa": "گزینه صحیح: ج — «با تب نوسانی (Undulant fever) مشخص می‌شود؛ با کشت خون و مغز استخوان در محیط کاستاندا تشخیص داده می‌شود؛ درمان انتخابی داکسی‌سیکلین + ریفامپین به مدت ۶ هفته است»\nتحلیل علمی: بروسلوز با تب مواج یا نوسانی (تب مالت)، تعریق شدید با بوی کاه خیس، لنفادنوپاتی و هپاتواسپلنومگالی تظاهر می‌یابد و شایع‌ترین عارضهٔ موضعی آن درگیری استخوانی-مفصلی، از جمله ساکروایلئیت و اسپوندیلیت، است. تشخیص قطعی در فاز حاد بر کشت خون و به‌ویژه مغز استخوان (بالاترین حساسیت) در سیستم دوفازی کاستاندا با $8\\text{–}10\\%\\ \\mathrm{CO}_2$ استوار است و کشت باید حداقل ۳ هفته نگهداری شود. رژیم انتخابی WHO برای بزرگسالان داکسی‌سیکلین + ریفامپین حداقل ۶ هفته (یا داکسی‌سیکلین ۶ هفته + استرپتومایسین یا جنتامایسین) است، چون بروسلا داخل‌سلولی است و دورهٔ کوتاه منجر به عود می‌شود. بروسلا انگل اجباری است و در جفت دام (غنی از اریتریتول) سقط ایجاد می‌کند، اما جفت انسان فاقد اریتریتول است.\nرد سایر گزینه‌ها:\nالف) «واکسیناسیون انسان مهم‌ترین راه کنترل بیماری است» — هیچ واکسن مؤثر انسانی برای بروسلوز وجود ندارد؛ کنترل بر پاستوریزاسیون شیر، واکسیناسیون دام (Rev-1 و S19/RB51) و آزمون و کشتار دام آلوده استوار است.\nب) «عامل سقط جنین در انسان است و در خاک و آب آزادانه زندگی می‌کند» — بروسلا انگل اجباری میزبان است و آزادزی پایدار در خاک و آب نیست؛ سقط در دام‌هایی رخ می‌دهد که جفتشان اریتریتول دارد، نه در انسان.\nد) «نمونه ادرار بهترین نمونه برای کشت و جداسازی آن است» — ادرار برای کشت بروسلا کاربردی ندارد؛ کشت خون در فاز حاد و مغز استخوان با بالاترین حساسیت بهترین نمونه‌ها هستند.",
-    "rationaleEn": "Correct: C. Brucellosis presents as undulant fever and is diagnosed by blood or bone-marrow culture on biphasic Castaneda medium under CO2; adults are treated with doxycycline plus rifampin for at least six weeks. There is no effective human vaccine, Brucella is an obligate parasite that does not live freely in soil or water, and urine is not useful for culture."
-  },
-  {
-    "id": "m17-op-4",
-    "source": "olumpaye",
-    "sectionId": "ch17-s1",
-    "stemFa": "بیماری ناشی از استنشاق قطرات آب آلوده دستگاه‌های تهویه مطبوع بیمارستان‌ها که با برونکوپنومونی حاد چرکی، تب و پلورال افیوژن (یا فرم غیرپنومونیک تب پونتیاک) تظاهر می‌یابد، توسط کدام باکتری داخل‌سلولی ایجاد و روی کدام محیط کشت داده می‌شود؟ (پزشکی و دندانپزشکی شهریور ۹۴، ۹۸ و آبان ۱۴۰۰ – کشوری، اصفهان، اهواز، تهران)",
-    "stemEn": "An aerosolized water (air-conditioning) pathogen causing severe pneumonia (or non-pneumonic Pontiac fever) grows intracellularly and is cultured on:",
-    "options": [
-      {
-        "fa": "لژیونلا پنوموفیلا (Legionella pneumophila) — محیط BCYE",
-        "en": "Legionella pneumophila — BCYE agar"
-      },
-      {
-        "fa": "مایکوپلاسما پنومونیه — محیط Eaton",
-        "en": "M. pneumoniae — Eaton"
-      },
-      {
-        "fa": "بوردتلا پرتوسیس — محیط مک‌کانکی",
-        "en": "B. pertussis — MacConkey"
-      },
-      {
-        "fa": "سودوموناس آئروژینوزا — محیط TCBS",
-        "en": "P. aeruginosa — TCBS"
-      }
-    ],
-    "correctIndex": 0,
-    "rationaleFa": "گزینه صحیح: الف — «لژیونلا پنوموفیلا (Legionella pneumophila) — محیط BCYE»\nتحلیل علمی: لژیونلا باسیل گرم‌منفی داخل‌سلولی است که در بیوفیلم و آمیب‌های منابع آبی مانند برج خنک‌کننده، سیستم تهویه مطبوع و دوش زندگی می‌کند و با استنشاق آئروسل آب آلوده وارد ماکروفاژهای آلوئولی می‌شود. بیماری لژیونر پنومونی حاد چرکی با تب و پلورال افیوژن است، در حالی که تب پونتیاک فرم غیرپنومونیک و خودمحدود است. کشت نیازمند محیط BCYE (ذغال فعال، عصارهٔ مخمر، ال-سیستئین و آهن) است و چون رنگ‌آمیزی گرم ضعیف است، رنگ‌آمیزی نقره‌ای نیز کاربرد دارد. تشخیص سریع با آنتی‌ژن ادراری سروگروه ۱ انجام می‌شود.\nرد سایر گزینه‌ها:\nب) «مایکوپلاسما پنومونیه — محیط Eaton» — مایکوپلاسما پنومونیه عامل پنومونی آتیپیک است و محیط Eaton به آن مربوط است، اما از آب تهویه منتقل نمی‌شود، داخل‌سلولی نیست و فاقد دیوارهٔ سلولی است؛ سناریوی تب با افیوژن پلور و فرم پونتیاک مربوط به لژیونلاست.\nج) «بوردتلا پرتوسیس — محیط مک‌کانکی» — بوردتلا روی مک‌کانکی رشد نمی‌کند و به بوردت-ژانگو یا ریگان-لو نیاز دارد؛ بیماری آن سیاه‌سرفه است، نه پنومونی آئروسل آب.\nد) «سودوموناس آئروژینوزا — محیط TCBS» — TCBS محیط انتخابی ویبریو است و برای سودوموناس مناسب نیست؛ سودوموناس خارج‌سلولی است و تصویر بالینی داخل‌سلولی لژیونلا را ایجاد نمی‌کند.",
-    "rationaleEn": "Correct: A. Legionella pneumophila is an intracellular Gram-negative bacillus transmitted by aerosolized contaminated water from air-conditioning systems; it causes Legionnaires' pneumonia with fever and pleural effusion, or Pontiac fever. It grows on BCYE agar with L-cysteine and iron. Mycoplasma (Eaton medium), Bordetella (Bordet-Gengou/Regan-Lowe) and Pseudomonas (not TCBS) do not match the scenario."
-  },
-  {
-    "id": "m17-op-5",
-    "source": "olumpaye",
-    "sectionId": "ch17-s2",
-    "stemFa": "کدام گزینه درباره Bordetella pertussis و Haemophilus influenzae صحیح است؟ (علوم پایه)",
-    "stemEn": "Which option about Bordetella pertussis and Haemophilus influenzae is correct? (Basic Sciences)",
-    "options": [
-      {
-        "fa": "B. pertussis پاتوژن اختصاصی انسان (بدون مخزن حیوانی) است، باعث لنفوسیتوز می‌شود، بیشترین تعداد باکتری در مرحله زکامی (Catarrhal) است و فاقد Vacuolating cytotoxin می‌باشد؛ H. influenzae تایپ b شایع‌ترین علت مننژیت باکتریال کودکان ۵ ماهه تا ۵ ساله بوده و فاقد اگزوتوکسین است",
-        "en": "B. pertussis is a human-specific pathogen (with no animal reservoir), causes lymphocytosis, has the highest bacterial count in the catarrhal stage, and lacks vacuolating cytotoxin; H. influenzae type b was the most common cause of bacterial meningitis in children aged 5 months to 5 years and lacks exotoxin"
-      },
-      {
-        "fa": "B. pertussis بی‌هوازی اجباری است و مخزن حیوانی دارد",
-        "en": "B. pertussis is an obligate anaerobe and has an animal reservoir"
-      },
-      {
-        "fa": "بیشترین تعداد باکتری سیاه‌سرفه در مرحله حمله سرفه‌ای است",
-        "en": "The highest number of pertussis bacteria occurs in the paroxysmal cough stage"
-      },
-      {
-        "fa": "H. influenzae از طریق اگزوتوکسین ایجاد مننژیت می‌کند",
-        "en": "H. influenzae causes meningitis through exotoxin"
-      }
-    ],
-    "correctIndex": 0,
-    "rationaleFa": "گزینه صحیح: الف — «B. pertussis پاتوژن اختصاصی انسان (بدون مخزن حیوانی) است، باعث لنفوسیتوز می‌شود، بیشترین تعداد باکتری در مرحله زکامی (Catarrhal) است و فاقد Vacuolating cytotoxin می‌باشد؛ H. influenzae تایپ b شایع‌ترین علت مننژیت باکتریال کودکان ۵ ماهه تا ۵ ساله بوده و فاقد اگزوتوکسین است»\nتحلیل علمی: این گزینه چند واقعیت فصل را کنار هم می‌گذارد: بوردتلا پرتوسیس انسان‌اختصاصی و بدون مخزن حیوانی است و سم آن با افزایش $\\mathrm{cAMP}$ لنفوسیتوز شدید ایجاد می‌کند. حداکثر بار باکتریایی و مسری بودن در مرحلهٔ زکامی است و در همان مرحله کشت و PCR بیشترین حساسیت را دارند، در حالی که در مرحلهٔ حمله‌ای بار باکتری زنده افت می‌کند. بوردتلا فاقد سایتوتوکسین واکوئل‌ساز است. در سوی دیگر، Hib پیش از واکسیناسیون شایع‌ترین علت مننژیت باکتریایی کودکان ۵ ماهه تا ۵ ساله بود و هیچ اگزوتوکسینی ندارد و بیماری‌زایی آن از کپسول PRP و LOS است.\nرد سایر گزینه‌ها:\nب) «B. pertussis بی‌هوازی اجباری است و مخزن حیوانی دارد» — بوردتلا هوازی اجباری است و پاتوژن اختصاصی انسان با انتقال فردبه‌فرد از راه قطرات تنفسی است؛ مخزن حیوانی ندارد.\nج) «بیشترین تعداد باکتری سیاه‌سرفه در مرحله حمله سرفه‌ای است» — بیشترین بار باکتریایی و سرایت در مرحلهٔ زکامی (۱ تا ۲ هفتهٔ اول) است و با شروع حملات، پاسخ ایمنی بار زنده را کاهش می‌دهد.\nد) «H. influenzae از طریق اگزوتوکسین ایجاد مننژیت می‌کند» — هموفیلوس اگزوتوکسین ندارد؛ کپسول PRP با مقاومت به فاگوسیتوز و LOS در پاتوژنز مننژیت نقش دارند.",
-    "rationaleEn": "Correct: A. This combined statement is accurate: B. pertussis is human-restricted, causes lymphocytosis through pertussis toxin, has its highest bacterial load in the catarrhal stage and lacks a vacuolating cytotoxin; Hib was the leading cause of bacterial meningitis in children aged 5 months to 5 years and has no exotoxin. The other options contradict these facts."
-  },
-  {
-    "id": "m17-mb-6",
-    "source": "olumpaye",
-    "sectionId": "ch17-s1",
-    "stemFa": "کدام آنتی‌بیوتیک جهت پروفیلاکسی عفونت‌های هموفیلوس انفلونزا تیپ b در کودکان کمتر از2 سال سن تجویز می‌شود؟ (علوم پایه پزشکی خرداد۱۴۰۰ - میان دوره کشوری)",
-    "stemEn": "Which antibiotic is administered for prophylaxis of Haemophilus influenzae type b infections in children under 2 years of age? (Basic Medical Sciences, Khordad 1400 - National midterm)",
-    "options": [
-      {
-        "fa": "Rifampin",
-        "en": "Rifampin"
-      },
-      {
-        "fa": "Doxycycline",
-        "en": "Doxycycline"
-      },
-      {
-        "fa": "Amoxicillin",
-        "en": "Amoxicillin"
-      },
-      {
-        "fa": "Penicillin",
-        "en": "Penicillin"
-      }
-    ],
-    "correctIndex": 0,
-    "rationaleFa": "گزینه صحیح: الف — «Rifampin»\nتحلیل علمی: در تماس نزدیک با بیمار Hib، به‌ویژه خواهر و برادرهای غیرایمن و کودکان خردسال (بر اساس فصل زیر ۴ سال)، ریفامپین به مدت ۴ روز برای ریشه‌کنی ناقلی نازوفارنژیال و پیشگیری از عفونت تهاجمی تجویز می‌شود؛ همین دارو در پروفیلاکسی مننگوکوک نیز کاربرد دارد. ریفامپین با مهار RNA پلیمراز وابسته به DNA باکتری عمل می‌کند و در ناقلین بدون علامت مؤثر است. درمان عفونت تهاجمی Hib به‌دلیل شیوع بتالاکتاماز، سفتریاکسون یا سفوتاکسیم وریدی است و اگر بیمار با آمپی‌سیلین درمان شده باشد، خود او نیز ممکن است به پروفیلاکسی نیاز داشته باشد.\nرد سایر گزینه‌ها:\nب) «Doxycycline» — تتراسایکلین‌ها در کودکان زیر ۸ سال به‌دلیل رسوب در دندان‌ها و استخوان ممنوع‌اند و در پروفیلاکسی Hib کاربرد ندارند؛ داکسی‌سیکلین جایگاه خود را در بروسلوز بزرگسالان دارد.\nج) «Amoxicillin» — آموکسی‌سیلین ناقلی نازوفارنژیال را قابل اعتماد ریشه‌کن نمی‌کند و در عفونت تهاجمی Hib به‌دلیل بتالاکتاماز خط اول نیست؛ نقش آن در عفونت‌های مخاطی NTHi به شکل کوآموکسی‌کلاو است.\nد) «Penicillin» — Hib مولد بتالاکتاماز است و پنی‌سیلین بر آن اثر ندارد؛ پنی‌سیلین داروی پروفیلاکسی Hib نیست.",
-    "rationaleEn": "Correct: A. Rifampin is the recommended chemoprophylaxis for close contacts of Hib cases, especially unvaccinated siblings and young children, to eradicate nasopharyngeal carriage; it is given for four days. Doxycycline is avoided under eight years, amoxicillin does not reliably clear carriage, and penicillin is ineffective because Hib may produce beta-lactamase."
-  },
-  {
-    "id": "m17-mb-7",
-    "source": "olumpaye",
-    "sectionId": "ch17-s3",
-    "stemFa": "هر یک از باکتری‌های زیر از اعضای فلور میکروبی دهان ذکر شده است به غیر از: (دندانپزشکی اسفند۹۷ - قطب آزاد)",
-    "stemEn": "Each of the following bacteria has been mentioned as a member of the oral microbial flora except: (Dentistry, Esfand 97 - Azad region)",
-    "options": [
-      {
-        "fa": "استرپتوکوک موتانس",
-        "en": "Streptococcus mutans"
-      },
-      {
-        "fa": "میکوپلاسما اورال",
-        "en": "Mycoplasma orale"
-      },
-      {
-        "fa": "آکتینومیسس اسرائیلی",
-        "en": "Actinomyces israelii"
-      },
-      {
-        "fa": "بروسلا آبورتوس",
-        "en": "Brucella abortus"
-      }
-    ],
-    "correctIndex": 3,
-    "rationaleFa": "گزینه صحیح: د — «بروسلا آبورتوس»\nتحلیل علمی: سؤال در قالب منفی می‌پرسد کدام مورد از فلور میکروبی دهان نیست. بروسلا آبورتوس پاتوژن داخل‌سلولی مشترک انسان و دام (بیماری بنگ گاو) است که از شیر غیرپاستوریزه یا تماس با لاشه و جفت آلوده منتقل می‌شود و بخشی از میکروبیوتای حفرهٔ دهان نیست. سه گزینهٔ دیگر از فلور طبیعی دهان یا دستگاه تنفس فوقانی‌اند و در فصل نیز به آن‌ها اشاره شده است.\nرد سایر گزینه‌ها:\nالف) «استرپتوکوک موتانس» — از فلور پلاک دندانی است و در پوسیدگی دندان نقش دارد؛ پس استثنا نیست.\nب) «میکوپلاسما اورال» — مایکوپلاسمای دهانی از فلور طبیعی دهان است؛ پس استثنا نیست.\nج) «آکتینومیسس اسرائیلی» — از همزیست‌های دهان است که در آکتینومایکوزیس نقش دارد؛ پس استثنا نیست.",
-    "rationaleEn": "Correct: D. The question asks which organism is not oral flora: Brucella abortus is a zoonotic intracellular pathogen of cattle acquired from unpasteurized dairy products or animal contact. Streptococcus mutans, oral Mycoplasma and Actinomyces israelii are normal members of the oral microbiome, so they are not the exception."
-  },
-  {
-    "id": "m17-mb-8",
-    "source": "olumpaye",
-    "sectionId": "ch17-s3",
-    "stemFa": "علامت «Rose spots» ممکن است در کدام‌یک از بیماری‌های عفونی زیر دیده شود؟ (پزشکی شهریور۹۵ – قطب مشهد)",
-    "stemEn": "Rose spots may be seen in which of the following infectious diseases? (Medicine, Shahrivar 95 - Mashhad region)",
-    "options": [
-      {
-        "fa": "دیفتری",
-        "en": "Diphtheria"
-      },
-      {
-        "fa": "سیاه سرفه",
-        "en": "Pertussis"
-      },
-      {
-        "fa": "تیفوئید",
-        "en": "Typhoid"
-      },
-      {
-        "fa": "تب مالت",
-        "en": "Malta fever (brucellosis)"
-      }
-    ],
-    "correctIndex": 2,
-    "rationaleFa": "گزینه صحیح: ج — «تیفوئید»\nتحلیل علمی: «Rose spots» ماکول‌های صورتی کم‌رنگ ۲ تا ۴ میلی‌متری و قابل محو با فشار روی تنه هستند که در هفتهٔ اول تب تیفوئید (سالمونلا تیفی) به‌دلیل باکتریمی و رسیدن باکتری به پوست ظاهر می‌شوند و اغلب با تب طولانی، درد شکم، هپاتواسپلنومگالی و لکوسیتوپنی همراه‌اند. تب مالت نیز تب طولانی و درگیری RES دارد، اما دانه‌های صورتی تنه جزء تظاهرات کلاسیک آن نیست و راش آن غیراختصاصی است. هیچ‌یک از سه بیماری دیگر گزینه‌ها این نشانهٔ مشخص را ندارند.\nرد سایر گزینه‌ها:\nالف) «دیفتری» — تظاهر آن پسودوممبران حلق و لوزه با عوارض میوکاردیت و نوروپاتی است و راش شاخصی ندارد.\nب) «سیاه سرفه» — با حملات سرفهٔ هوپ، استفراغ پس از سرفه و لنفوسیتوز مشخص می‌شود و راش شاخصی ندارد.\nد) «تب مالت» — بروسلوز با تب مواج، تعریق و هپاتواسپلنومگالی تظاهر می‌یابد؛ راش آن غیراختصاصی است و «Rose spots» مشخصهٔ تیفوئید است.",
-    "rationaleEn": "Correct: C. Rose spots are blanching 2-4 mm pink macules on the trunk during the first week of typhoid fever (Salmonella Typhi). Diphtheria, pertussis and brucellosis do not produce this classic exanthem; brucellosis causes undulant fever with a nonspecific rash."
-  },
-  {
-    "id": "m17-mb-9",
-    "source": "olumpaye",
-    "sectionId": "ch17-s1",
-    "stemFa": "کدام‌یک از باکتری‌های زیر به‌عنوان عامل شایع مننژیت تلقی نمی‌شود؟ (دندانپزشکی شهریور۹۸ - مشترک کشوری)",
-    "stemEn": "Which of the following bacteria is not considered a common cause of meningitis? (Dentistry, Shahrivar 98 - National joint)",
-    "options": [
-      {
-        "fa": "استرپتوکوکوس پنومونیه",
-        "en": "Streptococcus pneumoniae"
-      },
-      {
-        "fa": "نایسریا منینژیتیدیس",
-        "en": "Neisseria meningitidis"
-      },
-      {
-        "fa": "هموفیلوس آنفلوانزا",
-        "en": "Haemophilus influenzae"
-      },
-      {
-        "fa": "کلبسیلا پنومونیه",
-        "en": "Klebsiella pneumoniae"
-      }
-    ],
-    "correctIndex": 3,
-    "rationaleFa": "گزینه صحیح: د — «کلبسیلا پنومونیه»\nتحلیل علمی: سؤال منفی است و سه گزینهٔ دیگر از علل کلاسیک و شایع مننژیت باکتریایی‌اند: استرپتوکوکوس پنومونیه در تمام سنین، نایسریا مننژیتیدیس در کودکان و نوجوانان و هموفیلوس آنفلوانزا در کودکان ۵ ماهه تا ۵ سالهٔ واکسینه‌نشده. کلبسیلا پنومونیه باسیل گرم‌منفی فرصت‌طلب بیمارستانی است که بیشتر در سپسیس نوزادی، پنومونی و عفونت ادراری یا زخم دیده می‌شود و جزو علل شایع مننژیت جامعه نیست. مننژیت نوزادی بیش از همه با استرپتوکوک گروه B، E. coli و لیستریا مرتبط است.\nرد سایر گزینه‌ها:\nالف) «استرپتوکوکوس پنومونیه» — علت شایع مننژیت در تمام سنین و یکی از سه عامل اصلی همراه با Hib و مننگوکوک است؛ پس استثنا نیست.\nب) «نایسریا منینژیتیدیس» — علت شایع مننژیت در کودکان بزرگ‌تر و نوجوانان و در همه‌گیری‌هاست؛ پس استثنا نیست.\nج) «هموفیلوس آنفلوانزا» — Hib پیش از واکسن شایع‌ترین علت مننژیت کودکان ۵ ماهه تا ۵ ساله بود؛ پس استثنا نیست.",
-    "rationaleEn": "Correct: D. The question asks which organism is not a common cause of meningitis. S. pneumoniae, N. meningitidis and H. influenzae are the classic common agents, whereas K. pneumoniae is mainly a nosocomial opportunist associated with neonatal sepsis, pneumonia and urinary or wound infections. Neonatal meningitis is typically caused by group B streptococci, E. coli and Listeria."
-  },
-  {
-    "id": "m17-mb-11",
-    "source": "olumpaye",
-    "sectionId": "ch17-s1",
-    "stemFa": "مننژیت ایجاد شده توسط کدام‌یک از ارگانیسم های زیر از طریق تجویز واکسن قابل پیشگیری نیست؟ (دندانپزشکی شهریور۹۸ - مشترک کشوری)",
-    "stemEn": "Meningitis caused by which of the following organisms is NOT preventable by vaccination? (Dentistry, Shahrivar 98 - National joint)",
-    "options": [
-      {
-        "fa": "استرپتوکوکوس پنو مونیه",
-        "en": "Streptococcus pneumoniae"
-      },
-      {
-        "fa": "هموفیلوس آنفلوانزا",
-        "en": "Haemophilus influenzae"
-      },
-      {
-        "fa": "لیستریا مونوسیتوژنز",
-        "en": "Listeria monocytogenes"
-      },
-      {
-        "fa": "نیسریا منینژیتیدیس",
-        "en": "Neisseria meningitidis"
-      }
-    ],
-    "correctIndex": 2,
-    "rationaleFa": "گزینه صحیح: ج — «لیستریا مونوسیتوژنز»\nتحلیل علمی: سؤال منفی است: برای سه گزینهٔ دیگر واکسن لایسنس‌دار وجود دارد، اما برای لیستریا مونوسیتوژنز واکسنی در دسترس نیست. لیستریا باسیل گرم‌مثبت کوتاه و مقاوم به سرماست که در نوزادان، زنان باردار، سالمندان و بیماران نقص ایمنی مننژیت و سپسیس ایجاد می‌کند و درمان آن آمپی‌سیلین (با یا بدون جنتامایسین) است. پنوموکوک واکسن کونژوگهٔ PCV و پلی‌ساکاریدی PPSV23 دارد، Hib واکسن کونژوگه دارد و مننگوکوک واکسن‌های کونژوگه و پلی‌ساکاریدی دارد.\nرد سایر گزینه‌ها:\nالف) «استرپتوکوکوس پنو مونیه» — واکسن‌های PCV (کونژوگه) و PPSV23 برای آن موجود است؛ پس استثنا نیست.\nب) «هموفیلوس آنفلوانزا» — واکسن کونژوگهٔ Hib (PRP متصل به پروتئین حامل) بیماری تهاجمی را بیش از $95\\%$ کاهش داده است؛ پس استثنا نیست.\nد) «نیسریا منینژیتیدیس» — واکسن‌های کونژوگهٔ مننگوکوک (ACWY و B) در دسترس‌اند؛ پس استثنا نیست.",
-    "rationaleEn": "Correct: C. No licensed vaccine exists against Listeria monocytogenes, which causes meningitis in neonates, pregnant women, the elderly and immunocompromised patients. Pneumococcal, Hib and meningococcal conjugate or polysaccharide vaccines are all available, so they are not the answer."
-  },
-  {
-    "id": "m17-mb-12",
-    "source": "olumpaye",
-    "sectionId": "ch17-s1",
-    "stemFa": "کدام‌یک از واکسن های زیر، در مواردی نظیر نقص ایمنی می‌بایست توصیه شود؟ (علوم پایه دندانپزشکی دی۹۹ -میان دوره کشوری)",
-    "stemEn": "Which of the following vaccines should be recommended in cases such as immunodeficiency? (Basic Dental Sciences, Dey 99 - National midterm)",
-    "options": [
-      {
-        "fa": "پنوموکوک",
-        "en": "Pneumococcal"
-      },
-      {
-        "fa": "کزاز",
-        "en": "Tetanus"
-      },
-      {
-        "fa": "دیفتری",
-        "en": "Diphtheria"
-      },
-      {
-        "fa": "سیاه سرفه",
-        "en": "Pertussis"
-      }
-    ],
-    "correctIndex": 0,
-    "rationaleFa": "گزینه صحیح: الف — «پنوموکوک»\nتحلیل علمی: در نقص ایمنی، آسپلنی، HIV و بدخیمی‌های هماتولوژیک، خطر عفونت با باکتری‌های کپسول‌دار و به‌ویژه استرپتوکوکوس پنومونیه بسیار بالاست؛ بنابراین واکسن‌های پنوموکوک (نخست PCV و سپس PPSV23) در این گروه توصیهٔ اختصاصی دارند. واکسن‌های کزاز، دیفتری و سیاه‌سرفه بخشی از برنامهٔ روتین همگانی‌اند و هدف آن‌ها پوشش خطر ویژهٔ نقص ایمنی نیست. واکسن‌های زنده در نقص ایمنی شدید منع مصرف دارند، در حالی که این سه واکسن غیرزنده‌اند.\nرد سایر گزینه‌ها:\nب) «کزاز» — توکسوئید کزاز در برنامهٔ روتین همهٔ افراد است و توصیهٔ ویژهٔ نقص ایمنی محسوب نمی‌شود.\nج) «دیفتری» — توکسوئید دیفتری نیز روتین است و پوشش اختصاصی نقص ایمنی را فراهم نمی‌کند.\nد) «سیاه سرفه» — واکسن آسلولار سیاه‌سرفه در برنامهٔ روتین DTaP و Tdap است و جایگاه خاصی در نقص ایمنی ندارد.",
-    "rationaleEn": "Correct: A. In immunodeficiency, asplenia and HIV, the risk of encapsulated-bacterial infection, especially pneumococcal disease, is high, so pneumococcal conjugate and polysaccharide vaccines are specifically recommended. Tetanus, diphtheria and pertussis toxoid or acellular vaccines belong to the routine universal schedule rather than a special immunodeficiency indication."
-  },
-  {
-    "id": "m17-mb-13",
-    "source": "olumpaye",
-    "sectionId": "ch17-s1",
-    "stemFa": "سندرم شبه آپاندیسیت توسط کدام میکروارگانیسم ایجاد می‌شود؟ (دندانپزشکی شهریور ۹۸ - قطب تبریز)",
-    "stemEn": "Pseudoappendicitis syndrome is caused by which microorganism? (Dentistry, Shahrivar 98 - Tabriz region)",
-    "options": [
-      {
-        "fa": "کمپیل وباکتر",
-        "en": "Campylobacter"
-      },
-      {
-        "fa": "پاستورلا",
-        "en": "Pasteurella"
-      },
-      {
-        "fa": "برسینیا",
-        "en": "Yersinia"
-      },
-      {
-        "fa": "سودوموناس",
-        "en": "Pseudomonas"
-      }
-    ],
-    "correctIndex": 2,
-    "rationaleFa": "گزینه صحیح: ج — «برسینیا»\nتحلیل علمی: سندرم شبه‌آپاندیسیت (لنفادنیت مزانتریک و ایلیت انتهایی) به‌طور کلاسیک با یرسینیا انتروکولیتیکا یا یرسینیا سودوتوبرکلوزیس ایجاد می‌شود و با درد ناحیهٔ راست تحتانی شکم، تب و لکوسیتوز تصویر آپاندیسیت حاد را تقلید می‌کند. این عفونت معمولاً خودمحدود است و در موارد شدید با آمینوگلیکوزید یا سفالوسپورین نسل سوم و داکسی‌سیکلین درمان می‌شود. نکتهٔ مرتبط با این فصل آن است که یرسینیا انتروکولیتیکا O:9 در آزمون رایت بروسلا واکنش متقاطع می‌دهد.\nرد سایر گزینه‌ها:\nالف) «کمپیل وباکتر» — انتروکولیت اسهال خونی می‌دهد و به‌ندرت می‌تواند آپاندیسیت را تقلید کند، اما عامل کلاسیک سندرم شبه‌آپاندیسیت یرسینیاست؛ کمپیلوباکتر بیشتر با سندرم گیلن-باره مرتبط است.\nب) «پاستورلا» — پاستورلا مولتوسیدا در سلولیت و استئومیلیت پس از گزش سگ یا گربه نقش دارد، نه در ایلیت انتهایی.\nد) «سودوموناس» — عفونت‌های فرصت‌طلب بیمارستانی (سوختگی، نوتروپنی و اکتیما گانگرنوزوم) ایجاد می‌کند و عامل شبه‌آپاندیسیت نیست.",
-    "rationaleEn": "Correct: C. Pseudoappendicitis, with terminal ileitis and mesenteric lymphadenitis, is classically caused by Yersinia enterocolitica or Y. pseudotuberculosis. Campylobacter, Pasteurella and Pseudomonas do not produce this classic picture; Y. enterocolitica O:9 can also cross-react in the Brucella Wright test."
-  },
-  {
-    "id": "m17-mb-14",
-    "source": "olumpaye",
-    "sectionId": "ch17-s3",
-    "stemFa": "کدام باکتری زیر به‌عنوان پاتوژن زتونوز به شمار می‌آید؟ (دندانپزشکی شهریور۹۸ - قطب شیراز)",
-    "stemEn": "Which of the following bacteria is considered a zoonotic pathogen? (Dentistry, Shahrivar 98 - Shiraz region)",
-    "options": [
-      {
-        "fa": "پرسینیا انتروکولبینکا",
-        "en": "Yersinia enterocolitica"
-      },
-      {
-        "fa": "هموفیلوس آنفلوانزا",
-        "en": "Haemophilus influenzae"
-      },
-      {
-        "fa": "بوردتلا پرتوسیس",
-        "en": "Bordetella pertussis"
-      },
-      {
-        "fa": "لژیونلا پنوموفیلا",
-        "en": "Legionella pneumophila"
-      }
-    ],
-    "correctIndex": 0,
-    "rationaleFa": "گزینه صحیح: الف — «پرسینیا انتروکولبینکا»\nتحلیل علمی: زئونوز به بیماری‌ای گفته می‌شود که از حیوانات به انسان منتقل شود؛ یرسینیا انتروکولیتیکا در خوک، جوندگان و دام‌ها مخزن دارد و از طریق گوشت و شیر آلوده یا آب به انسان می‌رسد و اسهال، ایلیت انتهایی و لنفادنیت مزانتریک ایجاد می‌کند. سایر گزینه‌ها یا انسان‌اختصاصی‌اند یا مخزن حیوانی ندارند.\nرد سایر گزینه‌ها:\nب) «هموفیلوس آنفلوانزا» — پاتوژن اختصاصی انسان است و Hib در محیط خارج از میزبان انسانی زنده نمی‌ماند؛ زئونوز نیست.\nج) «بوردتلا پرتوسیس» — انسان‌اختصاصی است و مخزن حیوانی ندارد؛ بوردتلا برونشی‌سپتیکا گونهٔ دامی است، اما گزینهٔ سؤال پرتوسیس است.\nد) «لژیونلا پنوموفیلا» — مخزن آن آب و آمیب است و با آئروسل آب منتقل می‌شود، نه از حیوان؛ زئونوز محسوب نمی‌شود.",
-    "rationaleEn": "Correct: A. A zoonosis is transmitted from animals to humans: Yersinia enterocolitica is harbored by pigs, rodents and livestock and acquired from contaminated food or water. H. influenzae and B. pertussis are human-restricted, and Legionella is acquired from aquatic environmental reservoirs rather than animals."
-  },
-  {
-    "id": "m17-mb-15",
-    "source": "olumpaye",
-    "sectionId": "ch17-s3",
-    "stemFa": "کدام باکتری زیر قرن ها بدون تکثیر باقی می‌ماند؟ (پزشکی شهریور۹۳ – قطب شمال)",
-    "stemEn": "Which of the following bacteria remains for centuries without replicating? (Medicine, Shahrivar 93 - Northern region)",
-    "options": [
-      {
-        "fa": "لژیونلا پنوموفیلا",
-        "en": "Legionella pneumophila"
-      },
-      {
-        "fa": "کلستریدیوم تتانی",
-        "en": "Clostridium tetani"
-      },
-      {
-        "fa": "بروسلا آبورتوس",
-        "en": "Brucella abortus"
-      },
-      {
-        "fa": "نایسریا گنوره آ",
-        "en": "Neisseria gonorrhoeae"
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «کلستریدیوم تتانی»\nتحلیل علمی: کلستریدیوم تتانی در خاک و مدفوع حیوانات اندوسپور تولید می‌کند و اسپورها بدون تکثیر سال‌ها تا قرن‌ها در محیط زنده می‌مانند، زیرا به حرارت، خشکی و ضدعفونی‌کننده‌ها بسیار مقاوم‌اند. بیماری هنگامی رخ می‌دهد که اسپور در زخم بی‌هوازی جوانه بزند و تتانوسپاسمین آزاد شود که با مهار آزادسازی نوروترانسمیترهای مهاری، اسپاسم عضلانی ایجاد می‌کند. هیچ‌یک از سه گزینهٔ دیگر این دوام اسپوری را ندارد.\nرد سایر گزینه‌ها:\nالف) «لژیونلا پنوموفیلا» — داخل آمیب و بیوفیلم آبی زنده می‌ماند، اما بدون تکثیر قرن‌ها دوام ندارد و به حرارت و ضدعفونی حساس است.\nج) «بروسلا آبورتوس» — انگل اجباری است و چند ماه در محیط و لبنیات می‌ماند، اما با پاستوریزاسیون ($72^\\circ\\mathrm{C}$ به مدت ۱۵ ثانیه) از بین می‌رود.\nد) «نایسریا گنوره آ» — گونوکوک انسان‌اختصاصی و بسیار شکننده است و با خشکی و بیرون از میزبان به‌سرعت می‌میرد.",
-    "rationaleEn": "Correct: B. Clostridium tetani endospores survive for years to centuries in soil without replicating because they resist heat, desiccation and disinfectants; disease follows anaerobic germination in a wound and tetanospasmin release. Legionella, Brucella and N. gonorrhoeae lack this spore-mediated persistence."
-  },
-  {
-    "id": "m17-mb-16",
-    "source": "olumpaye",
-    "sectionId": "ch17-s1",
-    "stemFa": "نوزادی در۱۵ روز اول تولد با علائم مننژیت نوزادی به بیمارستان آورده شده است. در آزمایش مایع مغزی- نخاعی باسیل های گرم‌مثبت کوچک دیده شده که در محیط آگار خون دار کلونی های کوچک با همولیز بتا ایجاد نموده است. کدام باکتری می‌تواند عامل بیماری باشد؟ (پزشکی کلاسیک شهریور۹۸ – قطب مشهد)",
-    "stemEn": "A newborn was brought to the hospital during the first 15 days of life with symptoms of neonatal meningitis. In the cerebrospinal fluid examination, small Gram-positive bacilli were seen that produced small colonies with beta hemolysis on blood agar. Which bacterium could be the cause of the disease? (Medicine, Classic, Shahrivar 98 - Mashhad region)",
-    "options": [
-      {
-        "fa": "کورینه باکتریوم دیفتریه",
-        "en": "Corynebacterium diphtheriae"
-      },
-      {
-        "fa": "باسیلوس سرئوس",
-        "en": "Bacillus cereus"
-      },
-      {
-        "fa": "لیستریا مونوسیتوژنز",
-        "en": "Listeria monocytogenes"
-      },
-      {
-        "fa": "هموفیلوس آنفلوانزا",
-        "en": "Haemophilus influenzae"
-      }
-    ],
-    "correctIndex": 2,
-    "rationaleFa": "گزینه صحیح: ج — «لیستریا مونوسیتوژنز»\nتحلیل علمی: در نوزاد ۱۵ روزه با مننژیت و باسیل‌های گرم‌مثبت کوچک که روی آگار خون‌دار کلنی‌های کوچک بتاهمولیتیک می‌دهند، لیستریا مونوسیتوژنز محتمل‌ترین عامل است: باسیل یا کوکوباسیل گرم‌مثبت، بتاهمولیتیک، متحرک در دمای اتاق و مقاوم به سرما که از کانال زایمانی یا محیط نوزادان منتقل می‌شود. مننژیت نوزادی با استرپتوکوک گروه B، E. coli و لیستریا شایع است و درمان لیستریا آمپی‌سیلین همراه جنتامایسین است. هموفیلوس گرم‌منفی است و به فاکتورهای X و V نیاز دارد، کورینه‌باکتریوم غیرهمولیتیک است و باسیلوس سرئوس باسیل بزرگ گرم‌مثبت است که مننژیت نوزادی نمی‌دهد.\nرد سایر گزینه‌ها:\nالف) «کورینه باکتریوم دیفتریه» — کوکوباسیل گرم‌مثبت چماقی و غیرهمولیتیک است و دیفتری با پسودوممبران و میوکاردیت یا نوروپاتی می‌دهد، نه مننژیت نوزادی.\nب) «باسیلوس سرئوس» — باسیل بزرگ گرم‌مثبت بتاهمولیتیک است و مسمومیت غذایی و اندوفتالمیت می‌دهد، نه مننژیت نوزادی.\nد) «هموفیلوس آنفلوانزا» — کوکوباسیل گرم‌منفی است که به X و V نیاز دارد و روی شکلات آگار رشد می‌کند؛ رنگ‌آمیزی گرم و بتاهمولیز منفی آن با توصیف سؤال نمی‌خواند.",
-    "rationaleEn": "Correct: C. In a 15-day-old neonate with meningitis and small Gram-positive bacilli forming small beta-hemolytic colonies on blood agar, Listeria monocytogenes is the likely agent; it is a Gram-positive rod, motile at room temperature and acquired perinatally. Corynebacterium diphtheriae is nonhemolytic, Bacillus cereus is a large rod that does not cause neonatal meningitis, and H. influenzae is Gram-negative and requires X and V factors."
-  },
-  {
-    "id": "m17-mb-17",
-    "source": "olumpaye",
-    "sectionId": "ch17-s2",
-    "stemFa": "کدام باکتری باعث ایجاد بیماری‌های زئونوتیک می‌شود؟ (علوم پایه دندانپزشکی خرداد ۱۴۰۰ - میان دوره کشوری)",
-    "stemEn": "Which bacterium causes zoonotic diseases? (Basic Dental Sciences, Khordad 1400 - National midterm)",
-    "options": [
-      {
-        "fa": "کمپیلوباکتر",
-        "en": "Campylobacter"
-      },
-      {
-        "fa": "بوردتلا",
-        "en": "Bordetella"
-      },
-      {
-        "fa": "شیگلا",
-        "en": "Shigella"
-      },
-      {
-        "fa": "نایسریا",
-        "en": "Neisseria"
-      }
-    ],
-    "correctIndex": 0,
-    "rationaleFa": "گزینه صحیح: الف — «کمپیلوباکتر»\nتحلیل علمی: کمپیلوباکتر ژژونی زئونوز شایع پرندگان و دام‌هاست و از طریق گوشت مرغ، شیر غیرپاستوریزه و آب آلوده منتقل می‌شود و انتروکولیت حاد ایجاد می‌کند؛ در مواردی سندرم گیلن-باره پس از آن رخ می‌دهد. سه گزینهٔ دیگر یا انسان‌اختصاصی‌اند یا مخزن حیوانی ندارند.\nرد سایر گزینه‌ها:\nب) «بوردتلا» — بوردتلا پرتوسیس انسان‌اختصاصی است و مخزن حیوانی ندارد؛ هرچند گونهٔ برونشی‌سپتیکا در حیوانات وجود دارد، سیاه‌سرفه زئونوز نیست.\nج) «شیگلا» — فقط انسان و میمون‌ها را آلوده می‌کند و مخزن حیوانی شایع ندارد؛ انتقال آن فردبه‌فرد و مدفوعی-دهانی است.\nد) «نایسریا» — نایسریاهای بیماری‌زا (گنوره آ و مننژیتیدیس) میزبان انسانی دارند و زئونوز نیستند.",
-    "rationaleEn": "Correct: A. Campylobacter jejuni is a zoonotic pathogen of poultry and livestock transmitted by contaminated meat, milk or water. Bordetella pertussis, Shigella and pathogenic Neisseria are human-restricted organisms without an animal reservoir."
-  },
-  {
-    "id": "m17-mb-19",
-    "source": "olumpaye",
-    "sectionId": "ch17-s1",
-    "stemFa": "کدام گونه باکتریایی زیر، قادر به ایجاد التهاب چشمی (کونژون کتیویت) می‌باشد؟ (علوم پایه پزشکی آبان۱۴۰۰ - کشوری)",
-    "stemEn": "Which of the following bacterial species is capable of causing eye inflammation (conjunctivitis)? (Basic Medical Sciences, Aban 1400 - National)",
-    "options": [
-      {
-        "fa": "Ureaplasma urealyticum",
-        "en": "Ureaplasma urealyticum"
-      },
-      {
-        "fa": "Haemophilus aegypticus",
-        "en": "Haemophilus aegypticus"
-      },
-      {
-        "fa": "Bordetella pertussis",
-        "en": "Bordetella pertussis"
-      },
-      {
-        "fa": "Legionella pneumophila",
-        "en": "Legionella pneumophila"
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «Haemophilus aegypticus»\nتحلیل علمی: هموفیلوس اجیپتیوس (باسیل کخ-ویکس) عامل کنژنکتیویت چرکی مسری (چشم صورتی) است و در کودکان مناطق گرمسیری سریع منتقل می‌شود؛ همین گونه در تب پورپورایی برزیلی نیز دیده می‌شود. این باکتری مانند H. influenzae به هر دو فاکتور X و V نیاز دارد و روی شکلات آگار رشد می‌کند. سه گزینهٔ دیگر درگیری چشمی شاخصی ایجاد نمی‌کنند.\nرد سایر گزینه‌ها:\nالف) «Ureaplasma urealyticum» — مایکوپلاسمای تناسلی و عامل اورتریت غیرگنوکوکی و عوارض بارداری است و کنژنکتیویت نمی‌دهد.\nج) «Bordetella pertussis» — پاتوژن تنفسی سیاه‌سرفه است و درگیری ملتحمه شاخص ندارد.\nد) «Legionella pneumophila» — پنومونی لژیونر و تب پونتیاک می‌دهد، نه کنژنکتیویت.",
-    "rationaleEn": "Correct: B. Haemophilus aegyptius (the Koch-Weeks bacillus) causes contagious purulent conjunctivitis (pink eye) and is also linked to Brazilian purpuric fever; it requires both X and V factors. Ureaplasma, B. pertussis and Legionella do not cause conjunctivitis."
-  },
-  {
-    "id": "m17-mb-20",
-    "source": "olumpaye",
-    "sectionId": "ch17-s1",
-    "stemFa": "بیش ترین موارد بیماری‌های جنس هموفیلوس مربوط به کدام‌یک از موارد زیر است؟ (دندانپزشکی اسفند۹۷ - قطب آزاد)",
-    "stemEn": "Most cases of diseases of the genus Haemophilus are related to which of the following? (Dentistry, Esfand 97 - Azad region)",
-    "options": [
-      {
-        "fa": "هموفیلوس پارا آنفلوانزا",
-        "en": "Haemophilus parainfluenzae"
-      },
-      {
-        "fa": "هموفیلوس آنفلوانزای تیپ b",
-        "en": "Haemophilus influenzae type b"
-      },
-      {
-        "fa": "هموفیلوس دوکره ای",
-        "en": "Haemophilus ducreyi"
-      },
-      {
-        "fa": "هموفیلوس همولیتیکوس",
-        "en": "Haemophilus haemolyticus"
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «هموفیلوس آنفلوانزای تیپ b»\nتحلیل علمی: پیش از واکسیناسیون، Hib به‌تنهایی حدود $95\\%$ عفونت‌های تهاجمی هموفیلوس (مننژیت، اپی‌گلوتیت، آرتریت سپتیک و سلولیت) را ایجاد می‌کرد. سویه‌های بدون کپسول (NTHi) ناقلی بسیار بالایی دارند، اما بیشتر عفونت‌های مخاطی مانند اوتیت، سینوزیت و تشدید COPD می‌دهند و کمتر تهاجمی‌اند. سایر گونه‌ها مانند دوکریی و پاراآنفلوانزا فراوانی بیماری بسیار کمتری دارند.\nرد سایر گزینه‌ها:\nالف) «هموفیلوس پارا آنفلوانزا» — فلور دهان و عامل اندوکاردیت HACEK است و موارد بیماری آن بسیار کمتر است.\nج) «هموفیلوس دوکره ای» — فقط شانکروئید (شانکر نرم) می‌دهد و محدود به دستگاه تناسلی است.\nد) «هموفیلوس همولیتیکوس» — همزیست غیربیماری‌زا و بتاهمولیتیک دستگاه تنفس فوقانی است.",
-    "rationaleEn": "Correct: B. Before vaccination, Hib accounted for about 95% of invasive Haemophilus disease (meningitis, epiglottitis, septic arthritis, cellulitis). H. parainfluenzae, H. ducreyi and H. haemolyticus cause far fewer cases; NTHi mainly causes mucosal disease."
-  },
-  {
-    "id": "m17-mb-21",
-    "source": "olumpaye",
-    "sectionId": "ch17-s1",
-    "stemFa": "مهم ترین فاکتور بیماری‌زایی هموفیلوس آنفلوانزا تایپ b کدام است؟ (پزشکی ریفرم شهریور۹۸ - قطب اهواز / پزشکی کلاسیک شهریور۹۸ - قطب اهواز)",
-    "stemEn": "What is the most important virulence factor of Haemophilus influenzae type b? (Medicine, Shahrivar 98 - Ahvaz region / Medicine, Classic, Shahrivar 98 - Ahvaz region)",
-    "options": [
-      {
-        "fa": "اگزوتوکسین",
-        "en": "Exotoxin"
-      },
-      {
-        "fa": "IgA پروتئاز",
-        "en": "IgA protease"
-      },
-      {
-        "fa": "آندوتوکسین",
-        "en": "Endotoxin"
-      },
-      {
-        "fa": "کپسول پلی ریبیتول فسفات",
-        "en": "Polyribitol phosphate capsule"
-      }
-    ],
-    "correctIndex": 3,
-    "rationaleFa": "گزینه صحیح: د — «کپسول پلی ریبیتول فسفات»\nتحلیل علمی: مهم‌ترین فاکتور بیماری‌زایی Hib کپسول پلی‌ساکاریدی PRP است که با مهار فاگوسیتوز وابسته به کمپلمان، بقا در خون و عبور از سد خونی-مغزی را ممکن می‌کند؛ آنتی‌بادی ضد PRP محافظ است و واکسن کونژوگه بر همین اساس ساخته شده است. LOS (اندوتوکسین) و پروتئاز IgA1 عوامل فرعی هستند که به ترتیب التهاب و آسیب مژک‌دار و کلونیزاسیون مخاطی را تسهیل می‌کنند.\nرد سایر گزینه‌ها:\nالف) «اگزوتوکسین» — H. influenzae هیچ اگزوتوکسینی تولید نمی‌کند؛ آسیب آن از LOS و کپسول است.\nب) «IgA پروتئاز» — تنها در کلونیزاسیون مخاطی نقش کمکی دارد و فاکتور اصلی تهاجم نیست.\nج) «آندوتوکسین» — LOS در آسیب مژک‌دار و التهاب نقش دارد، اما کپسول عامل اصلی بقا و تهاجم است.",
-    "rationaleEn": "Correct: D. The PRP polysaccharide capsule is the principal virulence factor of Hib because it blocks complement-mediated phagocytosis and permits survival in blood and CSF; anti-PRP antibody is protective. Exotoxin is absent, IgA protease is an accessory mucosal factor, and LOS contributes to inflammation but is not the main invasive factor."
-  },
-  {
-    "id": "m17-mb-22",
-    "source": "olumpaye",
-    "sectionId": "ch17-s1",
-    "stemFa": "واکس هموفیلوس آنفوانزا تیپ B از چه نوعی است؟ (پزشکی ریفرم شهریور۹۸ - قطب)کرمان",
-    "stemEn": "What type of vaccine is the Haemophilus influenzae type B vaccine? (Medicine, Shahrivar 98 - Kerman region)",
-    "options": [
-      {
-        "fa": "توکسوئید",
-        "en": "Toxoid"
-      },
-      {
-        "fa": "کپسول پلی‌ساکاریدی کانجوگه با پر وتئین",
-        "en": "Capsular polysaccharide conjugated to protein"
-      },
-      {
-        "fa": "واکسن زنده ی ضعیف شده",
-        "en": "Live attenuated vaccine"
-      },
-      {
-        "fa": "باکتری کشته شده",
-        "en": "Killed bacteria"
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «کپسول پلی‌ساکاریدی کانجوگه با پر وتئین»\nتحلیل علمی: واکسن Hib کونژوگه است: پلی‌ساکارید کپسولی PRP به‌طور کووالان به پروتئین حامل (OMP نایسریا مننژیتیدیس، توکسوئید کزاز یا CRM197 و توکسوئید دیفتری) متصل می‌شود. این اتصال پاسخ ایمنی را از مستقل از سلول T به وابسته به سلول T تغییر می‌دهد و در شیرخواران زیر ۲ سال حافظهٔ ایمنی و IgG محافظ ایجاد می‌کند، در حالی که PRP خالص در این سن پاسخ ضعیفی می‌دهد. برنامهٔ روتین شامل ۲، ۴ و ۶ ماهگی با یادآور ۱۲ تا ۱۵ ماهگی است.\nرد سایر گزینه‌ها:\nالف) «توکسوئید» — واکسن توکسوئیدی برای دیفتری و کزاز است و از سم غیرفعال‌شده ساخته می‌شود؛ Hib پلی‌ساکارید کونژوگه است، نه توکسوئید.\nج) «واکسن زنده ی ضعیف شده» — واکسن Hib غیرزنده است و جهش بازگشتی ندارد؛ واکسن‌های زنده مانند BCG و MMR هستند.\nد) «باکتری کشته شده» — Hib کونژوگه از پلی‌ساکارید خالص‌شده ساخته می‌شود، نه از سوسپانسیون باکتری کشته‌شده.",
-    "rationaleEn": "Correct: B. The Hib vaccine is a conjugate of the PRP capsular polysaccharide covalently linked to a carrier protein (meningococcal OMP, tetanus toxoid or CRM197/DT), which converts the response to a T-dependent one and makes it immunogenic in infants. It is not a toxoid, live vaccine or killed whole-cell preparation."
-  },
-  {
-    "id": "m17-mb-23",
-    "source": "olumpaye",
-    "sectionId": "ch17-s1",
-    "stemFa": "کدام گزینه فاکتور اصلی بیماری‌زایی هموفیلوس آنفلوانزا است؟ (علوم پایه دندانپزشکی خرداد۱۴۰۰ - میان دوره کشوری)",
-    "stemEn": "Which option is the main virulence factor of Haemophilus influenzae? (Basic Dental Sciences, Khordad 1400 - National midterm)",
-    "options": [
-      {
-        "fa": "کپسول",
-        "en": "Capsule"
-      },
-      {
-        "fa": "IgA پروتئاز",
-        "en": "IgA protease"
-      },
-      {
-        "fa": "اگزوتوک سین S",
-        "en": "Exotoxin S"
-      },
-      {
-        "fa": "تیکوئیک اسید",
-        "en": "Teichoic acid"
-      }
-    ],
-    "correctIndex": 0,
-    "rationaleFa": "گزینه صحیح: الف — «کپسول»\nتحلیل علمی: فاکتور اصلی بیماری‌زایی H. influenzae کپسول پلی‌ساکاریدی است که در سویهٔ تیپ b از PRP تشکیل شده و با ضد‌فاگوسیتوز و مقاومت به کمپلمان، تهاجم خونی و مننژیتی را ممکن می‌سازد. سویه‌های بدون کپسول (NTHi) نیز با ادهزین‌ها، پیلی و LOS عفونت مخاطی می‌دهند، اما تهاجم آن‌ها کمتر است. پروتئاز IgA و LOS عوامل فرعی‌اند و هموفیلوس اگزوتوکسین یا تیکوئیک اسید ندارد.\nرد سایر گزینه‌ها:\nب) «IgA پروتئاز» — نقش کمکی در کلونیزاسیون دارد و فاکتور اصلی نیست.\nج) «اگزوتوک سین S» — هموفیلوس هیچ اگزوتوکسینی نمی‌سازد.\nد) «تیکوئیک اسید» — تیکوئیک اسید جزو دیوارهٔ باکتری‌های گرم‌مثبت است و هموفیلوس گرم‌منفی با LOS است.",
-    "rationaleEn": "Correct: A. The capsule is the main virulence factor of H. influenzae: PRP in type b mediates antiphagocytosis and complement resistance, enabling bacteremia and meningitis. IgA protease is accessory, Haemophilus lacks exotoxins, and teichoic acid is a Gram-positive wall component absent in this Gram-negative organism."
-  },
-  {
-    "id": "m17-mb-24",
-    "source": "olumpaye",
-    "sectionId": "ch17-s1",
-    "stemFa": "شایع ترین علت مننژیت باکتریال کودکان5 ماهه تا5 ساله، کدام باکتری است؟ (علوم پایه پزشکی خرداد۱۴۰۰ - میان دوره کشوری)",
-    "stemEn": "Which bacterium is the most common cause of bacterial meningitis in children aged 5 months to 5 years? (Basic Medical Sciences, Khordad 1400 - National midterm)",
-    "options": [
-      {
-        "fa": "نایسریا مننژیتیدیس",
-        "en": "Neisseria meningitidis"
-      },
-      {
-        "fa": "استرپتوکوکوکوس پنومونیه",
-        "en": "Streptococcus pneumoniae"
-      },
-      {
-        "fa": "هموفیلوس آنفلوانزا",
-        "en": "Haemophilus influenzae"
-      },
-      {
-        "fa": "اشریشیا کلی",
-        "en": "Escherichia coli"
-      }
-    ],
-    "correctIndex": 2,
-    "rationaleFa": "گزینه صحیح: ج — «هموفیلوس آنفلوانزا»\nتحلیل علمی: بر اساس فصل، Hib شایع‌ترین علت مننژیت باکتریایی کودکان ۵ ماهه تا ۵ ساله پیش از واکسیناسیون بود؛ آنتی‌بادی مادری تا ۲ تا ۳ ماهگی محافظ است و سپس با تکامل‌نیافتگی پاسخ به پلی‌ساکارید کپسولی، دورهٔ آسیب‌پذیری آغاز می‌شود. پس از گسترش واکسن کونژوگه، بروز مننژیت Hib بیش از $95\\%$ کاهش یافته و امروز پنوموکوک و مننگوکوک سهم بیشتری دارند. E. coli و استرپتوکوک گروه B بیشتر در نوزادی و لیستریا در سالمندان و نقص ایمنی مطرح‌اند.\nرد سایر گزینه‌ها:\nالف) «نایسریا مننژیتیدیس» — در نوجوانان و جوانان و همه‌گیری‌ها شایع است، نه شایع‌ترین علت در ۵ ماهه تا ۵ ساله.\nب) «استرپتوکوکوکوس پنومونیه» — در همهٔ سنین مهم است، اما در این گروه سنی پیش از واکسن Hib شایع‌تر بود.\nد) «اشریشیا کلی» — عامل مننژیت نوزادی (ماه اول) است و در ۵ ماهه تا ۵ ساله شایع نیست.",
-    "rationaleEn": "Correct: C. Per the chapter, Hib was the most common cause of bacterial meningitis in children aged 5 months to 5 years before vaccination, because maternal antibody wanes and the infant response to capsular polysaccharide is immature. S. pneumoniae and N. meningitidis are also important but were less common in this age group, and E. coli affects neonates."
-  },
-  {
-    "id": "m17-mb-25",
-    "source": "olumpaye",
-    "sectionId": "ch17-s2",
-    "stemFa": "تمام شاخص های بیماری‌زایی زیر در باکتری بوردتلا پرتوسیس دیده می‌شود:، به‌جز (دندانپزشکی شهریور۹۵ - قطب مشهد)",
-    "stemEn": "All of the following virulence factors are seen in Bordetella pertussis except: (Dentistry, Shahrivar 95 - Mashhad region)",
-    "options": [
-      {
-        "fa": "Vacuolating cytotoxin",
-        "en": "Vacuolating cytotoxin"
-      },
-      {
-        "fa": "Filamentous hemagglutinin",
-        "en": "Filamentous hemagglutinin"
-      },
-      {
-        "fa": "Dermonecrotic toxin",
-        "en": "Dermonecrotic toxin"
-      },
-      {
-        "fa": "Tracheal cytotoxin",
-        "en": "Tracheal cytotoxin"
-      }
-    ],
-    "correctIndex": 0,
-    "rationaleFa": "گزینه صحیح: الف — «Vacuolating cytotoxin»\nتحلیل علمی: سؤال منفی است: FHA، سم درمونکروتیک و سیتوتوکسین نای از فاکتورهای ویرولانس بوردتلا پرتوسیس‌اند، اما سایتوتوکسین واکوئل‌ساز (VacA) متعلق به هلیکوباکتر پیلوری است و در بوردتلا وجود ندارد؛ فصل نیز صریحاً بوردتلا را فاقد سایتوتوکسین واکوئل‌ساز معرفی می‌کند. FHA ادهزین اصلی اتصال به مژک‌هاست، DNT نکروز موضعی می‌دهد و TCT مونومر پپتیدوگلیکان است که سنتز DNA و حرکت مژک را مهار می‌کند.\nرد سایر گزینه‌ها:\nب) «Filamentous hemagglutinin» — ادهزین مهم بوردتلا برای اتصال به اپی‌تلیوم مژک‌دار است؛ پس استثنا نیست.\nج) «Dermonecrotic toxin» — سم درمونکروتیک التهاب و نکروز موضعی ایجاد می‌کند؛ پس استثنا نیست.\nد) «Tracheal cytotoxin» — سیتوتوکسین نای با مهار سنتز DNA و توقف مژک و نکروز اپی‌تلیوم نقش دارد؛ پس استثنا نیست.",
-    "rationaleEn": "Correct: A. The question asks which is not a B. pertussis virulence factor. FHA, dermonecrotic toxin and tracheal cytotoxin are produced by B. pertussis, whereas the vacuolating cytotoxin (VacA) is a Helicobacter pylori factor; the chapter explicitly notes that Bordetella lacks a vacuolating cytotoxin."
-  },
-  {
-    "id": "m17-mb-26",
-    "source": "olumpaye",
-    "sectionId": "ch17-s2",
-    "stemFa": "کدام‌یک از اجزای زیر در واکسن آسلولار بوردتلاپرتوسیس استفاده نمی‌شود؟ (دندانپزشکی شهریور۹۴ - قطب اصفهان)",
-    "stemEn": "Which of the following components is NOT used in the acellular Bordetella pertussis vaccine? (Dentistry, Shahrivar 94 - Isfahan region)",
-    "options": [
-      {
-        "fa": "پرتاکتین",
-        "en": "Pertactin"
-      },
-      {
-        "fa": "فیلامنتوس هماگلوتینین",
-        "en": "Filamentous hemagglutinin"
-      },
-      {
-        "fa": "فیمبریه",
-        "en": "Fimbriae"
-      },
-      {
-        "fa": "لیپوپلی‌ساکارید",
-        "en": "Lipopolysaccharide"
-      }
-    ],
-    "correctIndex": 3,
-    "rationaleFa": "گزینه صحیح: د — «لیپوپلی‌ساکارید»\nتحلیل علمی: واکسن آسلولار DTaP از توکسوئید پرتوسیس، فیلامنتوس هماگلوتینین (FHA)، پرتاکتین و فیمبریه ساخته می‌شود؛ لیپوپلی‌ساکارید (اندوتوکسین) جزء واکسن تمام‌سلولی است و در آسلولار حذف شده است.\nرد سایر گزینه‌ها:\nالف) «پرتاکتین» — پرتاکتین (پروتئین ۶۹ کیلودالتونی) از اجزای واکسن آسلولار است.\nب) «فیلامنتوس هماگلوتینین» — FHA از اجزای واکسن آسلولار است.\nج) «فیمبریه» — فیمبریه‌های تیپ ۲ و ۳ در برخی واکسن‌های آسلولار به کار می‌روند.",
-    "rationaleEn": "Acellular pertussis vaccines contain pertussis toxoid, FHA, pertactin and fimbriae; LPS is a component of whole-cell vaccines and is absent from acellular ones."
-  }
+ {
+  "correctIndex": 1,
+  "id": "m17-op-1",
+  "options": [
+   {
+    "en": "H. parainfluenzae; exotoxin",
+    "fa": "H. parainfluenzae — اگزوتوکسین"
+   },
+   {
+    "en": "H. influenzae type b (Hib); PRP capsule (lacks exotoxin)",
+    "fa": "Haemophilus influenzae تیپ b (Hib) — کپسول پلی‌ریبیتول فسفات (PRP)؛ فاقد اگزوتوکسین است"
+   },
+   {
+    "en": "B. pertussis; IgA protease",
+    "fa": "Bordetella pertussis — پروتئاز IgA"
+   },
+   {
+    "en": "N. meningitidis; polyglutamic capsule",
+    "fa": "Neisseria meningitidis — کپسول پلی‌گلوتامیک"
+   }
+  ],
+  "rationaleEn": "Correct: B. Hib, with its PRP polysaccharide capsule, was the leading cause of bacterial meningitis in children aged 5 months to 5 years and of acute epiglottitis before vaccination. H. influenzae produces no exotoxin; its virulence depends on the capsule, LOS (endotoxin), IgA1 protease and outer-membrane proteins. H. parainfluenzae, B. pertussis and N. meningitidis do not fit the clinical picture, and the meningococcal capsule is polysaccharidic, not polyglutamic acid.",
+  "rationaleFa": "گزینه صحیح: ب — «Haemophilus influenzae تیپ b (Hib) — کپسول پلی‌ریبیتول فسفات (PRP)؛ فاقد اگزوتوکسین است»\nتحلیل علمی: پیش از گسترش واکسیناسیون، Hib شایع‌ترین علت مننژیت چرکی باکتریایی کودکان ۵ ماهه تا ۵ ساله و عامل اپی‌گلوتیت حاد بود، زیرا آنتی‌بادی مادری پس از ۲ تا ۳ ماهگی افت می‌کند و پاسخ کودک به پلی‌ساکارید کپسولی ناکارآمد است. مهم‌ترین فاکتور ویرولانس آن کپسول پلی‌ساکاریدی PRP است که با مهار فاگوسیتوز وابسته به کمپلمان، بقا در جریان خون و مننژها را ممکن می‌سازد. H. influenzae هیچ اگزوتوکسینی تولید نمی‌کند و آسیب آن از لیپواولیگوساکارید (LOS)، پروتئاز IgA1 و پروتئین‌های غشای خارجی ناشی می‌شود. کپسول با آزمون تورم کپسولی کوئلونگ شناسایی می‌شود و واکسن کونژوگهٔ PRP-پروتئین بروز مننژیت را بیش از $95\\%$ کاهش داده است.\nرد سایر گزینه‌ها:\nالف) «H. parainfluenzae — اگزوتوکسین» — این گونه فقط به فاکتور V نیاز دارد، از فلور دهان است و در چارچوب HACEK اندوکاردیت ایجاد می‌کند؛ عامل مننژیت کودکان یا اپی‌گلوتیت نیست و هیچ گونهٔ هموفیلوس اگزوتوکسین نمی‌سازد.\nج) «Bordetella pertussis — پروتئاز IgA» — بوردتلا عامل سیاه‌سرفه است نه مننژیت یا اپی‌گلوتیت؛ فاکتورهای اصلی آن سم پرتوسیس، آدنیلات سیکلاز، سیتوتوکسین نای و ادهزین‌های FHA و پرتاکتین هستند.\nد) «Neisseria meningitidis — کپسول پلی‌گلوتامیک» — مننگوکوک در سنین بالاتر و در همه‌گیری‌ها مننژیت می‌دهد و اپی‌گلوتیت ایجاد نمی‌کند؛ کپسول آن پلی‌ساکارید است، نه پلی‌گلوتامیک (کپسول پلی-گاما-D-گلوتامیک به باسیلوس آنتراسیس تعلق دارد).",
+  "sectionId": "ch17-s1",
+  "source": "basic-science",
+  "stemEn": "Which organism is the #1 cause of bacterial meningitis in children (5 mo–5 yr) and acute epiglottitis, and what is its key virulence factor (and what does it LACK)?",
+  "stemFa": "کدام باکتری شایع‌ترین علت مننژیت باکتریایی کودکان ۵ ماهه تا ۵ ساله و اپی‌گلوتیت حاد است و مهم‌ترین فاکتور ویرولانس آن چیست (و کدام فاکتور در آن وجود ندارد؟)? (پزشکی و دندانپزشکی شهریور ۹۴، اسفند ۹۵ و خرداد ۱۴۰۰ – کشوری، اهواز، همدان، آزاد)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 2,
+  "id": "m17-op-3",
+  "options": [
+   {
+    "en": "Human vaccination is key",
+    "fa": "واکسیناسیون انسان مهم‌ترین راه کنترل بیماری است"
+   },
+   {
+    "en": "Causes human abortion & lives freely in soil/water",
+    "fa": "عامل سقط جنین در انسان است و در خاک و آب آزادانه زندگی می‌کند"
+   },
+   {
+    "en": "Presents with undulant fever; diagnosed via blood/bone marrow culture (Castaneda); treated with doxycycline + rifampin for 6 weeks",
+    "fa": "با تب نوسانی (Undulant fever) مشخص می‌شود؛ با کشت خون و مغز استخوان در محیط کاستاندا تشخیص داده می‌شود؛ درمان انتخابی داکسی‌سیکلین + ریفامپین به مدت ۶ هفته است"
+   },
+   {
+    "en": "Urine culture is optimal",
+    "fa": "نمونه ادرار بهترین نمونه برای کشت و جداسازی آن است"
+   }
+  ],
+  "rationaleEn": "Correct: C. Brucellosis presents as undulant fever and is diagnosed by blood or bone-marrow culture on biphasic Castaneda medium under CO2; adults are treated with doxycycline plus rifampin for at least six weeks. There is no effective human vaccine, Brucella is an obligate parasite that does not live freely in soil or water, and urine is not useful for culture.",
+  "rationaleFa": "گزینه صحیح: ج — «با تب نوسانی (Undulant fever) مشخص می‌شود؛ با کشت خون و مغز استخوان در محیط کاستاندا تشخیص داده می‌شود؛ درمان انتخابی داکسی‌سیکلین + ریفامپین به مدت ۶ هفته است»\nتحلیل علمی: بروسلوز با تب مواج یا نوسانی (تب مالت)، تعریق شدید با بوی کاه خیس، لنفادنوپاتی و هپاتواسپلنومگالی تظاهر می‌یابد و شایع‌ترین عارضهٔ موضعی آن درگیری استخوانی-مفصلی، از جمله ساکروایلئیت و اسپوندیلیت، است. تشخیص قطعی در فاز حاد بر کشت خون و به‌ویژه مغز استخوان (بالاترین حساسیت) در سیستم دوفازی کاستاندا با $8\\text{–}10\\%\\ \\mathrm{CO}_2$ استوار است و کشت باید حداقل ۳ هفته نگهداری شود. رژیم انتخابی WHO برای بزرگسالان داکسی‌سیکلین + ریفامپین حداقل ۶ هفته (یا داکسی‌سیکلین ۶ هفته + استرپتومایسین یا جنتامایسین) است، چون بروسلا داخل‌سلولی است و دورهٔ کوتاه منجر به عود می‌شود. بروسلا انگل اجباری میزبان است و در دام سقط جنین ایجاد می‌کند.\nرد سایر گزینه‌ها:\nالف) «واکسیناسیون انسان مهم‌ترین راه کنترل بیماری است» — هیچ واکسن مؤثر انسانی برای بروسلوز وجود ندارد؛ کنترل بر پاستوریزاسیون شیر، واکسیناسیون دام با واکسن‌های زندهٔ تضعیف‌شدهٔ دامپزشکی و آزمون و کشتار دام آلوده استوار است.\nب) «عامل سقط جنین در انسان است و در خاک و آب آزادانه زندگی می‌کند» — بروسلا انگل اجباری میزبان است و آزادزی پایدار در خاک و آب نیست؛ سقط عمدتاً در دام‌ها رخ می‌دهد.\nد) «نمونه ادرار بهترین نمونه برای کشت و جداسازی آن است» — ادرار برای کشت بروسلا کاربردی ندارد؛ کشت خون در فاز حاد و مغز استخوان با بالاترین حساسیت بهترین نمونه‌ها هستند.",
+  "sectionId": "ch17-s3",
+  "source": "basic-science",
+  "stemEn": "Which statement about brucellosis is TRUE?",
+  "stemFa": "درباره بروسلوز (Brucellosis) کدام گزینه صحیح است؟ (پزشکی و دندانپزشکی اسفند ۹۷، شهریور ۹۷ و ۹۸ – تهران، مشهد، تبریز، زنجان، آزاد)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 0,
+  "id": "m17-mb-6",
+  "options": [
+   {
+    "en": "Rifampin",
+    "fa": "Rifampin"
+   },
+   {
+    "en": "Doxycycline",
+    "fa": "Doxycycline"
+   },
+   {
+    "en": "Amoxicillin",
+    "fa": "Amoxicillin"
+   },
+   {
+    "en": "Penicillin",
+    "fa": "Penicillin"
+   }
+  ],
+  "rationaleEn": "Correct: A. Rifampin is the recommended chemoprophylaxis for close contacts of Hib cases, especially unvaccinated siblings and young children, to eradicate nasopharyngeal carriage; it is given for four days. Doxycycline is avoided under eight years, amoxicillin does not reliably clear carriage, and penicillin is ineffective because Hib may produce beta-lactamase.",
+  "rationaleFa": "گزینه صحیح: الف — «Rifampin»\nتحلیل علمی: در تماس نزدیک با بیمار Hib، به‌ویژه خواهر و برادرهای غیرایمن و کودکان خردسال (بر اساس فصل زیر ۴ سال)، ریفامپین به مدت ۴ روز برای ریشه‌کنی ناقلی نازوفارنژیال و پیشگیری از عفونت تهاجمی تجویز می‌شود؛ همین دارو در پروفیلاکسی مننگوکوک نیز کاربرد دارد. ریفامپین با مهار RNA پلیمراز وابسته به DNA باکتری عمل می‌کند و در ناقلین بدون علامت مؤثر است. درمان عفونت تهاجمی Hib به‌دلیل شیوع بتالاکتاماز، سفتریاکسون یا سفوتاکسیم وریدی است و اگر بیمار با آمپی‌سیلین درمان شده باشد، خود او نیز ممکن است به پروفیلاکسی نیاز داشته باشد.\nرد سایر گزینه‌ها:\nب) «Doxycycline» — تتراسایکلین‌ها در کودکان زیر ۸ سال به‌دلیل رسوب در دندان‌ها و استخوان ممنوع‌اند و در پروفیلاکسی Hib کاربرد ندارند؛ داکسی‌سیکلین جایگاه خود را در بروسلوز بزرگسالان دارد.\nج) «Amoxicillin» — آموکسی‌سیلین ناقلی نازوفارنژیال را قابل اعتماد ریشه‌کن نمی‌کند و در عفونت تهاجمی Hib به‌دلیل بتالاکتاماز خط اول نیست؛ نقش آن در عفونت‌های مخاطی NTHi به شکل کوآموکسی‌کلاو است.\nد) «Penicillin» — Hib مولد بتالاکتاماز است و پنی‌سیلین بر آن اثر ندارد؛ پنی‌سیلین داروی پروفیلاکسی Hib نیست.",
+  "sectionId": "ch17-s1",
+  "source": "basic-science",
+  "stemEn": "Which antibiotic is administered for prophylaxis of Haemophilus influenzae type b infections in children under 2 years of age? (Basic Medical Sciences, Khordad 1400 - National midterm)",
+  "stemFa": "کدام آنتی‌بیوتیک جهت پروفیلاکسی عفونت‌های هموفیلوس انفلونزا تیپ b در کودکان کمتر از2 سال سن تجویز می‌شود؟ (آزمون پزشکی خرداد۱۴۰۰ - میان دوره کشوری)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 3,
+  "id": "m17-mb-7",
+  "options": [
+   {
+    "en": "Streptococcus mutans",
+    "fa": "استرپتوکوک موتانس"
+   },
+   {
+    "en": "Mycoplasma orale",
+    "fa": "میکوپلاسما اورال"
+   },
+   {
+    "en": "Actinomyces israelii",
+    "fa": "آکتینومیسس اسرائیلی"
+   },
+   {
+    "en": "Brucella abortus",
+    "fa": "بروسلا آبورتوس"
+   }
+  ],
+  "rationaleEn": "Correct: D. The question asks which organism is not oral flora: Brucella abortus is a zoonotic intracellular pathogen of cattle acquired from unpasteurized dairy products or animal contact. Streptococcus mutans, oral Mycoplasma and Actinomyces israelii are normal members of the oral microbiome, so they are not the exception.",
+  "rationaleFa": "گزینه صحیح: د — «بروسلا آبورتوس»\nتحلیل علمی: سؤال در قالب منفی می‌پرسد کدام مورد از فلور میکروبی دهان نیست. بروسلا آبورتوس پاتوژن داخل‌سلولی مشترک انسان و دام (بیماری بنگ گاو) است که از شیر غیرپاستوریزه یا تماس با لاشه و جفت آلوده منتقل می‌شود و بخشی از میکروبیوتای حفرهٔ دهان نیست. سه گزینهٔ دیگر از فلور طبیعی دهان یا دستگاه تنفس فوقانی‌اند و در فصل نیز به آن‌ها اشاره شده است.\nرد سایر گزینه‌ها:\nالف) «استرپتوکوک موتانس» — از فلور پلاک دندانی است و در پوسیدگی دندان نقش دارد؛ پس استثنا نیست.\nب) «میکوپلاسما اورال» — مایکوپلاسمای دهانی از فلور طبیعی دهان است؛ پس استثنا نیست.\nج) «آکتینومیسس اسرائیلی» — از همزیست‌های دهان است که در آکتینومایکوزیس نقش دارد؛ پس استثنا نیست.",
+  "sectionId": "ch17-s3",
+  "source": "basic-science",
+  "stemEn": "Each of the following bacteria has been mentioned as a member of the oral microbial flora except: (Dentistry, Esfand 97 - Azad region)",
+  "stemFa": "هر یک از باکتری‌های زیر از اعضای فلور میکروبی دهان ذکر شده است به غیر از: (دندانپزشکی اسفند۹۷ - قطب آزاد)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 2,
+  "id": "m17-mb-8",
+  "options": [
+   {
+    "en": "Diphtheria",
+    "fa": "دیفتری"
+   },
+   {
+    "en": "Pertussis",
+    "fa": "سیاه سرفه"
+   },
+   {
+    "en": "Typhoid",
+    "fa": "تیفوئید"
+   },
+   {
+    "en": "Malta fever (brucellosis)",
+    "fa": "تب مالت"
+   }
+  ],
+  "rationaleEn": "Correct: C. Rose spots are blanching 2-4 mm pink macules on the trunk during the first week of typhoid fever (Salmonella Typhi). Diphtheria, pertussis and brucellosis do not produce this classic exanthem; brucellosis causes undulant fever with a nonspecific rash.",
+  "rationaleFa": "گزینه صحیح: ج — «تیفوئید»\nتحلیل علمی: «Rose spots» ماکول‌های صورتی کم‌رنگ ۲ تا ۴ میلی‌متری و قابل محو با فشار روی تنه هستند که در هفتهٔ اول تب تیفوئید (سالمونلا تیفی) به‌دلیل باکتریمی و رسیدن باکتری به پوست ظاهر می‌شوند و اغلب با تب طولانی، درد شکم، هپاتواسپلنومگالی و لکوسیتوپنی همراه‌اند. تب مالت نیز تب طولانی و درگیری RES دارد، اما دانه‌های صورتی تنه جزء تظاهرات کلاسیک آن نیست و راش آن غیراختصاصی است. هیچ‌یک از سه بیماری دیگر گزینه‌ها این نشانهٔ مشخص را ندارند.\nرد سایر گزینه‌ها:\nالف) «دیفتری» — تظاهر آن پسودوممبران حلق و لوزه با عوارض میوکاردیت و نوروپاتی است و راش شاخصی ندارد.\nب) «سیاه سرفه» — با حملات سرفهٔ هوپ، استفراغ پس از سرفه و لنفوسیتوز مشخص می‌شود و راش شاخصی ندارد.\nد) «تب مالت» — بروسلوز با تب مواج، تعریق و هپاتواسپلنومگالی تظاهر می‌یابد؛ راش آن غیراختصاصی است و «Rose spots» مشخصهٔ تیفوئید است.",
+  "sectionId": "ch17-s3",
+  "source": "basic-science",
+  "stemEn": "Rose spots may be seen in which of the following infectious diseases? (Medicine, Shahrivar 95 - Mashhad region)",
+  "stemFa": "علامت «Rose spots» ممکن است در کدام‌یک از بیماری‌های عفونی زیر دیده شود؟ (پزشکی شهریور۹۵ – قطب مشهد)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 3,
+  "id": "m17-mb-9",
+  "options": [
+   {
+    "en": "Streptococcus pneumoniae",
+    "fa": "استرپتوکوکوس پنومونیه"
+   },
+   {
+    "en": "Neisseria meningitidis",
+    "fa": "نایسریا منینژیتیدیس"
+   },
+   {
+    "en": "Haemophilus influenzae",
+    "fa": "هموفیلوس آنفلوانزا"
+   },
+   {
+    "en": "Klebsiella pneumoniae",
+    "fa": "کلبسیلا پنومونیه"
+   }
+  ],
+  "rationaleEn": "Correct: D. The question asks which organism is not a common cause of meningitis. S. pneumoniae, N. meningitidis and H. influenzae are the classic common agents, whereas K. pneumoniae is mainly a nosocomial opportunist associated with neonatal sepsis, pneumonia and urinary or wound infections. Neonatal meningitis is typically caused by group B streptococci, E. coli and Listeria.",
+  "rationaleFa": "گزینه صحیح: د — «کلبسیلا پنومونیه»\nتحلیل علمی: سؤال منفی است و سه گزینهٔ دیگر از علل کلاسیک و شایع مننژیت باکتریایی‌اند: استرپتوکوکوس پنومونیه در تمام سنین، نایسریا مننژیتیدیس در کودکان و نوجوانان و هموفیلوس آنفلوانزا در کودکان ۵ ماهه تا ۵ سالهٔ واکسینه‌نشده. کلبسیلا پنومونیه باسیل گرم‌منفی فرصت‌طلب بیمارستانی است که بیشتر در سپسیس نوزادی، پنومونی و عفونت ادراری یا زخم دیده می‌شود و جزو علل شایع مننژیت جامعه نیست. مننژیت نوزادی بیش از همه با استرپتوکوک گروه B، E. coli و لیستریا مرتبط است.\nرد سایر گزینه‌ها:\nالف) «استرپتوکوکوس پنومونیه» — علت شایع مننژیت در تمام سنین و یکی از سه عامل اصلی همراه با Hib و مننگوکوک است؛ پس استثنا نیست.\nب) «نایسریا منینژیتیدیس» — علت شایع مننژیت در کودکان بزرگ‌تر و نوجوانان و در همه‌گیری‌هاست؛ پس استثنا نیست.\nج) «هموفیلوس آنفلوانزا» — Hib پیش از واکسن شایع‌ترین علت مننژیت کودکان ۵ ماهه تا ۵ ساله بود؛ پس استثنا نیست.",
+  "sectionId": "ch17-s1",
+  "source": "basic-science",
+  "stemEn": "Which of the following bacteria is not considered a common cause of meningitis? (Dentistry, Shahrivar 98 - National joint)",
+  "stemFa": "کدام‌یک از باکتری‌های زیر به‌عنوان عامل شایع مننژیت تلقی نمی‌شود؟ (دندانپزشکی شهریور۹۸ - مشترک کشوری)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 2,
+  "id": "m17-mb-11",
+  "options": [
+   {
+    "en": "Streptococcus pneumoniae",
+    "fa": "استرپتوکوکوس پنو مونیه"
+   },
+   {
+    "en": "Haemophilus influenzae",
+    "fa": "هموفیلوس آنفلوانزا"
+   },
+   {
+    "en": "Listeria monocytogenes",
+    "fa": "لیستریا مونوسیتوژنز"
+   },
+   {
+    "en": "Neisseria meningitidis",
+    "fa": "نیسریا منینژیتیدیس"
+   }
+  ],
+  "rationaleEn": "Correct answer: C — \"Listeria monocytogenes\"\nExplanation: No licensed vaccine exists against Listeria monocytogenes, which causes meningitis in neonates, pregnant women, the elderly and immunocompromised patients. Pneumococcal, Hib and meningococcal conjugate or polysaccharide vaccines are all available, so they are not the answer.\nWhy the other options are wrong:\nA) \"Streptococcus pneumoniae\" — PCV (conjugate) and PPSV23 vaccines exist for it, so it is not the exception.\nB) \"Haemophilus influenzae\" — The Hib conjugate vaccine (PRP linked to a carrier protein) has reduced invasive disease by over 95%, so it is not the exception.\nD) \"Neisseria meningitidis\" — Meningococcal conjugate vaccines (ACWY and B) are available, so it is not the exception.",
+  "rationaleFa": "گزینه صحیح: ج — «لیستریا مونوسیتوژنز»\nتحلیل علمی: سؤال منفی است: برای سه گزینهٔ دیگر واکسن لایسنس‌دار وجود دارد، اما برای لیستریا مونوسیتوژنز واکسنی در دسترس نیست. لیستریا باسیل گرم‌مثبت کوتاه و مقاوم به سرماست که در نوزادان، زنان باردار، سالمندان و بیماران نقص ایمنی مننژیت و سپسیس ایجاد می‌کند و درمان آن آمپی‌سیلین (با یا بدون جنتامایسین) است. پنوموکوک واکسن کونژوگهٔ PCV و پلی‌ساکاریدی PPSV23 دارد، Hib واکسن کونژوگه دارد و مننگوکوک واکسن‌های کونژوگه و پلی‌ساکاریدی دارد.\nرد سایر گزینه‌ها:\nالف) «استرپتوکوکوس پنو مونیه» — واکسن‌های PCV (کونژوگه) و PPSV23 برای آن موجود است؛ پس استثنا نیست.\nب) «هموفیلوس آنفلوانزا» — واکسن کونژوگهٔ Hib (PRP متصل به پروتئین حامل) بیماری تهاجمی را بیش از $95\\%$ کاهش داده است؛ پس استثنا نیست.\nد) «نیسریا منینژیتیدیس» — واکسن‌های کونژوگهٔ مننگوکوک (ACWY و B) در دسترس‌اند؛ پس استثنا نیست.",
+  "sectionId": "ch17-s1",
+  "source": "basic-science",
+  "stemEn": "Meningitis caused by which of the following organisms is NOT preventable by vaccination? (Dentistry, Shahrivar 98 - National joint)",
+  "stemFa": "مننژیت ایجاد شده توسط کدام‌یک از ارگانیسم‌های زیر از طریق تجویز واکسن قابل پیشگیری نیست؟ (دندانپزشکی شهریور۹۸ - مشترک کشوری)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 0,
+  "id": "m17-mb-12",
+  "options": [
+   {
+    "en": "Pneumococcal",
+    "fa": "پنوموکوک"
+   },
+   {
+    "en": "Tetanus",
+    "fa": "کزاز"
+   },
+   {
+    "en": "Diphtheria",
+    "fa": "دیفتری"
+   },
+   {
+    "en": "Pertussis",
+    "fa": "سیاه سرفه"
+   }
+  ],
+  "rationaleEn": "Correct: A. In immunodeficiency, asplenia and HIV, the risk of encapsulated-bacterial infection, especially pneumococcal disease, is high, so pneumococcal conjugate and polysaccharide vaccines are specifically recommended. Tetanus, diphtheria and pertussis toxoid or acellular vaccines belong to the routine universal schedule rather than a special immunodeficiency indication.",
+  "rationaleFa": "گزینه صحیح: الف — «پنوموکوک»\nتحلیل علمی: در نقص ایمنی، آسپلنی، HIV و بدخیمی‌های هماتولوژیک، خطر عفونت با باکتری‌های کپسول‌دار و به‌ویژه استرپتوکوکوس پنومونیه بسیار بالاست؛ بنابراین واکسن‌های پنوموکوک (نخست PCV و سپس PPSV23) در این گروه توصیهٔ اختصاصی دارند. واکسن‌های کزاز، دیفتری و سیاه‌سرفه بخشی از برنامهٔ روتین همگانی‌اند و هدف آن‌ها پوشش خطر ویژهٔ نقص ایمنی نیست. واکسن‌های زنده در نقص ایمنی شدید منع مصرف دارند، در حالی که این سه واکسن غیرزنده‌اند.\nرد سایر گزینه‌ها:\nب) «کزاز» — توکسوئید کزاز در برنامهٔ روتین همهٔ افراد است و توصیهٔ ویژهٔ نقص ایمنی محسوب نمی‌شود.\nج) «دیفتری» — توکسوئید دیفتری نیز روتین است و پوشش اختصاصی نقص ایمنی را فراهم نمی‌کند.\nد) «سیاه سرفه» — واکسن آسلولار سیاه‌سرفه در برنامهٔ روتین DTaP و Tdap است و جایگاه خاصی در نقص ایمنی ندارد.",
+  "sectionId": "ch17-s1",
+  "source": "basic-science",
+  "stemEn": "Which of the following vaccines should be recommended in cases such as immunodeficiency? (Basic Dental Sciences, Dey 99 - National midterm)",
+  "stemFa": "کدام‌یک از واکسن‌های زیر، در مواردی نظیر نقص ایمنی می‌بایست توصیه شود؟ (آزمون دندانپزشکی دی۹۹ -میان دوره کشوری)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 1,
+  "id": "m17-mb-15",
+  "options": [
+   {
+    "en": "Legionella pneumophila",
+    "fa": "لژیونلا پنوموفیلا"
+   },
+   {
+    "en": "Clostridium tetani",
+    "fa": "کلستریدیوم تتانی"
+   },
+   {
+    "en": "Brucella abortus",
+    "fa": "بروسلا آبورتوس"
+   },
+   {
+    "en": "Neisseria gonorrhoeae",
+    "fa": "نایسریا گنوره آ"
+   }
+  ],
+  "rationaleEn": "Correct: B. Clostridium tetani endospores survive for years to centuries in soil without replicating because they resist heat, desiccation and disinfectants; disease follows anaerobic germination in a wound and tetanospasmin release. Legionella, Brucella and N. gonorrhoeae lack this spore-mediated persistence.",
+  "rationaleFa": "گزینه صحیح: ب — «کلستریدیوم تتانی»\nتحلیل علمی: کلستریدیوم تتانی در خاک و مدفوع حیوانات اندوسپور تولید می‌کند و اسپورها بدون تکثیر سال‌ها تا قرن‌ها در محیط زنده می‌مانند، زیرا به حرارت، خشکی و ضدعفونی‌کننده‌ها بسیار مقاوم‌اند. بیماری هنگامی رخ می‌دهد که اسپور در زخم بی‌هوازی جوانه بزند و تتانوسپاسمین آزاد شود که با مهار آزادسازی نوروترانسمیترهای مهاری، اسپاسم عضلانی ایجاد می‌کند. هیچ‌یک از سه گزینهٔ دیگر این دوام اسپوری را ندارد.\nرد سایر گزینه‌ها:\nالف) «لژیونلا پنوموفیلا» — داخل آمیب و بیوفیلم آبی زنده می‌ماند، اما بدون تکثیر قرن‌ها دوام ندارد و به حرارت و ضدعفونی حساس است.\nج) «بروسلا آبورتوس» — انگل اجباری است و چند ماه در محیط و لبنیات می‌ماند، اما با پاستوریزاسیون ($72^\\circ\\mathrm{C}$ به مدت ۱۵ ثانیه) از بین می‌رود.\nد) «نایسریا گنوره آ» — گونوکوک انسان‌اختصاصی و بسیار شکننده است و با خشکی و بیرون از میزبان به‌سرعت می‌میرد.",
+  "sectionId": "ch17-s3",
+  "source": "basic-science",
+  "stemEn": "Which of the following bacteria remains for centuries without replicating? (Medicine, Shahrivar 93 - Northern region)",
+  "stemFa": "کدام باکتری زیر قرن‌ها بدون تکثیر باقی می‌ماند؟ (پزشکی شهریور۹۳ – قطب شمال)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 2,
+  "id": "m17-mb-16",
+  "options": [
+   {
+    "en": "Corynebacterium diphtheriae",
+    "fa": "کورینه باکتریوم دیفتریه"
+   },
+   {
+    "en": "Bacillus cereus",
+    "fa": "باسیلوس سرئوس"
+   },
+   {
+    "en": "Listeria monocytogenes",
+    "fa": "لیستریا مونوسیتوژنز"
+   },
+   {
+    "en": "Haemophilus influenzae",
+    "fa": "هموفیلوس آنفلوانزا"
+   }
+  ],
+  "rationaleEn": "Correct: C. In a 15-day-old neonate with meningitis and small Gram-positive bacilli forming small beta-hemolytic colonies on blood agar, Listeria monocytogenes is the likely agent; it is a Gram-positive rod, motile at room temperature and acquired perinatally. Corynebacterium diphtheriae is nonhemolytic, Bacillus cereus is a large rod that does not cause neonatal meningitis, and H. influenzae is Gram-negative and requires X and V factors.",
+  "rationaleFa": "گزینه صحیح: ج — «لیستریا مونوسیتوژنز»\nتحلیل علمی: در نوزاد ۱۵ روزه با مننژیت و باسیل‌های گرم‌مثبت کوچک که روی آگار خون‌دار کلنی‌های کوچک بتاهمولیتیک می‌دهند، لیستریا مونوسیتوژنز محتمل‌ترین عامل است: باسیل یا کوکوباسیل گرم‌مثبت، بتاهمولیتیک، متحرک در دمای اتاق و مقاوم به سرما که از کانال زایمانی یا محیط نوزادان منتقل می‌شود. مننژیت نوزادی با استرپتوکوک گروه B، E. coli و لیستریا شایع است و درمان لیستریا آمپی‌سیلین همراه جنتامایسین است. هموفیلوس گرم‌منفی است و به فاکتورهای X و V نیاز دارد، کورینه‌باکتریوم غیرهمولیتیک است و باسیلوس سرئوس باسیل بزرگ گرم‌مثبت است که مننژیت نوزادی نمی‌دهد.\nرد سایر گزینه‌ها:\nالف) «کورینه باکتریوم دیفتریه» — کوکوباسیل گرم‌مثبت چماقی و غیرهمولیتیک است و دیفتری با پسودوممبران و میوکاردیت یا نوروپاتی می‌دهد، نه مننژیت نوزادی.\nب) «باسیلوس سرئوس» — باسیل بزرگ گرم‌مثبت بتاهمولیتیک است و مسمومیت غذایی و اندوفتالمیت می‌دهد، نه مننژیت نوزادی.\nد) «هموفیلوس آنفلوانزا» — کوکوباسیل گرم‌منفی است که به X و V نیاز دارد و روی شکلات آگار رشد می‌کند؛ رنگ‌آمیزی گرم و بتاهمولیز منفی آن با توصیف سؤال نمی‌خواند.",
+  "sectionId": "ch17-s1",
+  "source": "basic-science",
+  "stemEn": "A newborn was brought to the hospital during the first 15 days of life with symptoms of neonatal meningitis. In the cerebrospinal fluid examination, small Gram-positive bacilli were seen that produced small colonies with beta hemolysis on blood agar. Which bacterium could be the cause of the disease? (Medicine, Classic, Shahrivar 98 - Mashhad region)",
+  "stemFa": "نوزادی در۱۵ روز اول تولد با علائم مننژیت نوزادی به بیمارستان آورده شده است. در آزمایش مایع مغزی- نخاعی باسیل‌های گرم‌مثبت کوچک دیده شده که در محیط آگار خون دار کلونی‌های کوچک با همولیز بتا ایجاد نموده است. کدام باکتری می‌تواند عامل بیماری باشد؟ (پزشکی کلاسیک شهریور۹۸ – قطب مشهد)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 1,
+  "id": "m17-mb-19",
+  "options": [
+   {
+    "en": "Ureaplasma urealyticum",
+    "fa": "Ureaplasma urealyticum"
+   },
+   {
+    "en": "Haemophilus aegypticus",
+    "fa": "Haemophilus aegypticus"
+   },
+   {
+    "en": "Bordetella pertussis",
+    "fa": "Bordetella pertussis"
+   },
+   {
+    "en": "Legionella pneumophila",
+    "fa": "Legionella pneumophila"
+   }
+  ],
+  "rationaleEn": "Correct: B. Haemophilus aegyptius (the Koch-Weeks bacillus) causes contagious purulent conjunctivitis (pink eye); it requires both X and V factors. Ureaplasma, B. pertussis and Legionella do not cause conjunctivitis.",
+  "rationaleFa": "گزینه صحیح: ب — «Haemophilus aegypticus»\nتحلیل علمی: هموفیلوس اجیپتیوس (باسیل کخ-ویکس) عامل کنژنکتیویت چرکی مسری (چشم صورتی) است و در کودکان مناطق گرمسیری سریع منتقل می‌شود. این باکتری مانند H. influenzae به هر دو فاکتور X و V نیاز دارد و روی شکلات آگار رشد می‌کند. سه گزینهٔ دیگر درگیری چشمی شاخصی ایجاد نمی‌کنند.\nرد سایر گزینه‌ها:\nالف) «Ureaplasma urealyticum» — مایکوپلاسمای تناسلی و عامل اورتریت غیرگنوکوکی و عوارض بارداری است و کنژنکتیویت نمی‌دهد.\nج) «Bordetella pertussis» — پاتوژن تنفسی سیاه‌سرفه است و درگیری ملتحمه شاخص ندارد.\nد) «Legionella pneumophila» — پنومونی لژیونر و تب پونتیاک می‌دهد، نه کنژنکتیویت.",
+  "sectionId": "ch17-s1",
+  "source": "basic-science",
+  "stemEn": "Which of the following bacterial species is capable of causing eye inflammation (conjunctivitis)? (Basic Medical Sciences, Aban 1400 - National)",
+  "stemFa": "کدام گونه باکتریایی زیر، قادر به ایجاد التهاب چشمی (کونژون کتیویت) می‌باشد؟ (آزمون پزشکی آبان۱۴۰۰ - کشوری)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 1,
+  "id": "m17-mb-20",
+  "options": [
+   {
+    "en": "Haemophilus parainfluenzae",
+    "fa": "هموفیلوس پارا آنفلوانزا"
+   },
+   {
+    "en": "Haemophilus influenzae type b",
+    "fa": "هموفیلوس آنفلوانزای تیپ b"
+   },
+   {
+    "en": "Haemophilus ducreyi",
+    "fa": "هموفیلوس دوکره ای"
+   },
+   {
+    "en": "Haemophilus haemolyticus",
+    "fa": "هموفیلوس همولیتیکوس"
+   }
+  ],
+  "rationaleEn": "Correct: B. Before vaccination, Hib accounted for about 95% of invasive Haemophilus disease (meningitis, epiglottitis, septic arthritis, cellulitis). H. parainfluenzae, H. ducreyi and H. haemolyticus cause far fewer cases; NTHi mainly causes mucosal disease.",
+  "rationaleFa": "گزینه صحیح: ب — «هموفیلوس آنفلوانزای تیپ b»\nتحلیل علمی: پیش از واکسیناسیون، Hib به‌تنهایی حدود $95\\%$ عفونت‌های تهاجمی هموفیلوس (مننژیت، اپی‌گلوتیت، آرتریت سپتیک و سلولیت) را ایجاد می‌کرد. سویه‌های بدون کپسول (NTHi) ناقلی بسیار بالایی دارند، اما بیشتر عفونت‌های مخاطی مانند اوتیت، سینوزیت و تشدید COPD می‌دهند و کمتر تهاجمی‌اند. سایر گونه‌ها مانند دوکریی و پاراآنفلوانزا فراوانی بیماری بسیار کمتری دارند.\nرد سایر گزینه‌ها:\nالف) «هموفیلوس پارا آنفلوانزا» — فلور دهان و عامل اندوکاردیت HACEK است و موارد بیماری آن بسیار کمتر است.\nج) «هموفیلوس دوکره ای» — فقط شانکروئید (شانکر نرم) می‌دهد و محدود به دستگاه تناسلی است.\nد) «هموفیلوس همولیتیکوس» — همزیست غیربیماری‌زا و بتاهمولیتیک دستگاه تنفس فوقانی است.",
+  "sectionId": "ch17-s1",
+  "source": "basic-science",
+  "stemEn": "Most cases of diseases of the genus Haemophilus are related to which of the following? (Dentistry, Esfand 97 - Azad region)",
+  "stemFa": "بیش‌ترین موارد بیماری‌های جنس هموفیلوس مربوط به کدام‌یک از موارد زیر است؟ (دندانپزشکی اسفند۹۷ - قطب آزاد)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 3,
+  "id": "m17-mb-21",
+  "options": [
+   {
+    "en": "Exotoxin",
+    "fa": "اگزوتوکسین"
+   },
+   {
+    "en": "IgA protease",
+    "fa": "IgA پروتئاز"
+   },
+   {
+    "en": "Endotoxin",
+    "fa": "آندوتوکسین"
+   },
+   {
+    "en": "Polyribitol phosphate capsule",
+    "fa": "کپسول پلی ریبیتول فسفات"
+   }
+  ],
+  "rationaleEn": "Correct: D. The PRP polysaccharide capsule is the principal virulence factor of Hib because it blocks complement-mediated phagocytosis and permits survival in blood and CSF; anti-PRP antibody is protective. Exotoxin is absent, IgA protease is an accessory mucosal factor, and LOS contributes to inflammation but is not the main invasive factor.",
+  "rationaleFa": "گزینه صحیح: د — «کپسول پلی ریبیتول فسفات»\nتحلیل علمی: مهم‌ترین فاکتور بیماری‌زایی Hib کپسول پلی‌ساکاریدی PRP است که با مهار فاگوسیتوز وابسته به کمپلمان، بقا در خون و عبور از سد خونی-مغزی را ممکن می‌کند؛ آنتی‌بادی ضد PRP محافظ است و واکسن کونژوگه بر همین اساس ساخته شده است. LOS (اندوتوکسین) و پروتئاز IgA1 عوامل فرعی هستند که به ترتیب التهاب و آسیب مژک‌دار و کلونیزاسیون مخاطی را تسهیل می‌کنند.\nرد سایر گزینه‌ها:\nالف) «اگزوتوکسین» — H. influenzae هیچ اگزوتوکسینی تولید نمی‌کند؛ آسیب آن از LOS و کپسول است.\nب) «IgA پروتئاز» — تنها در کلونیزاسیون مخاطی نقش کمکی دارد و فاکتور اصلی تهاجم نیست.\nج) «آندوتوکسین» — LOS در آسیب مژک‌دار و التهاب نقش دارد، اما کپسول عامل اصلی بقا و تهاجم است.",
+  "sectionId": "ch17-s1",
+  "source": "basic-science",
+  "stemEn": "What is the most important virulence factor of Haemophilus influenzae type b? (Medicine, Shahrivar 98 - Ahvaz region / Medicine, Classic, Shahrivar 98 - Ahvaz region)",
+  "stemFa": "مهم‌ترین فاکتور بیماری‌زایی هموفیلوس آنفلوانزا تایپ b کدام است؟ (پزشکی ریفرم شهریور۹۸ - قطب اهواز / پزشکی کلاسیک شهریور۹۸ - قطب اهواز)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 1,
+  "id": "m17-mb-22",
+  "options": [
+   {
+    "en": "Toxoid",
+    "fa": "توکسوئید"
+   },
+   {
+    "en": "Capsular polysaccharide conjugated to protein",
+    "fa": "کپسول پلی‌ساکاریدی کانجوگه با پر وتئین"
+   },
+   {
+    "en": "Live attenuated vaccine",
+    "fa": "واکسن زنده ی ضعیف شده"
+   },
+   {
+    "en": "Killed bacteria",
+    "fa": "باکتری کشته شده"
+   }
+  ],
+  "rationaleEn": "Correct: B. The Hib vaccine is a conjugate of the PRP capsular polysaccharide covalently linked to a carrier protein (meningococcal OMP, tetanus toxoid or CRM197/DT), which converts the response to a T-dependent one and makes it immunogenic in infants. It is not a toxoid, live vaccine or killed whole-cell preparation.",
+  "rationaleFa": "گزینه صحیح: ب — «کپسول پلی‌ساکاریدی کانجوگه با پر وتئین»\nتحلیل علمی: واکسن Hib کونژوگه است: پلی‌ساکارید کپسولی PRP به‌طور کووالان به پروتئین حامل (OMP نایسریا مننژیتیدیس، توکسوئید کزاز یا CRM197 و توکسوئید دیفتری) متصل می‌شود. این اتصال پاسخ ایمنی را از مستقل از سلول T به وابسته به سلول T تغییر می‌دهد و در شیرخواران زیر ۲ سال حافظهٔ ایمنی و IgG محافظ ایجاد می‌کند، در حالی که PRP خالص در این سن پاسخ ضعیفی می‌دهد. برنامهٔ روتین شامل ۲، ۴ و ۶ ماهگی با یادآور ۱۲ تا ۱۵ ماهگی است.\nرد سایر گزینه‌ها:\nالف) «توکسوئید» — واکسن توکسوئیدی برای دیفتری و کزاز است و از سم غیرفعال‌شده ساخته می‌شود؛ Hib پلی‌ساکارید کونژوگه است، نه توکسوئید.\nج) «واکسن زنده ی ضعیف شده» — واکسن Hib غیرزنده است و جهش بازگشتی ندارد؛ واکسن‌های زنده مانند BCG و MMR هستند.\nد) «باکتری کشته شده» — Hib کونژوگه از پلی‌ساکارید خالص‌شده ساخته می‌شود، نه از سوسپانسیون باکتری کشته‌شده.",
+  "sectionId": "ch17-s1",
+  "source": "basic-science",
+  "stemEn": "What type of vaccine is the Haemophilus influenzae type B vaccine? (Medicine, Shahrivar 98 - Kerman region)",
+  "stemFa": "واکس هموفیلوس آنفوانزا تیپ B از چه نوعی است؟ (پزشکی ریفرم شهریور۹۸ - قطب)کرمان",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 0,
+  "id": "m17-mb-23",
+  "options": [
+   {
+    "en": "Capsule",
+    "fa": "کپسول"
+   },
+   {
+    "en": "IgA protease",
+    "fa": "IgA پروتئاز"
+   },
+   {
+    "en": "Exotoxin S",
+    "fa": "اگزوتوک سین S"
+   },
+   {
+    "en": "Teichoic acid",
+    "fa": "تیکوئیک اسید"
+   }
+  ],
+  "rationaleEn": "Correct: A. The capsule is the main virulence factor of H. influenzae: PRP in type b mediates antiphagocytosis and complement resistance, enabling bacteremia and meningitis. IgA protease is accessory, Haemophilus lacks exotoxins, and teichoic acid is a Gram-positive wall component absent in this Gram-negative organism.",
+  "rationaleFa": "گزینه صحیح: الف — «کپسول»\nتحلیل علمی: فاکتور اصلی بیماری‌زایی H. influenzae کپسول پلی‌ساکاریدی است که در سویهٔ تیپ b از PRP تشکیل شده و با ضد‌فاگوسیتوز و مقاومت به کمپلمان، تهاجم خونی و مننژیتی را ممکن می‌سازد. سویه‌های بدون کپسول (NTHi) نیز با ادهزین‌ها، پیلی و LOS عفونت مخاطی می‌دهند، اما تهاجم آن‌ها کمتر است. پروتئاز IgA و LOS عوامل فرعی‌اند و هموفیلوس اگزوتوکسین یا تیکوئیک اسید ندارد.\nرد سایر گزینه‌ها:\nب) «IgA پروتئاز» — نقش کمکی در کلونیزاسیون دارد و فاکتور اصلی نیست.\nج) «اگزوتوک سین S» — هموفیلوس هیچ اگزوتوکسینی نمی‌سازد.\nد) «تیکوئیک اسید» — تیکوئیک اسید جزو دیوارهٔ باکتری‌های گرم‌مثبت است و هموفیلوس گرم‌منفی با LOS است.",
+  "sectionId": "ch17-s1",
+  "source": "basic-science",
+  "stemEn": "Which option is the main virulence factor of Haemophilus influenzae? (Basic Dental Sciences, Khordad 1400 - National midterm)",
+  "stemFa": "کدام گزینه فاکتور اصلی بیماری‌زایی هموفیلوس آنفلوانزا است؟ (آزمون دندانپزشکی خرداد۱۴۰۰ - میان دوره کشوری)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 2,
+  "id": "m17-mb-24",
+  "options": [
+   {
+    "en": "Neisseria meningitidis",
+    "fa": "نایسریا مننژیتیدیس"
+   },
+   {
+    "en": "Streptococcus pneumoniae",
+    "fa": "استرپتوکوکوکوس پنومونیه"
+   },
+   {
+    "en": "Haemophilus influenzae",
+    "fa": "هموفیلوس آنفلوانزا"
+   },
+   {
+    "en": "Escherichia coli",
+    "fa": "اشریشیا کلی"
+   }
+  ],
+  "rationaleEn": "Correct: C. Per the chapter, Hib was the most common cause of bacterial meningitis in children aged 5 months to 5 years before vaccination, because maternal antibody wanes and the infant response to capsular polysaccharide is immature. S. pneumoniae and N. meningitidis are also important but were less common in this age group, and E. coli affects neonates.",
+  "rationaleFa": "گزینه صحیح: ج — «هموفیلوس آنفلوانزا»\nتحلیل علمی: بر اساس فصل، Hib شایع‌ترین علت مننژیت باکتریایی کودکان ۵ ماهه تا ۵ ساله پیش از واکسیناسیون بود؛ آنتی‌بادی مادری تا ۲ تا ۳ ماهگی محافظ است و سپس با تکامل‌نیافتگی پاسخ به پلی‌ساکارید کپسولی، دورهٔ آسیب‌پذیری آغاز می‌شود. پس از گسترش واکسن کونژوگه، بروز مننژیت Hib بیش از $95\\%$ کاهش یافته و امروز پنوموکوک و مننگوکوک سهم بیشتری دارند. E. coli و استرپتوکوک گروه B بیشتر در نوزادی و لیستریا در سالمندان و نقص ایمنی مطرح‌اند.\nرد سایر گزینه‌ها:\nالف) «نایسریا مننژیتیدیس» — در نوجوانان و جوانان و همه‌گیری‌ها شایع است، نه شایع‌ترین علت در ۵ ماهه تا ۵ ساله.\nب) «استرپتوکوکوکوس پنومونیه» — در همهٔ سنین مهم است، اما در این گروه سنی پیش از واکسن Hib شایع‌تر بود.\nد) «اشریشیا کلی» — عامل مننژیت نوزادی (ماه اول) است و در ۵ ماهه تا ۵ ساله شایع نیست.",
+  "sectionId": "ch17-s1",
+  "source": "basic-science",
+  "stemEn": "Which bacterium is the most common cause of bacterial meningitis in children aged 5 months to 5 years? (Basic Medical Sciences, Khordad 1400 - National midterm)",
+  "stemFa": "شایع‌ترین علت مننژیت باکتریال کودکان5 ماهه تا5 ساله، کدام باکتری است؟ (آزمون پزشکی خرداد۱۴۰۰ - میان دوره کشوری)",
+  "type": "basic-science"
+ }
 ]

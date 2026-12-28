@@ -9,6 +9,8 @@
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='18' fill='%230d7377'/%3E%3Cg stroke='%23f1f9fa' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M32 6v8m0 36v8M6 32h8m36 0h8M14 14l6 6m24 24 6 6M14 50l6-6m24-24 6-6'/%3E%3C/g%3E%3C/svg%3E">
   <link rel="preload" href="assets/fonts/vazirmatn-400.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" href="assets/fonts/vazirmatn-700.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/font-scale.css">
   <style>
     @font-face { font-family: "Vazirmatn"; src: url("assets/fonts/vazirmatn-400.woff") format("woff"); font-weight: 400; font-display: swap; }
     @font-face { font-family: "Vazirmatn"; src: url("assets/fonts/vazirmatn-500.woff") format("woff"); font-weight: 500; font-display: swap; }
@@ -360,20 +362,13 @@
       <h1 class="lang-en">📑 Course Scientific Articles (Full Persian Translation &amp; English Text)</h1>
       <p class="lang-fa">هر ۳ مقالهٔ مرجع کلاس به‌صورت مستقل از متن اصلی جزوه برای مطالعهٔ دقیق و منظم در این صفحه گردآوری شده‌اند.</p>
       <p class="lang-en">All 3 course reference articles separated from core lecture modules for dedicated bilingual reading.</p>
+      <p class="lang-fa">تهیه و تنظیم: شایان زحمت‌کش و آرین دهینی</p>
+      <p class="lang-en">Prepared by Shayan Zahmatkesh &amp; Aryan Dehini</p>
       <div style="display:flex;flex-wrap:wrap;gap:0.5rem;margin-top:0.85rem;">
         <a href="exports/bacteriology_articles_fa.pdf" target="_blank" rel="noopener noreferrer" download class="art-btn" style="background:#ffffff;color:#0b5a5e;border-color:#ffffff;font-weight:800;">
           <span>⬇️</span>
-          <span class="lang-fa">دانلود PDF ترجمهٔ فارسی هر ۳ مقاله (۱۱ صفحه • ۰٫۶ MB)</span>
-          <span class="lang-en">Download Translated Persian Articles PDF (0.6 MB)</span>
-        </a>
-        <a href="exports/articles/teichoic_acids_roles.pdf" target="_blank" rel="noopener noreferrer" download class="art-btn" style="background:rgba(255,255,255,0.16);color:#ffffff;border-color:rgba(255,255,255,0.35);">
-          <span>📎</span><span class="lang-fa">PDF اصلی ۱: Teichoic Acids</span><span class="lang-en">Original PDF 1</span>
-        </a>
-        <a href="exports/articles/silva_2012_intracellular_extracellular_lifestyle.pdf" target="_blank" rel="noopener noreferrer" download class="art-btn" style="background:rgba(255,255,255,0.16);color:#ffffff;border-color:rgba(255,255,255,0.35);">
-          <span>📎</span><span class="lang-fa">PDF اصلی ۲: Silva 2012</span><span class="lang-en">Original PDF 2</span>
-        </a>
-        <a href="exports/articles/szychowiak_2022_icu_microbiota.pdf" target="_blank" rel="noopener noreferrer" download class="art-btn" style="background:rgba(255,255,255,0.16);color:#ffffff;border-color:rgba(255,255,255,0.35);">
-          <span>📎</span><span class="lang-fa">PDF اصلی ۳: Szychowiak 2022</span><span class="lang-en">Original PDF 3</span>
+          <span class="lang-fa">دانلود PDF ترجمهٔ فارسی هر ۳ مقاله (۱۳ صفحه • ۰٫۴۶ MB)</span>
+          <span class="lang-en">Download Translated Persian Articles PDF (13 pp • 0.46 MB)</span>
         </a>
       </div>
     </section>
@@ -414,25 +409,25 @@
     
     function formatArtTex(expr) {
       let s = String(expr || '').trim();
-      s = s.replace(/\frac\{([^{}]+)\}\{([^{}]+)\}/g, '($1)/($2)');
+      s = s.replace(/\\frac\{([^{}]+)\}\{([^{}]+)\}/g, '($1)/($2)');
       for (let k = 0; k < 3; k++) {
-        s = s.replace(/\(?:text|mathrm|mathbf|mathit|textit|textbf|rm|bf)\{([^{}]*)\}/g, '$1');
+        s = s.replace(/\\(?:text|mathrm|mathbf|mathit|textit|textbf|rm|bf)\{([^{}]*)\}/g, '$1');
       }
       const map = [
-        ['\rightleftharpoons', '⇌'], ['\rightarrow', '→'], ['\leftarrow', '←'], ['\leftrightarrow', '↔'],
-        ['\Rightarrow', '⇒'], ['\to', '→'], ['\times', '×'], ['\cdot', '·'], ['\pm', '±'],
-        ['\approx', '≈'], ['\leq', '≤'], ['\le', '≤'], ['\geq', '≥'], ['\ge', '≥'],
-        ['\neq', '≠'], ['\ne', '≠'], ['\infty', '∞'], ['\circ', '°'], ['\degree', '°'],
-        ['\mu', 'μ'], ['\alpha', 'α'], ['\beta', 'β'], ['\gamma', 'γ'], ['\delta', 'δ'],
-        ['\Delta', 'Δ'], ['\sigma', 'σ'], ['\omega', 'ω'], ['\pi', 'π'], ['\uparrow', '↑'],
-        ['\downarrow', '↓'], ['\%', '%'], ['\_', '_'], ['\,', ' '], ['\;', ' '], ['\ ', ' ']
+        ['\\rightleftharpoons', '⇌'], ['\\rightarrow', '→'], ['\\leftarrow', '←'], ['\\leftrightarrow', '↔'],
+        ['\\Rightarrow', '⇒'], ['\\to', '→'], ['\\times', '×'], ['\\cdot', '·'], ['\\pm', '±'],
+        ['\\approx', '≈'], ['\\leq', '≤'], ['\\le', '≤'], ['\\geq', '≥'], ['\\ge', '≥'],
+        ['\\neq', '≠'], ['\\ne', '≠'], ['\\infty', '∞'], ['\\circ', '°'], ['\\degree', '°'],
+        ['\\mu', 'μ'], ['\\alpha', 'α'], ['\\beta', 'β'], ['\\gamma', 'γ'], ['\\delta', 'δ'],
+        ['\\Delta', 'Δ'], ['\\sigma', 'σ'], ['\\omega', 'ω'], ['\\pi', 'π'], ['\\uparrow', '↑'],
+        ['\\downarrow', '↓'], ['\\%', '%'], ['\\_', '_'], ['\\,', ' '], ['\\;', ' '], ['\\ ', ' ']
       ];
       for (const [k, v] of map) s = s.split(k).join(v);
       s = s.replace(/\^\{([^{}]+)\}/g, '<sup>$1</sup>');
       s = s.replace(/_\{([^{}]+)\}/g, '<sub>$1</sub>');
       s = s.replace(/\^([A-Za-z0-9°+\-−])/g, '<sup>$1</sup>');
       s = s.replace(/_([A-Za-z0-9+\-])/g, '<sub>$1</sub>');
-      s = s.replace(/[{}]/g, '').replace(/\[a-zA-Z]+/g, '');
+      s = s.replace(/[{}]/g, '').replace(/\\[a-zA-Z]+/g, '');
       return s.trim();
     }
     function renderArtMath(htmlStr) {
@@ -463,18 +458,7 @@
 
       const tagsHtml = (art.tagsFa || []).map(t => `<span class="art-tag">${t}</span>`).join('');
       const doiHtml = art.doi ? ` • <a href="https://doi.org/${encodeURIComponent(art.doi)}" target="_blank" rel="noopener noreferrer">DOI: ${art.doi}</a>` : '';
-      const origPdfMap = {
-        'art-teichoic-acids': 'exports/articles/teichoic_acids_roles.pdf',
-        'art-intracellular-extracellular': 'exports/articles/silva_2012_intracellular_extracellular_lifestyle.pdf',
-        'art-icu-microbiota': 'exports/articles/szychowiak_2022_icu_microbiota.pdf'
-      };
-      const origPdfHref = origPdfMap[art.id] || '';
-      const origPdfBtn = origPdfHref ? `
-            <a class="art-btn" href="${origPdfHref}" target="_blank" rel="noopener noreferrer" download style="background:#0d7377;color:#ffffff;border-color:#0d7377;">
-              <span>⬇️</span>
-              <span class="lang-fa">دانلود PDF اصلی مقاله</span>
-              <span class="lang-en">Download Original PDF</span>
-            </a>` : '';
+      const origPdfBtn = ''; /* original article PDFs are not shipped; full text is on this page */
       containerEl.innerHTML = `
         <header class="art-meta">
           <div class="art-meta-top">

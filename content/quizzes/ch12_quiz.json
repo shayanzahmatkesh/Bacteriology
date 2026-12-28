@@ -1,870 +1,901 @@
 [
-  {
-    "id": "m12-op-1",
-    "source": "olumpaye",
-    "sectionId": "ch12-s1",
-    "stemFa": "کدام‌یک از موارد زیر در تقسیم‌بندی لانسفیلد (Lancefield) استرپتوکوک‌ها مورد استفاده قرار می‌گیرد و کدام‌یک از گزینه‌ها نادرست است؟ (پزشکی اسفند ۹۴ – قطب تبریز؛ دندانپزشکی دی ۹۹ – میان‌دوره کشوری)",
-    "stemEn": "Which component is used in the Lancefield classification of streptococci?",
-    "options": [
-      {
-        "fa": "آنتی‌ژن‌های کپسولی",
-        "en": "Capsular antigens"
-      },
-      {
-        "fa": "پروتئین M",
-        "en": "M protein"
-      },
-      {
-        "fa": "آنتی‌ژن‌های فلاژلی",
-        "en": "Flagellar antigens"
-      },
-      {
-        "fa": "کربوهیدرات دیواره سلولی (C-carbohydrate)",
-        "en": "Cell wall carbohydrate (C-carbohydrate)"
-      }
-    ],
-    "correctIndex": 3,
-    "rationaleFa": "گزینه صحیح: د — «کربوهیدرات دیواره سلولی (C-carbohydrate)»\nتحلیل علمی: گروه‌بندی سرولوژیک لانسفیلد بر پایهٔ تفاوت‌های آنتی‌ژنی کربوهیدرات C دیوارهٔ سلولی استرپتوکوک‌ها انجام می‌شود که روی لایهٔ پپتیدوگلیکان قرار دارد. بر این اساس استرپتوکوک‌ها به سروگروه‌های A تا H و K تا W تقسیم می‌شوند و در آزمایشگاه با آگلوتیناسیون لاتکس علیه آنتی‌سرم اختصاصی هر گروه شناسایی می‌گردند. S. pyogenes در گروه A، S. agalactiae در گروه B و انتروکوک‌ها و S. gallolyticus (S. bovis) در گروه D قرار می‌گیرند. پنوموکوک و استرپتوکوک‌های گروه ویریدانس فاقد آنتی‌ژن لانسفیلد هستند و شناسایی آن‌ها بر پایهٔ آزمون‌های بیوشیمیایی انجام می‌شود.\nرد سایر گزینه‌ها:\nالف) «آنتی‌ژن‌های کپسولی» — کپسول مبنای سروتایپینگ و طراحی واکسن است، مانند بیش از ۹۰ سروتیپ پنوموکوک یا کپسول اسید هیالورونیک S. pyogenes، و در گروه‌بندی لانسفیلد به کار نمی‌رود.\nب) «پروتئین M» — پروتئین M مهم‌ترین فاکتور ویرولانس S. pyogenes و مبنای تایپینگ M با بیش از ۱۵۰ سروتیپ است، اما در طبقه‌بندی لانسفیلد نقشی ندارد.\nج) «آنتی‌ژن‌های فلاژلی» — استرپتوکوک‌ها کوکسی‌های غیرمتحرک و فاقد فلاژل هستند، بنابراین آنتی‌ژن فلاژلی در آن‌ها مطرح نیست.",
-    "rationaleEn": "Lancefield grouping is based on the cell-wall C-carbohydrate (S. pyogenes group A, S. agalactiae group B, enterococci and S. gallolyticus group D). Capsular antigens, M protein and flagellar antigens are not used; streptococci are non-motile, and pneumococci and viridans streptococci lack Lancefield antigens."
-  },
-  {
-    "id": "m12-op-2",
-    "source": "olumpaye",
-    "sectionId": "ch12-s2",
-    "stemFa": "کپسول کدام‌یک از باکتری‌های زیر از جنس اسید هیالورونیک است؟ (دندانپزشکی شهریور ۹۵ – قطب شمال)",
-    "stemEn": "Which bacterium possesses a hyaluronic acid capsule?",
-    "options": [
-      {
-        "fa": "اشرشیا کلای",
-        "en": "E. coli"
-      },
-      {
-        "fa": "باسیلوس آنتراسیس",
-        "en": "Bacillus anthracis"
-      },
-      {
-        "fa": "مایکوپلاسما پنومونیه",
-        "en": "Mycoplasma pneumoniae"
-      },
-      {
-        "fa": "استرپتوکوکوس پیوژنز (Streptococcus pyogenes)",
-        "en": "Streptococcus pyogenes"
-      }
-    ],
-    "correctIndex": 3,
-    "rationaleFa": "گزینه صحیح: د — «استرپتوکوکوس پیوژنز (Streptococcus pyogenes)»\nتحلیل علمی: کپسول S. pyogenes از اسید هیالورونیک ساخته شده است که ساختار آن دقیقاً مشابه اسید هیالورونیک بافت همبند انسان است. به همین دلیل کپسول غیرآنتی‌ژنیک است، باکتری را از دید سیستم ایمنی پنهان می‌کند و خواص ضدفاگوسیتی و مقاومت به پپتیدهای ضدمیکروبی ایجاد می‌کند. سویه‌های کپسول‌دار به‌طور مشخص بیماری‌زاترند و این کپسول یکی از عوامل مهم تهاجم آن‌ها محسوب می‌شود.\nرد سایر گزینه‌ها:\nالف) «اشرشیا کلای» — کپسول این باسیل گرم‌منفی از پلی‌ساکارید (آنتی‌ژن‌های K) است و نه اسید هیالورونیک.\nب) «باسیلوس آنتراسیس» — کپسول آن از جنس پلی‌پپتید (پلی-D-گلوتامیک اسید) است، نه پلی‌ساکارید هیالورونیکی.\nج) «مایکوپلاسما پنومونیه» — این باکتری فاقد دیوارهٔ پپتیدوگلیکانی است و کپسول اسید هیالورونیکی ندارد.",
-    "rationaleEn": "S. pyogenes is the only option with a hyaluronic acid capsule, which mimics human connective tissue, is non-antigenic and is strongly anti-phagocytic. E. coli has K polysaccharide antigens, B. anthracis a polypeptide capsule, and M. pneumoniae lacks a cell wall."
-  },
-  {
-    "id": "m12-op-3",
-    "source": "olumpaye",
-    "sectionId": "ch12-s2",
-    "stemFa": "عامل اصلی بیماری‌زایی Streptococcus pyogenes که در چسبیدن، مقاومت در برابر فاگوسیتوز (با تجزیه C3b) و تشابه آنتی‌ژنی با قلب در تب روماتیسمی نقش دارد، کدام است؟ (پزشکی کلاسیک شهریور ۹۸ – قطب اصفهان؛ دندانپزشکی اسفند ۹۹ و شهریور ۹۳)",
-    "stemEn": "Which S. pyogenes virulence factor mediates adherence, blocks phagocytosis (by degrading C3b), and causes rheumatic fever via molecular mimicry?",
-    "options": [
-      {
-        "fa": "پروتئین A",
-        "en": "Protein A"
-      },
-      {
-        "fa": "استرپتوکیناز",
-        "en": "Streptokinase"
-      },
-      {
-        "fa": "DNase",
-        "en": "DNase"
-      },
-      {
-        "fa": "پروتئین M (M protein)",
-        "en": "M protein"
-      }
-    ],
-    "correctIndex": 3,
-    "rationaleFa": "گزینه صحیح: د — «پروتئین M (M protein)»\nتحلیل علمی: پروتئین M مهم‌ترین فاکتور ویرولانس S. pyogenes است و به‌صورت رشته‌های فیبریلی شبیه پیلی از دیوارهٔ سلولی بیرون می‌زند. این پروتئین با اتصال به فاکتور H کمپلمان، رسوب جزء C3b را مهار می‌کند و فاگوسیتوز توسط نوتروفیل و ماکروفاژ را کاهش می‌دهد. هم‌زمان در چسبیدن اولیه به اپی‌تلیوم مشارکت دارد و برخی تیپ‌های آن تشابه آنتی‌ژنی با میوزین قلب و گلیکوپروتئین‌های مفصلی دارند که در پاتوژنز تب روماتیسمی حاد نقش کلیدی ایفا می‌کند. ایمنی پس از عفونت اختصاصی همان تیپ M است.\nرد سایر گزینه‌ها:\nالف) «پروتئین A» — متعلق به Staphylococcus aureus است و با اتصال به بخش Fc آنتی‌بادی IgG، اثر آنتی‌بادی را خنثی می‌کند و در ایجاد تب روماتیسمی نقشی ندارد.\nب) «استرپتوکیناز» — آنزیمی است که پلاسمینوژن را به پلاسمین تبدیل و لخته فیبرین را حل می‌کند و کاربرد آن در درمان ترومبولیتیک است، نه در چسبیدن یا تشابه با قلب.\nج) «DNase» — دئوکسی‌ریبونوکلئاز است که DNA موجود در چرک و تله‌های نوتروفیلی را تجزیه می‌کند و در کاهش ویسکوزیتهٔ آبسه نقش دارد.",
-    "rationaleEn": "M protein is the major virulence factor of S. pyogenes: it binds factor H, blocks C3b deposition and phagocytosis, mediates adhesion and shows molecular mimicry with cardiac myosin in rheumatic fever. Protein A belongs to S. aureus, streptokinase is a fibrinolytic enzyme and DNase degrades DNA in pus."
-  },
-  {
-    "id": "m12-op-4",
-    "source": "olumpaye",
-    "sectionId": "ch12-s2",
-    "stemFa": "کدام‌یک از فاکتورهای بیماری‌زایی استرپتوکوکوس گروه A در درمان (حل کردن لخته‌ها و دبریدمان زخم) کاربرد دارد؟ (پزشکی اسفند ۹۷ – قطب شمال)",
-    "stemEn": "Which virulence factor of Group A Streptococcus is used therapeutically (e.g., thrombolysis)?",
-    "options": [
-      {
-        "fa": "کواگولاز",
-        "en": "Coagulase"
-      },
-      {
-        "fa": "همولیزین",
-        "en": "Hemolysin"
-      },
-      {
-        "fa": "استرپتوکیناز (Streptokinase)",
-        "en": "Streptokinase"
-      },
-      {
-        "fa": "هیالورونیداز",
-        "en": "Hyaluronidase"
-      }
-    ],
-    "correctIndex": 2,
-    "rationaleFa": "گزینه صحیح: ج — «استرپتوکیناز (Streptokinase)»\nتحلیل علمی: استرپتوکیناز آنزیمی از S. pyogenes است که پلاسمینوژن را فعال کرده و به پلاسمین تبدیل می‌کند؛ پلاسمین نیز لختهٔ فیبرینی را تجزیه می‌کند. همین مکانیسم مبنای کاربرد درمانی آن به‌عنوان داروی ترومبولیتیک در سکتهٔ قلبی، آمبولی ریه و ترومبوز وریدی عمقی است. در ترکیب با استرپتودورناز نیز برای دبریدمان آنزیمی زخم‌ها به کار می‌رود و بنابراین تنها عاملی است که در درمان کاربرد دارد.\nرد سایر گزینه‌ها:\nالف) «کواگولاز» — از فاکتورهای S. aureus است و فیبرینوژن را به فیبرین تبدیل و لخته ایجاد می‌کند؛ اثر آن معکوس فیبرینولیز است.\nب) «همولیزین» — گلبول‌های قرمز و لکوسیت‌ها را لیز می‌کند و نقشی در حل لخته ندارد.\nد) «هیالورونیداز» — اسید هیالورونیک بافت همبند را تجزیه و انتشار باکتری را تسهیل می‌کند و به آن فاکتور انتشار می‌گویند.",
-    "rationaleEn": "Streptokinase activates plasminogen to plasmin and lyses fibrin clots, so it is used therapeutically as a thrombolytic (MI, PE, DVT) and with streptodornase for wound debridement. Coagulase promotes clotting, hemolysin lyses cells and hyaluronidase promotes spread."
-  },
-  {
-    "id": "m12-op-5",
-    "source": "olumpaye",
-    "sectionId": "ch12-s2",
-    "stemFa": "کدام باکتری عامل بیماری بادسرخ (Erysipelas) و زبان توت‌فرنگی در مخملک (Scarlet fever) است؟ (پزشکی شهریور ۹۴ و اسفند ۹۳ – قطب کرمان و اهواز؛ دندانپزشکی شهریور ۹۸)",
-    "stemEn": "Which organism causes erysipelas and scarlet fever (strawberry tongue)?",
-    "options": [
-      {
-        "fa": "استرپتوکوکوس پیوژنز (Streptococcus pyogenes)",
-        "en": "Streptococcus pyogenes"
-      },
-      {
-        "fa": "سراشیا مارسسنس",
-        "en": "Serratia marcescens"
-      },
-      {
-        "fa": "استافیلوکوکوس اورئوس",
-        "en": "Staphylococcus aureus"
-      },
-      {
-        "fa": "اریزیپلوتریکس روزیوپاتیه",
-        "en": "Erysipelothrix rhusiopathiae"
-      }
-    ],
-    "correctIndex": 0,
-    "rationaleFa": "گزینه صحیح: الف — «استرپتوکوکوس پیوژنز (Streptococcus pyogenes)»\nتحلیل علمی: بادسرخ عفونت حاد پوست و لنفاتیک‌های سطحی است که توسط GAS ایجاد می‌شود و به‌صورت پلاک قرمز برجسته با حاشیهٔ مشخص، دردناک و همراه با علائم سیستمیک تظاهر می‌کند. مخملک نیز بیماری توکسین‌واسطهٔ همین باکتری است که با اگزوتوکسین‌های اریتروژنیک (SpeA و SpeC) ایجاد شده و با راش کاغذسمباده‌ای، خطوط پاستیا، رنگ‌پریدگی اطراف دهان و زبان توت‌فرنگی مشخص می‌شود. زبان توت‌فرنگی ابتدا با پوشش سفید و سپس با ریزش آن و نمای قرمز دانه‌دار بر جای می‌ماند.\nرد سایر گزینه‌ها:\nب) «سراشیا مارسسنس» — باسیل گرم‌منفی محیطی است که گاه عفونت بیمارستانی تنفسی یا ادراری می‌دهد و بادسرخ یا مخملک ایجاد نمی‌کند.\nج) «استافیلوکوکوس اورئوس» — زردزخم تاولی و سندرم شوک سمی استافیلوکوکی می‌دهد، اما بادسرخ کلاسیک و مخملک از بیماری‌های استرپتوکوکی هستند.\nد) «اریزیپلوتریکس روزیوپاتیه» — عامل اریزیپلوئید است، یک بادسرخ شغلی در قصابان و ماهیگیران که اغلب روی دست ظاهر می‌شود و با مخملک و زبان توت‌فرنگی همراه نیست.",
-    "rationaleEn": "Erysipelas and scarlet fever (sandpaper rash, Pastia's lines, strawberry tongue) are both caused by S. pyogenes. Serratia, S. aureus and Erysipelothrix (erysipeloid) do not produce this classic combination."
-  },
-  {
-    "id": "m12-op-6",
-    "source": "olumpaye",
-    "sectionId": "ch12-s2",
-    "stemFa": "در مورد تب روماتیسمی حاد (Acute Rheumatic Fever) کدام گزینه نادرست است؟ (پزشکی شهریور ۹۶ – قطب مشهد؛ پزشکی شهریور ۹۴ – قطب اصفهان)",
-    "stemEn": "Which statement about acute rheumatic fever is FALSE?",
-    "options": [
-      {
-        "fa": "بروز ندول‌های زیرجلدی، پانکاردیت و پلی‌آرتریت مهاجر از علائم آن است",
-        "en": "Presents with subcutaneous nodules, pancarditis, and migratory arthritis"
-      },
-      {
-        "fa": "به دنبال فارنژیت و عفونت‌های جلدی ناشی از استرپتوکوک پیوژنز بروز می‌کند",
-        "en": "Follows both pharyngitis and skin infections"
-      },
-      {
-        "fa": "تشخیص آن اغلب بر اساس یافته‌های بالینی و افزایش تیتر ASO صورت می‌گیرد",
-        "en": "Supported by elevated ASO titer"
-      },
-      {
-        "fa": "عودهای مکرر در صورت عدم پروفیلاکسی آنتی‌بیوتیکی (پنی‌سیلین) امکان‌پذیر است",
-        "en": "Recurs without penicillin prophylaxis"
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «به دنبال فارنژیت و عفونت‌های جلدی ناشی از استرپتوکوک پیوژنز بروز می‌کند»\nتحلیل علمی: این عبارت نادرست است؛ تب روماتیسمی حاد منحصراً یک تا چهار هفته پس از فارنژیت استرپتوکوکی رخ می‌دهد و هرگز متعاقب عفونت پوستی مانند زردزخم یا پیودرما ایجاد نمی‌شود. در مقابل، گلومرولونفریت پس از استرپتوکوک هم پس از حلق و هم پس از عفونت پوستی بروز می‌کند. سایر گزینه‌ها توصیف‌های درستی از این بیماری هستند و به همین دلیل پاسخ نیستند.\nرد سایر گزینه‌ها:\nالف) «بروز ندول‌های زیرجلدی، پانکاردیت و پلی‌آرتریت مهاجر از علائم آن است» — این عبارت درست است؛ ندول زیرجلدی، پانکاردیت و پلی‌آرتریت مهاجر از معیارهای ماژور جونز هستند.\nج) «تشخیص آن اغلب بر اساس یافته‌های بالینی و افزایش تیتر ASO صورت می‌گیرد» — این عبارت درست است؛ تشخیص بر پایهٔ معیارهای جونز همراه با شواهد عفونت اخیر مانند تیتر بالای ASO است.\nد) «عودهای مکرر در صورت عدم پروفیلاکسی آنتی‌بیوتیکی (پنی‌سیلین) امکان‌پذیر است» — این عبارت درست است؛ پروفیلاکسی ثانویه با پنی‌سیلین بنزاتین عضلانی هر چهار هفته از عود جلوگیری می‌کند.",
-    "rationaleEn": "Statement B is false: acute rheumatic fever follows pharyngitis only and never follows skin infection (pyoderma), which can cause PSGN instead. The other statements are true (Jones major criteria, ASO-supported diagnosis, and secondary penicillin prophylaxis every 4 weeks)."
-  },
-  {
-    "id": "m12-op-7",
-    "source": "olumpaye",
-    "sectionId": "ch12-s2",
-    "stemFa": "به دنبال کدام عفونت استرپتوکوکی تیتر آنتی‌استرپتولیزین O (ASO) بالا می‌رود و برای اثبات عفونت اخیر در تشخیص کدام عارضه به کار می‌رود؟ (پزشکی اسفند ۹۳ – قطب مشهد؛ دندانپزشکی شهریور ۹۷ – قطب آزاد؛ پزشکی اردیبهشت ۹۷)",
-    "stemEn": "After which infection does the ASO titer rise, and which sequela does it help confirm?",
-    "options": [
-      {
-        "fa": "پیودرما — فاشئیت نکروزان",
-        "en": "Pyoderma; necrotizing fasciitis"
-      },
-      {
-        "fa": "بادسرخ — مخملک",
-        "en": "Erysipelas; scarlet fever"
-      },
-      {
-        "fa": "گلودرد چرکی (فارنژیت) — تب حاد روماتیسمی",
-        "en": "Strep pharyngitis; acute rheumatic fever"
-      },
-      {
-        "fa": "آنژین ونسان — گلومرولونفریت پوستی",
-        "en": "Vincent's angina; skin PSGN"
-      }
-    ],
-    "correctIndex": 2,
-    "rationaleFa": "گزینه صحیح: ج — «گلودرد چرکی (فارنژیت) — تب حاد روماتیسمی»\nتحلیل علمی: استرپتولیزین O آنتی‌ژنیک و حساس به اکسیژن است و آنتی‌بادی ضد آن (ASO) پس از عفونت حلق بالا می‌رود؛ تیتر بالای ۱۶۰ تا ۲۰۰ شاهد عفونت اخیر استرپتوکوکی در تشخیص تب حاد روماتیسمی است. بنابراین افزایش ASO به فارنژیت چرکی تعلق دارد و شاخص سرولوژیک اصلی تب روماتیسمی است. در عفونت‌های پوستی کلسترول پوست استرپتولیزین O را مهار می‌کند و ASO بالا نمی‌رود؛ در این موارد آنتی-DNase B و آنتی-هیالورونیداز به کار می‌رود.\nرد سایر گزینه‌ها:\nالف) «پیودرما — فاشئیت نکروزان» — پس از پیودرما ASO بالا نمی‌رود و فاشئیت نکروزان بر اساس یافته‌های بالینی و جراحی تشخیص داده می‌شود نه سرولوژی.\nب) «بادسرخ — مخملک» — بادسرخ عفونت پوستی است که ASO در آن شاخص نیست و مخملک بر اساس تظاهرات بالینی تشخیص داده می‌شود.\nد) «آنژین ونسان — گلومرولونفریت پوستی» — آنژین ونسان ناشی از فلور مخلوط دهان (فوزوباکتریوم و اسپیروکت) است و ASO در آن مطرح نیست؛ گلومرولونفریت پوستی با آنتی-DNase B پیگیری می‌شود.",
-    "rationaleEn": "ASO rises after streptococcal pharyngitis and supports the diagnosis of acute rheumatic fever. In skin infections ASO stays low (skin cholesterol inhibits streptolysin O), so anti-DNase B is used for post-pyoderma PSGN; necrotizing fasciitis and scarlet fever are clinical diagnoses."
-  },
-  {
-    "id": "m12-op-8",
-    "source": "olumpaye",
-    "sectionId": "ch12-s2",
-    "stemFa": "در مورد گلومرولونفریت حاد استرپتوکوکی (PSGN) کدام گزینه صحیح است؟ (دندانپزشکی شهریور ۹۸ – قطب مشهد؛ علوم پایه اسفند ۹۹)",
-    "stemEn": "Which is true regarding post-streptococcal glomerulonephritis (PSGN)?",
-    "options": [
-      {
-        "fa": "فاقد ادم و افزایش فشار خون است",
-        "en": "Lacks edema and hypertension"
-      },
-      {
-        "fa": "فقط از فارنژیت استرپتوکوکی حاصل می‌شود",
-        "en": "Follows pharyngitis only"
-      },
-      {
-        "fa": "پیش‌آگهی بیماری در افراد جوان و سالمندان یکسان است",
-        "en": "Same prognosis in young and elderly"
-      },
-      {
-        "fa": "توسط سویه‌های نفریتوژنیک استرپتوکوک گروه A (S. pyogenes) ایجاد می‌گردد",
-        "en": "Caused by nephritogenic Group A S. pyogenes strains"
-      }
-    ],
-    "correctIndex": 3,
-    "rationaleFa": "گزینه صحیح: د — «توسط سویه‌های نفریتوژنیک استرپتوکوک گروه A (S. pyogenes) ایجاد می‌گردد»\nتحلیل علمی: PSGN یک بیماری با واسطهٔ ایمنی از نوع ازدیاد حساسیت تیپ III است که با رسوب کمپلکس‌های ایمنی در گلومرول کلیه، مصرف کمپلمان و کاهش C3 سرم همراه می‌شود. سویه‌های نفریتوژنیک استرپتوکوک گروه A با تیپ‌های M خاص مرتبط‌اند: M1، M4، M12 و M25 با منشأ حلق و M2، M42، M49، M56، M57 و M60 با منشأ پوست. برخلاف تب روماتیسمی، این عارضه هم پس از فارنژیت (حدود ۱۰ روز بعد) و هم پس از عفونت پوستی (۳ تا ۶ هفته بعد) بروز می‌کند.\nرد سایر گزینه‌ها:\nالف) «فاقد ادم و افزایش فشار خون است» — نادرست است؛ سندرم نفریتیک با ادم (به‌ویژه دور چشم)، هماچوری کولایی، پروتئینوری و پرفشاری خون تظاهر می‌کند.\nب) «فقط از فارنژیت استرپتوکوکی حاصل می‌شود» — نادرست است؛ PSGN هم پس از فارنژیت و هم پس از عفونت پوستی ایجاد می‌شود، برخلاف تب روماتیسمی که فقط پس از فارنژیت است.\nج) «پیش‌آگهی بیماری در افراد جوان و سالمندان یکسان است» — نادرست است؛ پیش‌آگهی در کودکان و جوانان عالی است، اما در بزرگسالان و سالمندان بدتر بوده و خطر آسیب دائمی کلیه وجود دارد.",
-    "rationaleEn": "PSGN is a type III immune-complex disease caused by nephritogenic group A streptococci (throat- and skin-associated M types) with complement consumption (low C3). It presents with edema, hematuria, proteinuria and hypertension; it can follow pharyngitis or pyoderma, and prognosis is good in children but worse in adults."
-  },
-  {
-    "id": "m12-op-9",
-    "source": "olumpaye",
-    "sectionId": "ch12-s3",
-    "stemFa": "مهم‌ترین عامل بیماری‌زایی در استرپتوکوک‌های گروه B (S. agalactiae) کدام است و کدام تست‌های آزمایشگاهی در آن مثبت‌اند؟ (دندانپزشکی شهریور ۹۵ – قطب کرمان؛ پزشکی اسفند ۹۳ – قطب آزاد)",
-    "stemEn": "What is the key virulence factor of Group B Streptococcus (S. agalactiae), and which diagnostic tests are positive?",
-    "options": [
-      {
-        "fa": "پروتئین M — تست باسیتراسین حساس",
-        "en": "M protein; bacitracin-S"
-      },
-      {
-        "fa": "کپسول (اسید سیالیک) — هیدرولیز هیپورات سدیم و تست CAMP مثبت",
-        "en": "Sialic acid capsule; hippurate hydrolysis (+) and CAMP (+)"
-      },
-      {
-        "fa": "پیلی — تست اپتوچین حساس",
-        "en": "Pili; optochin-S"
-      },
-      {
-        "fa": "پروتئین A — تست بایل-اسکولین مثبت",
-        "en": "Protein A; bile esculin (+)"
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «کپسول (اسید سیالیک) — هیدرولیز هیپورات سدیم و تست CAMP مثبت»\nتحلیل علمی: مهم‌ترین فاکتور ویرولانس GBS کپسول پلی‌ساکاریدی غنی از اسید سیالیک است که فعال‌سازی مسیر جانشین کمپلمان و اپسونوفاگوسیتوز را مهار می‌کند. GBS در آزمایشگاه مقاوم به باسیتراسین، PYR منفی، CAMP مثبت (پدیدهٔ همولیز نوک‌پیکانی در تلاقی با بتا-لیزین S. aureus) و هیدرولیز هیپورات سدیم مثبت است. تعیین قطعی هویت با آگلوتیناسیون لاتکس کربوهیدرات C گروه B یا روش‌های مولکولی انجام می‌شود.\nرد سایر گزینه‌ها:\nالف) «پروتئین M — تست باسیتراسین حساس» — این الگو مشخصات S. pyogenes است که حساس به باسیتراسین، PYR مثبت و دارای پروتئین M است.\nج) «پیلی — تست اپتوچین حساس» — حساسیت به اپتوچین از ویژگی‌های S. pneumoniae است و با GBS ارتباطی ندارد.\nد) «پروتئین A — تست بایل-اسکولین مثبت» — پروتئین A از S. aureus است و بایل-اسکولین مثبت از ویژگی‌های انتروکوک و S. gallolyticus است؛ GBS بایل-اسکولین منفی است.",
-    "rationaleEn": "GBS virulence depends mainly on its sialic acid polysaccharide capsule; it is bacitracin-resistant, PYR-negative, CAMP-positive and hippurate-positive. The M protein/bacitracin-sensitive pattern is GAS, optochin sensitivity is pneumococcal, protein A belongs to S. aureus, and GBS is bile-esculin negative."
-  },
-  {
-    "id": "m12-op-10",
-    "source": "olumpaye",
-    "sectionId": "ch12-s3",
-    "stemFa": "شایع‌ترین عامل سپسیس و مننژیت نوزادی متعاقب زایمان طبیعی کدام باکتری است و CDC غربالگری زنان باردار را در چه هفته‌ای توصیه می‌کند؟ (پزشکی و دندانپزشکی شهریور ۹۸ و ۹۹ – کشوری؛ خرداد ۱۴۰۰)",
-    "stemEn": "Which organism is the #1 cause of neonatal sepsis and meningitis, and when does the CDC recommend maternal screening?",
-    "options": [
-      {
-        "fa": "استرپتوکوکوس پنومونیه — هفته ۱۵–۱۷",
-        "en": "S. pneumoniae; weeks 15–17"
-      },
-      {
-        "fa": "استرپتوکوکوس آگالاکتیه (S. agalactiae) — هفته ۳۵ تا ۳۷ بارداری",
-        "en": "S. agalactiae (GBS); weeks 35–37"
-      },
-      {
-        "fa": "استرپتوکوکوس پیوژنز — هفته ۲۵–۲۷",
-        "en": "S. pyogenes; weeks 25–27"
-      },
-      {
-        "fa": "انتروکوکوس فکالیس — هفته ۳۰–۳۴",
-        "en": "E. faecalis; weeks 30–34"
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «استرپتوکوکوس آگالاکتیه (S. agalactiae) — هفته ۳۵ تا ۳۷ بارداری»\nتحلیل علمی: استرپتوکوک گروه B در کنار E. coli K1 و لیستریا مونوسیتوژنز شایع‌ترین عامل سپسیس و مننژیت نوزادی در ماه اول زندگی است. CDC غربالگری همگانی همه زنان باردار را در هفته‌های ۳۵ تا ۳۷ با سواب واژن و آنورکتوم توصیه می‌کند و برای مادران کلونیزه یا پرخطر پنی‌سیلین G یا آمپی‌سیلین وریدی حین زایمان تجویز می‌شود. انتقال در زایمان از واژن مادر یا با آسپیراسیون ترشحات آلوده رخ می‌دهد و همین برنامهٔ پیشگیری مرگ‌ومیر نوزادی را کاهش می‌دهد.\nرد سایر گزینه‌ها:\nالف) «استرپتوکوکوس پنومونیه — هفته ۱۵–۱۷» — پنوموکوک عامل مهم مننژیت کودکان و بزرگسالان است، اما غربالگری بارداری برای آن انجام نمی‌شود.\nج) «استرپتوکوکوس پیوژنز — هفته ۲۵–۲۷» — S. pyogenes عامل عفونت‌های چرکی و تهاجمی است و شایع‌ترین عامل سپسیس نوزادی نیست؛ برنامهٔ غربالگری روتین ندارد.\nد) «انتروکوکوس فکالیس — هفته ۳۰–۳۴» — انتروکوک عمدتاً عامل عفونت بیمارستانی و ادراری است و در برنامهٔ غربالگری GBS نوزادی جای ندارد.",
-    "rationaleEn": "GBS is the leading cause of neonatal sepsis and meningitis, and CDC recommends universal screening of pregnant women at 35-37 weeks (vagina and anorectum) with intrapartum penicillin G or ampicillin for colonized mothers. Pneumococcus, GAS and enterococcus have no such screening program."
-  },
-  {
-    "id": "m12-op-11",
-    "source": "olumpaye",
-    "sectionId": "ch12-s5",
-    "stemFa": "کدام استرپتوکوک آغازگر اصلی فرآیند پوسیدگی دندان است و کدام مورد در پوسیدگی‌زایی آن نقشی ندارد؟ (دندانپزشکی شهریور ۹۴ و اسفند ۹۵ – قطب شمال، همدان و شیراز)",
-    "stemEn": "Which streptococcus initiates dental caries, and which factor is NOT involved in its cariogenicity?",
-    "options": [
-      {
-        "fa": "S. salivarius — تولید اسید",
-        "en": "S. salivarius; acid production"
-      },
-      {
-        "fa": "S. mutans — تولید پراکسید هیدروژن ($H_2O_2$)",
-        "en": "S. mutans; $H_2O_2$ production"
-      },
-      {
-        "fa": "S. pyogenes — تولید دکستران",
-        "en": "S. pyogenes; dextran"
-      },
-      {
-        "fa": "S. pneumoniae — قدرت اتصال",
-        "en": "S. pneumoniae; adherence"
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «S. mutans — تولید پراکسید هیدروژن ($H_2O_2$)»\nتحلیل علمی: S. mutans آغازگر و عامل اصلی پوسیدگی دندان است و از ساکارز، پلی‌ساکاریدهای خارج‌سلولی چسبندهٔ دکستران و لوان می‌سازد. این پلیمرها اتصال باکتری به مینا و تشکیل پلاک دندانی را ممکن می‌کنند و سپس تخمیر کربوهیدرات‌ها و تولید اسید لاکتیک، pH موضعی را کاهش داده و به دمینرالیزاسیون مینا می‌انجامند. تولید پراکسید هیدروژن ($H_2O_2$) هیچ نقشی در پوسیدگی دندان ندارد و بنابراین همان موردی است که در پوسیدگی‌زایی این باکتری نقشی ایفا نمی‌کند.\nرد سایر گزینه‌ها:\nالف) «S. salivarius — تولید اسید» — سالیواریوس فلور زبان و اوروفارنکس است و تولید اسید آن نقش آغازگر در پوسیدگی ندارد.\nج) «S. pyogenes — تولید دکستران» — تولید دکستران از ویژگی‌های S. mutans است؛ S. pyogenes عامل فارنژیت، بادسرخ و مخملک است نه پوسیدگی.\nد) «S. pneumoniae — قدرت اتصال» — پنوموکوک عامل پنومونی، سینوزیت و مننژیت است و در پوسیدگی دندان نقشی ندارد.",
-    "rationaleEn": "S. mutans initiates caries through sucrose-derived dextran/levan and acid production; H2O2 plays no role in caries. S. salivarius is oral flora, dextran production belongs to S. mutans (not S. pyogenes), and pneumococcus does not cause caries."
-  },
-  {
-    "id": "m12-op-12",
-    "source": "olumpaye",
-    "sectionId": "ch12-s5",
-    "stemFa": "کدام گروه استرپتوکوکی در هنگام کشیدن دندان یا جراحی لثه وارد خون شده و عامل اصلی اندوکاردیت باکتریایی تحت حاد (و گاهی آبسه مغزی) است؟ (دندانپزشکی اسفند ۹۶ و شهریور ۹۷ – تهران، تبریز، مشهد، آزاد)",
-    "stemEn": "Which group enters the bloodstream during dental extraction to cause subacute bacterial endocarditis?",
-    "options": [
-      {
-        "fa": "استرپتوکوکوس پیوژنز",
-        "en": "S. pyogenes"
-      },
-      {
-        "fa": "استرپتوکوک‌های گروه ویریدانس (S. mitis, S. sanguis, S. salivarius)",
-        "en": "Viridans streptococci (S. mitis, S. sanguis, S. salivarius)"
-      },
-      {
-        "fa": "استرپتوکوکوس آگالاکتیه",
-        "en": "S. agalactiae"
-      },
-      {
-        "fa": "استرپتوکوکوس پنومونیه",
-        "en": "S. pneumoniae"
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «استرپتوکوک‌های گروه ویریدانس (S. mitis, S. sanguis, S. salivarius)»\nتحلیل علمی: استرپتوکوک‌های گروه ویریدانس فلور طبیعی دهان و اوروفارنکس‌اند و پس از کشیدن دندان یا جراحی لثه در حداقل ۳۰ درصد افراد باکتریمی گذرا ایجاد می‌کنند. S. sanguinis و S. mitis مهم‌ترین عوامل اندوکاردیت باکتریایی تحت حاد (SBE) هستند و با کمک دکستران به اندوتلیوم آسیب‌دیدهٔ دریچه می‌چسبند و وجتاسیون فیبرین-پلاکتی می‌سازند. درمان معمولاً ترکیب سینرژیک بتالاکتام (پنی‌سیلین یا سفتریاکسون) با آمینوگلیکوزید است.\nرد سایر گزینه‌ها:\nالف) «استرپتوکوکوس پیوژنز» — عفونت‌های چرکی حاد پوست و حلق می‌دهد و SBE معمول نیست.\nج) «استرپتوکوکوس آگالاکتیه» — عامل سپسیس و مننژیت نوزادی است و اندوکاردیت تحت حاد نمی‌دهد.\nد) «استرپتوکوکوس پنومونیه» — مننژیت، پنومونی و اوتیت حاد می‌دهد و عامل اصلی SBE نیست.",
-    "rationaleEn": "Viridans streptococci (S. mitis, S. sanguinis, S. salivarius) are normal oral flora that cause transient bacteremia after dental extraction and are the leading cause of subacute bacterial endocarditis. GAS, GBS and pneumococcus cause other acute infections and are not the classic SBE agents."
-  },
-  {
-    "id": "m12-op-13",
-    "source": "olumpaye",
-    "sectionId": "ch12-s4",
-    "stemFa": "برای تمایز استرپتوکوک‌های آلفاهمولیتیک (ویریدانس) از Streptococcus pneumoniae از تمام آزمایش‌های زیر استفاده می‌شود، به‌جز: (دندانپزشکی شهریور ۹۵ – قطب کرمان؛ شهریور ۹۴ – قطب تهران)",
-    "stemEn": "All of the following differentiate S. pneumoniae from viridans streptococci, EXCEPT:",
-    "options": [
-      {
-        "fa": "تست تخمیر مالتوز (Maltose fermentation)",
-        "en": "Maltose fermentation"
-      },
-      {
-        "fa": "حساسیت نسبت به اپتوچین (Optochin)",
-        "en": "Optochin sensitivity"
-      },
-      {
-        "fa": "تست تورم کپسولی (Quellung) و حلالیت در صفرا",
-        "en": "Quellung reaction / bile solubility"
-      },
-      {
-        "fa": "تزریق به موش سفید",
-        "en": "Mouse inoculation"
-      }
-    ],
-    "correctIndex": 0,
-    "rationaleFa": "گزینه صحیح: الف — «تست تخمیر مالتوز (Maltose fermentation)»\nتحلیل علمی: افتراق پنوموکوک از استرپتوکوک‌های آلفاهمولیتیک ویریدانس با مجموعه‌ای از آزمون‌ها انجام می‌شود: حساسیت به اپتوچین (پنوموکوک حساس با هالهٔ حداقل ۱۴ میلی‌متر)، حلالیت در املاح صفراوی، واکنش تورم کپسولی کوئلونگ، تخمیر اینولین و بیماری‌زایی در موش سفید. تخمیر مالتوز هیچ کاربرد افتراقی در شناسایی پنوموکوک ندارد و بنابراین آزمونی است که استفاده نمی‌شود.\nرد سایر گزینه‌ها:\nب) «حساسیت نسبت به اپتوچین (Optochin)» — رایج‌ترین و اصلی‌ترین تست افتراقی است؛ پنوموکوک حساس و ویریدانس مقاوم است.\nج) «تست تورم کپسولی (Quellung) و حلالیت در صفرا» — هر دو برای پنوموکوک مثبت‌اند (کپسول با آنتی‌سرم متورم می‌شود و اتولیزین در صفرا کلنی را حل می‌کند) و برای ویریدانس منفی هستند.\nد) «تزریق به موش سفید» — تزریق داخل صفاقی به موش سفید در پنوموکوک کپسول‌دار موجب مرگ سریع می‌شود، در حالی که ویریدانس غیربیماری‌زا است.",
-    "rationaleEn": "Optochin sensitivity, bile solubility, Quellung reaction, inulin fermentation and mouse virulence all distinguish pneumococcus from viridans streptococci. Maltose fermentation has no discriminatory value."
-  },
-  {
-    "id": "m12-op-14",
-    "source": "olumpaye",
-    "sectionId": "ch12-s4",
-    "stemFa": "فقدان طحال (اسپلنکتومی) و کم‌خونی داسی‌شکل (Sickle cell anemia) فرد را شدیداً مستعد عفونت کشنده با کدام باکتری می‌کند؟ (دندانپزشکی شهریور ۹۷ – قطب همدان؛ پزشکی اسفند ۹۵ – قطب شیراز)",
-    "stemEn": "Asplenia (splenectomy) and sickle cell anemia strongly predispose patients to severe infection with which organism?",
-    "options": [
-      {
-        "fa": "استرپتوکوکوس پنومونیه (Streptococcus pneumoniae)",
-        "en": "Streptococcus pneumoniae"
-      },
-      {
-        "fa": "کورینه‌باکتریوم دیفتریه",
-        "en": "Corynebacterium diphtheriae"
-      },
-      {
-        "fa": "ویبریو کلرا",
-        "en": "Vibrio cholerae"
-      },
-      {
-        "fa": "هلیکوباکتر پیلوری",
-        "en": "Helicobacter pylori"
-      }
-    ],
-    "correctIndex": 0,
-    "rationaleFa": "گزینه صحیح: الف — «استرپتوکوکوس پنومونیه (Streptococcus pneumoniae)»\nتحلیل علمی: در اسپلنکتومی (آسپلنی آناتومیک) و کم‌خونی داسی‌شکل (آسپلنی عملکردی) طحال نمی‌تواند باکتری‌های کپسول‌دار را از خون پاکسازی کند و بیمار به‌شدت مستعد سپسیس برق‌آسا (OPSI) با پنوموکوک است. کپسول پلی‌ساکاریدی مهم‌ترین فاکتور ویرولانس پنوموکوک است و فاگوسیتوز آن به اپسونین‌های وابسته به طحال نیاز دارد. به همین دلیل واکسیناسیون پنوموکوک و پروفیلاکسی آنتی‌بیوتیکی در این بیماران ضروری است.\nرد سایر گزینه‌ها:\nب) «کورینه‌باکتریوم دیفتریه» — بیماری‌زایی آن با توکسین دیفتری و ایجاد شبه‌غشا در حلق است و اسپلنکتومی آن را مستعد نمی‌کند.\nج) «ویبریو کلرا» — عامل اسهال ترشحی وباست و ارتباطی با آسپلنی ندارد.\nد) «هلیکوباکتر پیلوری» — عامل گاستریت مزمن، زخم پپتیک و سرطان معده است، نه سپسیس پس از اسپلنکتومی.",
-    "rationaleEn": "Asplenia (anatomic after splenectomy or functional in sickle cell disease) impairs clearance of encapsulated bacteria and predisposes to overwhelming pneumococcal sepsis (OPSI), so pneumococcal vaccination and prophylaxis are essential. Diphtheria, cholera and H. pylori are unrelated."
-  },
-  {
-    "id": "m12-op-15",
-    "source": "olumpaye",
-    "sectionId": "ch12-s4",
-    "stemFa": "در مورد واکسیناسیون پنوموکوک و نگهداری نمونه CSF مشکوک به مننژیت پنوموکوکی، کدام گزینه صحیح است؟ (علوم پایه – واکسن پنوموکوک و نمونه CSF)",
-    "stemEn": "Which is true about pneumococcal vaccines and CSF handling?",
-    "options": [
-      {
-        "fa": "واکسن پلی‌ساکاریدی PPSV23 در کودکان زیر ۲ سال ایمنی‌زایی عالی دارد",
-        "en": "PPSV23 is highly immunogenic under age 2"
-      },
-      {
-        "fa": "نمونه CSF باید قبل از کشت ۲۴ ساعت در یخچال نگهداری شود",
-        "en": "Refrigerate CSF for 24h before culture"
-      },
-      {
-        "fa": "واکسن کونژوگه (PCV13) در کودکان زیر ۲ سال ایمنی پایدار ایجاد کرده و ناقلین را کاهش می‌دهد؛ نمونه CSF هرگز نباید در یخچال گذاشته شود",
-        "en": "PCV13 is effective in children <2 years and reduces carriage; CSF must NEVER be refrigerated"
-      },
-      {
-        "fa": "واکسن PCV تنها یک دوز در ۲ سالگی تزریق می‌شود",
-        "en": "PCV is a single dose at age 2"
-      }
-    ],
-    "correctIndex": 2,
-    "rationaleFa": "گزینه صحیح: ج — «واکسن کونژوگه (PCV13) در کودکان زیر ۲ سال ایمنی پایدار ایجاد کرده و ناقلین را کاهش می‌دهد؛ نمونه CSF هرگز نباید در یخچال گذاشته شود»\nتحلیل علمی: واکسن کونژوگه پنوموکوک پلی‌ساکارید کپسولی را به پروتئین حامل CRM197 متصل می‌کند و پاسخ وابسته به لنفوسیت T با IgG و حافظهٔ ایمنی طولانی ایجاد می‌کند؛ به همین دلیل در کودکان زیر ۲ سال مؤثر است و با کاهش کلونیزاسیون نازوفارنکس ایمنی جمعی می‌سازد. هم‌زمان پنوموکوک حساس به سرما و مستعد اتولیز سریع است، لذا نمونهٔ CSF هرگز نباید در یخچال نگهداری شود و باید فوراً اسمیر و کشت گردد. برنامهٔ PCV در شیرخواران سه نوبت (۶ هفتگی، ۱۴ هفتگی و ۹ ماهگی) است.\nرد سایر گزینه‌ها:\nالف) «واکسن پلی‌ساکاریدی PPSV23 در کودکان زیر ۲ سال ایمنی‌زایی عالی دارد» — نادرست است؛ PPSV23 پاسخ مستقل از لنفوسیت T دارد و در کودکان زیر ۲ سال ایمنی‌زایی ضعیف یا فاقد اثر است.\nب) «نمونه CSF باید قبل از کشت ۲۴ ساعت در یخچال نگهداری شود» — نادرست است؛ نگهداری CSF در یخچال موجب اتولیز پنوموکوک و از دست رفتن کشت می‌شود.\nد) «واکسن PCV تنها یک دوز در ۲ سالگی تزریق می‌شود» — نادرست است؛ PCV در شیرخواران سه نوبت به همراه دوز یادآور تجویز می‌شود، نه تنها یک دوز در ۲ سالگی.",
-    "rationaleEn": "PCV conjugates capsular polysaccharide to CRM197, giving a T-dependent response that is effective under 2 years, reduces nasopharyngeal carriage and provides herd immunity; CSF must never be refrigerated because pneumococcus autolyses. PPSV23 is T-independent and poorly immunogenic under 2 years, and PCV is a multi-dose infant schedule."
-  },
-  {
-    "id": "m12-op-16",
-    "source": "olumpaye",
-    "sectionId": "ch12-s6",
-    "stemFa": "کدام کوکسی گرم‌مثبت، کاتالاز منفی، بایل-اسکولین مثبت و قادر به رشد در ۶.۵٪ NaCl، یکی از شایع‌ترین عوامل عفونت ادراری بیمارستانی در بخش ICU بوده و اغلب به پنی‌سیلین و ونکومایسین مقاوم است؟ (پزشکی و دندانپزشکی اسفند ۹۷ و شهریور ۹۷ – مشهد و زنجان)",
-    "stemEn": "Which Gram-positive, catalase-negative, bile-esculin (+), 6.5% NaCl (+) coccus is a leading cause of ICU nosocomial UTI and often resistant to penicillin and vancomycin?",
-    "options": [
-      {
-        "fa": "استرپتوکوکوس پنومونیه",
-        "en": "S. pneumoniae"
-      },
-      {
-        "fa": "انتروکوکوس فکالیس (Enterococcus faecalis)",
-        "en": "Enterococcus faecalis"
-      },
-      {
-        "fa": "استرپتوکوکوس بوویس",
-        "en": "S. bovis"
-      },
-      {
-        "fa": "استافیلوکوکوس اورئوس",
-        "en": "S. aureus"
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «انتروکوکوس فکالیس (Enterococcus faecalis)»\nتحلیل علمی: انتروکوکوس فکالیس کوکسی گرم‌مثبت کاتالاز منفی است که در ۶.۵ درصد NaCl و ۴۰ درصد املاح صفراوی رشد می‌کند، بایل-اسکولین و PYR مثبت است و در محدودهٔ دمایی ۱۰ تا ۴۵ درجه رشد می‌کند. این باکتری یکی از شایع‌ترین عوامل عفونت ادراری بیمارستانی به‌ویژه در بخش ICU و بیماران سونددار است و اغلب نسبت به آمپی‌سیلین و ونکومایسین مقاومت نشان می‌دهد. E. faecalis حدود ۹۰ درصد عفونت‌های انتروکوکی را ایجاد می‌کند و E. faecium مقاوم‌تر است.\nرد سایر گزینه‌ها:\nالف) «استرپتوکوکوس پنومونیه» — پنوموکوک حساس به اپتوچین، محلول در صفرا و دارای همولیز آلفاست و در ۶.۵ درصد NaCl رشد نمی‌کند.\nج) «استرپتوکوکوس بوویس» — S. bovis (گالولیتیکوس) بایل-اسکولین مثبت است، اما در ۶.۵ درصد NaCl رشد نمی‌کند و PYR منفی است.\nد) «استافیلوکوکوس اورئوس» — استافیلوکوکوس اورئوس کاتالاز و کواگولاز مثبت است، نه کاتالاز منفی.",
-    "rationaleEn": "E. faecalis is a catalase-negative, bile-esculin-, PYR- and 6.5% NaCl-positive organism, a leading cause of nosocomial ICU urinary tract infection with frequent ampicillin/vancomycin resistance. Pneumococcus is optochin-sensitive, S. bovis fails 6.5% NaCl and is PYR-negative, and S. aureus is catalase-positive."
-  },
-  {
-    "id": "m12-op-17",
-    "source": "olumpaye",
-    "sectionId": "ch12-s6",
-    "stemFa": "کدام‌یک از آنتی‌بیوتیک‌های زیر در درمان عفونت ناشی از انتروکوک مقاوم به ونکومایسین (VRE) کاربرد و بیشترین تأثیر را دارد؟ (دندانپزشکی اسفند ۹۵ و اسفند ۹۷ – همدان و شمال)",
-    "stemEn": "Which antibiotic is effective against vancomycin-resistant Enterococcus (VRE)?",
-    "options": [
-      {
-        "fa": "پنی‌سیلین یا آمپی‌سیلین",
-        "en": "Penicillin/Ampicillin"
-      },
-      {
-        "fa": "سفازولین",
-        "en": "Cefazolin"
-      },
-      {
-        "fa": "جنتامایسین تک‌درمانی",
-        "en": "Gentamicin monotherapy"
-      },
-      {
-        "fa": "داپتومایسین، لینزولید یا استرپتوگرامین (کوئینوپریستین–دالفوپریستین)",
-        "en": "Daptomycin, Linezolid, or Streptogramins (Quinupristin-Dalfopristin)"
-      }
-    ],
-    "correctIndex": 3,
-    "rationaleFa": "گزینه صحیح: د — «داپتومایسین، لینزولید یا استرپتوگرامین (کوئینوپریستین–دالفوپریستین)»\nتحلیل علمی: در VRE ژن‌های vanA یا vanB پیش‌ساز دی‌پپتید انتهایی دیواره را از D-Ala–D-Ala به D-Ala–D-Lac تغییر می‌دهند که تمایل اتصال ونکومایسین را حدود هزار برابر کاهش می‌دهد. بنابراین گزینه‌های درمانی باید از لینزولید (مهار سنتز پروتئین)، داپتومایسین (لیپوپپتید باکتریوسیدال مناسب باکتریمی و اندوکاردیت) و استرپتوگرامین/کوئینوپریستین-دالفوپریستین (مؤثر بر E. faecium) انتخاب شوند. این سه دارو مؤثرترین گزینه‌ها در درمان عفونت VRE هستند.\nرد سایر گزینه‌ها:\nالف) «پنی‌سیلین یا آمپی‌سیلین» — پنی‌سیلین و آمپی‌سیلین در VRE بی‌اثرند؛ در انتروکوک حساس همراه جنتامایسین سینرژی دارند.\nب) «سفازولین» — انتروکوک‌ها به تمام سفالوسپورین‌ها مقاومت ذاتی دارند و سفازولین هرگز برای آن‌ها استفاده نمی‌شود.\nج) «جنتامایسین تک‌درمانی» — جنتامایسین به‌تنهایی وارد سلول نمی‌شود (مقاومت ذاتی) و فقط در ترکیب با داروی مؤثر بر دیواره اثر سینرژیک دارد؛ در VRE نیز اثری ندارد.",
-    "rationaleEn": "VRE treatment relies on linezolid, daptomycin or streptogramins, since vanA/vanB alter the D-Ala–D-Ala target to D-Ala–D-Lac. Penicillin/ampicillin are ineffective in VRE, enterococci are intrinsically resistant to all cephalosporins, and gentamicin is intrinsically inactive as monotherapy."
-  },
-  {
-    "id": "m12-op-18",
-    "source": "olumpaye",
-    "sectionId": "ch12-s1",
-    "stemFa": "استرپتوکوک‌ها نسبت به کدام دسته از آنتی‌بیوتیک‌های زیر مقاومت ذاتی دارند؟ (پزشکی و دندانپزشکی شهریور ۹۸ – قطب تهران)",
-    "stemEn": "Streptococci have intrinsic resistance to which antibiotic class?",
-    "options": [
-      {
-        "fa": "پنی‌سیلین‌ها",
-        "en": "Penicillins"
-      },
-      {
-        "fa": "ماکرولیدها",
-        "en": "Macrolides"
-      },
-      {
-        "fa": "آمینوگلیکوزیدها (Aminoglycosides)",
-        "en": "Aminoglycosides"
-      },
-      {
-        "fa": "گلیکوپپتیدها",
-        "en": "Glycopeptides"
-      }
-    ],
-    "correctIndex": 2,
-    "rationaleFa": "گزینه صحیح: ج — «آمینوگلیکوزیدها (Aminoglycosides)»\nتحلیل علمی: استرپتوکوک‌ها (و انتروکوک‌ها) به‌دلیل نداشتن زنجیرهٔ انتقال الکترون وابسته به اکسیژن برای ورود فعال دارو، به‌طور ذاتی نسبت به آمینوگلیکوزیدها مانند جنتامایسین و استرپتومایسین در تک‌درمانی مقاوم هستند. در اندوکاردیت، ترکیب یک داروی مهارکنندهٔ دیوارهٔ سلولی با آمینوگلیکوزید سد دیواره را می‌شکند و اثر باکتریوسیدال سینرژیک ایجاد می‌کند. بنابراین تنها گروهی که مقاومت ذاتی در آن مطرح است آمینوگلیکوزیدها هستند.\nرد سایر گزینه‌ها:\nالف) «پنی‌سیلین‌ها» — پنی‌سیلین‌ها داروی اصلی و انتخابی استرپتوکوک گروه A هستند؛ S. pyogenes صد درصد حساس است.\nب) «ماکرولیدها» — ماکرولیدها در برخی سویه‌ها با مقاومت اکتسابی (ژن‌های erm) بی‌اثر می‌شوند، اما مقاومت ذاتی نیست.\nد) «گلیکوپپتیدها» — گلیکوپپتیدها (ونکومایسین) در استرپتوکوک‌ها مؤثرند و مقاومت ذاتی به آن‌ها وجود ندارد.",
-    "rationaleEn": "Streptococci are intrinsically resistant to aminoglycosides because they lack an oxygen-dependent electron transport chain for drug uptake; synergy with a cell-wall agent is exploited in endocarditis. Penicillins (GAS is universally susceptible), macrolides (acquired resistance only) and glycopeptides are not intrinsically resisted."
-  },
-  {
-    "id": "m12-op-19",
-    "source": "olumpaye",
-    "sectionId": "ch12-s2",
-    "stemFa": "در ارتباط با Streptococcus pyogenes و بیماری‌های آن، کدام گزینه نادرست است؟ (پزشکی ریفرم و کلاسیک شهریور ۹۸ – قطب تبریز)",
-    "stemEn": "Which statement regarding Streptococcus pyogenes is FALSE?",
-    "options": [
-      {
-        "fa": "تب روماتیسمی جزء عفونت‌های چرکی استرپتوکوکی است",
-        "en": "Rheumatic fever is a suppurative streptococcal infection"
-      },
-      {
-        "fa": "زبان توت‌فرنگی و خطوط پاسیا (Pastia's lines) در تب مخملکی دیده می‌شوند",
-        "en": "Strawberry tongue and Pastia's lines occur in scarlet fever"
-      },
-      {
-        "fa": "عامل فاشئیت نکروزان و تب بعد از زایمان است",
-        "en": "Causes necrotizing fasciitis and puerperal fever"
-      },
-      {
-        "fa": "گلومرولونفریت و سندرم شوک سمی را می‌تواند ایجاد کند",
-        "en": "Can cause glomerulonephritis and STSS"
-      }
-    ],
-    "correctIndex": 0,
-    "rationaleFa": "گزینه صحیح: الف — «تب روماتیسمی جزء عفونت‌های چرکی استرپتوکوکی است»\nتحلیل علمی: این عبارت نادرست است؛ تب روماتیسمی یک عارضهٔ دیررس و غیرچرکی (non-suppurative) با واسطهٔ ایمنی است که پس از پاک شدن باکتری و در اثر واکنش ایمونولوژیک میزبان بروز می‌کند. عفونت‌های چرکی استرپتوکوکی شامل فارنژیت، زردزخم، بادسرخ، سلولیت و فاشئیت نکروزان هستند، نه تب روماتیسمی. سایر گزینه‌ها تظاهرات درست S. pyogenes را توصیف می‌کنند.\nرد سایر گزینه‌ها:\nب) «زبان توت‌فرنگی و خطوط پاسیا (Pastia's lines) در تب مخملکی دیده می‌شوند» — درست است؛ زبان توت‌فرنگی و خطوط پاستیا از علائم مخملک‌اند.\nج) «عامل فاشئیت نکروزان و تب بعد از زایمان است» — درست است؛ این باکتری عامل فاشئیت نکروزان و تب پس از زایمان است.\nد) «گلومرولونفریت و سندرم شوک سمی را می‌تواند ایجاد کند» — درست است؛ گلومرولونفریت (PSGN) و سندرم شوک سمی (STSS) از عوارض مهم آن هستند.",
-    "rationaleEn": "Statement A is wrong: rheumatic fever is a late non-suppurative, immune-mediated sequela, not a suppurative streptococcal infection (those include pharyngitis, impetigo, erysipelas, cellulitis and necrotizing fasciitis). The other options correctly describe GAS manifestations."
-  },
-  {
-    "id": "m12-op-20",
-    "source": "olumpaye",
-    "sectionId": "ch12-s3",
-    "stemFa": "فرم زودرس (Early-onset) بیماری ناشی از Streptococcus agalactiae با تمام خصوصیات زیر همراه می‌شود، به‌جز: (دندانپزشکی شهریور ۹۸ – قطب تبریز)",
-    "stemEn": "Early-onset S. agalactiae (GBS) neonatal disease is associated with all of the following, EXCEPT:",
-    "options": [
-      {
-        "fa": "آرتریت (Arthritis)",
-        "en": "Arthritis"
-      },
-      {
-        "fa": "پنومونی",
-        "en": "Pneumonia"
-      },
-      {
-        "fa": "باکتریمی",
-        "en": "Bacteremia"
-      },
-      {
-        "fa": "مننژیت",
-        "en": "Meningitis"
-      }
-    ],
-    "correctIndex": 0,
-    "rationaleFa": "گزینه صحیح: الف — «آرتریت (Arthritis)»\nتحلیل علمی: بیماری زودرس نوزادی GBS در هفتهٔ اول و به‌ویژه سه روز اول پس از تولد بروز می‌کند و با باکتریمی، پنومونی و مننژیت همراه است. آرتریت سپتیک و استئومیلیت مشخصهٔ فرم دیررس (۷ روز تا ۳ ماهگی) هستند، نه فرم زودرس. بنابراین تنها موردی که با فرم زودرس همراه نمی‌شود آرتریت است.\nرد سایر گزینه‌ها:\nب) «پنومونی» — پنومونی از تظاهرات اصلی فرم زودرس است و با سندرم دیسترس تنفسی ظاهر می‌شود.\nج) «باکتریمی» — باکتریمی و سپسیس از ویژگی‌های کلیدی فرم زودرس‌اند.\nد) «مننژیت» — مننژیت در فرم زودرس دیده می‌شود و در فرم دیررس با سروتیپ III شایع‌تر است.",
-    "rationaleEn": "Early-onset GBS disease (first week of life) presents with bacteremia, pneumonia and meningitis; septic arthritis and osteomyelitis are typical of late-onset disease. Therefore arthritis is the feature not associated with early-onset disease."
-  },
-  {
-    "id": "m12-op-21",
-    "source": "olumpaye",
-    "sectionId": "ch12-s5",
-    "stemFa": "فردی یک ماه بعد از جراحی دندان به آبسه مغزی مبتلا می‌شود. احتمال ایجاد بیماری با کدام ارگانیسم بیشتر است؟ (دندانپزشکی اسفند ۹۶ – قطب تهران؛ شهریور ۹۹ – کشوری)",
-    "stemEn": "One month after dental surgery, a patient develops a brain abscess. Which organism is most likely responsible?",
-    "options": [
-      {
-        "fa": "مایکوباکتریوم اسمگماتیس",
-        "en": "Mycobacterium smegmatis"
-      },
-      {
-        "fa": "لاکتوباسیلوس اسیدوفیلوس",
-        "en": "Lactobacillus acidophilus"
-      },
-      {
-        "fa": "استرپتوکوکوس سالیواریوس (Streptococcus salivarius)",
-        "en": "Streptococcus salivarius"
-      },
-      {
-        "fa": "مایکوپلاسما پنومونیه",
-        "en": "Mycoplasma pneumoniae"
-      }
-    ],
-    "correctIndex": 2,
-    "rationaleFa": "گزینه صحیح: ج — «استرپتوکوکوس سالیواریوس (Streptococcus salivarius)»\nتحلیل علمی: استرپتوکوک‌های فلور دهان، به‌ویژه اعضای گروه آنژینوزوس و S. salivarius، پس از اعمال دندان‌پزشکی باکتریمی گذرا ایجاد می‌کنند و تمایل شدیدی به تشکیل آبسه‌های چرکی عمقی مانند آبسهٔ مغزی و کبدی دارند. در بیماری با آبسه مغزی یک ماه پس از جراحی دندان، سالیواریوس از فلور دهان گزینهٔ منطقی است. تشخیص نیازمند کشت و تخلیه جراحی است و گونهٔ جداشده باید تعیین هویت شود.\nرد سایر گزینه‌ها:\nالف) «مایکوباکتریوم اسمگماتیس» — مایکوباکتریوم اسمگماتیس محیطی است و به‌طور معمول بیماری‌زا نیست.\nب) «لاکتوباسیلوس اسیدوفیلوس» — لاکتوباسیلوس اسیدوفیلوس فلور دهان و واژن است و عامل شناخته‌شدهٔ آبسه مغزی نیست.\nد) «مایکوپلاسما پنومونیه» — مایکوپلاسما پنومونیه فاقد دیواره، عامل پنومونی آتیپیک است و آبسهٔ مغزی چرکی ایجاد نمی‌کند.",
-    "rationaleEn": "After dental procedures, oral flora such as S. salivarius (and the S. anginosus group) can cause transient bacteremia and deep brain or liver abscesses. M. smegmatis is non-pathogenic, L. acidophilus is not a brain-abscess agent, and M. pneumoniae causes atypical pneumonia."
-  },
-  {
-    "id": "m12-op-22",
-    "source": "olumpaye",
-    "sectionId": "ch12-s5",
-    "stemFa": "کدام‌یک از موارد زیر درباره استرپتوکوک‌ها صحیح است؟ (علوم پایه)",
-    "stemEn": "Which of the following statements about streptococci is correct? (Basic Sciences)",
-    "options": [
-      {
-        "fa": "پروتئین M عامل اصلی بیماری‌زایی S. pyogenes است و مصونیت به آنتی‌بادی ضد آن بستگی دارد؛ استرپتوکوک‌های ویریدانس به اپتوچین مقاوم‌اند و S. mitis پس از کشیدن دندان عامل آندوکاردیت تحت حاد و S. salivarius عامل آبسه مغزی پس از جراحی دندان است",
-        "en": "M protein is the main virulence factor of S. pyogenes and immunity depends on anti-M antibody; viridans streptococci are optochin-resistant, and S. mitis causes subacute endocarditis after tooth extraction while S. salivarius causes brain abscess after dental surgery"
-      },
-      {
-        "fa": "ویریدانس‌ها به اپتوچین حساس‌اند",
-        "en": "Viridans streptococci are optochin-sensitive"
-      },
-      {
-        "fa": "S. agalactiae جزو گروه ویریدانس است",
-        "en": "S. agalactiae is a member of the viridans group"
-      },
-      {
-        "fa": "عامل اصلی بیماری‌زایی S. pyogenes استرپتوکیناز است",
-        "en": "The main virulence factor of S. pyogenes is streptokinase"
-      }
-    ],
-    "correctIndex": 0,
-    "rationaleFa": "گزینه صحیح: الف — «پروتئین M عامل اصلی بیماری‌زایی S. pyogenes است و مصونیت به آنتی‌بادی ضد آن بستگی دارد؛ استرپتوکوک‌های ویریدانس به اپتوچین مقاوم‌اند و S. mitis پس از کشیدن دندان عامل آندوکاردیت تحت حاد و S. salivarius عامل آبسه مغزی پس از جراحی دندان است»\nتحلیل علمی: پروتئین M مهم‌ترین فاکتور ویرولانس S. pyogenes است و ایمنی پس از عفونت به آنتی‌بادی ضد M اختصاصی تیپ بستگی دارد؛ هم‌زمان استرپتوکوک‌های ویریدانس نسبت به اپتوچین مقاوم‌اند، S. mitis پس از کشیدن دندان عامل مهم اندوکاردیت تحت حاد است و S. salivarius می‌تواند در آبسه مغزی پس از جراحی دندان نقش داشته باشد. همهٔ اجزای این گزینه با یافته‌های فصل هم‌خوان است. سایر گزینه‌ها به‌دلیل خطاهای علمی رد می‌شوند.\nرد سایر گزینه‌ها:\nب) «ویریدانس‌ها به اپتوچین حساس‌اند» — نادرست است؛ ویریدانس‌ها به اپتوچین مقاوم‌اند و تنها پنوموکوک حساس است.\nج) «S. agalactiae جزو گروه ویریدانس است» — نادرست است؛ S. agalactiae گروه B لانسفیلد و بتاهمولیتیک است، نه ویریدانس.\nد) «عامل اصلی بیماری‌زایی S. pyogenes استرپتوکیناز است» — نادرست است؛ عامل اصلی بیماری‌زایی پروتئین M است، نه استرپتوکیناز که یک آنزیم فیبرینولیتیک است.",
-    "rationaleEn": "Option A is correct: M protein is the main GAS virulence factor and type-specific anti-M antibody mediates immunity; viridans streptococci are optochin-resistant, S. mitis causes subacute endocarditis after dental extraction and S. salivarius can seed brain abscess. The other options contain false statements."
-  },
-  {
-    "id": "m12-mb-24",
-    "source": "olumpaye",
-    "sectionId": "ch12-s2",
-    "stemFa": "پروتئین M در پاتوژنز کدام‌یک از استرپتوکوک های زیر نقش مهمی ایفاء می‌کند؟ (پزشکی ریفرم شهریور۹۸ -)مشترک کشوری",
-    "stemEn": "M protein plays an important role in the pathogenesis of which of the following streptococci? (Medicine refresher, Shahrivar 98 - National common exam)",
-    "options": [
-      {
-        "fa": "آگالاکتیه",
-        "en": "S. agalactiae"
-      },
-      {
-        "fa": "پایوژنز",
-        "en": "S. pyogenes"
-      },
-      {
-        "fa": "پنومونیه",
-        "en": "S. pneumoniae"
-      },
-      {
-        "fa": "موتانس",
-        "en": "S. mutans"
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «پایوژنز»\nتحلیل علمی: پروتئین M مهم‌ترین فاکتور ویرولانس S. pyogenes (پایوژنز) است و با مهار فاگوسیتوز، اتصال به فاکتور H و تشابه آنتی‌ژنی با میوزین قلب در پاتوژنز تب روماتیسمی نقش دارد. این پروتئین در گروه‌های C و G نیز مشابه گروه A دیده می‌شود، اما در گونه‌های ذکرشده در سایر گزینه‌ها نقشی ندارد. بنابراین پاسخ پایوژنز است.\nرد سایر گزینه‌ها:\nالف) «آگالاکتیه» — آگالاکتیه (GBS) کپسول اسید سیالیک دارد و پروتئین M در آن مطرح نیست.\nج) «پنومونیه» — پنومونیه کپسول پلی‌ساکاریدی دارد و فاکتور اصلی ویرولانس آن کپسول است، نه پروتئین M.\nد) «موتانس» — موتانس با دکستران و تولید اسید در پوسیدگی دندان نقش دارد و پروتئین M ندارد.",
-    "rationaleEn": "M protein is the major virulence factor of S. pyogenes. GBS relies on its sialic acid capsule, pneumococcus on its polysaccharide capsule, and S. mutans on dextran/acid production for caries."
-  },
-  {
-    "id": "m12-mb-25",
-    "source": "olumpaye",
-    "sectionId": "ch12-s2",
-    "stemFa": "متعاقب عفونت با کدام‌یک از گونه‌های استرپتوکوکوس، گلومرولونفریت حاد غیرچرکی ایجاد می‌شود؟ (علوم پایه پزشکی اسفند۹۹ - کشوری)",
-    "stemEn": "Acute non-suppurative glomerulonephritis occurs following infection with which Streptococcus species? (Basic Sciences, Medicine, Esfand 99 - National)",
-    "options": [
-      {
-        "fa": "بوویس",
-        "en": "S. bovis"
-      },
-      {
-        "fa": "پیوژن",
-        "en": "S. pyogenes"
-      },
-      {
-        "fa": "پنومونیه",
-        "en": "S. pneumoniae"
-      },
-      {
-        "fa": "آگالاکتیه",
-        "en": "S. agalactiae"
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «پیوژن»\nتحلیل علمی: گلومرولونفریت حاد غیرچرکی پس از استرپتوکوک (PSGN) عارضه‌ای ایمنی از نوع III است که به‌ویژه توسط سویه‌های نفریتوژنیک S. pyogenes (گروه A) ایجاد می‌شود و با کاهش C3 همراه است. این عارضه هم پس از فارنژیت و هم پس از عفونت پوستی بروز می‌کند. سایر گونه‌های استرپتوکوک الگوهای بالینی متفاوتی دارند.\nرد سایر گزینه‌ها:\nالف) «بوویس» — بوویس (گالولیتیکوس) با اندوکاردیت و باکتریمی مرتبط با سرطان کولورکتال مطرح است، نه با PSGN.\nج) «پنومونیه» — پنومونیه عامل پنومونی، مننژیت و اوتیت است و PSGN نمی‌دهد.\nد) «آگالاکتیه» — آگالاکتیه عامل سپسیس و مننژیت نوزادی است و در PSGN نقشی ندارد.",
-    "rationaleEn": "Acute non-suppurative glomerulonephritis follows infection with nephritogenic S. pyogenes (group A) after throat or skin infection, with immune-complex deposition and low C3. S. bovis is linked to colon cancer, pneumococcus causes pneumonia/meningitis and GBS causes neonatal disease."
-  },
-  {
-    "id": "m12-mb-26",
-    "source": "olumpaye",
-    "sectionId": "ch12-s1",
-    "stemFa": "کدام‌یک از استرپتوکوکوس های زیر جزء گروه ویریدانس نمی‌باشد؟ (دندانپزشکی شهریور۹۹ - کشوری)",
-    "stemEn": "Which of the following streptococci is NOT a member of the viridans group? (Dentistry, Shahrivar 99 - National)",
-    "options": [
-      {
-        "fa": "پنومونیه",
-        "en": "S. pneumoniae"
-      },
-      {
-        "fa": "سنگوئیس",
-        "en": "S. sanguinis"
-      },
-      {
-        "fa": "آگالاکتیه",
-        "en": "S. agalactiae"
-      },
-      {
-        "fa": "موتانس",
-        "en": "S. mutans"
-      }
-    ],
-    "correctIndex": 2,
-    "rationaleFa": "گزینه صحیح: ج — «آگالاکتیه»\nتحلیل علمی: گروه ویریدانس شامل استرپتوکوک‌های آلفا یا گاما همولیتیک فلور دهان است که گونه‌های مهم آن موتانس، سانگوییس، میتیس، سالیواریوس و گروه آنژینوزوس هستند. S. agalactiae گروه B لانسفیلد و بتاهمولیتیک است و به‌طور قطع جزو ویریدانس محسوب نمی‌شود. بنابراین پاسخ آگالاکتیه است.\nرد سایر گزینه‌ها:\nالف) «پنومونیه» — پنومونیه آلفاهمولیتیک است و در طبقه‌بندی‌های کلاسیک همراه گروه ویریدانس بررسی می‌شود، هرچند با اپتوچین از آن‌ها افتراق می‌یابد.\nب) «سنگوئیس» — سنگوئیس از اعضای معمول گروه ویریدانس و عامل اندوکاردیت تحت حاد است.\nد) «موتانس» — موتانس از گروه ویریدانس و آغازگر پوسیدگی دندان است.",
-    "rationaleEn": "S. agalactiae is a beta-hemolytic group B streptococcus and not a viridans streptococcus. S. pneumoniae is alpha-hemolytic and classically grouped with viridans (though optochin-differentiated), while S. sanguinis and S. mutans are true members."
-  },
-  {
-    "id": "m12-mb-27",
-    "source": "olumpaye",
-    "sectionId": "ch12-s5",
-    "stemFa": "باکتریمی با کدام‌یک از باکتری‌های زیر با سرطان کولون مرتبط است؟ (پزشکی شهریور۹۴ - قطب مشهد / پزشکی شهریور۹۳ - قطب شیراز)",
-    "stemEn": "Bacteremia with which of the following bacteria is associated with colon cancer? (Medicine, Shahrivar 94 - Mashhad region / Medicine, Shahrivar 93 - Shiraz region)",
-    "options": [
-      {
-        "fa": "آگالاکتیه",
-        "en": "S. agalactiae"
-      },
-      {
-        "fa": "بوویس",
-        "en": "S. bovis"
-      },
-      {
-        "fa": "آنژینوسوس",
-        "en": "S. anginosus"
-      },
-      {
-        "fa": "سوئیس",
-        "en": "S. suis"
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «بوویس»\nتحلیل علمی: باکتریمی یا اندوکاردیت ناشی از S. gallolyticus (سابقاً S. bovis، گروه D غیرانتروکوکی) ارتباط بسیار قوی با کارسینوم کولورکتال دارد و مثبت شدن کشت خون نشانهٔ احتمالی تومور مخفی روده بزرگ است؛ کولونوسکوپی کامل الزامی است. این باکتری بخشی از فلور طبیعی روده است و از ضایعات توموری وارد خون می‌شود. سایر گونه‌ها این ارتباط کلاسیک را ندارند.\nرد سایر گزینه‌ها:\nالف) «آگالاکتیه» — آگالاکتیه (GBS) عامل عفونت نوزادی است و با سرطان کولون مرتبط نیست.\nج) «آنژینوسوس» — آنژینوسوس عامل آبسه‌های چرکی عمقی است، نه نشانگر سرطان کولون.\nد) «سوئیس» — سوئیس از استرپتوکوک‌های گروه D/ویریدانس حیوانی است و ارتباط کلاسیک bovis با سرطان کولون را ندارد.",
-    "rationaleEn": "S. gallolyticus (formerly S. bovis) bacteremia or endocarditis is strongly associated with colorectal carcinoma and mandates colonoscopy. GBS, S. anginosus and S. suis lack this classic association."
-  },
-  {
-    "id": "m12-mb-28",
-    "source": "olumpaye",
-    "sectionId": "ch12-s5",
-    "stemFa": "کدام‌یک از گروه های استرپتوکوکی زیر، اصلی ترین گروه دخیل در شکل گیری پلاک دندانی محسوب می‌شود؟ (دندانپزشکی اسفند۹۷ - قطب شمال)",
-    "stemEn": "Which of the following streptococcal groups is considered the main group involved in dental plaque formation? (Dentistry, Esfand 97 - North region)",
-    "options": [
-      {
-        "fa": "بوویس",
-        "en": "S. bovis"
-      },
-      {
-        "fa": "موتانس",
-        "en": "S. mutans"
-      },
-      {
-        "fa": "سالیواریوس",
-        "en": "S. salivarius"
-      },
-      {
-        "fa": "آنژینوسوس",
-        "en": "S. anginosus"
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «موتانس»\nتحلیل علمی: گروه موتانس، به‌ویژه S. mutans، اصلی‌ترین گروه دخیل در تشکیل پلاک دندانی است؛ این باکتری از ساکارز دکستران و لوان چسبنده می‌سازد که به مینا می‌چسبند و بیوفیلم پلاک را پایه‌گذاری می‌کنند. سپس اسید تولیدشده pH را کاهش داده و پوسیدگی را پیش می‌برد. سایر گروه‌ها در پلاک حضور دارند اما آغازگر اصلی محسوب نمی‌شوند.\nرد سایر گزینه‌ها:\nالف) «بوویس» — بوویس فلور روده است و در پلاک دندانی نقشی ندارد.\nج) «سالیواریوس» — سالیواریوس فلور زبان و بزاق است ولی آغازگر اصلی پلاک و پوسیدگی نیست.\nد) «آنژینوسوس» — آنژینوسوس بیشتر با آبسه‌های عمقی مرتبط است تا شکل‌گیری پلاک.",
-    "rationaleEn": "The mutans group, especially S. mutans, is the principal agent of dental plaque formation through sucrose-derived dextran/levan and acid production. S. bovis is intestinal flora, S. salivarius is not the plaque initiator, and S. anginosus is linked to deep abscesses."
-  },
-  {
-    "id": "m12-mb-29",
-    "source": "olumpaye",
-    "sectionId": "ch12-s5",
-    "stemFa": "کدام گروه از استرپتوکوک ها واجد بیش ترین اهمیت در فساد دندانی می‌باشند؟ (دندانپزشکی شهریور۹۸ - قطب کرمان)",
-    "stemEn": "Which streptococcal group is most important in dental caries? (Dentistry, Shahrivar 98 - Kerman region)",
-    "options": [
-      {
-        "fa": "گروه سالیواریوس",
-        "en": "Salivarius group"
-      },
-      {
-        "fa": "گروه میتیس- سانگیوس",
-        "en": "Mitis-sanguinis group"
-      },
-      {
-        "fa": "گروه موتانس",
-        "en": "Mutans group"
-      },
-      {
-        "fa": "گروه آنژیونوزوس",
-        "en": "Anginosus group"
-      }
-    ],
-    "correctIndex": 2,
-    "rationaleFa": "گزینه صحیح: ج — «گروه موتانس»\nتحلیل علمی: گروه موتانس بیشترین اهمیت را در فساد دندانی (پوسیدگی) دارد؛ S. mutans با دکستران/لوان به مینا می‌چسبد، اسید تولید می‌کند و پوسیدگی را پیش می‌برد. مطالعات بزاق و پلاک نیز حضور غالب گروه موتانس را در ضایعات پوسیدگی نشان داده‌اند. سایر گروه‌ها در جایگاه‌های دیگر یا با بیماری‌های متفاوت اهمیت دارند.\nرد سایر گزینه‌ها:\nالف) «گروه سالیواریوس» — گروه سالیواریوس فلور غالب اوروفارنکس است اما پوسیدگی‌زایی پایینی دارد.\nب) «گروه میتیس- سانگیوس» — گروه میتیس-سانگیوس بیشتر با اندوکاردیت تحت حاد و باکتریمی مرتبط است.\nد) «گروه آنژیونوزوس» — گروه آنژینوزوس بیشتر در آبسه‌های چرکی عمقی و عفونت‌های چندمیکروبی اهمیت دارد.",
-    "rationaleEn": "The mutans group is the most important group in dental caries (S. mutans: dextran/levan adhesion plus acid). The salivarius group has low cariogenicity, the mitis-sanguinis group is linked to subacute endocarditis, and the anginosus group to deep abscesses."
-  },
-  {
-    "id": "m12-mb-30",
-    "source": "olumpaye",
-    "sectionId": "ch12-s1",
-    "stemFa": "کدام‌یک از استرپتوکوک های زیر در گروه ویریدانس قرار نمی‌گیرد؟ (دندانپزشکی شهریور۹۸ - قطب شی راز)",
-    "stemEn": "Which of the following streptococci is NOT in the viridans group? (Dentistry, Shahrivar 98 - Shiraz region)",
-    "options": [
-      {
-        "fa": "S-agatactiae",
-        "en": "S. agalactiae"
-      },
-      {
-        "fa": "S- salivarius",
-        "en": "S- salivarius"
-      },
-      {
-        "fa": "S- mitis",
-        "en": "S- mitis"
-      },
-      {
-        "fa": "S- mutans",
-        "en": "S- mutans"
-      }
-    ],
-    "correctIndex": 0,
-    "rationaleFa": "گزینه صحیح: الف — «S-agatactiae»\nتحلیل علمی: گروه ویریدانس شامل استرپتوکوک‌های فلور دهان با همولیز آلفا یا گاما است و گونه‌های شناخته‌شدهٔ آن سالیواریوس، میتیس و موتانس هستند. S. agalactiae (در گزینه با املای S-agatactiae آمده) گروه B لانسفیلد و بتاهمولیتیک است و جزو ویریدانس نیست. بنابراین پاسخ همان گونهٔ گروه B است.\nرد سایر گزینه‌ها:\nب) «S- salivarius» — سالیواریوس از اعضای معمول گروه ویریدانس است.\nج) «S- mitis» — میتیس از اعضای گروه ویریدانس و عامل اندوکاردیت تحت حاد است.\nد) «S- mutans» — موتانس از گروه ویریدانس و آغازگر پوسیدگی دندان است.",
-    "rationaleEn": "S. agalactiae is a beta-hemolytic Lancefield group B streptococcus and not a viridans streptococcus. S. salivarius, S. mitis and S. mutans are all viridans group members."
-  },
-  {
-    "id": "m12-mb-31",
-    "source": "olumpaye",
-    "sectionId": "ch12-s2",
-    "stemFa": "کدام باکتری زیر در اوروفارنکس انسان کلونیزه نمی‌شود؟ (علوم پایه دندانپزشکی خرداد ۱۴۰۰ - میان دوره کشوری)",
-    "stemEn": "Which of the following bacteria does not colonize the human oropharynx? (Basic Sciences, Dentistry, Khordad 1400 - National midterm)",
-    "options": [
-      {
-        "fa": "ایکنلا کورودنس",
-        "en": "Eikenella corrodens"
-      },
-      {
-        "fa": "اریزی پلوتریکس روزیوپاتیا",
-        "en": "Erysipelothrix rhusiopathiae"
-      },
-      {
-        "fa": "کینگلا استرپتوکوکوس",
-        "en": "Kingella species"
-      },
-      {
-        "fa": "کینگا میتیس",
-        "en": "Streptococcus mitis"
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «اریزی پلوتریکس روزیوپاتیا»\nتحلیل علمی: اریزیپلوتریکس روزیوپاتیا باسیل گرم‌مثبت حیوانی است که در انسان از طریق تماس شغلی با گوشت، ماهی یا حیوانات وارد پوست می‌شود و اریزیپلوئید ایجاد می‌کند؛ این باکتری کلونیزهٔ اوروفارنکس انسان نیست. ایکنلا کورودنس، کینگلا استرپتوکوکوس و کینگا میتیس از اجزای فلور طبیعی حفره دهان و حلق هستند و در عفونت‌های دهانی و بایت نقش دارند. بنابراین پاسخ اریزیپلوتریکس است.\nرد سایر گزینه‌ها:\nالف) «ایکنلا کورودنس» — ایکنلا کورودنس از فلور دهان (کوکوباسیل گرم‌منفی) است و در عفونت بایت و پریودنتال نقش دارد.\nج) «کینگلا استرپتوکوکوس» — کینگلا و استرپتوکوک‌ها از فلور طبیعی اوروفارنکس‌اند.\nد) «کینگا میتیس» — استرپتوکوکوس میتیس از فلور غالب دهان و حلق است.",
-    "rationaleEn": "Erysipelothrix rhusiopathiae is a zoonotic organism acquired by occupational contact with animals, meat or fish, causing erysipeloid; it does not colonize the human oropharynx. Eikenella, Kingella and S. mitis are normal oral flora."
-  },
-  {
-    "id": "m12-mb-32",
-    "source": "olumpaye",
-    "sectionId": "ch12-s6",
-    "stemFa": "تمامی ارگانیسم های زیر به‌عنوان عوامل شایع عفونت،های دستگاه ادراری هستند به‌جز: (پزشکی ریفرم شهریور۹۸ - قطب تبریز)",
-    "stemEn": "All of the following organisms are common causes of urinary tract infection EXCEPT: (Medicine refresher, Shahrivar 98 - Tabriz region)",
-    "options": [
-      {
-        "fa": "انتروکوکوس فکالیس",
-        "en": "Enterococcus faecalis"
-      },
-      {
-        "fa": "پرونئوس میراسلیس",
-        "en": "Proteus mirabilis"
-      },
-      {
-        "fa": "باکترئیدس فرازیلیس",
-        "en": "Bacteroides fragilis"
-      },
-      {
-        "fa": "استافیلوکوکوس ساپروفیتیکوس",
-        "en": "Staphylococcus saprophyticus"
-      }
-    ],
-    "correctIndex": 2,
-    "rationaleFa": "گزینه صحیح: ج — «باکترئیدس فرازیلیس»\nتحلیل علمی: انتروکوکوس فکالیس، پروتئوس میرابیلیس و استافیلوکوکوس ساپروفیتیکوس از عوامل شایع و شناخته‌شدهٔ عفونت‌های دستگاه ادراری هستند؛ پروتئوس با اوره‌آز و سنگ‌های استروویت و ساپروفیتیکوس با UTI زنان جوان مرتبط است. باکتروئیدس فرازیلیس بیهوازی فلور روده است که آبسه‌های داخل شکمی و عفونت‌های لگنی می‌دهد و به‌عنوان عامل شایع UTI مطرح نیست. بنابراین پاسخ باکتروئیدس است.\nرد سایر گزینه‌ها:\nالف) «انتروکوکوس فکالیس» — انتروکوکوس فکالیس از عوامل شایع UTI بیمارستانی به‌ویژه در بیماران سونددار است.\nب) «پرونئوس میراسلیس» — پروتئوس میرابیلیس با اوره‌آز و سنگ‌های کلیوی از عوامل مهم UTI است.\nد) «استافیلوکوکوس ساپروفیتیکوس» — استافیلوکوکوس ساپروفیتیکوس در زنان جوان از عوامل شایع UTI است.",
-    "rationaleEn": "Bacteroides fragilis is an anaerobic gut commensal causing intra-abdominal abscesses, not a common urinary tract pathogen. E. faecalis, P. mirabilis (urease, struvite stones) and S. saprophyticus (young women) are well-known UTI agents."
-  }
+ {
+  "correctIndex": 3,
+  "id": "m12-op-1",
+  "options": [
+   {
+    "en": "Capsular antigens",
+    "fa": "آنتی‌ژن‌های کپسولی"
+   },
+   {
+    "en": "M protein",
+    "fa": "پروتئین M"
+   },
+   {
+    "en": "Flagellar antigens",
+    "fa": "آنتی‌ژن‌های فلاژلی"
+   },
+   {
+    "en": "Cell wall carbohydrate (C-carbohydrate)",
+    "fa": "کربوهیدرات دیواره سلولی (C-carbohydrate)"
+   }
+  ],
+  "rationaleEn": "Lancefield grouping is based on the cell-wall C-carbohydrate (S. pyogenes group A, S. agalactiae group B, enterococci and S. gallolyticus group D). Capsular antigens, M protein and flagellar antigens are not used; streptococci are non-motile, and pneumococci and viridans streptococci lack Lancefield antigens.",
+  "rationaleFa": "گزینه صحیح: د — «کربوهیدرات دیواره سلولی (C-carbohydrate)»\nتحلیل علمی: گروه‌بندی سرولوژیک لانسفیلد بر پایهٔ تفاوت‌های آنتی‌ژنی کربوهیدرات C دیوارهٔ سلولی استرپتوکوک‌ها انجام می‌شود که روی لایهٔ پپتیدوگلیکان قرار دارد. بر این اساس استرپتوکوک‌ها به سروگروه‌های A تا H و K تا W تقسیم می‌شوند و در آزمایشگاه با آگلوتیناسیون لاتکس علیه آنتی‌سرم اختصاصی هر گروه شناسایی می‌گردند. S. pyogenes در گروه A، S. agalactiae در گروه B و انتروکوک‌ها و S. gallolyticus (S. bovis) در گروه D قرار می‌گیرند. پنوموکوک و استرپتوکوک‌های گروه ویریدانس فاقد آنتی‌ژن لانسفیلد هستند و شناسایی آن‌ها بر پایهٔ آزمون‌های بیوشیمیایی انجام می‌شود.\nرد سایر گزینه‌ها:\nالف) «آنتی‌ژن‌های کپسولی» — کپسول مبنای سروتایپینگ و طراحی واکسن است، مانند بیش از ۹۰ سروتیپ پنوموکوک یا کپسول اسید هیالورونیک S. pyogenes، و در گروه‌بندی لانسفیلد به کار نمی‌رود.\nب) «پروتئین M» — پروتئین M مهم‌ترین فاکتور ویرولانس S. pyogenes و مبنای تایپینگ M با بیش از ۱۵۰ سروتیپ است، اما در طبقه‌بندی لانسفیلد نقشی ندارد.\nج) «آنتی‌ژن‌های فلاژلی» — استرپتوکوک‌ها کوکسی‌های غیرمتحرک و فاقد فلاژل هستند، بنابراین آنتی‌ژن فلاژلی در آن‌ها مطرح نیست.",
+  "sectionId": "ch12-s1",
+  "source": "basic-science",
+  "stemEn": "Which component is used in the Lancefield classification of streptococci?",
+  "stemFa": "کدام‌یک از موارد زیر در تقسیم‌بندی لانسفیلد (Lancefield) استرپتوکوک‌ها مورد استفاده قرار می‌گیرد و کدام‌یک از گزینه‌ها نادرست است؟ (پزشکی اسفند ۹۴ – قطب تبریز؛ دندانپزشکی دی ۹۹ – میان‌دوره کشوری)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 3,
+  "id": "m12-op-2",
+  "options": [
+   {
+    "en": "E. coli",
+    "fa": "اشرشیا کلای"
+   },
+   {
+    "en": "Bacillus anthracis",
+    "fa": "باسیلوس آنتراسیس"
+   },
+   {
+    "en": "Mycoplasma pneumoniae",
+    "fa": "مایکوپلاسما پنومونیه"
+   },
+   {
+    "en": "Streptococcus pyogenes",
+    "fa": "استرپتوکوکوس پیوژنز (Streptococcus pyogenes)"
+   }
+  ],
+  "rationaleEn": "S. pyogenes is the only option with a hyaluronic acid capsule, which mimics human connective tissue, is non-antigenic and is strongly anti-phagocytic. E. coli has K polysaccharide antigens, B. anthracis a polypeptide capsule, and M. pneumoniae lacks a cell wall.",
+  "rationaleFa": "گزینه صحیح: د — «استرپتوکوکوس پیوژنز (Streptococcus pyogenes)»\nتحلیل علمی: کپسول S. pyogenes از اسید هیالورونیک ساخته شده است که ساختار آن دقیقاً مشابه اسید هیالورونیک بافت همبند انسان است. به همین دلیل کپسول غیرآنتی‌ژنیک است، باکتری را از دید سیستم ایمنی پنهان می‌کند و خواص ضدفاگوسیتی و مقاومت به پپتیدهای ضدمیکروبی ایجاد می‌کند. سویه‌های کپسول‌دار به‌طور مشخص بیماری‌زاترند و این کپسول یکی از عوامل مهم تهاجم آن‌ها محسوب می‌شود.\nرد سایر گزینه‌ها:\nالف) «اشرشیا کلای» — کپسول این باسیل گرم‌منفی از پلی‌ساکارید (آنتی‌ژن‌های K) است و نه اسید هیالورونیک.\nب) «باسیلوس آنتراسیس» — کپسول آن از جنس پلی‌پپتید (پلی-D-گلوتامیک اسید) است، نه پلی‌ساکارید هیالورونیکی.\nج) «مایکوپلاسما پنومونیه» — این باکتری فاقد دیوارهٔ پپتیدوگلیکانی است و کپسول اسید هیالورونیکی ندارد.",
+  "sectionId": "ch12-s2",
+  "source": "basic-science",
+  "stemEn": "Which bacterium possesses a hyaluronic acid capsule?",
+  "stemFa": "کپسول کدام‌یک از باکتری‌های زیر از جنس اسید هیالورونیک است؟ (دندانپزشکی شهریور ۹۵ – قطب شمال)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 3,
+  "id": "m12-op-3",
+  "options": [
+   {
+    "en": "Protein A",
+    "fa": "پروتئین A"
+   },
+   {
+    "en": "Streptokinase",
+    "fa": "استرپتوکیناز"
+   },
+   {
+    "en": "DNase",
+    "fa": "DNase"
+   },
+   {
+    "en": "M protein",
+    "fa": "پروتئین M (M protein)"
+   }
+  ],
+  "rationaleEn": "M protein is the major virulence factor of S. pyogenes: it binds factor H, blocks C3b deposition and phagocytosis, mediates adhesion and shows molecular mimicry with cardiac myosin in rheumatic fever. Protein A belongs to S. aureus, streptokinase is a fibrinolytic enzyme and DNase degrades DNA in pus.",
+  "rationaleFa": "گزینه صحیح: د — «پروتئین M (M protein)»\nتحلیل علمی: پروتئین M مهم‌ترین فاکتور ویرولانس S. pyogenes است و به‌صورت رشته‌های فیبریلی شبیه پیلی از دیوارهٔ سلولی بیرون می‌زند. این پروتئین با اتصال به فاکتور H کمپلمان، رسوب جزء C3b را مهار می‌کند و فاگوسیتوز توسط نوتروفیل و ماکروفاژ را کاهش می‌دهد. هم‌زمان در چسبیدن اولیه به اپی‌تلیوم مشارکت دارد و برخی تیپ‌های آن تشابه آنتی‌ژنی با میوزین قلب و گلیکوپروتئین‌های مفصلی دارند که در پاتوژنز تب روماتیسمی حاد نقش کلیدی ایفا می‌کند. ایمنی پس از عفونت اختصاصی همان تیپ M است.\nرد سایر گزینه‌ها:\nالف) «پروتئین A» — متعلق به Staphylococcus aureus است و با اتصال به بخش Fc آنتی‌بادی IgG، اثر آنتی‌بادی را خنثی می‌کند و در ایجاد تب روماتیسمی نقشی ندارد.\nب) «استرپتوکیناز» — آنزیمی است که پلاسمینوژن را به پلاسمین تبدیل و لخته فیبرین را حل می‌کند و کاربرد آن در درمان ترومبولیتیک است، نه در چسبیدن یا تشابه با قلب.\nج) «DNase» — دئوکسی‌ریبونوکلئاز است که DNA موجود در چرک و تله‌های نوتروفیلی را تجزیه می‌کند و در کاهش ویسکوزیتهٔ آبسه نقش دارد.",
+  "sectionId": "ch12-s2",
+  "source": "basic-science",
+  "stemEn": "Which S. pyogenes virulence factor mediates adherence, blocks phagocytosis (by degrading C3b), and causes rheumatic fever via molecular mimicry?",
+  "stemFa": "عامل اصلی بیماری‌زایی Streptococcus pyogenes که در چسبیدن، مقاومت در برابر فاگوسیتوز (با تجزیه C3b) و تشابه آنتی‌ژنی با قلب در تب روماتیسمی نقش دارد، کدام است؟ (پزشکی کلاسیک شهریور ۹۸ – قطب اصفهان؛ دندانپزشکی اسفند ۹۹ و شهریور ۹۳)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 2,
+  "id": "m12-op-4",
+  "options": [
+   {
+    "en": "Coagulase",
+    "fa": "کواگولاز"
+   },
+   {
+    "en": "Hemolysin",
+    "fa": "همولیزین"
+   },
+   {
+    "en": "Streptokinase",
+    "fa": "استرپتوکیناز (Streptokinase)"
+   },
+   {
+    "en": "Hyaluronidase",
+    "fa": "هیالورونیداز"
+   }
+  ],
+  "rationaleEn": "Streptokinase activates plasminogen to plasmin and lyses fibrin clots, so it is used therapeutically as a thrombolytic (MI, PE, DVT) and with streptodornase for wound debridement. Coagulase promotes clotting, hemolysin lyses cells and hyaluronidase promotes spread.",
+  "rationaleFa": "گزینه صحیح: ج — «استرپتوکیناز (Streptokinase)»\nتحلیل علمی: استرپتوکیناز آنزیمی از S. pyogenes است که پلاسمینوژن را فعال کرده و به پلاسمین تبدیل می‌کند؛ پلاسمین نیز لختهٔ فیبرینی را تجزیه می‌کند. همین مکانیسم مبنای کاربرد درمانی آن به‌عنوان داروی ترومبولیتیک در سکتهٔ قلبی، آمبولی ریه و ترومبوز وریدی عمقی است. در ترکیب با استرپتودورناز نیز برای دبریدمان آنزیمی زخم‌ها به کار می‌رود و بنابراین تنها عاملی است که در درمان کاربرد دارد.\nرد سایر گزینه‌ها:\nالف) «کواگولاز» — از فاکتورهای S. aureus است و فیبرینوژن را به فیبرین تبدیل و لخته ایجاد می‌کند؛ اثر آن معکوس فیبرینولیز است.\nب) «همولیزین» — گلبول‌های قرمز و لکوسیت‌ها را لیز می‌کند و نقشی در حل لخته ندارد.\nد) «هیالورونیداز» — اسید هیالورونیک بافت همبند را تجزیه و انتشار باکتری را تسهیل می‌کند و به آن فاکتور انتشار می‌گویند.",
+  "sectionId": "ch12-s2",
+  "source": "basic-science",
+  "stemEn": "Which virulence factor of Group A Streptococcus is used therapeutically (e.g., thrombolysis)?",
+  "stemFa": "کدام‌یک از فاکتورهای بیماری‌زایی استرپتوکوکوس گروه A در درمان (حل کردن لخته‌ها و دبریدمان زخم) کاربرد دارد؟ (پزشکی اسفند ۹۷ – قطب شمال)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 0,
+  "id": "m12-op-5",
+  "options": [
+   {
+    "en": "Streptococcus pyogenes",
+    "fa": "استرپتوکوکوس پیوژنز (Streptococcus pyogenes)"
+   },
+   {
+    "en": "Serratia marcescens",
+    "fa": "سراشیا مارسسنس"
+   },
+   {
+    "en": "Staphylococcus aureus",
+    "fa": "استافیلوکوکوس اورئوس"
+   },
+   {
+    "en": "Erysipelothrix rhusiopathiae",
+    "fa": "اریزیپلوتریکس روزیوپاتیه"
+   }
+  ],
+  "rationaleEn": "Erysipelas and scarlet fever (sandpaper rash, Pastia's lines, strawberry tongue) are both caused by S. pyogenes. Serratia, S. aureus and Erysipelothrix (erysipeloid) do not produce this classic combination.",
+  "rationaleFa": "گزینه صحیح: الف — «استرپتوکوکوس پیوژنز (Streptococcus pyogenes)»\nتحلیل علمی: بادسرخ عفونت حاد پوست و لنفاتیک‌های سطحی است که توسط GAS ایجاد می‌شود و به‌صورت پلاک قرمز برجسته با حاشیهٔ مشخص، دردناک و همراه با علائم سیستمیک تظاهر می‌کند. مخملک نیز بیماری توکسین‌واسطهٔ همین باکتری است که با اگزوتوکسین‌های اریتروژنیک (SpeA و SpeC) ایجاد شده و با راش کاغذسمباده‌ای، خطوط پاستیا، رنگ‌پریدگی اطراف دهان و زبان توت‌فرنگی مشخص می‌شود. زبان توت‌فرنگی ابتدا با پوشش سفید و سپس با ریزش آن و نمای قرمز دانه‌دار بر جای می‌ماند.\nرد سایر گزینه‌ها:\nب) «سراشیا مارسسنس» — باسیل گرم‌منفی محیطی است که گاه عفونت بیمارستانی تنفسی یا ادراری می‌دهد و بادسرخ یا مخملک ایجاد نمی‌کند.\nج) «استافیلوکوکوس اورئوس» — زردزخم تاولی و سندرم شوک سمی استافیلوکوکی می‌دهد، اما بادسرخ کلاسیک و مخملک از بیماری‌های استرپتوکوکی هستند.\nد) «اریزیپلوتریکس روزیوپاتیه» — عامل اریزیپلوئید است، یک بادسرخ شغلی در قصابان و ماهیگیران که اغلب روی دست ظاهر می‌شود و با مخملک و زبان توت‌فرنگی همراه نیست.",
+  "sectionId": "ch12-s2",
+  "source": "basic-science",
+  "stemEn": "Which organism causes erysipelas and scarlet fever (strawberry tongue)?",
+  "stemFa": "کدام باکتری عامل بیماری بادسرخ (Erysipelas) و زبان توت‌فرنگی در مخملک (Scarlet fever) است؟ (پزشکی شهریور ۹۴ و اسفند ۹۳ – قطب کرمان و اهواز؛ دندانپزشکی شهریور ۹۸)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 1,
+  "id": "m12-op-6",
+  "options": [
+   {
+    "en": "Presents with subcutaneous nodules, pancarditis, and migratory arthritis",
+    "fa": "بروز ندول‌های زیرجلدی، پانکاردیت و پلی‌آرتریت مهاجر از علائم آن است"
+   },
+   {
+    "en": "Follows both pharyngitis and skin infections",
+    "fa": "به دنبال فارنژیت و عفونت‌های جلدی ناشی از استرپتوکوک پیوژنز بروز می‌کند"
+   },
+   {
+    "en": "Supported by elevated ASO titer",
+    "fa": "تشخیص آن اغلب بر اساس یافته‌های بالینی و افزایش تیتر ASO صورت می‌گیرد"
+   },
+   {
+    "en": "Recurs without penicillin prophylaxis",
+    "fa": "عودهای مکرر در صورت عدم پروفیلاکسی آنتی‌بیوتیکی (پنی‌سیلین) امکان‌پذیر است"
+   }
+  ],
+  "rationaleEn": "Statement B is false: acute rheumatic fever follows pharyngitis only and never follows skin infection (pyoderma), which can cause PSGN instead. The other statements are true (Jones major criteria, ASO-supported diagnosis, and secondary penicillin prophylaxis every 4 weeks).",
+  "rationaleFa": "گزینه صحیح: ب — «به دنبال فارنژیت و عفونت‌های جلدی ناشی از استرپتوکوک پیوژنز بروز می‌کند»\nتحلیل علمی: این عبارت نادرست است؛ تب روماتیسمی حاد منحصراً یک تا چهار هفته پس از فارنژیت استرپتوکوکی رخ می‌دهد و هرگز متعاقب عفونت پوستی مانند زردزخم یا پیودرما ایجاد نمی‌شود. در مقابل، گلومرولونفریت پس از استرپتوکوک هم پس از حلق و هم پس از عفونت پوستی بروز می‌کند. سایر گزینه‌ها توصیف‌های درستی از این بیماری هستند و به همین دلیل پاسخ نیستند.\nرد سایر گزینه‌ها:\nالف) «بروز ندول‌های زیرجلدی، پانکاردیت و پلی‌آرتریت مهاجر از علائم آن است» — این عبارت درست است؛ ندول زیرجلدی، پانکاردیت و پلی‌آرتریت مهاجر از معیارهای ماژور جونز هستند.\nج) «تشخیص آن اغلب بر اساس یافته‌های بالینی و افزایش تیتر ASO صورت می‌گیرد» — این عبارت درست است؛ تشخیص بر پایهٔ معیارهای جونز همراه با شواهد عفونت اخیر مانند تیتر بالای ASO است.\nد) «عودهای مکرر در صورت عدم پروفیلاکسی آنتی‌بیوتیکی (پنی‌سیلین) امکان‌پذیر است» — این عبارت درست است؛ پروفیلاکسی ثانویه با پنی‌سیلین بنزاتین عضلانی هر چهار هفته از عود جلوگیری می‌کند.",
+  "sectionId": "ch12-s2",
+  "source": "basic-science",
+  "stemEn": "Which statement about acute rheumatic fever is FALSE?",
+  "stemFa": "در مورد تب روماتیسمی حاد (Acute Rheumatic Fever) کدام گزینه نادرست است؟ (پزشکی شهریور ۹۶ – قطب مشهد؛ پزشکی شهریور ۹۴ – قطب اصفهان)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 2,
+  "id": "m12-op-7",
+  "options": [
+   {
+    "en": "Pyoderma; necrotizing fasciitis",
+    "fa": "پیودرما — فاشئیت نکروزان"
+   },
+   {
+    "en": "Erysipelas; scarlet fever",
+    "fa": "بادسرخ — مخملک"
+   },
+   {
+    "en": "Strep pharyngitis; acute rheumatic fever",
+    "fa": "گلودرد چرکی (فارنژیت) — تب حاد روماتیسمی"
+   },
+   {
+    "en": "Vincent's angina; skin PSGN",
+    "fa": "آنژین ونسان — گلومرولونفریت پوستی"
+   }
+  ],
+  "rationaleEn": "ASO rises after streptococcal pharyngitis and supports the diagnosis of acute rheumatic fever. In skin infections ASO stays low (skin cholesterol inhibits streptolysin O), so anti-DNase B is used for post-pyoderma PSGN; necrotizing fasciitis and scarlet fever are clinical diagnoses.",
+  "rationaleFa": "گزینه صحیح: ج — «گلودرد چرکی (فارنژیت) — تب حاد روماتیسمی»\nتحلیل علمی: استرپتولیزین O آنتی‌ژنیک و حساس به اکسیژن است و آنتی‌بادی ضد آن (ASO) پس از عفونت حلق بالا می‌رود؛ تیتر بالای ۱۶۰ تا ۲۰۰ شاهد عفونت اخیر استرپتوکوکی در تشخیص تب حاد روماتیسمی است. بنابراین افزایش ASO به فارنژیت چرکی تعلق دارد و شاخص سرولوژیک اصلی تب روماتیسمی است. در عفونت‌های پوستی کلسترول پوست استرپتولیزین O را مهار می‌کند و ASO بالا نمی‌رود؛ در این موارد آنتی-DNase B و آنتی-هیالورونیداز به کار می‌رود.\nرد سایر گزینه‌ها:\nالف) «پیودرما — فاشئیت نکروزان» — پس از پیودرما ASO بالا نمی‌رود و فاشئیت نکروزان بر اساس یافته‌های بالینی و جراحی تشخیص داده می‌شود نه سرولوژی.\nب) «بادسرخ — مخملک» — بادسرخ عفونت پوستی است که ASO در آن شاخص نیست و مخملک بر اساس تظاهرات بالینی تشخیص داده می‌شود.\nد) «آنژین ونسان — گلومرولونفریت پوستی» — آنژین ونسان ناشی از فلور مخلوط دهان (فوزوباکتریوم و اسپیروکت) است و ASO در آن مطرح نیست؛ گلومرولونفریت پوستی با آنتی-DNase B پیگیری می‌شود.",
+  "sectionId": "ch12-s2",
+  "source": "basic-science",
+  "stemEn": "After which infection does the ASO titer rise, and which sequela does it help confirm?",
+  "stemFa": "به دنبال کدام عفونت استرپتوکوکی تیتر آنتی‌استرپتولیزین O (ASO) بالا می‌رود و برای اثبات عفونت اخیر در تشخیص کدام عارضه به کار می‌رود؟ (پزشکی اسفند ۹۳ – قطب مشهد؛ دندانپزشکی شهریور ۹۷ – قطب آزاد؛ پزشکی اردیبهشت ۹۷)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 3,
+  "id": "m12-op-8",
+  "options": [
+   {
+    "en": "Lacks edema and hypertension",
+    "fa": "فاقد ادم و افزایش فشار خون است"
+   },
+   {
+    "en": "Follows pharyngitis only",
+    "fa": "فقط از فارنژیت استرپتوکوکی حاصل می‌شود"
+   },
+   {
+    "en": "Same prognosis in young and elderly",
+    "fa": "پیش‌آگهی بیماری در افراد جوان و سالمندان یکسان است"
+   },
+   {
+    "en": "Caused by nephritogenic Group A S. pyogenes strains",
+    "fa": "توسط سویه‌های نفریتوژنیک استرپتوکوک گروه A (S. pyogenes) ایجاد می‌گردد"
+   }
+  ],
+  "rationaleEn": "PSGN is a type III immune-complex disease caused by nephritogenic group A streptococci (throat- and skin-associated M types) with complement consumption (low C3). It presents with edema, hematuria, proteinuria and hypertension; it can follow pharyngitis or pyoderma, and prognosis is good in children but worse in adults.",
+  "rationaleFa": "گزینه صحیح: د — «توسط سویه‌های نفریتوژنیک استرپتوکوک گروه A (S. pyogenes) ایجاد می‌گردد»\nتحلیل علمی: PSGN یک بیماری با واسطهٔ ایمنی از نوع ازدیاد حساسیت تیپ III است که با رسوب کمپلکس‌های ایمنی در گلومرول کلیه، مصرف کمپلمان و کاهش C3 سرم همراه می‌شود. سویه‌های نفریتوژنیک استرپتوکوک گروه A با تیپ‌های M خاص مرتبط‌اند: M1، M4، M12 و M25 با منشأ حلق و M2، M42، M49، M56، M57 و M60 با منشأ پوست. برخلاف تب روماتیسمی، این عارضه هم پس از فارنژیت (حدود ۱۰ روز بعد) و هم پس از عفونت پوستی (۳ تا ۶ هفته بعد) بروز می‌کند.\nرد سایر گزینه‌ها:\nالف) «فاقد ادم و افزایش فشار خون است» — نادرست است؛ سندرم نفریتیک با ادم (به‌ویژه دور چشم)، هماچوری کولایی، پروتئینوری و پرفشاری خون تظاهر می‌کند.\nب) «فقط از فارنژیت استرپتوکوکی حاصل می‌شود» — نادرست است؛ PSGN هم پس از فارنژیت و هم پس از عفونت پوستی ایجاد می‌شود، برخلاف تب روماتیسمی که فقط پس از فارنژیت است.\nج) «پیش‌آگهی بیماری در افراد جوان و سالمندان یکسان است» — نادرست است؛ پیش‌آگهی در کودکان و جوانان عالی است، اما در بزرگسالان و سالمندان بدتر بوده و خطر آسیب دائمی کلیه وجود دارد.",
+  "sectionId": "ch12-s2",
+  "source": "basic-science",
+  "stemEn": "Which is true regarding post-streptococcal glomerulonephritis (PSGN)?",
+  "stemFa": "در مورد گلومرولونفریت حاد استرپتوکوکی (PSGN) کدام گزینه صحیح است؟ (دندانپزشکی شهریور ۹۸ – قطب مشهد؛ آزمون اسفند ۹۹)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 1,
+  "id": "m12-op-9",
+  "options": [
+   {
+    "en": "M protein; bacitracin-S",
+    "fa": "پروتئین M — تست باسیتراسین حساس"
+   },
+   {
+    "en": "Sialic acid capsule; hippurate hydrolysis (+) and CAMP (+)",
+    "fa": "کپسول (اسید سیالیک) — هیدرولیز هیپورات سدیم و تست CAMP مثبت"
+   },
+   {
+    "en": "Pili; optochin-S",
+    "fa": "پیلی — تست اپتوچین حساس"
+   },
+   {
+    "en": "Protein A; bile esculin (+)",
+    "fa": "پروتئین A — تست بایل-اسکولین مثبت"
+   }
+  ],
+  "rationaleEn": "GBS virulence depends mainly on its sialic acid polysaccharide capsule; it is bacitracin-resistant, PYR-negative, CAMP-positive and hippurate-positive. The M protein/bacitracin-sensitive pattern is GAS, optochin sensitivity is pneumococcal, protein A belongs to S. aureus, and GBS is bile-esculin negative.",
+  "rationaleFa": "گزینه صحیح: ب — «کپسول (اسید سیالیک) — هیدرولیز هیپورات سدیم و تست CAMP مثبت»\nتحلیل علمی: مهم‌ترین فاکتور ویرولانس GBS کپسول پلی‌ساکاریدی غنی از اسید سیالیک است که فعال‌سازی مسیر جانشین کمپلمان و اپسونوفاگوسیتوز را مهار می‌کند. GBS در آزمایشگاه مقاوم به باسیتراسین، PYR منفی، CAMP مثبت (پدیدهٔ همولیز نوک‌پیکانی در تلاقی با بتا-لیزین S. aureus) و هیدرولیز هیپورات سدیم مثبت است. تعیین قطعی هویت با آگلوتیناسیون لاتکس کربوهیدرات C گروه B یا روش‌های مولکولی انجام می‌شود.\nرد سایر گزینه‌ها:\nالف) «پروتئین M — تست باسیتراسین حساس» — این الگو مشخصات S. pyogenes است که حساس به باسیتراسین، PYR مثبت و دارای پروتئین M است.\nج) «پیلی — تست اپتوچین حساس» — حساسیت به اپتوچین از ویژگی‌های S. pneumoniae است و با GBS ارتباطی ندارد.\nد) «پروتئین A — تست بایل-اسکولین مثبت» — پروتئین A از S. aureus است و بایل-اسکولین مثبت از ویژگی‌های انتروکوک و S. gallolyticus است؛ GBS بایل-اسکولین منفی است.",
+  "sectionId": "ch12-s3",
+  "source": "basic-science",
+  "stemEn": "What is the key virulence factor of Group B Streptococcus (S. agalactiae), and which diagnostic tests are positive?",
+  "stemFa": "مهم‌ترین عامل بیماری‌زایی در استرپتوکوک‌های گروه B (S. agalactiae) کدام است و کدام تست‌های آزمایشگاهی در آن مثبت‌اند؟ (دندانپزشکی شهریور ۹۵ – قطب کرمان؛ پزشکی اسفند ۹۳ – قطب آزاد)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 1,
+  "id": "m12-op-10",
+  "options": [
+   {
+    "en": "S. pneumoniae; weeks 15–17",
+    "fa": "استرپتوکوکوس پنومونیه — هفته ۱۵–۱۷"
+   },
+   {
+    "en": "S. agalactiae (GBS); weeks 35–37",
+    "fa": "استرپتوکوکوس آگالاکتیه (S. agalactiae) — هفته ۳۵ تا ۳۷ بارداری"
+   },
+   {
+    "en": "S. pyogenes; weeks 25–27",
+    "fa": "استرپتوکوکوس پیوژنز — هفته ۲۵–۲۷"
+   },
+   {
+    "en": "E. faecalis; weeks 30–34",
+    "fa": "انتروکوکوس فکالیس — هفته ۳۰–۳۴"
+   }
+  ],
+  "rationaleEn": "GBS is the leading cause of neonatal sepsis and meningitis, and CDC recommends universal screening of pregnant women at 35-37 weeks (vagina and anorectum) with intrapartum penicillin G or ampicillin for colonized mothers. Pneumococcus, GAS and enterococcus have no such screening program.",
+  "rationaleFa": "گزینه صحیح: ب — «استرپتوکوکوس آگالاکتیه (S. agalactiae) — هفته ۳۵ تا ۳۷ بارداری»\nتحلیل علمی: استرپتوکوک گروه B در کنار E. coli K1 و لیستریا مونوسیتوژنز شایع‌ترین عامل سپسیس و مننژیت نوزادی در ماه اول زندگی است. CDC غربالگری همگانی همه زنان باردار را در هفته‌های ۳۵ تا ۳۷ با سواب واژن و آنورکتوم توصیه می‌کند و برای مادران کلونیزه یا پرخطر پنی‌سیلین G یا آمپی‌سیلین وریدی حین زایمان تجویز می‌شود. انتقال در زایمان از واژن مادر یا با آسپیراسیون ترشحات آلوده رخ می‌دهد و همین برنامهٔ پیشگیری مرگ‌ومیر نوزادی را کاهش می‌دهد.\nرد سایر گزینه‌ها:\nالف) «استرپتوکوکوس پنومونیه — هفته ۱۵–۱۷» — پنوموکوک عامل مهم مننژیت کودکان و بزرگسالان است، اما غربالگری بارداری برای آن انجام نمی‌شود.\nج) «استرپتوکوکوس پیوژنز — هفته ۲۵–۲۷» — S. pyogenes عامل عفونت‌های چرکی و تهاجمی است و شایع‌ترین عامل سپسیس نوزادی نیست؛ برنامهٔ غربالگری روتین ندارد.\nد) «انتروکوکوس فکالیس — هفته ۳۰–۳۴» — انتروکوک عمدتاً عامل عفونت بیمارستانی و ادراری است و در برنامهٔ غربالگری GBS نوزادی جای ندارد.",
+  "sectionId": "ch12-s3",
+  "source": "basic-science",
+  "stemEn": "Which organism is the #1 cause of neonatal sepsis and meningitis, and when does the CDC recommend maternal screening?",
+  "stemFa": "شایع‌ترین عامل سپسیس و مننژیت نوزادی متعاقب زایمان طبیعی کدام باکتری است و CDC غربالگری زنان باردار را در چه هفته‌ای توصیه می‌کند؟ (پزشکی و دندانپزشکی شهریور ۹۸ و ۹۹ – کشوری؛ خرداد ۱۴۰۰)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 1,
+  "id": "m12-op-11",
+  "options": [
+   {
+    "en": "S. salivarius; acid production",
+    "fa": "S. salivarius — تولید اسید"
+   },
+   {
+    "en": "S. mutans; $H_2O_2$ production",
+    "fa": "S. mutans — تولید پراکسید هیدروژن ($H_2O_2$)"
+   },
+   {
+    "en": "S. pyogenes; dextran",
+    "fa": "S. pyogenes — تولید دکستران"
+   },
+   {
+    "en": "S. pneumoniae; adherence",
+    "fa": "S. pneumoniae — قدرت اتصال"
+   }
+  ],
+  "rationaleEn": "S. mutans initiates caries through sucrose-derived dextran/levan and acid production; H2O2 plays no role in caries. S. salivarius is oral flora, dextran production belongs to S. mutans (not S. pyogenes), and pneumococcus does not cause caries.",
+  "rationaleFa": "گزینه صحیح: ب — «S. mutans — تولید پراکسید هیدروژن ($H_2O_2$)»\nتحلیل علمی: S. mutans آغازگر و عامل اصلی پوسیدگی دندان است و از ساکارز، پلی‌ساکاریدهای خارج‌سلولی چسبندهٔ دکستران و لوان می‌سازد. این پلیمرها اتصال باکتری به مینا و تشکیل پلاک دندانی را ممکن می‌کنند و سپس تخمیر کربوهیدرات‌ها و تولید اسید لاکتیک، pH موضعی را کاهش داده و به دمینرالیزاسیون مینا می‌انجامند. تولید پراکسید هیدروژن ($H_2O_2$) هیچ نقشی در پوسیدگی دندان ندارد و بنابراین همان موردی است که در پوسیدگی‌زایی این باکتری نقشی ایفا نمی‌کند.\nرد سایر گزینه‌ها:\nالف) «S. salivarius — تولید اسید» — سالیواریوس فلور زبان و اوروفارنکس است و تولید اسید آن نقش آغازگر در پوسیدگی ندارد.\nج) «S. pyogenes — تولید دکستران» — تولید دکستران از ویژگی‌های S. mutans است؛ S. pyogenes عامل فارنژیت، بادسرخ و مخملک است نه پوسیدگی.\nد) «S. pneumoniae — قدرت اتصال» — پنوموکوک عامل پنومونی، سینوزیت و مننژیت است و در پوسیدگی دندان نقشی ندارد.",
+  "sectionId": "ch12-s5",
+  "source": "basic-science",
+  "stemEn": "Which streptococcus initiates dental caries, and which factor is NOT involved in its cariogenicity?",
+  "stemFa": "کدام استرپتوکوک آغازگر اصلی فرآیند پوسیدگی دندان است و کدام مورد در پوسیدگی‌زایی آن نقشی ندارد؟ (دندانپزشکی شهریور ۹۴ و اسفند ۹۵ – قطب شمال، همدان و شیراز)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 1,
+  "id": "m12-op-12",
+  "options": [
+   {
+    "en": "S. pyogenes",
+    "fa": "استرپتوکوکوس پیوژنز"
+   },
+   {
+    "en": "Viridans streptococci (S. mitis, S. sanguis, S. salivarius)",
+    "fa": "استرپتوکوک‌های گروه ویریدانس (S. mitis, S. sanguis, S. salivarius)"
+   },
+   {
+    "en": "S. agalactiae",
+    "fa": "استرپتوکوکوس آگالاکتیه"
+   },
+   {
+    "en": "S. pneumoniae",
+    "fa": "استرپتوکوکوس پنومونیه"
+   }
+  ],
+  "rationaleEn": "Correct answer: B — \"Viridans streptococci (S. mitis, S. sanguis, S. salivarius)\"\nExplanation: Viridans streptococci (S. mitis, S. sanguinis, S. salivarius) are normal oral flora that cause transient bacteremia after dental extraction and are the leading cause of subacute bacterial endocarditis. GAS, GBS and pneumococcus cause other acute infections and are not the classic SBE agents.\nWhy the other options are wrong:\nA) \"S. pyogenes\" — Causes acute purulent skin and throat infections; SBE is not typical.\nC) \"S. agalactiae\" — Causes neonatal sepsis and meningitis and does not give subacute endocarditis.\nD) \"S. pneumoniae\" — Causes acute meningitis, pneumonia and otitis and is not the main SBE agent.",
+  "rationaleFa": "گزینه صحیح: ب — «استرپتوکوک‌های گروه ویریدانس (S. mitis, S. sanguis, S. salivarius)»\nتحلیل علمی: استرپتوکوک‌های گروه ویریدانس فلور طبیعی دهان و اوروفارنکس‌اند و پس از کشیدن دندان یا جراحی لثه در حداقل ۳۰ درصد افراد باکتریمی گذرا ایجاد می‌کنند. S. sanguinis و S. mitis مهم‌ترین عوامل اندوکاردیت باکتریایی تحت حاد (SBE) هستند و با کمک دکستران به اندوتلیوم آسیب‌دیدهٔ دریچه می‌چسبند و وجتاسیون فیبرین-پلاکتی می‌سازند. درمان معمولاً ترکیب سینرژیک بتالاکتام (پنی‌سیلین یا سفتریاکسون) با آمینوگلیکوزید است.\nرد سایر گزینه‌ها:\nالف) «استرپتوکوکوس پیوژنز» — عفونت‌های چرکی حاد پوست و حلق می‌دهد و SBE معمول نیست.\nج) «استرپتوکوکوس آگالاکتیه» — عامل سپسیس و مننژیت نوزادی است و اندوکاردیت تحت حاد نمی‌دهد.\nد) «استرپتوکوکوس پنومونیه» — مننژیت، پنومونی و اوتیت حاد می‌دهد و عامل اصلی SBE نیست.",
+  "sectionId": "ch12-s5",
+  "source": "basic-science",
+  "stemEn": "Which group enters the bloodstream during dental extraction to cause subacute bacterial endocarditis?",
+  "stemFa": "کدام گروه استرپتوکوکی در هنگام کشیدن دندان یا جراحی لثه وارد خون شده و عامل اصلی اندوکاردیت باکتریایی تحت حاد (و گاهی آبسه مغزی) است؟ (دندانپزشکی اسفند ۹۶ و شهریور ۹۷ – تهران، تبریز، مشهد، آزاد)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 0,
+  "id": "m12-op-13",
+  "options": [
+   {
+    "en": "Maltose fermentation",
+    "fa": "تست تخمیر مالتوز (Maltose fermentation)"
+   },
+   {
+    "en": "Optochin sensitivity",
+    "fa": "حساسیت نسبت به اپتوچین (Optochin)"
+   },
+   {
+    "en": "Quellung reaction / bile solubility",
+    "fa": "تست تورم کپسولی (Quellung) و حلالیت در صفرا"
+   },
+   {
+    "en": "Mouse inoculation",
+    "fa": "تزریق به موش سفید"
+   }
+  ],
+  "rationaleEn": "Optochin sensitivity, bile solubility, Quellung reaction, inulin fermentation and mouse virulence all distinguish pneumococcus from viridans streptococci. Maltose fermentation has no discriminatory value.",
+  "rationaleFa": "گزینه صحیح: الف — «تست تخمیر مالتوز (Maltose fermentation)»\nتحلیل علمی: افتراق پنوموکوک از استرپتوکوک‌های آلفاهمولیتیک ویریدانس با مجموعه‌ای از آزمون‌ها انجام می‌شود: حساسیت به اپتوچین (پنوموکوک حساس با هالهٔ حداقل ۱۴ میلی‌متر)، حلالیت در املاح صفراوی، واکنش تورم کپسولی کوئلونگ، تخمیر اینولین و بیماری‌زایی در موش سفید. تخمیر مالتوز هیچ کاربرد افتراقی در شناسایی پنوموکوک ندارد و بنابراین آزمونی است که استفاده نمی‌شود.\nرد سایر گزینه‌ها:\nب) «حساسیت نسبت به اپتوچین (Optochin)» — رایج‌ترین و اصلی‌ترین تست افتراقی است؛ پنوموکوک حساس و ویریدانس مقاوم است.\nج) «تست تورم کپسولی (Quellung) و حلالیت در صفرا» — هر دو برای پنوموکوک مثبت‌اند (کپسول با آنتی‌سرم متورم می‌شود و اتولیزین در صفرا کلنی را حل می‌کند) و برای ویریدانس منفی هستند.\nد) «تزریق به موش سفید» — تزریق داخل صفاقی به موش سفید در پنوموکوک کپسول‌دار موجب مرگ سریع می‌شود، در حالی که ویریدانس غیربیماری‌زا است.",
+  "sectionId": "ch12-s4",
+  "source": "basic-science",
+  "stemEn": "All of the following differentiate S. pneumoniae from viridans streptococci, EXCEPT:",
+  "stemFa": "برای تمایز استرپتوکوک‌های آلفاهمولیتیک (ویریدانس) از Streptococcus pneumoniae از تمام آزمایش‌های زیر استفاده می‌شود، به‌جز: (دندانپزشکی شهریور ۹۵ – قطب کرمان؛ شهریور ۹۴ – قطب تهران)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 0,
+  "id": "m12-op-14",
+  "options": [
+   {
+    "en": "Streptococcus pneumoniae",
+    "fa": "استرپتوکوکوس پنومونیه (Streptococcus pneumoniae)"
+   },
+   {
+    "en": "Corynebacterium diphtheriae",
+    "fa": "کورینه‌باکتریوم دیفتریه"
+   },
+   {
+    "en": "Vibrio cholerae",
+    "fa": "ویبریو کلرا"
+   },
+   {
+    "en": "Helicobacter pylori",
+    "fa": "هلیکوباکتر پیلوری"
+   }
+  ],
+  "rationaleEn": "Asplenia (anatomic after splenectomy or functional in sickle cell disease) impairs clearance of encapsulated bacteria and predisposes to overwhelming pneumococcal sepsis (OPSI), so pneumococcal vaccination and prophylaxis are essential. Diphtheria, cholera and H. pylori are unrelated.",
+  "rationaleFa": "گزینه صحیح: الف — «استرپتوکوکوس پنومونیه (Streptococcus pneumoniae)»\nتحلیل علمی: در اسپلنکتومی (آسپلنی آناتومیک) و کم‌خونی داسی‌شکل (آسپلنی عملکردی) طحال نمی‌تواند باکتری‌های کپسول‌دار را از خون پاکسازی کند و بیمار به‌شدت مستعد سپسیس برق‌آسا (OPSI) با پنوموکوک است. کپسول پلی‌ساکاریدی مهم‌ترین فاکتور ویرولانس پنوموکوک است و فاگوسیتوز آن به اپسونین‌های وابسته به طحال نیاز دارد. به همین دلیل واکسیناسیون پنوموکوک و پروفیلاکسی آنتی‌بیوتیکی در این بیماران ضروری است.\nرد سایر گزینه‌ها:\nب) «کورینه‌باکتریوم دیفتریه» — بیماری‌زایی آن با توکسین دیفتری و ایجاد شبه‌غشا در حلق است و اسپلنکتومی آن را مستعد نمی‌کند.\nج) «ویبریو کلرا» — عامل اسهال ترشحی وباست و ارتباطی با آسپلنی ندارد.\nد) «هلیکوباکتر پیلوری» — عامل گاستریت مزمن، زخم پپتیک و سرطان معده است، نه سپسیس پس از اسپلنکتومی.",
+  "sectionId": "ch12-s4",
+  "source": "basic-science",
+  "stemEn": "Asplenia (splenectomy) and sickle cell anemia strongly predispose patients to severe infection with which organism?",
+  "stemFa": "فقدان طحال (اسپلنکتومی) و کم‌خونی داسی‌شکل (Sickle cell anemia) فرد را شدیداً مستعد عفونت کشنده با کدام باکتری می‌کند؟ (دندانپزشکی شهریور ۹۷ – قطب همدان؛ پزشکی اسفند ۹۵ – قطب شیراز)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 2,
+  "id": "m12-op-15",
+  "options": [
+   {
+    "en": "PPSV23 is highly immunogenic under age 2",
+    "fa": "واکسن پلی‌ساکاریدی PPSV23 در کودکان زیر ۲ سال ایمنی‌زایی عالی دارد"
+   },
+   {
+    "en": "Refrigerate CSF for 24h before culture",
+    "fa": "نمونه CSF باید قبل از کشت ۲۴ ساعت در یخچال نگهداری شود"
+   },
+   {
+    "en": "PCV13 is effective in children <2 years and reduces carriage; CSF must NEVER be refrigerated",
+    "fa": "واکسن کونژوگه (PCV13) در کودکان زیر ۲ سال ایمنی پایدار ایجاد کرده و ناقلین را کاهش می‌دهد؛ نمونه CSF هرگز نباید در یخچال گذاشته شود"
+   },
+   {
+    "en": "PCV is a single dose at age 2",
+    "fa": "واکسن PCV تنها یک دوز در ۲ سالگی تزریق می‌شود"
+   }
+  ],
+  "rationaleEn": "PCV conjugates capsular polysaccharide to CRM197, giving a T-dependent response that is effective under 2 years, reduces nasopharyngeal carriage and provides herd immunity; CSF must never be refrigerated because pneumococcus autolyses. PPSV23 is T-independent and poorly immunogenic under 2 years, and PCV is a multi-dose infant schedule.",
+  "rationaleFa": "گزینه صحیح: ج — «واکسن کونژوگه (PCV13) در کودکان زیر ۲ سال ایمنی پایدار ایجاد کرده و ناقلین را کاهش می‌دهد؛ نمونه CSF هرگز نباید در یخچال گذاشته شود»\nتحلیل علمی: واکسن کونژوگه پنوموکوک پلی‌ساکارید کپسولی را به پروتئین حامل CRM197 متصل می‌کند و پاسخ وابسته به لنفوسیت T با IgG و حافظهٔ ایمنی طولانی ایجاد می‌کند؛ به همین دلیل در کودکان زیر ۲ سال مؤثر است و با کاهش کلونیزاسیون نازوفارنکس ایمنی جمعی می‌سازد. هم‌زمان پنوموکوک حساس به سرما و مستعد اتولیز سریع است، لذا نمونهٔ CSF هرگز نباید در یخچال نگهداری شود و باید فوراً اسمیر و کشت گردد. برنامهٔ PCV در شیرخواران سه نوبت (۶ هفتگی، ۱۴ هفتگی و ۹ ماهگی) است.\nرد سایر گزینه‌ها:\nالف) «واکسن پلی‌ساکاریدی PPSV23 در کودکان زیر ۲ سال ایمنی‌زایی عالی دارد» — نادرست است؛ PPSV23 پاسخ مستقل از لنفوسیت T دارد و در کودکان زیر ۲ سال ایمنی‌زایی ضعیف یا فاقد اثر است.\nب) «نمونه CSF باید قبل از کشت ۲۴ ساعت در یخچال نگهداری شود» — نادرست است؛ نگهداری CSF در یخچال موجب اتولیز پنوموکوک و از دست رفتن کشت می‌شود.\nد) «واکسن PCV تنها یک دوز در ۲ سالگی تزریق می‌شود» — نادرست است؛ PCV در شیرخواران سه نوبت به همراه دوز یادآور تجویز می‌شود، نه تنها یک دوز در ۲ سالگی.",
+  "sectionId": "ch12-s4",
+  "source": "basic-science",
+  "stemEn": "Which is true about pneumococcal vaccines and CSF handling?",
+  "stemFa": "در مورد واکسیناسیون پنوموکوک و نگهداری نمونه CSF مشکوک به مننژیت پنوموکوکی، کدام گزینه صحیح است؟ (آزمون – واکسن پنوموکوک و نمونه CSF)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 1,
+  "id": "m12-op-16",
+  "options": [
+   {
+    "en": "S. pneumoniae",
+    "fa": "استرپتوکوکوس پنومونیه"
+   },
+   {
+    "en": "Enterococcus faecalis",
+    "fa": "انتروکوکوس فکالیس (Enterococcus faecalis)"
+   },
+   {
+    "en": "S. bovis",
+    "fa": "استرپتوکوکوس بوویس"
+   },
+   {
+    "en": "S. aureus",
+    "fa": "استافیلوکوکوس اورئوس"
+   }
+  ],
+  "rationaleEn": "E. faecalis is a catalase-negative, bile-esculin-, PYR- and 6.5% NaCl-positive organism, a leading cause of nosocomial ICU urinary tract infection with frequent ampicillin/vancomycin resistance. Pneumococcus is optochin-sensitive, S. bovis fails 6.5% NaCl and is PYR-negative, and S. aureus is catalase-positive.",
+  "rationaleFa": "گزینه صحیح: ب — «انتروکوکوس فکالیس (Enterococcus faecalis)»\nتحلیل علمی: انتروکوکوس فکالیس کوکسی گرم‌مثبت کاتالاز منفی است که در ۶.۵ درصد NaCl و ۴۰ درصد املاح صفراوی رشد می‌کند، بایل-اسکولین و PYR مثبت است و در محدودهٔ دمایی ۱۰ تا ۴۵ درجه رشد می‌کند. این باکتری یکی از شایع‌ترین عوامل عفونت ادراری بیمارستانی به‌ویژه در بخش ICU و بیماران سونددار است و اغلب نسبت به آمپی‌سیلین و ونکومایسین مقاومت نشان می‌دهد. E. faecalis حدود ۹۰ درصد عفونت‌های انتروکوکی را ایجاد می‌کند و E. faecium مقاوم‌تر است.\nرد سایر گزینه‌ها:\nالف) «استرپتوکوکوس پنومونیه» — پنوموکوک حساس به اپتوچین، محلول در صفرا و دارای همولیز آلفاست و در ۶.۵ درصد NaCl رشد نمی‌کند.\nج) «استرپتوکوکوس بوویس» — S. bovis (گالولیتیکوس) بایل-اسکولین مثبت است، اما در ۶.۵ درصد NaCl رشد نمی‌کند و PYR منفی است.\nد) «استافیلوکوکوس اورئوس» — استافیلوکوکوس اورئوس کاتالاز و کواگولاز مثبت است، نه کاتالاز منفی.",
+  "sectionId": "ch12-s6",
+  "source": "basic-science",
+  "stemEn": "Which Gram-positive, catalase-negative, bile-esculin (+), 6.5% NaCl (+) coccus is a leading cause of ICU nosocomial UTI and often resistant to penicillin and vancomycin?",
+  "stemFa": "کدام کوکسی گرم‌مثبت، کاتالاز منفی، بایل-اسکولین مثبت و قادر به رشد در ۶.۵٪ NaCl، یکی از شایع‌ترین عوامل عفونت ادراری بیمارستانی در بخش ICU بوده و اغلب به پنی‌سیلین و ونکومایسین مقاوم است؟ (پزشکی و دندانپزشکی اسفند ۹۷ و شهریور ۹۷ – مشهد و زنجان)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 3,
+  "id": "m12-op-17",
+  "options": [
+   {
+    "en": "Penicillin/Ampicillin",
+    "fa": "پنی‌سیلین یا آمپی‌سیلین"
+   },
+   {
+    "en": "Cefazolin",
+    "fa": "سفازولین"
+   },
+   {
+    "en": "Gentamicin monotherapy",
+    "fa": "جنتامایسین تک‌درمانی"
+   },
+   {
+    "en": "Daptomycin, Linezolid, or Streptogramins (Quinupristin-Dalfopristin)",
+    "fa": "داپتومایسین، لینزولید یا استرپتوگرامین (کوئینوپریستین–دالفوپریستین)"
+   }
+  ],
+  "rationaleEn": "VRE treatment relies on linezolid, daptomycin or streptogramins, since vanA/vanB alter the D-Ala–D-Ala target to D-Ala–D-Lac. Penicillin/ampicillin are ineffective in VRE, enterococci are intrinsically resistant to all cephalosporins, and gentamicin is intrinsically inactive as monotherapy.",
+  "rationaleFa": "گزینه صحیح: د — «داپتومایسین، لینزولید یا استرپتوگرامین (کوئینوپریستین–دالفوپریستین)»\nتحلیل علمی: در VRE ژن‌های vanA یا vanB پیش‌ساز دی‌پپتید انتهایی دیواره را از D-Ala–D-Ala به D-Ala–D-Lac تغییر می‌دهند که تمایل اتصال ونکومایسین را حدود هزار برابر کاهش می‌دهد. بنابراین گزینه‌های درمانی باید از لینزولید (مهار سنتز پروتئین)، داپتومایسین (لیپوپپتید باکتریوسیدال مناسب باکتریمی و اندوکاردیت) و استرپتوگرامین/کوئینوپریستین-دالفوپریستین (مؤثر بر E. faecium) انتخاب شوند. این سه دارو مؤثرترین گزینه‌ها در درمان عفونت VRE هستند.\nرد سایر گزینه‌ها:\nالف) «پنی‌سیلین یا آمپی‌سیلین» — پنی‌سیلین و آمپی‌سیلین در VRE بی‌اثرند؛ در انتروکوک حساس همراه جنتامایسین سینرژی دارند.\nب) «سفازولین» — انتروکوک‌ها به تمام سفالوسپورین‌ها مقاومت ذاتی دارند و سفازولین هرگز برای آن‌ها استفاده نمی‌شود.\nج) «جنتامایسین تک‌درمانی» — جنتامایسین به‌تنهایی وارد سلول نمی‌شود (مقاومت ذاتی) و فقط در ترکیب با داروی مؤثر بر دیواره اثر سینرژیک دارد؛ در VRE نیز اثری ندارد.",
+  "sectionId": "ch12-s6",
+  "source": "basic-science",
+  "stemEn": "Which antibiotic is effective against vancomycin-resistant Enterococcus (VRE)?",
+  "stemFa": "کدام‌یک از آنتی‌بیوتیک‌های زیر در درمان عفونت ناشی از انتروکوک مقاوم به ونکومایسین (VRE) کاربرد و بیشترین تأثیر را دارد؟ (دندانپزشکی اسفند ۹۵ و اسفند ۹۷ – همدان و شمال)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 2,
+  "id": "m12-op-18",
+  "options": [
+   {
+    "en": "Penicillins",
+    "fa": "پنی‌سیلین‌ها"
+   },
+   {
+    "en": "Macrolides",
+    "fa": "ماکرولیدها"
+   },
+   {
+    "en": "Aminoglycosides",
+    "fa": "آمینوگلیکوزیدها (Aminoglycosides)"
+   },
+   {
+    "en": "Glycopeptides",
+    "fa": "گلیکوپپتیدها"
+   }
+  ],
+  "rationaleEn": "Streptococci are intrinsically resistant to aminoglycosides because they lack an oxygen-dependent electron transport chain for drug uptake; synergy with a cell-wall agent is exploited in endocarditis. Penicillins (GAS is universally susceptible), macrolides (acquired resistance only) and glycopeptides are not intrinsically resisted.",
+  "rationaleFa": "گزینه صحیح: ج — «آمینوگلیکوزیدها (Aminoglycosides)»\nتحلیل علمی: استرپتوکوک‌ها (و انتروکوک‌ها) به‌دلیل نداشتن زنجیرهٔ انتقال الکترون وابسته به اکسیژن برای ورود فعال دارو، به‌طور ذاتی نسبت به آمینوگلیکوزیدها مانند جنتامایسین و استرپتومایسین در تک‌درمانی مقاوم هستند. در اندوکاردیت، ترکیب یک داروی مهارکنندهٔ دیوارهٔ سلولی با آمینوگلیکوزید سد دیواره را می‌شکند و اثر باکتریوسیدال سینرژیک ایجاد می‌کند. بنابراین تنها گروهی که مقاومت ذاتی در آن مطرح است آمینوگلیکوزیدها هستند.\nرد سایر گزینه‌ها:\nالف) «پنی‌سیلین‌ها» — پنی‌سیلین‌ها داروی اصلی و انتخابی استرپتوکوک گروه A هستند؛ S. pyogenes صد درصد حساس است.\nب) «ماکرولیدها» — ماکرولیدها در برخی سویه‌ها با مقاومت اکتسابی (ژن‌های erm) بی‌اثر می‌شوند، اما مقاومت ذاتی نیست.\nد) «گلیکوپپتیدها» — گلیکوپپتیدها (ونکومایسین) در استرپتوکوک‌ها مؤثرند و مقاومت ذاتی به آن‌ها وجود ندارد.",
+  "sectionId": "ch12-s1",
+  "source": "basic-science",
+  "stemEn": "Streptococci have intrinsic resistance to which antibiotic class?",
+  "stemFa": "استرپتوکوک‌ها نسبت به کدام دسته از آنتی‌بیوتیک‌های زیر مقاومت ذاتی دارند؟ (پزشکی و دندانپزشکی شهریور ۹۸ – قطب تهران)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 0,
+  "id": "m12-op-19",
+  "options": [
+   {
+    "en": "Rheumatic fever is a suppurative streptococcal infection",
+    "fa": "تب روماتیسمی جزء عفونت‌های چرکی استرپتوکوکی است"
+   },
+   {
+    "en": "Strawberry tongue and Pastia's lines occur in scarlet fever",
+    "fa": "زبان توت‌فرنگی و خطوط پاسیا (Pastia's lines) در تب مخملکی دیده می‌شوند"
+   },
+   {
+    "en": "Causes necrotizing fasciitis and puerperal fever",
+    "fa": "عامل فاشئیت نکروزان و تب بعد از زایمان است"
+   },
+   {
+    "en": "Can cause glomerulonephritis and STSS",
+    "fa": "گلومرولونفریت و سندرم شوک سمی را می‌تواند ایجاد کند"
+   }
+  ],
+  "rationaleEn": "Statement A is wrong: rheumatic fever is a late non-suppurative, immune-mediated sequela, not a suppurative streptococcal infection (those include pharyngitis, impetigo, erysipelas, cellulitis and necrotizing fasciitis). The other options correctly describe GAS manifestations.",
+  "rationaleFa": "گزینه صحیح: الف — «تب روماتیسمی جزء عفونت‌های چرکی استرپتوکوکی است»\nتحلیل علمی: این عبارت نادرست است؛ تب روماتیسمی یک عارضهٔ دیررس و غیرچرکی (non-suppurative) با واسطهٔ ایمنی است که پس از پاک شدن باکتری و در اثر واکنش ایمونولوژیک میزبان بروز می‌کند. عفونت‌های چرکی استرپتوکوکی شامل فارنژیت، زردزخم، بادسرخ، سلولیت و فاشئیت نکروزان هستند، نه تب روماتیسمی. سایر گزینه‌ها تظاهرات درست S. pyogenes را توصیف می‌کنند.\nرد سایر گزینه‌ها:\nب) «زبان توت‌فرنگی و خطوط پاسیا (Pastia's lines) در تب مخملکی دیده می‌شوند» — درست است؛ زبان توت‌فرنگی و خطوط پاستیا از علائم مخملک‌اند.\nج) «عامل فاشئیت نکروزان و تب بعد از زایمان است» — درست است؛ این باکتری عامل فاشئیت نکروزان و تب پس از زایمان است.\nد) «گلومرولونفریت و سندرم شوک سمی را می‌تواند ایجاد کند» — درست است؛ گلومرولونفریت (PSGN) و سندرم شوک سمی (STSS) از عوارض مهم آن هستند.",
+  "sectionId": "ch12-s2",
+  "source": "basic-science",
+  "stemEn": "Which statement regarding Streptococcus pyogenes is FALSE?",
+  "stemFa": "در ارتباط با Streptococcus pyogenes و بیماری‌های آن، کدام گزینه نادرست است؟ (پزشکی ریفرم و کلاسیک شهریور ۹۸ – قطب تبریز)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 0,
+  "id": "m12-op-20",
+  "options": [
+   {
+    "en": "Arthritis",
+    "fa": "آرتریت (Arthritis)"
+   },
+   {
+    "en": "Pneumonia",
+    "fa": "پنومونی"
+   },
+   {
+    "en": "Bacteremia",
+    "fa": "باکتریمی"
+   },
+   {
+    "en": "Meningitis",
+    "fa": "مننژیت"
+   }
+  ],
+  "rationaleEn": "Early-onset GBS disease (first week of life) presents with bacteremia, pneumonia and meningitis; septic arthritis and osteomyelitis are typical of late-onset disease. Therefore arthritis is the feature not associated with early-onset disease.",
+  "rationaleFa": "گزینه صحیح: الف — «آرتریت (Arthritis)»\nتحلیل علمی: بیماری زودرس نوزادی GBS در هفتهٔ اول و به‌ویژه سه روز اول پس از تولد بروز می‌کند و با باکتریمی، پنومونی و مننژیت همراه است. آرتریت سپتیک و استئومیلیت مشخصهٔ فرم دیررس (۷ روز تا ۳ ماهگی) هستند، نه فرم زودرس. بنابراین تنها موردی که با فرم زودرس همراه نمی‌شود آرتریت است.\nرد سایر گزینه‌ها:\nب) «پنومونی» — پنومونی از تظاهرات اصلی فرم زودرس است و با سندرم دیسترس تنفسی ظاهر می‌شود.\nج) «باکتریمی» — باکتریمی و سپسیس از ویژگی‌های کلیدی فرم زودرس‌اند.\nد) «مننژیت» — مننژیت در فرم زودرس دیده می‌شود و در فرم دیررس با سروتیپ III شایع‌تر است.",
+  "sectionId": "ch12-s3",
+  "source": "basic-science",
+  "stemEn": "Early-onset S. agalactiae (GBS) neonatal disease is associated with all of the following, EXCEPT:",
+  "stemFa": "فرم زودرس (Early-onset) بیماری ناشی از Streptococcus agalactiae با تمام خصوصیات زیر همراه می‌شود، به‌جز: (دندانپزشکی شهریور ۹۸ – قطب تبریز)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 2,
+  "id": "m12-op-21",
+  "options": [
+   {
+    "en": "Mycobacterium smegmatis",
+    "fa": "مایکوباکتریوم اسمگماتیس"
+   },
+   {
+    "en": "Lactobacillus acidophilus",
+    "fa": "لاکتوباسیلوس اسیدوفیلوس"
+   },
+   {
+    "en": "Streptococcus salivarius",
+    "fa": "استرپتوکوکوس سالیواریوس (Streptococcus salivarius)"
+   },
+   {
+    "en": "Mycoplasma pneumoniae",
+    "fa": "مایکوپلاسما پنومونیه"
+   }
+  ],
+  "rationaleEn": "After dental procedures, oral flora such as S. salivarius (and the S. anginosus group) can cause transient bacteremia and deep brain or liver abscesses. M. smegmatis is non-pathogenic, L. acidophilus is not a brain-abscess agent, and M. pneumoniae causes atypical pneumonia.",
+  "rationaleFa": "گزینه صحیح: ج — «استرپتوکوکوس سالیواریوس (Streptococcus salivarius)»\nتحلیل علمی: استرپتوکوک‌های فلور دهان، به‌ویژه اعضای گروه آنژینوزوس و S. salivarius، پس از اعمال دندان‌پزشکی باکتریمی گذرا ایجاد می‌کنند و تمایل شدیدی به تشکیل آبسه‌های چرکی عمقی مانند آبسهٔ مغزی و کبدی دارند. در بیماری با آبسه مغزی یک ماه پس از جراحی دندان، سالیواریوس از فلور دهان گزینهٔ منطقی است. تشخیص نیازمند کشت و تخلیه جراحی است و گونهٔ جداشده باید تعیین هویت شود.\nرد سایر گزینه‌ها:\nالف) «مایکوباکتریوم اسمگماتیس» — مایکوباکتریوم اسمگماتیس محیطی است و به‌طور معمول بیماری‌زا نیست.\nب) «لاکتوباسیلوس اسیدوفیلوس» — لاکتوباسیلوس اسیدوفیلوس فلور دهان و واژن است و عامل شناخته‌شدهٔ آبسه مغزی نیست.\nد) «مایکوپلاسما پنومونیه» — مایکوپلاسما پنومونیه فاقد دیواره، عامل پنومونی آتیپیک است و آبسهٔ مغزی چرکی ایجاد نمی‌کند.",
+  "sectionId": "ch12-s5",
+  "source": "basic-science",
+  "stemEn": "One month after dental surgery, a patient develops a brain abscess. Which organism is most likely responsible?",
+  "stemFa": "فردی یک ماه بعد از جراحی دندان به آبسه مغزی مبتلا می‌شود. احتمال ایجاد بیماری با کدام ارگانیسم بیشتر است؟ (دندانپزشکی اسفند ۹۶ – قطب تهران؛ شهریور ۹۹ – کشوری)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 0,
+  "id": "m12-op-22",
+  "options": [
+   {
+    "en": "M protein is the main virulence factor of S. pyogenes and immunity depends on anti-M antibody; viridans streptococci are optochin-resistant, and S. mitis causes subacute endocarditis after tooth extraction while S. salivarius causes brain abscess after dental surgery",
+    "fa": "پروتئین M عامل اصلی بیماری‌زایی S. pyogenes است و مصونیت به آنتی‌بادی ضد آن بستگی دارد؛ استرپتوکوک‌های ویریدانس به اپتوچین مقاوم‌اند و S. mitis پس از کشیدن دندان عامل آندوکاردیت تحت حاد و S. salivarius عامل آبسه مغزی پس از جراحی دندان است"
+   },
+   {
+    "en": "Viridans streptococci are optochin-sensitive",
+    "fa": "ویریدانس‌ها به اپتوچین حساس‌اند"
+   },
+   {
+    "en": "S. agalactiae is a member of the viridans group",
+    "fa": "S. agalactiae جزو گروه ویریدانس است"
+   },
+   {
+    "en": "The main virulence factor of S. pyogenes is streptokinase",
+    "fa": "عامل اصلی بیماری‌زایی S. pyogenes استرپتوکیناز است"
+   }
+  ],
+  "rationaleEn": "Option A is correct: M protein is the main GAS virulence factor and type-specific anti-M antibody mediates immunity; viridans streptococci are optochin-resistant, S. mitis causes subacute endocarditis after dental extraction and S. salivarius can seed brain abscess. The other options contain false statements.",
+  "rationaleFa": "گزینه صحیح: الف — «پروتئین M عامل اصلی بیماری‌زایی S. pyogenes است و مصونیت به آنتی‌بادی ضد آن بستگی دارد؛ استرپتوکوک‌های ویریدانس به اپتوچین مقاوم‌اند و S. mitis پس از کشیدن دندان عامل آندوکاردیت تحت حاد و S. salivarius عامل آبسه مغزی پس از جراحی دندان است»\nتحلیل علمی: پروتئین M مهم‌ترین فاکتور ویرولانس S. pyogenes است و ایمنی پس از عفونت به آنتی‌بادی ضد M اختصاصی تیپ بستگی دارد؛ هم‌زمان استرپتوکوک‌های ویریدانس نسبت به اپتوچین مقاوم‌اند، S. mitis پس از کشیدن دندان عامل مهم اندوکاردیت تحت حاد است و S. salivarius می‌تواند در آبسه مغزی پس از جراحی دندان نقش داشته باشد. همهٔ اجزای این گزینه با یافته‌های فصل هم‌خوان است. سایر گزینه‌ها به‌دلیل خطاهای علمی رد می‌شوند.\nرد سایر گزینه‌ها:\nب) «ویریدانس‌ها به اپتوچین حساس‌اند» — نادرست است؛ ویریدانس‌ها به اپتوچین مقاوم‌اند و تنها پنوموکوک حساس است.\nج) «S. agalactiae جزو گروه ویریدانس است» — نادرست است؛ S. agalactiae گروه B لانسفیلد و بتاهمولیتیک است، نه ویریدانس.\nد) «عامل اصلی بیماری‌زایی S. pyogenes استرپتوکیناز است» — نادرست است؛ عامل اصلی بیماری‌زایی پروتئین M است، نه استرپتوکیناز که یک آنزیم فیبرینولیتیک است.",
+  "sectionId": "ch12-s5",
+  "source": "basic-science",
+  "stemEn": "Which of the following statements about streptococci is correct? (Exam)",
+  "stemFa": "کدام‌یک از موارد زیر درباره استرپتوکوک‌ها صحیح است؟ (آزمون)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 1,
+  "id": "m12-mb-24",
+  "options": [
+   {
+    "en": "S. agalactiae",
+    "fa": "آگالاکتیه"
+   },
+   {
+    "en": "S. pyogenes",
+    "fa": "پایوژنز"
+   },
+   {
+    "en": "S. pneumoniae",
+    "fa": "پنومونیه"
+   },
+   {
+    "en": "S. mutans",
+    "fa": "موتانس"
+   }
+  ],
+  "rationaleEn": "M protein is the major virulence factor of S. pyogenes. GBS relies on its sialic acid capsule, pneumococcus on its polysaccharide capsule, and S. mutans on dextran/acid production for caries.",
+  "rationaleFa": "گزینه صحیح: ب — «پایوژنز»\nتحلیل علمی: پروتئین M مهم‌ترین فاکتور ویرولانس S. pyogenes (پایوژنز) است و با مهار فاگوسیتوز، اتصال به فاکتور H و تشابه آنتی‌ژنی با میوزین قلب در پاتوژنز تب روماتیسمی نقش دارد. این پروتئین در گروه‌های C و G نیز مشابه گروه A دیده می‌شود، اما در گونه‌های ذکرشده در سایر گزینه‌ها نقشی ندارد. بنابراین پاسخ پایوژنز است.\nرد سایر گزینه‌ها:\nالف) «آگالاکتیه» — آگالاکتیه (GBS) کپسول اسید سیالیک دارد و پروتئین M در آن مطرح نیست.\nج) «پنومونیه» — پنومونیه کپسول پلی‌ساکاریدی دارد و فاکتور اصلی ویرولانس آن کپسول است، نه پروتئین M.\nد) «موتانس» — موتانس با دکستران و تولید اسید در پوسیدگی دندان نقش دارد و پروتئین M ندارد.",
+  "sectionId": "ch12-s2",
+  "source": "basic-science",
+  "stemEn": "M protein plays an important role in the pathogenesis of which of the following streptococci? (Medicine refresher, Shahrivar 98 - National common exam)",
+  "stemFa": "پروتئین M در پاتوژنز کدام‌یک از استرپتوکوک‌های زیر نقش مهمی ایفاء می‌کند؟ (پزشکی ریفرم شهریور۹۸ -)مشترک کشوری",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 1,
+  "id": "m12-mb-25",
+  "options": [
+   {
+    "en": "S. bovis",
+    "fa": "بوویس"
+   },
+   {
+    "en": "S. pyogenes",
+    "fa": "پیوژن"
+   },
+   {
+    "en": "S. pneumoniae",
+    "fa": "پنومونیه"
+   },
+   {
+    "en": "S. agalactiae",
+    "fa": "آگالاکتیه"
+   }
+  ],
+  "rationaleEn": "Acute non-suppurative glomerulonephritis follows infection with nephritogenic S. pyogenes (group A) after throat or skin infection, with immune-complex deposition and low C3. S. bovis is linked to colon cancer, pneumococcus causes pneumonia/meningitis and GBS causes neonatal disease.",
+  "rationaleFa": "گزینه صحیح: ب — «پیوژن»\nتحلیل علمی: گلومرولونفریت حاد غیرچرکی پس از استرپتوکوک (PSGN) عارضه‌ای ایمنی از نوع III است که به‌ویژه توسط سویه‌های نفریتوژنیک S. pyogenes (گروه A) ایجاد می‌شود و با کاهش C3 همراه است. این عارضه هم پس از فارنژیت و هم پس از عفونت پوستی بروز می‌کند. سایر گونه‌های استرپتوکوک الگوهای بالینی متفاوتی دارند.\nرد سایر گزینه‌ها:\nالف) «بوویس» — بوویس (گالولیتیکوس) با اندوکاردیت و باکتریمی مرتبط با سرطان کولورکتال مطرح است، نه با PSGN.\nج) «پنومونیه» — پنومونیه عامل پنومونی، مننژیت و اوتیت است و PSGN نمی‌دهد.\nد) «آگالاکتیه» — آگالاکتیه عامل سپسیس و مننژیت نوزادی است و در PSGN نقشی ندارد.",
+  "sectionId": "ch12-s2",
+  "source": "basic-science",
+  "stemEn": "Acute non-suppurative glomerulonephritis occurs following infection with which Streptococcus species? (Medicine exam, Esfand 99 - National)",
+  "stemFa": "متعاقب عفونت با کدام‌یک از گونه‌های استرپتوکوکوس، گلومرولونفریت حاد غیرچرکی ایجاد می‌شود؟ (آزمون پزشکی اسفند۹۹ - کشوری)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 2,
+  "id": "m12-mb-26",
+  "options": [
+   {
+    "en": "S. pneumoniae",
+    "fa": "پنومونیه"
+   },
+   {
+    "en": "S. sanguinis",
+    "fa": "سنگوئیس"
+   },
+   {
+    "en": "S. agalactiae",
+    "fa": "آگالاکتیه"
+   },
+   {
+    "en": "S. mutans",
+    "fa": "موتانس"
+   }
+  ],
+  "rationaleEn": "S. agalactiae is a beta-hemolytic group B streptococcus and not a viridans streptococcus. S. pneumoniae is alpha-hemolytic and classically grouped with viridans (though optochin-differentiated), while S. sanguinis and S. mutans are true members.",
+  "rationaleFa": "گزینه صحیح: ج — «آگالاکتیه»\nتحلیل علمی: گروه ویریدانس شامل استرپتوکوک‌های آلفا یا گاما همولیتیک فلور دهان است که گونه‌های مهم آن موتانس، سانگوییس، میتیس، سالیواریوس و گروه آنژینوزوس هستند. S. agalactiae گروه B لانسفیلد و بتاهمولیتیک است و به‌طور قطع جزو ویریدانس محسوب نمی‌شود. بنابراین پاسخ آگالاکتیه است.\nرد سایر گزینه‌ها:\nالف) «پنومونیه» — پنومونیه آلفاهمولیتیک است و در طبقه‌بندی‌های کلاسیک همراه گروه ویریدانس بررسی می‌شود، هرچند با اپتوچین از آن‌ها افتراق می‌یابد.\nب) «سنگوئیس» — سنگوئیس از اعضای معمول گروه ویریدانس و عامل اندوکاردیت تحت حاد است.\nد) «موتانس» — موتانس از گروه ویریدانس و آغازگر پوسیدگی دندان است.",
+  "sectionId": "ch12-s1",
+  "source": "basic-science",
+  "stemEn": "Which of the following streptococci is NOT a member of the viridans group? (Dentistry, Shahrivar 99 - National)",
+  "stemFa": "کدام‌یک از استرپتوکوکوس‌های زیر جزء گروه ویریدانس نمی‌باشد؟ (دندانپزشکی شهریور۹۹ - کشوری)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 1,
+  "id": "m12-mb-27",
+  "options": [
+   {
+    "en": "S. agalactiae",
+    "fa": "آگالاکتیه"
+   },
+   {
+    "en": "S. bovis",
+    "fa": "بوویس"
+   },
+   {
+    "en": "S. anginosus",
+    "fa": "آنژینوسوس"
+   },
+   {
+    "en": "S. suis",
+    "fa": "سوئیس"
+   }
+  ],
+  "rationaleEn": "S. gallolyticus (formerly S. bovis) bacteremia or endocarditis is strongly associated with colorectal carcinoma and mandates colonoscopy. GBS, S. anginosus and S. suis lack this classic association.",
+  "rationaleFa": "گزینه صحیح: ب — «بوویس»\nتحلیل علمی: باکتریمی یا اندوکاردیت ناشی از S. gallolyticus (سابقاً S. bovis، گروه D غیرانتروکوکی) ارتباط بسیار قوی با کارسینوم کولورکتال دارد و مثبت شدن کشت خون نشانهٔ احتمالی تومور مخفی روده بزرگ است؛ کولونوسکوپی کامل الزامی است. این باکتری بخشی از فلور طبیعی روده است و از ضایعات توموری وارد خون می‌شود. سایر گونه‌ها این ارتباط کلاسیک را ندارند.\nرد سایر گزینه‌ها:\nالف) «آگالاکتیه» — آگالاکتیه (GBS) عامل عفونت نوزادی است و با سرطان کولون مرتبط نیست.\nج) «آنژینوسوس» — آنژینوسوس عامل آبسه‌های چرکی عمقی است، نه نشانگر سرطان کولون.\nد) «سوئیس» — سوئیس از استرپتوکوک‌های گروه D/ویریدانس حیوانی است و ارتباط کلاسیک bovis با سرطان کولون را ندارد.",
+  "sectionId": "ch12-s5",
+  "source": "basic-science",
+  "stemEn": "Bacteremia with which of the following bacteria is associated with colon cancer? (Medicine, Shahrivar 94 - Mashhad region / Medicine, Shahrivar 93 - Shiraz region)",
+  "stemFa": "باکتریمی با کدام‌یک از باکتری‌های زیر با سرطان کولون مرتبط است؟ (پزشکی شهریور۹۴ - قطب مشهد / پزشکی شهریور۹۳ - قطب شیراز)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 1,
+  "id": "m12-mb-28",
+  "options": [
+   {
+    "en": "S. bovis",
+    "fa": "بوویس"
+   },
+   {
+    "en": "S. mutans",
+    "fa": "موتانس"
+   },
+   {
+    "en": "S. salivarius",
+    "fa": "سالیواریوس"
+   },
+   {
+    "en": "S. anginosus",
+    "fa": "آنژینوسوس"
+   }
+  ],
+  "rationaleEn": "The mutans group, especially S. mutans, is the principal agent of dental plaque formation through sucrose-derived dextran/levan and acid production. S. bovis is intestinal flora, S. salivarius is not the plaque initiator, and S. anginosus is linked to deep abscesses.",
+  "rationaleFa": "گزینه صحیح: ب — «موتانس»\nتحلیل علمی: گروه موتانس، به‌ویژه S. mutans، اصلی‌ترین گروه دخیل در تشکیل پلاک دندانی است؛ این باکتری از ساکارز دکستران و لوان چسبنده می‌سازد که به مینا می‌چسبند و بیوفیلم پلاک را پایه‌گذاری می‌کنند. سپس اسید تولیدشده pH را کاهش داده و پوسیدگی را پیش می‌برد. سایر گروه‌ها در پلاک حضور دارند اما آغازگر اصلی محسوب نمی‌شوند.\nرد سایر گزینه‌ها:\nالف) «بوویس» — بوویس فلور روده است و در پلاک دندانی نقشی ندارد.\nج) «سالیواریوس» — سالیواریوس فلور زبان و بزاق است ولی آغازگر اصلی پلاک و پوسیدگی نیست.\nد) «آنژینوسوس» — آنژینوسوس بیشتر با آبسه‌های عمقی مرتبط است تا شکل‌گیری پلاک.",
+  "sectionId": "ch12-s5",
+  "source": "basic-science",
+  "stemEn": "Which of the following streptococcal groups is considered the main group involved in dental plaque formation? (Dentistry, Esfand 97 - North region)",
+  "stemFa": "کدام‌یک از گروه‌های استرپتوکوکی زیر، اصلی‌ترین گروه دخیل در شکل گیری پلاک دندانی محسوب می‌شود؟ (دندانپزشکی اسفند۹۷ - قطب شمال)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 2,
+  "id": "m12-mb-29",
+  "options": [
+   {
+    "en": "Salivarius group",
+    "fa": "گروه سالیواریوس"
+   },
+   {
+    "en": "Mitis-sanguinis group",
+    "fa": "گروه میتیس- سانگیوس"
+   },
+   {
+    "en": "Mutans group",
+    "fa": "گروه موتانس"
+   },
+   {
+    "en": "Anginosus group",
+    "fa": "گروه آنژیونوزوس"
+   }
+  ],
+  "rationaleEn": "The mutans group is the most important group in dental caries (S. mutans: dextran/levan adhesion plus acid). The salivarius group has low cariogenicity, the mitis-sanguinis group is linked to subacute endocarditis, and the anginosus group to deep abscesses.",
+  "rationaleFa": "گزینه صحیح: ج — «گروه موتانس»\nتحلیل علمی: گروه موتانس بیشترین اهمیت را در فساد دندانی (پوسیدگی) دارد؛ S. mutans با دکستران/لوان به مینا می‌چسبد، اسید تولید می‌کند و پوسیدگی را پیش می‌برد. مطالعات بزاق و پلاک نیز حضور غالب گروه موتانس را در ضایعات پوسیدگی نشان داده‌اند. سایر گروه‌ها در جایگاه‌های دیگر یا با بیماری‌های متفاوت اهمیت دارند.\nرد سایر گزینه‌ها:\nالف) «گروه سالیواریوس» — گروه سالیواریوس فلور غالب اوروفارنکس است اما پوسیدگی‌زایی پایینی دارد.\nب) «گروه میتیس- سانگیوس» — گروه میتیس-سانگیوس بیشتر با اندوکاردیت تحت حاد و باکتریمی مرتبط است.\nد) «گروه آنژیونوزوس» — گروه آنژینوزوس بیشتر در آبسه‌های چرکی عمقی و عفونت‌های چندمیکروبی اهمیت دارد.",
+  "sectionId": "ch12-s5",
+  "source": "basic-science",
+  "stemEn": "Which streptococcal group is most important in dental caries? (Dentistry, Shahrivar 98 - Kerman region)",
+  "stemFa": "کدام گروه از استرپتوکوک‌ها واجد بیش‌ترین اهمیت در فساد دندانی می‌باشند؟ (دندانپزشکی شهریور۹۸ - قطب کرمان)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 0,
+  "id": "m12-mb-30",
+  "options": [
+   {
+    "en": "S. agalactiae",
+    "fa": "S-agatactiae"
+   },
+   {
+    "en": "S- salivarius",
+    "fa": "S- salivarius"
+   },
+   {
+    "en": "S- mitis",
+    "fa": "S- mitis"
+   },
+   {
+    "en": "S- mutans",
+    "fa": "S- mutans"
+   }
+  ],
+  "rationaleEn": "S. agalactiae is a beta-hemolytic Lancefield group B streptococcus and not a viridans streptococcus. S. salivarius, S. mitis and S. mutans are all viridans group members.",
+  "rationaleFa": "گزینه صحیح: الف — «S-agatactiae»\nتحلیل علمی: گروه ویریدانس شامل استرپتوکوک‌های فلور دهان با همولیز آلفا یا گاما است و گونه‌های شناخته‌شدهٔ آن سالیواریوس، میتیس و موتانس هستند. S. agalactiae (در گزینه با املای S-agatactiae آمده) گروه B لانسفیلد و بتاهمولیتیک است و جزو ویریدانس نیست. بنابراین پاسخ همان گونهٔ گروه B است.\nرد سایر گزینه‌ها:\nب) «S- salivarius» — سالیواریوس از اعضای معمول گروه ویریدانس است.\nج) «S- mitis» — میتیس از اعضای گروه ویریدانس و عامل اندوکاردیت تحت حاد است.\nد) «S- mutans» — موتانس از گروه ویریدانس و آغازگر پوسیدگی دندان است.",
+  "sectionId": "ch12-s1",
+  "source": "basic-science",
+  "stemEn": "Which of the following streptococci is NOT in the viridans group? (Dentistry, Shahrivar 98 - Shiraz region)",
+  "stemFa": "کدام‌یک از استرپتوکوک‌های زیر در گروه ویریدانس قرار نمی‌گیرد؟ (دندانپزشکی شهریور۹۸ - قطب شی راز)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 1,
+  "id": "m12-mb-31",
+  "options": [
+   {
+    "en": "Eikenella corrodens",
+    "fa": "ایکنلا کورودنس"
+   },
+   {
+    "en": "Erysipelothrix rhusiopathiae",
+    "fa": "اریزی پلوتریکس روزیوپاتیا"
+   },
+   {
+    "en": "Kingella species",
+    "fa": "کینگلا استرپتوکوکوس"
+   },
+   {
+    "en": "Streptococcus mitis",
+    "fa": "کینگا میتیس"
+   }
+  ],
+  "rationaleEn": "Erysipelothrix rhusiopathiae is a zoonotic organism acquired by occupational contact with animals, meat or fish, causing erysipeloid; it does not colonize the human oropharynx. Eikenella, Kingella and S. mitis are normal oral flora.",
+  "rationaleFa": "گزینه صحیح: ب — «اریزی پلوتریکس روزیوپاتیا»\nتحلیل علمی: اریزیپلوتریکس روزیوپاتیا باسیل گرم‌مثبت حیوانی است که در انسان از طریق تماس شغلی با گوشت، ماهی یا حیوانات وارد پوست می‌شود و اریزیپلوئید ایجاد می‌کند؛ این باکتری کلونیزهٔ اوروفارنکس انسان نیست. ایکنلا کورودنس، کینگلا استرپتوکوکوس و کینگا میتیس از اجزای فلور طبیعی حفره دهان و حلق هستند و در عفونت‌های دهانی و بایت نقش دارند. بنابراین پاسخ اریزیپلوتریکس است.\nرد سایر گزینه‌ها:\nالف) «ایکنلا کورودنس» — ایکنلا کورودنس از فلور دهان (کوکوباسیل گرم‌منفی) است و در عفونت بایت و پریودنتال نقش دارد.\nج) «کینگلا استرپتوکوکوس» — کینگلا و استرپتوکوک‌ها از فلور طبیعی اوروفارنکس‌اند.\nد) «کینگا میتیس» — استرپتوکوکوس میتیس از فلور غالب دهان و حلق است.",
+  "sectionId": "ch12-s2",
+  "source": "basic-science",
+  "stemEn": "Which of the following bacteria does not colonize the human oropharynx? (Dentistry exam, Khordad 1400 - National midterm)",
+  "stemFa": "کدام باکتری زیر در اوروفارنکس انسان کلونیزه نمی‌شود؟ (آزمون دندانپزشکی خرداد ۱۴۰۰ - میان دوره کشوری)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 2,
+  "id": "m12-mb-32",
+  "options": [
+   {
+    "en": "Enterococcus faecalis",
+    "fa": "انتروکوکوس فکالیس"
+   },
+   {
+    "en": "Proteus mirabilis",
+    "fa": "پرونئوس میراسلیس"
+   },
+   {
+    "en": "Bacteroides fragilis",
+    "fa": "باکترئیدس فرازیلیس"
+   },
+   {
+    "en": "Staphylococcus saprophyticus",
+    "fa": "استافیلوکوکوس ساپروفیتیکوس"
+   }
+  ],
+  "rationaleEn": "Bacteroides fragilis is an anaerobic gut commensal causing intra-abdominal abscesses, not a common urinary tract pathogen. E. faecalis, P. mirabilis (urease, struvite stones) and S. saprophyticus (young women) are well-known UTI agents.",
+  "rationaleFa": "گزینه صحیح: ج — «باکترئیدس فرازیلیس»\nتحلیل علمی: انتروکوکوس فکالیس، پروتئوس میرابیلیس و استافیلوکوکوس ساپروفیتیکوس از عوامل شایع و شناخته‌شدهٔ عفونت‌های دستگاه ادراری هستند؛ پروتئوس با اوره‌آز و سنگ‌های استروویت و ساپروفیتیکوس با UTI زنان جوان مرتبط است. باکتروئیدس فرازیلیس بیهوازی فلور روده است که آبسه‌های داخل شکمی و عفونت‌های لگنی می‌دهد و به‌عنوان عامل شایع UTI مطرح نیست. بنابراین پاسخ باکتروئیدس است.\nرد سایر گزینه‌ها:\nالف) «انتروکوکوس فکالیس» — انتروکوکوس فکالیس از عوامل شایع UTI بیمارستانی به‌ویژه در بیماران سونددار است.\nب) «پرونئوس میراسلیس» — پروتئوس میرابیلیس با اوره‌آز و سنگ‌های کلیوی از عوامل مهم UTI است.\nد) «استافیلوکوکوس ساپروفیتیکوس» — استافیلوکوکوس ساپروفیتیکوس در زنان جوان از عوامل شایع UTI است.",
+  "sectionId": "ch12-s6",
+  "source": "basic-science",
+  "stemEn": "All of the following organisms are common causes of urinary tract infection EXCEPT: (Medicine refresher, Shahrivar 98 - Tabriz region)",
+  "stemFa": "تمامی ارگانیسم‌های زیر به‌عنوان عوامل شایع عفونت،های دستگاه ادراری هستند به‌جز: (پزشکی ریفرم شهریور۹۸ - قطب تبریز)",
+  "type": "basic-science"
+ }
 ]

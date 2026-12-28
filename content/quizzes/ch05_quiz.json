@@ -1,786 +1,350 @@
 [
-  {
-    "id": "m5-op-1",
-    "source": "olumpaye",
-    "sectionId": "ch5-s5",
-    "stemFa": "کدام ساختار باکتریایی زیر به‌عنوان «اندوتوکسین» عمل می‌کند؟ (پزشکی اسفند ۹۶ – قطب مشهد)",
-    "stemEn": "Which bacterial structure functions as an \"endotoxin\"?",
-    "options": [
-      {
-        "fa": "لیپوپروتئین",
-        "en": "Lipoprotein"
-      },
-      {
-        "fa": "لیپوپلی‌ساکارید (LPS)",
-        "en": "Lipopolysaccharide (LPS)"
-      },
-      {
-        "fa": "پیلی",
-        "en": "Pili"
-      },
-      {
-        "fa": "پورین",
-        "en": "Porin"
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «لیپوپلی‌ساکارید (LPS)»\nتحلیل علمی: اندوتوکسین همان لیپوپلی‌ساکارید (LPS) برگچهٔ خارجی غشای خارجی باکتری‌های گرم‌منفی است که ژن آن کروموزومی است و هنگام رشد به شکل وزیکل یا پس از لیز باکتری آزاد می‌شود. بخش سمی آن لیپید A است که پس از اتصال به LBP و CD14 روی ماکروفاژ به TLR4/MD-2 متصل شده و مسیر NF-κB را فعال می‌کند و در پی آن IL-1، IL-6، TNF-α و NO آزاد می‌شوند. همین آبشار زمینهٔ تب، هیپوگلیسمی، وازودیلاتاسیون، DIC و شوک سپتیک را فراهم می‌کند. بنابراین تنها LPS ماهیت اندوتوکسینی شناخته‌شده را دارد.\nرد سایر گزینه‌ها:\nالف) «لیپوپروتئین» — لیپوپروتئین غشای خارجی یک پروتئین ساختمانی است و سمیت اندوتوکسینی مقاوم به حرارت LPS را ایجاد نمی‌کند؛ بخش سمی اندوتوکسین لیپید A در LPS است.\nج) «پیلی» — پیلی ادهزین‌های پروتئینی برای اتصال به سلول میزبان و انتقال DNA هستند و ماهیت لیپوپلی‌ساکاریدی ندارند.\nد) «پورین» — پورین‌ها کانال‌های پروتئینی غشای خارجی برای عبور مولکول‌های کوچک‌اند و مانند LPS اندوتوکسین محسوب نمی‌شوند.",
-    "rationaleEn": "LPS, through its Lipid A moiety, is the heat-stable endotoxin of the Gram-negative outer membrane that triggers TLR4 signalling, fever, shock and DIC; lipoproteins, pili and porins are proteins without endotoxic activity."
-  },
-  {
-    "id": "m5-op-3",
-    "source": "olumpaye",
-    "sectionId": "ch5-s5",
-    "stemFa": "کدام‌یک از موارد زیر در ارتباط با اندوتوکسین باکتری‌های گرم‌منفی غلط است؟ (دندانپزشکی اسفند ۹۶ – قطب آزاد)",
-    "stemEn": "Which statement regarding Gram-negative endotoxin is FALSE?",
-    "options": [
-      {
-        "fa": "از جنس پروتئین بوده و از سنتز پروتئین سلول میزبان ممانعت می‌کنند",
-        "en": "It is proteinaceous and inhibits host protein synthesis"
-      },
-      {
-        "fa": "موجب تحریک ماکروفاژها و تولید اینترلوکین-۱ می‌شوند",
-        "en": "Stimulates macrophages to produce IL-1"
-      },
-      {
-        "fa": "موجب تب، کاهش فشار خون و شوک می‌شوند",
-        "en": "Causes fever, hypotension, and shock"
-      },
-      {
-        "fa": "فاکتورهای انعقادی را فعال نموده و موجب انعقاد منتشر داخل‌عروقی می‌شوند",
-        "en": "Activates coagulation causing DIC"
-      }
-    ],
-    "correctIndex": 0,
-    "rationaleFa": "گزینه صحیح: الف — «از جنس پروتئین بوده و از سنتز پروتئین سلول میزبان ممانعت می‌کنند»\nتحلیل علمی: اندوتوکسین لیپوپلی‌ساکارید است نه پروتئین؛ کروموزومی، مقاوم به حرارت و ضعیف‌الایمنی‌زاست و اثر خود را از طریق TLR4 و آبشار سایتوکاینی اعمال می‌کند. مهار سنتز پروتئین سلول میزبان ویژگی اگزوتوکسین‌های A-B است: توکسین دیفتری با ADP-ریبوزیلاسیون EF-2 و توکسین شیگا با برش rRNA 28S سنتز پروتئین را متوقف می‌کنند. LPS چنین فعالیت آنزیمی مستقیمی ندارد و تنها با فعال‌سازی ماکروفاژ و التهاب بافت را آسیب می‌زند. پس تنها گزارهٔ نادرست همین گزینه است.\nرد سایر گزینه‌ها:\nب) «موجب تحریک ماکروفاژها و تولید اینترلوکین-۱ می‌شوند» — تحریک ماکروفاژ و تولید IL-1 ویژگی واقعی LPS است؛ اتصال لیپید A به TLR4 مسیر NF-κB و رونویسی IL-1 را فعال می‌کند.\nج) «موجب تب، کاهش فشار خون و شوک می‌شوند» — تب، کاهش فشار خون و شوک از تظاهرات کلاسیک اندوتوکسین‌اند و این گزاره درست است.\nد) «فاکتورهای انعقادی را فعال نموده و موجب انعقاد منتشر داخل‌عروقی می‌شوند» — فعال‌سازی فاکتورهای انعقادی و DIC از اثرات اثبات‌شدهٔ LPS (واکنش شوارتزمن) است و این گزاره درست است.",
-    "rationaleEn": "Endotoxin is a heat-stable LPS, not a protein, and it does not inhibit host protein synthesis; the latter effect belongs to A-B exotoxins such as diphtheria and Shiga toxins."
-  },
-  {
-    "id": "m5-op-4",
-    "source": "olumpaye",
-    "sectionId": "ch5-s5",
-    "stemFa": "بیماری در اثر عفونت با باسیل گرم‌منفی دچار سپتی‌سمی، تاکی‌کاردی، افزایش IL-1، تحریک میتوز لنفوسیت و واکنش شوارتزمن گردید. عامل ایجاد علائم فوق کدام ساختار زیر است؟ (دندانپزشکی و پزشکی اسفند ۹۷ – قطب اصفهان، تهران، کرمان؛ تبریز ۹۸)",
-    "stemEn": "A patient infected with a Gram-negative bacillus develops septicemia, tachycardia, elevated IL-1, lymphocyte mitogenesis, and the Shwartzman reaction. Which structure causes these?",
-    "options": [
-      {
-        "fa": "لیپوپروتئین",
-        "en": "Lipoprotein"
-      },
-      {
-        "fa": "لیپوپلی‌ساکارید",
-        "en": "Lipopolysaccharide"
-      },
-      {
-        "fa": "تاژک",
-        "en": "Flagella"
-      },
-      {
-        "fa": "کپسول",
-        "en": "Capsule"
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «لیپوپلی‌ساکارید»\nتحلیل علمی: سپتی‌سمی همراه تاکی‌کاردی، افزایش IL-1، تحریک میتوز لنفوسیت و واکنش شوارتزمن الگوی کلاسیک اثر LPS برگچهٔ خارجی غشای خارجی باسیل گرم‌منفی است. LPS از طریق LBP/CD14/TLR4 ماکروفاژها را فعال کرده و IL-1، IL-6 و TNF-α را آزاد می‌کند و هم‌زمان فاکتور XII، پلاکت‌ها و کمپلمان را فعال می‌سازد که مبنای DIC و واکنش شوارتزمن است. میتوز لنفوسیت نیز نتیجهٔ فعال‌سازی پلی‌کلونال سلول‌های ایمنی در برابر این مولکول است. بنابراین عامل جامع این علائم LPS است.\nرد سایر گزینه‌ها:\nالف) «Lipoprotein» — لیپوپروتئین غشای خارجی پروتئین ساختمانی است و توان القای تب اندوتوکسینی، افزایش IL-1 و واکنش شوارتزمن را ندارد.\nج) «Flagella» — فلاژل (آنتی‌ژن H) اندام حرکت است و شوارتزمن، سپتی‌سمی و میتوز لنفوسیت را ایجاد نمی‌کند.\nد) «Capsule» — کپسول عمدتاً پلی‌ساکاریدی و ضد فاگوسیتوز است و در ایجاد DIC و تب و فعال‌سازی لنفوسیت نقش ندارد.",
-    "rationaleEn": "LPS is the pyrogenic endotoxin that raises IL-1, activates coagulation to produce the Shwartzman reaction and DIC, and stimulates lymphocyte mitogenesis; lipoproteins, flagella and capsules do not."
-  },
-  {
-    "id": "m5-op-5",
-    "source": "olumpaye",
-    "sectionId": "ch5-s5",
-    "stemFa": "کدام بخش لیپوپلی‌ساکارید (LPS) در باکتری‌های گرم‌منفی دارای خاصیت سمی است و باعث التهاب و واکنش‌های عروقی می‌شود؟ (دندانپزشکی اسفند ۹۷ – قطب شمال و همدان؛ پزشکی ۹۴ – زنجان)",
-    "stemEn": "Which moiety of Gram-negative LPS carries toxic activity and triggers inflammation and vascular reactions?",
-    "options": [
-      {
-        "fa": "آنتی‌ژن O",
-        "en": "O antigen"
-      },
-      {
-        "fa": "لیپید A",
-        "en": "Lipid A"
-      },
-      {
-        "fa": "قسمت Core",
-        "en": "Core polysaccharide"
-      },
-      {
-        "fa": "تیکوئیک اسید",
-        "en": "Teichoic acid"
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «لیپید A»\nتحلیل علمی: در مولکول LPS، لیپید A با اسکلت دای‌گلوکزآمین و زنجیره‌های ۱۴ کربنهٔ اسید میریستیک بخش سمی و بسیار حفاظت‌شده است که TLR4 را فعال کرده و التهاب و واکنش‌های عروقی را می‌سازد. جدا شدن لیپید A از بقیهٔ مولکول خاصیت اندوتوکسینی را با خود می‌برد؛ حتی ساختار کوتاه‌تر LOS نیز فقط به‌دلیل داشتن لیپید A سمی می‌ماند. دو بخش دیگر LPS بیشتر نقش اتصال و آنتی‌ژنی دارند. پس بخش مولد سمیت لیپید A است.\nرد سایر گزینه‌ها:\nالف) «آنتی‌ژن O» — آنتی‌ژن O زنجیره‌های جانبی پلی‌ساکاریدی و ایمنی‌زاست اما سمی نیست؛ آنتی‌بادی‌های نوع O بر آن ساخته می‌شوند.\nج) «قسمت Core» — هستهٔ (Core) پلی‌ساکاریدی بخش میانی اتصال‌دهندهٔ لیپید A به آنتی‌ژن O است و سمیت اندوتوکسینی را حمل نمی‌کند.\nد) «تیکوئیک اسید» — تیکوئیک اسید متعلق به دیوارهٔ باکتری‌های گرم‌مثبت است و اصلاً جزئی از LPS گرم‌منفی نیست؛ اثر تب‌زای ضعیف شبه‌اندوتوکسینی دارد.",
-    "rationaleEn": "Lipid A is the toxic, TLR4-activating moiety of LPS, whereas the O antigen is immunogenic and the core is a connecting polysaccharide; teichoic acid belongs to Gram-positive walls."
-  },
-  {
-    "id": "m5-op-8",
-    "source": "olumpaye",
-    "sectionId": "ch5-s5",
-    "stemFa": "توکسین کدام‌یک از باکتری‌های زیر موجب ADP-ریبوزیلاسیون EF-2 (فاکتور طویل‌کننده پپتیدی) و توقف سنتز پروتئین می‌گردد؟ (علوم پایه پزشکی اسفند ۱۴۰۰ – کشوری؛ دندانپزشکی شهریور ۹۴ – اصفهان)",
-    "stemEn": "Toxins from which pair of bacteria cause ADP-ribosylation of EF-2, halting protein synthesis?",
-    "options": [
-      {
-        "fa": "اشریشیا کلی – پسودوموناس آئروژینوزا",
-        "en": "E. coli – P. aeruginosa"
-      },
-      {
-        "fa": "پسودوموناس آئروژینوزا – کورینه‌باکتریوم دیفتریه",
-        "en": "P. aeruginosa – C. diphtheriae"
-      },
-      {
-        "fa": "باسیلوس سرئوس – لیستریا مونوسیتوژنز",
-        "en": "B. cereus – L. monocytogenes"
-      },
-      {
-        "fa": "ویبریو کلرا – کلستریدیوم تتانی",
-        "en": "V. cholerae – C. tetani"
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «پسودوموناس آئروژینوزا – کورینه‌باکتریوم دیفتریه»\nتحلیل علمی: توکسین دیفتری و اگزوتوکسین A سودوموناس هر دو ADP-ریبوزیل‌ترانسفرازند و با انتقال ADP-ریبوز به EF-2 آن را غیرفعال کرده و سنتز پروتئین و حیات سلول را متوقف می‌کنند. در هر دو زیرواحد B به گیرنده متصل می‌شود و زیرواحد A کاتالیتیک است. سایر جفت‌های ذکرشده در گزینه‌ها سموم با مکانیسم‌های کاملاً متفاوت دارند.\nرد سایر گزینه‌ها:\nالف) «اشریشیا کلی – پسودوموناس آئروژینوزا» — درست است که اگزوتوکسین A سودوموناس EF-2 را ADP-ریبوزیله می‌کند، اما توکسین‌های E. coli (LT/ST) با cAMP و cGMP اسهال آبکی می‌دهند و EF-2 را هدف نمی‌گیرند؛ پس جفت کامل نیست.\nج) «باسیلوس سرئوس – لیستریا مونوسیتوژنز» — سموم باسیلوس سرئوس و لیستریا عمدتاً منفذساز یا فسفولیپازی (لیستریولیزین O، همولیزین‌ها) و سوپرآنتی‌ژنی هستند و EF-2 را ADP-ریبوزیله نمی‌کنند.\nد) «ویبریو کلرا – کلستریدیوم تتانی» — کلراتوکسین Gsα را ADP-ریبوزیله می‌کند نه EF-2، و تتانواسپاسمین متالوپروتئاز روی SNARE است.",
-    "rationaleEn": "Diphtheria toxin and Pseudomonas exotoxin A both ADP-ribosylate EF-2 to halt protein synthesis; cholera toxin targets Gsα and tetanospasmin cleaves SNARE proteins."
-  },
-  {
-    "id": "m5-op-9",
-    "source": "olumpaye",
-    "sectionId": "ch5-s5",
-    "stemFa": "مکانیسم اثر سم دیفتری چیست؟ (دندانپزشکی شهریور ۹۴ – قطب اهواز)",
-    "stemEn": "What is the mechanism of action of diphtheria toxin?",
-    "options": [
-      {
-        "fa": "توقف سنتز پروتئین از طریق فعال کردن EF-2 به‌وسیله قسمت A توکسین",
-        "en": "Halting protein synthesis by activating EF-2 via subunit A"
-      },
-      {
-        "fa": "توقف سنتز پروتئین از طریق فعال کردن EF-2 به‌وسیله قسمت B توکسین",
-        "en": "Halting protein synthesis by activating EF-2 via subunit B"
-      },
-      {
-        "fa": "توقف سنتز پروتئین از طریق غیرفعال کردن EF-2 به‌وسیله قسمت B توکسین",
-        "en": "Halting protein synthesis by inactivating EF-2 via subunit B"
-      },
-      {
-        "fa": "توقف سنتز پروتئین از طریق غیرفعال کردن EF-2 به‌وسیله تحت‌واحد A توکسین",
-        "en": "Halting protein synthesis by inactivating EF-2 via subunit A"
-      }
-    ],
-    "correctIndex": 3,
-    "rationaleFa": "گزینه صحیح: د — «توقف سنتز پروتئین از طریق غیرفعال کردن EF-2 به‌وسیله تحت‌واحد A توکسین»\nتحلیل علمی: توکسین دیفتری دوجزئی A-B است: زیرواحد B به گیرندهٔ سطحی متصل شده و مسیر انتقال و انندوسیتوز را فراهم می‌کند، سپس زیرواحد A آنزیمی وارد سیتوزول می‌شود و با ADP-ریبوزیلاسیون EF-2 آن را غیرفعال می‌کند. غیرفعال شدن EF-2 ترجمه را متوقف کرده و مرگ سلول را به دنبال دارد. بنابراین اثر نهایی «غیرفعال کردن EF-2» توسط «تحت‌واحد A» است.\nرد سایر گزینه‌ها:\nالف) «توقف سنتز پروتئین از طریق فعال کردن EF-2 به‌وسیله قسمت A توکسین» — اثر A غیرفعال‌سازی است نه فعال‌سازی؛ EF-2 با ADP-ریبوزیله شدن عملکرد خود را از دست می‌دهد.\nب) «توقف سنتز پروتئین از طریق فعال کردن EF-2 به‌وسیله قسمت B توکسین» — هم اثر (فعال‌سازی) نادرست است و هم زیرواحد؛ B کاتالیتیک نیست و فقط اتصال و انتقال A را عهده‌دار است.\nج) «توقف سنتز پروتئین از طریق غیرفعال کردن EF-2 به‌وسیله قسمت B توکسین» — اثر درست است اما زیرواحد نادرست؛ قسمت B فعالیت آنزیمی ندارد و ADP-ریبوزیلاسیون را A انجام می‌دهد.",
-    "rationaleEn": "Catalytic subunit A ADP-ribosylates and inactivates EF-2, halting protein synthesis; subunit B only binds the receptor and delivers A."
-  },
-  {
-    "id": "m5-op-10",
-    "source": "olumpaye",
-    "sectionId": "ch5-s5",
-    "stemFa": "گیرنده توکسین دیفتری در کدام‌یک از بافت‌های بدن بیشتر دیده می‌شود؟ (دندانپزشکی شهریور ۹۴ – اصفهان؛ پزشکی شهریور ۹۷ – شهید بهشتی)",
-    "stemEn": "Receptors for diphtheria toxin are most abundant in which tissues?",
-    "options": [
-      {
-        "fa": "قلب و اعصاب مرکزی",
-        "en": "Heart and central nervous system"
-      },
-      {
-        "fa": "کلیه و کبد",
-        "en": "Kidney and liver"
-      },
-      {
-        "fa": "پوست و نازوفارنکس",
-        "en": "Skin and nasopharynx"
-      },
-      {
-        "fa": "ریه و روده",
-        "en": "Lungs and intestine"
-      }
-    ],
-    "correctIndex": 0,
-    "rationaleFa": "گزینه صحیح: الف — «قلب و اعصاب مرکزی»\nتحلیل علمی: گیرندهٔ توکسین دیفتری (HB-EGF) در بافت‌های حساس فراوان است و قلب و دستگاه عصبی مهم‌ترین اهداف بالینی را تشکیل می‌دهند: میوکاردیت و اختلال هدایت قلبی و نوروپاتی دمیلینه‌کنندهٔ اعصاب کرانیال و محیطی. این آسیب قلبی و عصبی مبنای عوارض مرگبار دیفتری است، در حالی که نازوفارنکس عمدتاً محل ورود و تشکیل غشای کاذب است. سایر بافت‌ها هدف اصلی شناخته‌شدهٔ این توکسین نیستند.\nرد سایر گزینه‌ها:\nب) «کلیه و کبد» — درگیری کلیه و کبد ثانویه و غیراختصاصی است و الگوی کلاسیک توکسین دیفتری بر آسیب قلبی و عصبی تمرکز دارد.\nج) «پوست و نازوفارنکس» — پوست و نازوفارنکس محل ورود و تظاهر موضعی (غشای کاذب، دیفتری جلدی) هستند، نه بافت‌های با بیشترین گیرنده و حساسیت توکسین.\nد) «ریه و روده» — ریه و روده اهداف مشخص توکسین دیفتری نیستند و درگیری آن‌ها الگوی کلاسیک این بیماری را نمی‌سازد.",
-    "rationaleEn": "Diphtheria toxin receptors are abundant in the heart (myocarditis) and nervous tissue (demyelinating neuropathy); the nasopharynx is mainly the site of entry and pseudomembrane."
-  },
-  {
-    "id": "m5-op-11",
-    "source": "olumpaye",
-    "sectionId": "ch5-s5",
-    "stemFa": "عملکرد کدام‌یک از توکسین‌های زیر مشابه توکسین وبا است؟ (پزشکی و دندانپزشکی شهریور ۹۵ – تهران؛ مشهد ۹۳)",
-    "stemEn": "Which toxin shares the same mechanism of action as cholera toxin?",
-    "options": [
-      {
-        "fa": "توکسین LT در E. coli",
-        "en": "E. coli LT toxin"
-      },
-      {
-        "fa": "توکسین شیگا",
-        "en": "Shiga toxin"
-      },
-      {
-        "fa": "توکسین دیفتری",
-        "en": "Diphtheria toxin"
-      },
-      {
-        "fa": "توکسین اگزوفولیاتیو استافیلوکوک",
-        "en": "Staphylococcal exfoliative toxin"
-      }
-    ],
-    "correctIndex": 0,
-    "rationaleFa": "گزینه صحیح: الف — «توکسین LT در E. coli»\nتحلیل علمی: کلراتوکسین با اتصال به GM1 و ADP-ریبوزیلاسیون Gsα آدنیلات سیکلاز را دائم فعال کرده و cAMP را بالا می‌برد؛ نتیجه خروج آب و الکترولیت و اسهال آبکی حجیم است. توکسین LT اشرشیای کلی (ETEC) از نظر ساختار و عملکرد به کلراتوکسین همولوگ است و با همان مسیر Gsα/cAMP (و افزایش cGMP) اسهال آبکی ایجاد می‌کند. بنابراین عملکرد LT مشابه توکسین وبا است.\nرد سایر گزینه‌ها:\nب) «توکسین شیگا» — توکسین شیگا RNA N-گلیکوزیداز است و rRNA 28S را می‌شکند؛ نتیجهٔ آن توقف سنتز پروتئین، دیسانتری و HUS است، نه افزایش cAMP.\nج) «توکسین دیفتری» — توکسین دیفتری EF-2 را ADP-ریبوزیله می‌کند و مکانیسمی متفاوت از فعال‌سازی آدنیلات سیکلاز دارد.\nد) «توکسین اگزوفولیاتیو استافیلوکوک» — توکسین اگزوفولیاتیو استافیلوکوک پروتئازی است که دسموگلین اپیدرم را می‌شکند و سندرم پوست فلسی‌شده می‌دهد.",
-    "rationaleEn": "E. coli LT is homologous to cholera toxin: both bind GM1 and ADP-ribosylate Gsα, raising cAMP and causing profuse watery diarrhoea."
-  },
-  {
-    "id": "m5-op-12",
-    "source": "olumpaye",
-    "sectionId": "ch5-s5",
-    "stemFa": "کدام‌یک از انواع کلستریدیوم‌ها از آزاد شدن استیل‌کولین جلوگیری می‌کند؟ (علوم پایه پزشکی خرداد ۱۴۰۰ – کشوری)",
-    "stemEn": "Which Clostridium species prevents the release of acetylcholine?",
-    "options": [
-      {
-        "fa": "C. tetani",
-        "en": "C. tetani"
-      },
-      {
-        "fa": "C. botulinum",
-        "en": "C. botulinum"
-      },
-      {
-        "fa": "C. perfringens",
-        "en": "C. perfringens"
-      },
-      {
-        "fa": "C. difficile",
-        "en": "C. difficile"
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «C. botulinum»\nتحلیل علمی: توکسین بوتولینوم در صفحهٔ انتهایی حرکتی به گانگلیوزید GD1b متصل می‌شود و با تخریب پروتئین‌های SNARE رهاسازی وزیکولی استیل‌کولین را مهار می‌کند؛ نتیجه مسدود شدن تحریک عضله و فلج شل است. بنابراین تنها کلستریدیومی که از آزاد شدن استیل‌کولین جلوگیری می‌کند بوتولینوم است.\nرد سایر گزینه‌ها:\nالف) «C. tetani» — تتانواسپاسمین رهاسازی میانجی‌های مهارکننده (گلایسین و GABA) در نخاع را مهار می‌کند، نه استیل‌کولین؛ نتیجهٔ آن فلج اسپاستیک است.\nج) «C. perfringens» — آلفا-توکسین کلستریدیوم پرفرینجنس فسفولیپاز C است و با تخریب غشا همولیز و قانقاریای گازی می‌دهد و اثری بر رهاسازی ACh ندارد.\nد) «C. difficile» — توکسین‌های A و B دیفیسیل گلوکوزیل‌ترانسفراز Rho GTPaseها هستند و کولیت پسودوممبرانوس ایجاد می‌کنند.",
-    "rationaleEn": "Botulinum toxin cleaves SNARE proteins at the motor end plate and blocks acetylcholine release, causing flaccid paralysis; tetanus toxin blocks glycine/GABA instead."
-  },
-  {
-    "id": "m5-op-13",
-    "source": "olumpaye",
-    "sectionId": "ch5-s5",
-    "stemFa": "توکسین کدام‌یک از باکتری‌های زیر در سیناپس‌های نخاعی موجب غیرفعال شدن واسطه شیمیایی مهارکننده انقباض عضلات می‌شود؟ (علوم پایه دندانپزشکی دی ۹۹ – کشوری)",
-    "stemEn": "Toxin from which bacterium blocks inhibitory neurotransmitters in spinal synapses?",
-    "options": [
-      {
-        "fa": "کلستریدیوم تتانی",
-        "en": "Clostridium tetani"
-      },
-      {
-        "fa": "کلستریدیوم بوتولینوم",
-        "en": "Clostridium botulinum"
-      },
-      {
-        "fa": "کلستریدیوم دیفیسیل",
-        "en": "Clostridium difficile"
-      },
-      {
-        "fa": "باسیلوس آنتراسیس",
-        "en": "Bacillus anthracis"
-      }
-    ],
-    "correctIndex": 0,
-    "rationaleFa": "گزینه صحیح: الف — «کلستریدیوم تتانی»\nتحلیل علمی: تتانواسپاسمین از طریق حرکت برگشتی آکسونی به نخاع می‌رسد و با فعالیت متالوپروتئازی روی SNARE رهاسازی گلایسین و GABA از نورون‌های مهارکننده را متوقف می‌کند. از دست رفتن مهار، نورون‌های تحریکی را بی‌مهار کرده و فلج اسپاستیک، قوس کمانی و تریسموس ایجاد می‌شود. بنابراین عامل غیرفعال‌کنندهٔ واسطهٔ مهارکننده در سیناپس نخاعی، توکسین کزاز است.\nرد سایر گزینه‌ها:\nب) «کلستریدیوم بوتولینوم» — توکسین بوتولینوم در اتصال عصب-عضله استیل‌کولین (میانجی تحریکی) را مهار می‌کند و فلج شل می‌دهد، نه غیرفعال‌سازی میانجی مهارکننده در نخاع.\nج) «کلستریدیوم دیفیسیل» — توکسین‌های دیفیسیل Rho را گلوکوزیله می‌کنند و در مخاط روده کولیت می‌دهند؛ اثری در سیناپس نخاعی ندارند.\nد) «باسیلوس آنتراسیس» — باسیلوس آنتراسیس EF آدنیلات سیکلاز و LF پروتئاز MAPKK است؛ هیچ‌کدام SNARE نخاعی را هدف نمی‌گیرند.",
-    "rationaleEn": "Tetanospasmin reaches the spinal cord and cleaves SNARE to block glycine/GABA release from inhibitory neurons, producing spastic paralysis."
-  },
-  {
-    "id": "m5-op-14",
-    "source": "olumpaye",
-    "sectionId": "ch5-s5",
-    "stemFa": "کدام‌یک از اجزای ویرولانس Bacillus anthracis باعث فعال شدن آنزیم آدنیلات سیکلاز می‌شود و جنس کپسول این باکتری چیست؟ (دندانپزشکی شهریور ۹۷ – اصفهان؛ اهواز ۹۸)",
-    "stemEn": "Which B. anthracis virulence factor activates adenylate cyclase, and what is the nature of its capsule?",
-    "options": [
-      {
-        "fa": "Edema toxin – پلی‌ساکاریدی",
-        "en": "Edema toxin – Polysaccharide"
-      },
-      {
-        "fa": "Edema toxin – پروتئینی (پلی‌دی-گلوتامیک اسید)",
-        "en": "Edema toxin – Protein (poly-D-glutamic acid)"
-      },
-      {
-        "fa": "Lethal toxin – پلی‌ساکاریدی",
-        "en": "Lethal toxin – Polysaccharide"
-      },
-      {
-        "fa": "Endotoxin – پروتئینی",
-        "en": "Endotoxin – Protein"
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «Edema toxin – پروتئینی (پلی‌دی-گلوتامیک اسید)»\nتحلیل علمی: فاکتور ادم (EF) یک آدنیلات سیکلاز وابسته به کالمودولین است که پس از ورود به کمک آنتی‌ژن محافظ (PA) در سلول cAMP را افزایش داده و ادم شدید ایجاد می‌کند. کپسول سیاه‌زخم استثنای مهم فصل است: پلی‌پپتیدی از پلی-D-گلوتامیک اسید که روی پلاسمید pXO2 کد شده و ضد فاگوسیتوز است. بنابراین ترکیب درست «Edema toxin» با کپسول پروتئینی است.\nرد سایر گزینه‌ها:\nالف) «Edema toxin – پلی‌ساکاریدی» — نیمهٔ اول درست است اما کپسول سیاه‌زخم پلی‌ساکاریدی نیست؛ در ۹۹٫۹٪ باکتری‌ها کپسول پلی‌ساکاریدی است ولی این یکی از دو استثنای پلی‌پپتیدی است.\nج) «Lethal toxin – پلی‌ساکاریدی» — لیتال توکسین (LF + PA) متالوپروتئاز MAPKK و کشندهٔ ماکروفاژ است و آدنیلات سیکلاز را فعال نمی‌کند؛ کپسول هم پلی‌ساکاریدی نیست.\nد) «Endotoxin – پروتئینی» — سیاه‌زخم گرم‌مثبت است و LPS اندوتوکسین ندارد؛ جنس کپسول پروتئینی است اما بخش اول گزینه کاملاً غلط است.",
-    "rationaleEn": "Anthrax edema factor is a calmodulin-dependent adenylate cyclase delivered by PA, and its capsule is the polypeptide poly-D-glutamic acid (pXO2), not a polysaccharide."
-  },
-  {
-    "id": "m5-op-15",
-    "source": "olumpaye",
-    "sectionId": "ch5-s5",
-    "stemFa": "سندرم پوست فلسی‌شده (Scalded Skin Syndrome / بیماری رایتر) توسط کدام‌یک از توکسین‌های Staphylococcus aureus ایجاد می‌گردد؟ (پزشکی و دندانپزشکی اسفند ۹۳ – اهواز؛ شهریور ۹۸)",
-    "stemEn": "Staphylococcal scalded skin syndrome (Ritter disease) is caused by which S. aureus toxin?",
-    "options": [
-      {
-        "fa": "توکسین سندرم شوک سمی (TSST-1)",
-        "en": "TSST-1"
-      },
-      {
-        "fa": "اگزوفولیاتیو توکسین",
-        "en": "Exfoliative toxin"
-      },
-      {
-        "fa": "فیبرینولایزین",
-        "en": "Fibrinolysin"
-      },
-      {
-        "fa": "انتروتوکسین",
-        "en": "Enterotoxin"
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «اگزوفولیاتیو توکسین»\nتحلیل علمی: اگزوفولیاتیو توکسین A و B استافیلوکوک سرین پروتئازهایی هستند که دسموگلین-۱ اپیدرم را می‌شکند و با جدایی لایه‌های پوستی سندرم پوست فلسی‌شده (بیماری رایتر) را می‌سازند. این توکسین در اپیدرم منتشر می‌شود و اریتم و ریزش وسیع پوست ایجاد می‌کند. سایر سموم استافیلوکوک تظاهرات کاملاً متفاوتی دارند.\nرد سایر گزینه‌ها:\nالف) «توکسین سندرم شوک سمی (TSST-1)» — TSST-1 سوپرآنتی‌ژن است و سندرم شوک سمی با تب، راش و هیپوتانسیون می‌دهد و نه جدایی اپیدرم.\nج) «فیبرینولایزین» — فیبرینولایزین (استافیلوکیناز) فیبرین را حل می‌کند تا باکتری منتشر شود و در جدایی لایه‌های پوست نقشی ندارد.\nد) «انتروتوکسین» — انتروتوکسین‌ها سوپرآنتی‌ژن‌های روده‌اند و مسمومیت غذایی با استفراغ و اسهال می‌دهند، نه سندرم پوست فلسی‌شده.",
-    "rationaleEn": "Exfoliative toxin A/B is a serine protease that cleaves desmoglein-1 in the epidermis, producing scalded skin syndrome; TSST-1 causes toxic shock and enterotoxins cause food poisoning."
-  },
-  {
-    "id": "m5-op-16",
-    "source": "olumpaye",
-    "sectionId": "ch5-s4",
-    "stemFa": "هر یک از موارد زیر از عوامل مؤثر در بیماری‌زایی Staphylococcus aureus است، به‌جز: (دندانپزشکی شهریور ۹۸ – قطب آزاد)",
-    "stemEn": "All of the following are virulence factors of S. aureus, EXCEPT:",
-    "options": [
-      {
-        "fa": "پروتئاز IgA",
-        "en": "IgA protease"
-      },
-      {
-        "fa": "کواگولاز",
-        "en": "Coagulase"
-      },
-      {
-        "fa": "توکسین اگزوفولیاتین",
-        "en": "Exfoliative toxin"
-      },
-      {
-        "fa": "توکسین سندرم شوک سمی (TSST-1)",
-        "en": "TSST-1"
-      }
-    ],
-    "correctIndex": 0,
-    "rationaleFa": "گزینه صحیح: الف — «پروتئاز IgA»\nتحلیل علمی: پروتئاز IgA1 محصول نیسریا (گونوکوک و مننژوکوک)، هموفیلوس آنفلوانزا و پنوموکوک است و IgA مخاطی را در دستگاه تنفس و ادراری-تناسلی می‌شکند؛ در فهرست فاکتورهای ویرولانس S. aureus ذکر نشده و بنابراین استثنای سؤال است. در مقابل کواگولاز، اگزوفولیاتیو توکسین و TSST-1 از فاکتورهای شناخته‌شدهٔ بیماری‌زایی این باکتری‌اند.\nرد سایر گزینه‌ها:\nب) «کواگولاز» — کواگولاز فاکتور واقعی است؛ فیبرینوژن را به لخته تبدیل کرده و باکتری را از فاگوسیتوز می‌پوشاند و نشانگر تشخیصی S. aureus است.\nج) «توکسین اگزوفولیاتین» — توکسین اگزوفولیاتین فاکتور واقعی است و با جداسازی اپیدرم سندرم پوست فلسی‌شده را ایجاد می‌کند.\nد) «توکسین سندرم شوک سمی (TSST-1)» — TSST-1 فاکتور واقعی و سوپرآنتی‌ژن عامل سندرم شوک سمی است.",
-    "rationaleEn": "IgA1 protease is not a Staphylococcus aureus virulence factor (it is made by Neisseria, H. influenzae and S. pneumoniae), whereas coagulase, exfoliative toxin and TSST-1 are."
-  },
-  {
-    "id": "m5-op-17",
-    "source": "olumpaye",
-    "sectionId": "ch5-s4",
-    "stemFa": "کدام‌یک از فاکتورهای بیماری‌زایی Streptococcus pyogenes عامل اصلی بیماری‌زایی محسوب شده و با ممانعت از فاگوسیتوز و تجزیه $C3b$ عمل می‌کند؟ (پزشکی و دندانپزشکی شهریور ۹۸ – اصفهان و همدان؛ اسفند ۹۹ – کشوری)",
-    "stemEn": "Which virulence factor of S. pyogenes is the primary virulence determinant inhibiting phagocytosis and C3b deposition?",
-    "options": [
-      {
-        "fa": "پروتئین A",
-        "en": "Protein A"
-      },
-      {
-        "fa": "استرپتوکیناز",
-        "en": "Streptokinase"
-      },
-      {
-        "fa": "DNase",
-        "en": "DNase"
-      },
-      {
-        "fa": "پروتئین M",
-        "en": "M protein"
-      }
-    ],
-    "correctIndex": 3,
-    "rationaleFa": "گزینه صحیح: د — «پروتئین M»\nتحلیل علمی: پروتئین M روی سطح استرپتوکوک گروه A با مهار رسوب C3b و مهار اپسونیزاسیون از فاگوسیتوز جلوگیری می‌کند و اصلی‌ترین فاکتور ویرولانس آن است؛ همچنین به‌دلیل شباهت آنتی‌ژنی به میوکارد و دریچه‌ها در ایجاد تب روماتیسمی نقش دارد. بنابراین گزینه‌ای که هم ضد فاگوسیتوز است و هم مستقیماً به C3b ارتباط دارد پروتئین M است.\nرد سایر گزینه‌ها:\nالف) «پروتئین A» — پروتئین A از آنتی‌ژن‌های S. aureus است که به ناحیهٔ Fc IgG متصل می‌شود؛ در S. pyogenes نقش مهار C3b به پروتئین M تعلق دارد.\nب) «استرپتوکیناز» — استرپتوکیناز آنزیمی فیبرینولیتیک است که پلاسمینوژن را فعال می‌کند و به انتشار باکتری کمک می‌کند، نه به ممانعت از فاگوسیتوز.\nج) «DNase» — DNase مادهٔ ژنتیکی چرک و لاشهٔ سلولی را تجزیه می‌کند و در لیز شبکهٔ فیبرینی مؤثر است اما اصلی‌ترین فاکتور ضد فاگوسیتوز نیست.",
-    "rationaleEn": "M protein is the major virulence factor of S. pyogenes: it blocks C3b deposition and phagocytosis and shares antigenic similarity with heart tissue, linking it to rheumatic fever."
-  },
-  {
-    "id": "m5-op-18",
-    "source": "olumpaye",
-    "sectionId": "ch5-s4",
-    "stemFa": "عفونت با کدام‌یک از باکتری‌های زیر مرتبط با سندرم گیلن-باره (GBS) است؟ (پزشکی و دندانپزشکی ۹۴ تا ۹۷ – قطب‌های متعدد)",
-    "stemEn": "Infection with which bacterium is associated with Guillain-Barré syndrome (GBS)?",
-    "options": [
-      {
-        "fa": "Klebsiella pneumoniae",
-        "en": "K. pneumoniae"
-      },
-      {
-        "fa": "Campylobacter jejuni",
-        "en": "Campylobacter jejuni"
-      },
-      {
-        "fa": "Salmonella typhi",
-        "en": "S. typhi"
-      },
-      {
-        "fa": "Helicobacter pylori",
-        "en": "H. pylori"
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «Campylobacter jejuni»\nتحلیل علمی: لیپواولیگوساکارید (LOS) کمپیلوباکتر ژژونی به گانگلیوزیدهای میلین اعصاب محیطی شبیه است؛ آنتی‌بادی‌های ضد آن با میلین واکنش متقاطع کرده و سندروم گیلن-باره با ضعف صعودی از اندام‌های تحتانی و اختلال تنفسی ایجاد می‌کنند. این نمونهٔ کلاسیک تقلید آنتی‌ژنی در فصل است. دیگر باکتری‌های گزینه‌ها چنین ارتباط کلاسیکی با GBS ندارند.\nرد سایر گزینه‌ها:\nالف) «Klebsiella pneumoniae» — کلبسیلا پنومونیه پنومونی لوبار، آبسهٔ کبدی و عفونت ادراری می‌دهد و ارتباط شناخته‌شده‌ای با GBS ندارد.\nج) «Salmonella typhi» — سالمونلا تیفی عامل تب تیفوئید است؛ ارتباط کلاسیک GBS با کمپیلوباکتر، سیتومگالوویروس، EBV و مایکوپلاسما توصیف شده است.\nد) «Helicobacter pylori» — هلیکوباکتر پیلوری گاستریت، اولسر معده و دئودنوم و MALT lymphoma می‌دهد و با GBS مرتبط نیست.",
-    "rationaleEn": "Campylobacter jejuni LOS mimics peripheral-nerve myelin gangliosides, so cross-reacting antibodies cause Guillain-Barré syndrome with ascending weakness."
-  },
-  {
-    "id": "m5-op-19",
-    "source": "olumpaye",
-    "sectionId": "ch5-s2",
-    "stemFa": "کدام پاتوتایپ E. coli در نتیجه تخریب میکروویلی‌های روده کوچک، ضایعات فنجانی‌شکل پدستال (Pedestal) ایجاد کرده و منجر به اسهال نوزادان می‌گردد؟ (دندانپزشکی شهریور ۹۷ – قطب مشهد)",
-    "stemEn": "Which E. coli pathotype destroys small bowel microvilli to form attaching-and-effacing (A/E) pedestals, causing infantile diarrhea?",
-    "options": [
-      {
-        "fa": "ETEC",
-        "en": "ETEC"
-      },
-      {
-        "fa": "EAEC",
-        "en": "EAEC"
-      },
-      {
-        "fa": "EPEC",
-        "en": "EPEC"
-      },
-      {
-        "fa": "EHEC",
-        "en": "EHEC"
-      }
-    ],
-    "correctIndex": 2,
-    "rationaleFa": "گزینه صحیح: ج — «EPEC»\nتحلیل علمی: EPEC با تزریق افکتور Tir از طریق T3SS اکتین میزبان را زیر غشا پلیمریزه کرده و پدستال فنجانی روی میکروویلی‌ها با از دست رفتن پرزهای روده کوچک می‌سازد؛ ضایعهٔ اتصال-تخریب (A/E) و اسهال نوزادان مشخصهٔ آن است. سایر پاتوتایپ‌های E. coli سازوکار یا تظاهر متفاوتی دارند.\nرد سایر گزینه‌ها:\nالف) «ETEC» — ETEC توکسین‌های LT/ST ترشح می‌کند و اسهال آبکی سکرتوری بدون تخریب میکروویلی و بدون پدستال می‌دهد (اسهال مسافر).\nب) «EAEC» — EAEC الگوی اتصال تجمعی به صورت بیوفیلم ضخیم روی مخاط دارد و اسهال مداوم کودکان می‌دهد، بدون پدستال A/E کلاسیک.\nد) «EHEC» — EHEC هم ضایعهٔ A/E دارد، اما با توکسین شبه‌شیگا (Stx) معمولاً اسهال خونی شدید و سندروم همولیتیک-اورمیک در کودکان بزرگ‌تر می‌دهد و عامل اصلی اسهال نوزادان نیست.",
-    "rationaleEn": "EPEC injects Tir via T3SS to form actin pedestals and efface microvilli (attaching-effacing lesion), causing infant diarrhoea; ETEC is secretory, EAEC aggregates, and EHEC causes bloody diarrhoea with HUS via Stx."
-  },
-  {
-    "id": "m5-op-20",
-    "source": "olumpaye",
-    "sectionId": "ch5-s4",
-    "stemFa": "بیماری‌زایی کدام باکتری‌ها با واکنش غیرچرکی قلب و کلیه یا نکروز پنیری گرانولوم از طریق ایمونوپاتوژنز همراه است؟ (علوم پایه پزشکی ۹۳ تا ۹۸ – قطب‌های متعدد)",
-    "stemEn": "Which pair exemplifies immunopathogenesis via non-purulent cardiac/renal sequelae and cell-mediated caseation necrosis?",
-    "options": [
-      {
-        "fa": "S. pyogenes (تب روماتیسمی / گلومرولونفریت) و M. tuberculosis (نکروز پنیری با ایمنی سلولی)",
-        "en": "S. pyogenes (rheumatic fever / glomerulonephritis) and M. tuberculosis (caseation necrosis)"
-      },
-      {
-        "fa": "S. aureus و V. cholerae",
-        "en": "S. aureus and V. cholerae"
-      },
-      {
-        "fa": "Shigella و C. botulinum",
-        "en": "Shigella and C. botulinum"
-      },
-      {
-        "fa": "N. gonorrhoeae و E. coli",
-        "en": "N. gonorrhoeae and E. coli"
-      }
-    ],
-    "correctIndex": 0,
-    "rationaleFa": "گزینه صحیح: الف — «S. pyogenes (تب روماتیسمی / گلومرولونفریت) و M. tuberculosis (نکروز پنیری با ایمنی سلولی)»\nتحلیل علمی: در تب روماتیسمی حاد، پروتئین M استرپتوکوک با میوکارد و دریچه‌های قلب تقلید آنتی‌ژنی می‌کند و گلومرولونفریت حاد با رسوب کمپلکس ایمنی رخ می‌دهد؛ هر دو غیرچرکی‌اند. در سل، گرانولوم و نکروز پنیری نتیجهٔ ایمنی سلولی (Th1 و ماکروفاژ فعال) و مرگ فاگوسیت‌ها با آزادسازی آنزیم‌های لیزوزومی است. بنابراین هر دو بخش این گزینه نمونهٔ ایمونوپاتوژنز میزبان‌اند.\nرد سایر گزینه‌ها:\nب) «S. aureus و V. cholerae» — استافیلوکوک آبسهٔ چرکی و شوک توکسیک می‌دهد و وبا اسهال ترشحی توکسینی است؛ هیچ‌کدام الگوی غیرچرکی قلبی-کلیوی یا گرانولوم پنیری ندارد.\nج) «Shigella و C. botulinum» — شیگلا اسهال خونی تهاجمی با التهاب چرکی مخاط ایجاد می‌کند و بوتولینوم با فلج شل عصبی خودنمایی می‌کند؛ هیچ‌کدام ایمونوپاتوژنز مورد سؤال نیستند.\nد) «N. gonorrhoeae و E. coli» — گنوکوک اورتریت چرکی و E. coli عفونت‌های چرکی/سپتیک می‌دهند؛ این الگو به گرانولوم و واکنش غیرچرکی ذکرشده مربوط نیست.",
-    "rationaleEn": "Rheumatic fever/glomerulonephritis after S. pyogenes and caseating granuloma in tuberculosis are classic immunopathogenic host responses; the other pairings describe suppurative or toxin-mediated disease."
-  },
-  {
-    "id": "m5-op-24",
-    "source": "olumpaye",
-    "sectionId": "ch5-s7",
-    "stemFa": "کدام تست در تشخیص بیماری تب روده‌ای (تیفوئید) سودمند است و افزایش تیتر آنتی‌بادی علیه آنتی‌ژن Vi سالمونلا تیفی نشان‌دهنده کدام مرحله است؟ (پزشکی اسفند ۹۳ – تبریز؛ دندانپزشکی شهریور ۹۵ – همدان)",
-    "stemEn": "Which serological test aids in diagnosing typhoid fever, and what does elevated anti-Vi antibody indicate?",
-    "options": [
-      {
-        "fa": "Elek – عفونت حاد",
-        "en": "Elek – Acute infection"
-      },
-      {
-        "fa": "Widal – حامل (Carrier)",
-        "en": "Widal – Carrier state"
-      },
-      {
-        "fa": "ASO – عفونت مزمن",
-        "en": "ASO – Chronic infection"
-      },
-      {
-        "fa": "RPR – دوره نقاهت",
-        "en": "RPR – Convalescence"
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «Widal – حامل (Carrier)»\nتحلیل علمی: آگلوتیناسیون ویدال آنتی‌بادی‌های ضد آنتی‌ژن‌های O و H و Vi سالمونلا را می‌سنجد و در تشخیص تب تیفوئید کاربرد دارد؛ افزایش تیتر آنتی‌بادی ضد آنتی‌ژن Vi نشانهٔ حامل مزمن (Carrier) است. بنابراین جفت درست Widal و حامل است.\nرد سایر گزینه‌ها:\nالف) «Elek – عفونت حاد» — آزمون Elek یک ایمونودیفیوژن برای تشخیص توکسین‌زن بودن سویهٔ دیفتری است و ارتباطی با تیفوئید و عفونت حاد ندارد.\nج) «ASO – عفونت مزمن» — ASO آنتی‌بادی ضد استرپتولیزین O برای عفونت استرپتوکوکی و تب روماتیسمی است، نه تیفوئید و نه عفونت مزمن.\nد) «RPR – دوره نقاهت» — RPR آزمون غربالگری سیفلیس است و دورهٔ نقاهت تیفوئید را نشان نمی‌دهد.",
-    "rationaleEn": "The Widal agglutination test is useful in typhoid fever, and a rising anti-Vi antibody titre indicates the chronic carrier state."
-  },
-  {
-    "id": "m5-op-25",
-    "source": "olumpaye",
-    "sectionId": "ch5-s7",
-    "stemFa": "به دنبال گلودرد چرکی استرپتوکوکی گروه A و برای تشخیص تب روماتیسمی حاد، تیتر کدام آنتی‌بادی بالا می‌رود؟ (پزشکی اسفند ۹۳ – مشهد؛ دندانپزشکی شهریور ۹۷ – آزاد)",
-    "stemEn": "Following Group A streptococcal pharyngitis and to support the diagnosis of acute rheumatic fever, which antibody titer rises?",
-    "options": [
-      {
-        "fa": "آنتی‌استرپتولایزین O (ASO)",
-        "en": "Antistreptolysin O (ASO)"
-      },
-      {
-        "fa": "کاتالاز",
-        "en": "Catalase"
-      },
-      {
-        "fa": "آگلوتیناسیون ویدال",
-        "en": "Widal agglutination"
-      },
-      {
-        "fa": "تست کوآگولاز",
-        "en": "Coagulase test"
-      }
-    ],
-    "correctIndex": 0,
-    "rationaleFa": "گزینه صحیح: الف — «آنتی‌استرپتولایزین O (ASO)»\nتحلیل علمی: پس از گلودرد چرکی استرپتوکوک گروه A، آنتی‌بادی ضد استرپتولیزین O بالا می‌رود و تیتر ASO برای تشخیص سرولوژیک تب روماتیسمی حاد و گلومرولونفریت پس از استرپتوکوکی به کار می‌رود. در پیودرم استرپتوکوکی آنتی-DNase B حساسیت بیشتری دارد. سایر گزینه‌ها یا آنزیم باکتری‌اند یا تست‌هایی برای شناسایی باکتری‌های دیگر.\nرد سایر گزینه‌ها:\nب) «کاتالاز» — کاتالاز آنزیم خود باکتری است (تفکیک استافیلوکوک مثبت از استرپتوکوک منفی) و تیتر آنتی‌بادی بیمار نیست.\nج) «آگلوتیناسیون ویدال» — آگلوتیناسیون ویدال برای تیفوئید است، نه استرپتوکوک.\nد) «تست کوآگولاز» — تست کواگولاز برای شناسایی S. aureus است و در استرپتوکوک گروه A منفی است؛ پاسخ ایمنی پس از عفونت را نمی‌سنجد.",
-    "rationaleEn": "ASO measures antibodies against streptolysin O after group A streptococcal pharyngitis and supports acute rheumatic fever; anti-DNase B is preferred after pyoderma."
-  },
-  {
-    "id": "m5-op-26",
-    "source": "olumpaye",
-    "sectionId": "ch5-s2",
-    "stemFa": "نقش اصلی فیمبریه (پیلوس) در بیماری‌زایی باکتری‌ها کدام است؟ (علوم پایه دندانپزشکی اسفند ۱۴۰۰ – کشوری)",
-    "stemEn": "What is the primary role of fimbriae (pili) in bacterial pathogenesis?",
-    "options": [
-      {
-        "fa": "موجب حرکت باکتری می‌شود",
-        "en": "Bacterial motility"
-      },
-      {
-        "fa": "در اتصال به سلول میزبان و ایجاد بیوفیلم نقش دارد",
-        "en": "Adherence to host cells and biofilm formation"
-      },
-      {
-        "fa": "در سنتز دیواره پپتیدوگلیکان نقش دارد",
-        "en": "Peptidoglycan synthesis"
-      },
-      {
-        "fa": "به‌عنوان اندوتوکسین عمل می‌کند",
-        "en": "Endotoxin activity"
-      }
-    ],
-    "correctIndex": 1,
-    "rationaleFa": "گزینه صحیح: ب — «در اتصال به سلول میزبان و ایجاد بیوفیلم نقش دارد»\nتحلیل علمی: فیمبریه (پیلی) ادهزین‌های پروتئینی سطح باکتری هستند که به گیرنده‌های سلول میزبان (مانند اوروپلاکین‌های مثانه در UPEC) متصل شده، از شسته شدن باکتری جلوگیری می‌کنند و در تجمع سلولی و تشکیل بیوفیلم نقش دارند. همین چسبندگی نخستین گام کلونیزاسیون است. سایر گزینه‌ها عملکردهای اندام‌های دیگر را به پیلی نسبت می‌دهند.\nرد سایر گزینه‌ها:\nالف) «موجب حرکت باکتری می‌شود» — حرکت باکتری کار فلاژل است؛ پیلی ساختار تحرک نیست و بسیاری از باکتری‌های دارای پیلی متحرک هم نیستند.\nج) «در سنتز دیواره پپتیدوگلیکان نقش دارد» — سنتز دیوارهٔ پپتیدوگلیکان را ترانس‌گلیکوزیلازها و ترانس‌پپتیدازها (PBPs) انجام می‌دهند، نه پیلی.\nد) «به‌عنوان اندوتوکسین عمل می‌کند» — اندوتوکسین LPS است، نه پیلی که ساختار پروتئینی دارد.",
-    "rationaleEn": "Fimbriae/pili are adhesins that attach to host receptors and promote aggregation and biofilm formation; motility belongs to flagella and endotoxin to LPS."
-  },
-  {
-    "id": "m5-op-29",
-    "source": "olumpaye",
-    "sectionId": "ch5-s7",
-    "stemFa": "استافیلوکوک‌های کواگولاز منفی، گونه‌هایی از کورینه‌باکتریوم و پروپیونی‌باکتریوم میکروفلور غالب کدام‌یک از اندام‌های زیر در انسان محسوب می‌گردند؟ (دندانپزشکی شهریور ۹۴ – قطب تهران)",
-    "stemEn": "Coagulase-negative staphylococci, Corynebacterium species, and Propionibacterium constitute the predominant normal flora of which site?",
-    "options": [
-      {
-        "fa": "بینی",
-        "en": "Nose"
-      },
-      {
-        "fa": "واژن",
-        "en": "Vagina"
-      },
-      {
-        "fa": "پوست",
-        "en": "Skin"
-      },
-      {
-        "fa": "روده بزرگ",
-        "en": "Large intestine"
-      }
-    ],
-    "correctIndex": 2,
-    "rationaleFa": "گزینه صحیح: ج — «پوست»\nتحلیل علمی: پوست با استافیلوکوک‌های کواگولاز منفی (S. epidermidis)، دیفتروئیدهای کورینه‌باکتریوم و پروپیونی‌باکتریوم (Cutibacterium) کلونیزه می‌شود و این ترکیب مشخصهٔ میکروفلور غالب پوست است. بینی، واژن و رودهٔ بزرگ فلور غالب متفاوتی دارند.\nرد سایر گزینه‌ها:\nالف) «بینی» — در بینی S. aureus و کورینه‌باکتریوم برجسته‌اند و پروپیونی‌باکتریوم‌های بی‌هوازی چربی‌دوست فلور غالب آن نیستند.\nب) «واژن» — واژن با لاکتوباسیل‌ها و در سنین باروری با محیط اسیدی مشخص می‌شود، نه این مجموعه.\nد) «روده بزرگ» — رودهٔ بزرگ بیش از ۹۹٪ بی‌هوازی است (باکتروئیدها، فیرمیکوت‌ها) و استافیلوکوک کواگولاز منفی در آن غالب نیست.",
-    "rationaleEn": "Coagulase-negative staphylococci, corynebacteria and propionibacteria dominate the skin microbiota."
-  },
-  {
-    "id": "m5-op-30",
-    "source": "olumpaye",
-    "sectionId": "ch5-s1",
-    "stemFa": "شایع‌ترین میکروارگانیسمی که در سطح چشم به‌عنوان فلور ساکن کلونیزه می‌شود، کدام است؟ (پزشکی شهریور ۹۶ – هشت قطب مشترک)",
-    "stemEn": "What is the most common resident normal flora microorganism colonizing the surface of the eye?",
-    "options": [
-      {
-        "fa": "Staphylococcus epidermidis",
-        "en": "Staphylococcus epidermidis"
-      },
-      {
-        "fa": "Streptococcus pneumoniae",
-        "en": "Streptococcus pneumoniae"
-      },
-      {
-        "fa": "Corynebacterium diphtheriae",
-        "en": "Corynebacterium diphtheriae"
-      },
-      {
-        "fa": "Pseudomonas aeruginosa",
-        "en": "Pseudomonas aeruginosa"
-      }
-    ],
-    "correctIndex": 0,
-    "rationaleFa": "گزینه صحیح: الف — «Staphylococcus epidermidis»\nتحلیل علمی: سطح چشم (ملتحمه) بیشتر با استافیلوکوک‌های کواگولاز منفی، به‌ویژه S. epidermidis، کلونیزه می‌شود که فلور ساکن و بخشی از سد رقابتی است. سایر گزینه‌ها پاتوژن یا فرصت‌طلب‌اند و در چشم سالم فلور غالب نیستند.\nرد سایر گزینه‌ها:\nب) «Streptococcus pneumoniae» — S. pneumoniae پاتوژن کنژنکتیویت، سینوزیت و ذات‌الریه است و ساکن غالب ملتحمه محسوب نمی‌شود.\nج) «Corynebacterium diphtheriae» — C. diphtheriae پاتوژن توکسین‌زا است و در فلور ساکن چشم جای ندارد.\nد) «Pseudomonas aeruginosa» — P. aeruginosa فرصت‌طلب محیطی و بیمارستانی است و در چشم سالم فلور غالب نیست.",
-    "rationaleEn": "Staphylococcus epidermidis is the most common resident conjunctival flora; the others are pathogens or opportunists."
-  },
-  {
-    "id": "m5-op-32",
-    "source": "olumpaye",
-    "sectionId": "ch5-s5",
-    "stemFa": "تولید توکسین در کدام‌یک از باکتری‌های زیر ماحصل فرآیند لیزوژنیک (Lysogenic conversion) توسط باکتریوفاژ است؟ (پزشکی اسفند ۹۴ – قطب زنجان)",
-    "stemEn": "Toxin production in which bacterium results from lysogenic conversion by a bacteriophage?",
-    "options": [
-      {
-        "fa": "Bacteroides fragilis",
-        "en": "B. fragilis"
-      },
-      {
-        "fa": "Neisseria gonorrhoeae",
-        "en": "N. gonorrhoeae"
-      },
-      {
-        "fa": "Corynebacterium diphtheriae",
-        "en": "Corynebacterium diphtheriae"
-      },
-      {
-        "fa": "Treponema pallidum",
-        "en": "T. pallidum"
-      }
-    ],
-    "correctIndex": 2,
-    "rationaleFa": "گزینه صحیح: ج — «Corynebacterium diphtheriae»\nتحلیل علمی: ژن tox توکسین دیفتری روی باکتریوفاژ β قرار دارد و سویه‌های غیرتوکسین‌زای کورینه‌باکتریوم پس از عفونت با فاژ لیستوژنیک توکسین‌زا می‌شوند؛ این پدیده تبدیل لیزوژنیک است و دیفتری مثال کلاسیک آن است. بنابراین تنها گزینه‌ای که تولید توکسین آن محصول فاژ است C. diphtheriae است.\nرد سایر گزینه‌ها:\nالف) «Bacteroides fragilis» — ویرولانس باکتروئیدس عمدتاً به کپسول پلی‌ساکاریدی و آنزیم‌های آبسه‌ساز وابسته است، نه به توکسین کدشده توسط فاژ لیستوژنیک.\nب) «Neisseria gonorrhoeae» — گنوکوک تنوع آنتی‌ژنی پیلی و IgA پروتئاز دارد اما تولید توکسین پروتئینی آن به تبدیل لیزوژنیک شناخته نیست.\nد) «Treponema pallidum» — ترپونما پالیدوم در محیط کشت نمی‌شود و توکسین شناخته‌شده‌ای تولید نمی‌کند؛ بیماری آن تهاجم و تقلید آنتی‌ژنی است.",
-    "rationaleEn": "Diphtheria toxin is encoded by the tox gene carried by lysogenic β-bacteriophage, so toxigenicity arises by lysogenic conversion."
-  },
-  {
-    "id": "m5-op-33",
-    "source": "olumpaye",
-    "sectionId": "ch5-s5",
-    "stemFa": "در مورد اگزوتوکسین تمام موارد صحیح است، به‌جز: (دندانپزشکی شهریور ۹۵ – مشترک کشوری)",
-    "stemEn": "All of the following statements about exotoxins are true, EXCEPT:",
-    "options": [
-      {
-        "fa": "ساختمان پروتئینی دارد",
-        "en": "Protein in nature"
-      },
-      {
-        "fa": "قابلیت تبدیل شدن به توکسوئید دارد",
-        "en": "Can be converted to toxoids"
-      },
-      {
-        "fa": "خاصیت آنتی‌ژنیک قوی دارد",
-        "en": "Strongly antigenic"
-      },
-      {
-        "fa": "فقط توسط باکتری‌های گرم‌مثبت تولید می‌شود",
-        "en": "Produced exclusively by Gram-positive bacteria"
-      }
-    ],
-    "correctIndex": 3,
-    "rationaleFa": "گزینه صحیح: د — «فقط توسط باکتری‌های گرم‌مثبت تولید می‌شود»\nتحلیل علمی: اگزوتوکسین‌ها پروتئینی، بسیار ایمنی‌زا و قابل تبدیل به توکسوئیدند اما منحصر به گرم‌مثبت‌ها نیستند: کلراتوکسین ویبریو، LT اشرشیا، اگزوتوکسین A سودوموناس و شیگا توکسین نمونه‌های گرم‌منفی‌اند. پس گزارهٔ «فقط گرم‌مثبت» نادرست است و پاسخ سؤال «به‌جز» همین است.\nرد سایر گزینه‌ها:\nالف) «ساختمان پروتئینی دارد» — ساختمان پروتئینی ویژگی درست اگزوتوکسین‌هاست (A-B، منفذساز یا سوپرآنتی‌ژن).\nب) «قابلیت تبدیل شدن به توکسوئید دارد» — تبدیل به توکسوئید درست است؛ واکسن‌های دیفتری و کزاز توکسوئیدند.\nج) «خاصیت آنتی‌ژنیک قوی دارد» — ایمنی‌زایی قوی درست است و همین دلیل تبدیل آن‌ها به توکسوئید است.",
-    "rationaleEn": "Exotoxins are heat-labile proteins that are strongly antigenic and convertible to toxoids, but they are produced by both Gram-positive and Gram-negative bacteria."
-  },
-  {
-    "id": "m5-op-34",
-    "source": "olumpaye",
-    "sectionId": "ch5-s5",
-    "stemFa": "کدام‌یک از ترکیبات زیر در ساختار لیپید A در لیپوپلی‌ساکارید باکتری‌های گرم‌منفی وجود ندارد؟ (دندانپزشکی اسفند ۹۷ – قطب مشهد)",
-    "stemEn": "Which component is ABSENT from the Lipid A structure of Gram-negative LPS?",
-    "options": [
-      {
-        "fa": "کلسترول فسفات",
-        "en": "Cholesterol phosphate"
-      },
-      {
-        "fa": "اسید چرب بتاهیدروکسی‌میریستیک اسید",
-        "en": "Beta-hydroxymyristic acid"
-      },
-      {
-        "fa": "دو مولکول فسفات",
-        "en": "Two phosphate groups"
-      },
-      {
-        "fa": "گلوکزآمین دی‌ساکارید",
-        "en": "Glucosamine disaccharide"
-      }
-    ],
-    "correctIndex": 0,
-    "rationaleFa": "گزینه صحیح: الف — «کلسترول فسفات»\nتحلیل علمی: لیپید A از اسکلت دای‌گلوکزآمین با دو گروه فسفات و زنجیره‌های اسید چرب (از جمله بتاهیدروکسی‌میریستیک اسید ۱۴ کربنه) تشکیل شده است و در آن هیچ کلسترولی وجود ندارد؛ کلسترول مولکول استرولی غشای سلول‌های جانوری است. بنابراین تنها ترکیبی که در لیپید A وجود ندارد کلسترول فسفات است.\nرد سایر گزینه‌ها:\nب) «اسید چرب بتاهیدروکسی‌میریستیک اسید» — بتاهیدروکسی میریستیک اسید جزء واقعی زنجیره‌های چرب لیپید A است.\nج) «دو مولکول فسفات» — دو مولکول فسفات در لیپید A حضور دارند و بخش باردار آن را می‌سازند.\nد) «گلوکزآمین دی‌ساکارید» — دی‌ساکارید گلوکزآمین اسکلت قندی لیپید A است.",
-    "rationaleEn": "Lipid A is a diphosphorylated glucosamine disaccharide with myristic acid chains; cholesterol phosphate is a eukaryotic membrane lipid and is absent."
-  },
-  {
-    "id": "m5-op-35",
-    "source": "olumpaye",
-    "sectionId": "ch5-s5",
-    "stemFa": "کدام‌یک از موارد زیر در ارتباط با مولکول‌های لیپوپلی‌ساکارید (LPS) باکتری‌ها غلط است؟ (پزشکی کلاسیک شهریور ۹۸ – قطب آزاد)",
-    "stemEn": "Which statement regarding bacterial lipopolysaccharide (LPS) is FALSE?",
-    "options": [
-      {
-        "fa": "خاصیت اندوتوکسینی دارند",
-        "en": "Possesses endotoxic activity"
-      },
-      {
-        "fa": "مربوط به لایه خارجی غشای خارجی گرم‌منفی‌ها است",
-        "en": "Located in the outer leaflet of the Gram-negative outer membrane"
-      },
-      {
-        "fa": "موجب شکسته شدن مولکول‌های IgA ترشحی می‌شوند",
-        "en": "Cleaves secretory IgA molecules"
-      },
-      {
-        "fa": "پلی‌ساکاریدهای جانبی (آنتی‌ژن O) خاصیت آنتی‌ژنی دارند",
-        "en": "Side-chain polysaccharides (O antigen) are antigenic"
-      }
-    ],
-    "correctIndex": 2,
-    "rationaleFa": "گزینه صحیح: ج — «موجب شکسته شدن مولکول‌های IgA ترشحی می‌شوند»\nتحلیل علمی: شکستن IgA ترشحی کار آنزیم IgA1 پروتئاز است که نیسریا، هموفیلوس آنفلوانزا و پنوموکوک تولید می‌کنند، نه LPS؛ LPS هیچ فعالیت پروتئازی اختصاصی علیه IgA ندارد. سه گزارهٔ دیگر دربارهٔ LPS درست است: اندوتوکسین برگچهٔ خارجی غشای خارجی گرم‌منفی، با لیپید A سمی و آنتی‌ژن O ایمنی‌زا. بنابراین تنها گزارهٔ نادرست همین است.\nرد سایر گزینه‌ها:\nالف) «خاصیت اندوتوکسینی دارند» — خاصیت اندوتوکسینی LPS واقعی است؛ لیپید A با TLR4 التهاب و شوک ایجاد می‌کند.\nب) «مربوط به لایه خارجی غشای خارجی گرم‌منفی‌ها است» — جایگاه LPS در برگچهٔ خارجی غشای خارجی گرم‌منفی‌ها است و این گزاره درست است.\nد) «پلی‌ساکاریدهای جانبی (آنتی‌ژن O) خاصیت آنتی‌ژنی دارند» — آنتی‌ژن O پلی‌ساکاریدهای جانبی و ایمنی‌زاست و آنتی‌بادی‌های نوع O علیه آن ساخته می‌شوند.",
-    "rationaleEn": "LPS does not cleave secretory IgA; IgA1 protease from Neisseria, H. influenzae and S. pneumoniae does. The other LPS statements are true."
-  },
-  {
-    "id": "m5-op-36",
-    "source": "olumpaye",
-    "sectionId": "ch5-s1",
-    "stemFa": "کدام‌یک از باکتری‌های زیر از دوز عفونی‌کنندگی ($ID_{50}$) پایین برخوردار است؟ (پزشکی شهریور ۹۳ – قطب تهران و کرمان)",
-    "stemEn": "Which of the following bacteria has a very low infectious dose ($ID_{50}$)?",
-    "options": [
-      {
-        "fa": "Shigella dysenteriae",
-        "en": "Shigella dysenteriae"
-      },
-      {
-        "fa": "Salmonella typhi",
-        "en": "Salmonella typhi"
-      },
-      {
-        "fa": "Yersinia enterocolitica",
-        "en": "Yersinia enterocolitica"
-      },
-      {
-        "fa": "Campylobacter jejuni",
-        "en": "Campylobacter jejuni"
-      }
-    ],
-    "correctIndex": 0,
-    "rationaleFa": "گزینه صحیح: الف — «Shigella dysenteriae»\nتحلیل علمی: شیگلا به اسید معده مقاوم است و دوز عفونی ۵۰ درصد ($ID_{50}$) آن در حدود ۱۰ تا ۱۰۰ ارگانیسم است که میان پاتوژن‌های روده‌ای بسیار پایین محسوب می‌شود؛ ویبریو کلرا برای مقایسه $10^{6}$ تا $10^{8}$ ارگانیسم نیاز دارد. سالمونلا تیفی، یرسینیا و کمپیلوباکتر دوز عفونی بالاتری دارند. بنابراین کمترین $ID_{50}$ مربوط به شیگلا دیسنتریه است.\nرد سایر گزینه‌ها:\nب) «Salmonella typhi» — سالمونلا تیفی دوز عفونی بالاتری (حدود $10^{5}$ و بیشتر) دارد و از این نظر به شیگلا نمی‌رسد.\nج) «Yersinia enterocolitica» — یرسینیا انتروکولیتیکا نیز برای عفونت به تعداد بالاتری باکتری نیاز دارد.\nد) «Campylobacter jejuni» — کمپیلوباکتر ژژونی دوز نسبتاً کم (صدها تا هزاران) دارد اما از شیگلا بالاتر است.",
-    "rationaleEn": "Shigella dysenteriae has the lowest infectious dose (about 10 to 100 organisms) because it survives gastric acid, whereas S. typhi, Y. enterocolitica and C. jejuni require higher doses."
-  },
-  {
-    "id": "m5-mb-37",
-    "source": "olumpaye",
-    "sectionId": "ch5-s1",
-    "stemFa": "کدام‌یک از فاکتورهای زیر جزء فاکتورهای رشد (growth factor) محسوب می‌گردد؟ (پزشکی اسفند۹۴ – قطب کرمان)",
-    "stemEn": "Which of the following factors is considered a growth factor? (Medicine, Esfand 94 - Kerman region)",
-    "options": [
-      {
-        "fa": "ویتامین ها",
-        "en": "Vitamins"
-      },
-      {
-        "fa": "منبع سولفور",
-        "en": "Sulfur source"
-      },
-      {
-        "fa": "منبع کربن",
-        "en": "Carbon source"
-      },
-      {
-        "fa": "مواد معدنی",
-        "en": "Minerals"
-      }
-    ],
-    "correctIndex": 0,
-    "rationaleFa": "گزینه صحیح: الف — «ویتامین ها»\nتحلیل علمی: فاکتور رشد ترکیب آلی ضروری است که باکتری توانایی سنتز آن را ندارد و باید در مقادیر کم از محیط دریافت کند؛ ویتامین‌ها (نیاسین، تیامین، بیوتین و ریبوفلاوین) کلاسیک‌ترین نمونهٔ آن‌اند. متن گزینهٔ الف در فایل آزمون دچار خطای نویسه‌برداری است اما به «ویتامین‌ها» اشاره دارد. منابع سولفور، کربن و مواد معدنی مواد مغذی پایه‌اند و در تعریف فاکتور رشد نمی‌گنجند.\nرد سایر گزینه‌ها:\nب) «منبع سولفور» — سولفور عنصر ساختاری سیستئین و متیونین است و به‌عنوان منبع عنصری در محیط کشت تأمین می‌شود؛ مفهوم فاکتور رشد به ترکیبات آلی خاص مانند ویتامین‌ها اشاره دارد.\nج) «منبع کربن» — کربن مادهٔ پایهٔ انرژی و بیوسنتز برای همهٔ باکتری‌هاست و هر باکتری به منبع کربن نیاز دارد؛ این یک نیاز عمومی است نه فاکتور رشد.\nد) «مواد معدنی» — مواد معدنی (آهن، منیزیم، پتاسیم و غیره) یون‌های غیرآلی ضروری برای آنزیم‌ها و رشدند و در تعریف فاکتور رشد (ترکیبات آلی) نمی‌گنجند.",
-    "rationaleEn": "Growth factors are organic micronutrients a bacterium cannot synthesize, and vitamins are the classic example; sulfur, carbon sources and minerals are basic nutrients."
-  }
+ {
+  "correctIndex": 1,
+  "id": "m5-op-1",
+  "options": [
+   {
+    "en": "Lipoprotein",
+    "fa": "لیپوپروتئین"
+   },
+   {
+    "en": "Lipopolysaccharide (LPS)",
+    "fa": "لیپوپلی‌ساکارید (LPS)"
+   },
+   {
+    "en": "Pili",
+    "fa": "پیلی"
+   },
+   {
+    "en": "Porin",
+    "fa": "پورین"
+   }
+  ],
+  "rationaleEn": "LPS, through its Lipid A moiety, is the heat-stable endotoxin of the Gram-negative outer membrane that interacts with macrophage CD14 to trigger fever, shock and DIC; lipoproteins, pili and porins are proteins without endotoxic activity.",
+  "rationaleFa": "گزینه صحیح: ب — «لیپوپلی‌ساکارید (LPS)»\nتحلیل علمی: اندوتوکسین همان لیپوپلی‌ساکارید (LPS) برگچهٔ خارجی غشای خارجی باکتری‌های گرم‌منفی است که ژن آن کروموزومی است و هنگام رشد به شکل وزیکل یا پس از لیز باکتری آزاد می‌شود. بخش سمی آن لیپید A است که با تعامل با گیرندهٔ CD14 روی ماکروفاژها سبب آزادسازی سایتوکاین‌های التهابی (IL-1، IL-6 و TNF-α) می‌شود. همین آبشار زمینهٔ تب، هیپوگلیسمی، وازودیلاتاسیون، DIC و شوک سپتیک را فراهم می‌کند. بنابراین تنها LPS ماهیت اندوتوکسینی شناخته‌شده را دارد.\nرد سایر گزینه‌ها:\nالف) «لیپوپروتئین» — لیپوپروتئین غشای خارجی یک پروتئین ساختمانی است و سمیت اندوتوکسینی مقاوم به حرارت LPS را ایجاد نمی‌کند؛ بخش سمی اندوتوکسین لیپید A در LPS است.\nج) «پیلی» — پیلی ادهزین‌های پروتئینی برای اتصال به سلول میزبان و انتقال DNA هستند و ماهیت لیپوپلی‌ساکاریدی ندارند.\nد) «پورین» — پورین‌ها کانال‌های پروتئینی غشای خارجی برای عبور مولکول‌های کوچک‌اند و مانند LPS اندوتوکسین محسوب نمی‌شوند.",
+  "sectionId": "ch5-s4",
+  "source": "basic-science",
+  "stemEn": "Which bacterial structure functions as an \"endotoxin\"?",
+  "stemFa": "کدام ساختار باکتریایی زیر به‌عنوان «اندوتوکسین» عمل می‌کند؟ (پزشکی اسفند ۹۶ – قطب مشهد)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 0,
+  "id": "m5-op-3",
+  "options": [
+   {
+    "en": "It is proteinaceous and inhibits host protein synthesis",
+    "fa": "از جنس پروتئین بوده و از سنتز پروتئین سلول میزبان ممانعت می‌کنند"
+   },
+   {
+    "en": "Stimulates macrophages to produce IL-1",
+    "fa": "موجب تحریک ماکروفاژها و تولید اینترلوکین-۱ می‌شوند"
+   },
+   {
+    "en": "Causes fever, hypotension, and shock",
+    "fa": "موجب تب، کاهش فشار خون و شوک می‌شوند"
+   },
+   {
+    "en": "Activates coagulation causing DIC",
+    "fa": "فاکتورهای انعقادی را فعال نموده و موجب انعقاد منتشر داخل‌عروقی می‌شوند"
+   }
+  ],
+  "rationaleEn": "Correct answer: A — \"It is proteinaceous and inhibits host protein synthesis\"\nExplanation: Endotoxin is a heat-stable LPS, not a protein, and it does not inhibit host protein synthesis; the latter effect belongs to A-B exotoxins such as diphtheria toxin.\nWhy the other options are wrong:\nB) \"Stimulates macrophages to produce IL-1\" — Macrophage stimulation and IL-1 production are real LPS effects; interaction of lipid A with macrophage CD14 causes IL-1 secretion.\nC) \"Causes fever, hypotension, and shock\" — Fever, hypotension and shock are classic manifestations of endotoxin, so this statement is true.\nD) \"Activates coagulation causing DIC\" — Activation of coagulation factors and DIC are established LPS effects, so this statement is true.",
+  "rationaleFa": "گزینه صحیح: الف — «از جنس پروتئین بوده و از سنتز پروتئین سلول میزبان ممانعت می‌کنند»\nتحلیل علمی: اندوتوکسین لیپوپلی‌ساکارید است نه پروتئین؛ کروموزومی، مقاوم به حرارت و ضعیف‌الایمنی‌زاست و اثر خود را از طریق گیرندهٔ CD14 ماکروفاژها و آبشار سایتوکاینی اعمال می‌کند. مهار سنتز پروتئین سلول میزبان ویژگی اگزوتوکسین‌های A-B است: به‌عنوان مثال توکسین دیفتری با اثر زیرواحد A بر ریبوزوم سنتز پروتئین را متوقف می‌کند. LPS چنین فعالیت آنزیمی مستقیمی ندارد و تنها با فعال‌سازی ماکروفاژ و التهاب بافت را آسیب می‌زند. پس تنها گزارهٔ نادرست همین گزینه است.\nرد سایر گزینه‌ها:\nب) «موجب تحریک ماکروفاژها و تولید اینترلوکین-۱ می‌شوند» — تحریک ماکروفاژ و تولید IL-1 ویژگی واقعی LPS است؛ تعامل لیپید A با گیرندهٔ CD14 ماکروفاژها سبب ترشح IL-1 می‌شود.\nج) «موجب تب، کاهش فشار خون و شوک می‌شوند» — تب، کاهش فشار خون و شوک از تظاهرات کلاسیک اندوتوکسین‌اند و این گزاره درست است.\nد) «فاکتورهای انعقادی را فعال نموده و موجب انعقاد منتشر داخل‌عروقی می‌شوند» — فعال‌سازی فاکتورهای انعقادی و DIC از اثرات اثبات‌شدهٔ LPS است و این گزاره درست است.",
+  "sectionId": "ch5-s4",
+  "source": "basic-science",
+  "stemEn": "Which statement regarding Gram-negative endotoxin is FALSE?",
+  "stemFa": "کدام‌یک از موارد زیر در ارتباط با اندوتوکسین باکتری‌های گرم‌منفی غلط است؟ (دندانپزشکی اسفند ۹۶ – قطب آزاد)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 1,
+  "id": "m5-op-5",
+  "options": [
+   {
+    "en": "O antigen",
+    "fa": "آنتی‌ژن O"
+   },
+   {
+    "en": "Lipid A",
+    "fa": "لیپید A"
+   },
+   {
+    "en": "Core polysaccharide",
+    "fa": "قسمت Core"
+   },
+   {
+    "en": "Teichoic acid",
+    "fa": "تیکوئیک اسید"
+   }
+  ],
+  "rationaleEn": "Lipid A is the toxic, inflammation-inducing moiety of LPS, whereas the O antigen is immunogenic and the core is a connecting polysaccharide; teichoic acid belongs to Gram-positive walls.",
+  "rationaleFa": "گزینه صحیح: ب — «لیپید A»\nتحلیل علمی: در مولکول LPS، لیپید A با اسکلت دای‌گلوکزآمین و زنجیره‌های ۱۴ کربنهٔ اسید میریستیک بخش سمی و بسیار حفاظت‌شده است که با تحریک ماکروفاژها التهاب و واکنش‌های عروقی را می‌سازد. جدا شدن لیپید A از بقیهٔ مولکول خاصیت اندوتوکسینی را با خود می‌برد؛ حتی ساختار کوتاه‌تر LOS نیز فقط به‌دلیل داشتن لیپید A سمی می‌ماند. دو بخش دیگر LPS بیشتر نقش اتصال و آنتی‌ژنی دارند. پس بخش مولد سمیت لیپید A است.\nرد سایر گزینه‌ها:\nالف) «آنتی‌ژن O» — آنتی‌ژن O زنجیره‌های جانبی پلی‌ساکاریدی و ایمنی‌زاست اما سمی نیست؛ آنتی‌بادی‌های نوع O بر آن ساخته می‌شوند.\nج) «قسمت Core» — هستهٔ (Core) پلی‌ساکاریدی بخش میانی اتصال‌دهندهٔ لیپید A به آنتی‌ژن O است و سمیت اندوتوکسینی را حمل نمی‌کند.\nد) «تیکوئیک اسید» — تیکوئیک اسید متعلق به دیوارهٔ باکتری‌های گرم‌مثبت است و اصلاً جزئی از LPS گرم‌منفی نیست؛ اثر تب‌زای ضعیف شبه‌اندوتوکسینی دارد.",
+  "sectionId": "ch5-s4",
+  "source": "basic-science",
+  "stemEn": "Which moiety of Gram-negative LPS carries toxic activity and triggers inflammation and vascular reactions?",
+  "stemFa": "کدام بخش لیپوپلی‌ساکارید (LPS) در باکتری‌های گرم‌منفی دارای خاصیت سمی است و باعث التهاب و واکنش‌های عروقی می‌شود؟ (دندانپزشکی اسفند ۹۷ – قطب شمال و همدان؛ پزشکی ۹۴ – زنجان)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 1,
+  "id": "m5-op-12",
+  "options": [
+   {
+    "en": "C. tetani",
+    "fa": "C. tetani"
+   },
+   {
+    "en": "C. botulinum",
+    "fa": "C. botulinum"
+   },
+   {
+    "en": "C. perfringens",
+    "fa": "C. perfringens"
+   },
+   {
+    "en": "C. difficile",
+    "fa": "C. difficile"
+   }
+  ],
+  "rationaleEn": "Correct answer: B — \"C. botulinum\"\nExplanation: Botulinum toxin cleaves the regulatory protein controlling ACh release at the motor end plate and blocks acetylcholine release, causing flaccid paralysis; tetanus toxin blocks glycine/GABA instead.\nWhy the other options are wrong:\nA) \"C. tetani\" — Tetanospasmin blocks release of the inhibitory transmitters glycine and GABA in the spinal cord, not acetylcholine; the result is spastic paralysis.\nC) \"C. perfringens\" — Clostridium perfringens alpha toxin is phospholipase C; by destroying membranes it causes hemolysis and gas gangrene and has no effect on ACh release.\nD) \"C. difficile\" — C. difficile toxins A and B are Rho GTPase glucosyltransferases and cause pseudomembranous colitis.",
+  "rationaleFa": "گزینه صحیح: ب — «C. botulinum»\nتحلیل علمی: توکسین بوتولینوم در صفحهٔ انتهایی حرکتی به گانگلیوزید GD1b متصل می‌شود و با تخریب پروتئین تنظیمی رهاسازی استیل‌کولین رهاسازی وزیکولی استیل‌کولین را مهار می‌کند؛ نتیجه مسدود شدن تحریک عضله و فلج شل است. بنابراین تنها کلستریدیومی که از آزاد شدن استیل‌کولین جلوگیری می‌کند بوتولینوم است.\nرد سایر گزینه‌ها:\nالف) «C. tetani» — تتانواسپاسمین رهاسازی میانجی‌های مهارکننده (گلایسین و GABA) در نخاع را مهار می‌کند، نه استیل‌کولین؛ نتیجهٔ آن فلج اسپاستیک است.\nج) «C. perfringens» — آلفا-توکسین کلستریدیوم پرفرینجنس فسفولیپاز C است و با تخریب غشا همولیز و قانقاریای گازی می‌دهد و اثری بر رهاسازی ACh ندارد.\nد) «C. difficile» — توکسین‌های A و B دیفیسیل گلوکوزیل‌ترانسفراز Rho GTPaseها هستند و کولیت پسودوممبرانوس ایجاد می‌کنند.",
+  "sectionId": "ch5-s4",
+  "source": "basic-science",
+  "stemEn": "Which Clostridium species prevents the release of acetylcholine?",
+  "stemFa": "کدام‌یک از انواع کلستریدیوم‌ها از آزاد شدن استیل‌کولین جلوگیری می‌کند؟ (آزمون پزشکی خرداد ۱۴۰۰ – کشوری)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 0,
+  "id": "m5-op-13",
+  "options": [
+   {
+    "en": "Clostridium tetani",
+    "fa": "کلستریدیوم تتانی"
+   },
+   {
+    "en": "Clostridium botulinum",
+    "fa": "کلستریدیوم بوتولینوم"
+   },
+   {
+    "en": "Clostridium difficile",
+    "fa": "کلستریدیوم دیفیسیل"
+   },
+   {
+    "en": "Bacillus anthracis",
+    "fa": "باسیلوس آنتراسیس"
+   }
+  ],
+  "rationaleEn": "Correct answer: A — \"Clostridium tetani\"\nExplanation: Tetanospasmin reaches the spinal cord and cleaves inhibitory to block glycine/GABA release from inhibitory neurons, producing spastic paralysis.\nWhy the other options are wrong:\nB) \"Clostridium botulinum\" — Botulinum toxin blocks acetylcholine (an excitatory transmitter) at the neuromuscular junction and causes flaccid paralysis, not inactivation of inhibitory transmitters in the cord.\nC) \"Clostridium difficile\" — C. difficile toxins glucosylate Rho and cause colitis in the intestinal mucosa; they have no effect at spinal synapses.\nD) \"Bacillus anthracis\" — In Bacillus anthracis, EF is adenylate cyclase and LF is a MAPKK protease; neither targets inhibitory vesicles in the spinal cord.",
+  "rationaleFa": "گزینه صحیح: الف — «کلستریدیوم تتانی»\nتحلیل علمی: تتانواسپاسمین از طریق حرکت برگشتی آکسونی به نخاع می‌رسد و رهاسازی گلایسین و GABA از نورون‌های مهارکننده را متوقف می‌کند. از دست رفتن مهار، نورون‌های تحریکی را بی‌مهار کرده و فلج اسپاستیک، قوس کمانی و تریسموس ایجاد می‌شود. بنابراین عامل غیرفعال‌کنندهٔ واسطهٔ مهارکننده در سیناپس نخاعی، توکسین کزاز است.\nرد سایر گزینه‌ها:\nب) «کلستریدیوم بوتولینوم» — توکسین بوتولینوم در اتصال عصب-عضله استیل‌کولین (میانجی تحریکی) را مهار می‌کند و فلج شل می‌دهد، نه غیرفعال‌سازی میانجی مهارکننده در نخاع.\nج) «کلستریدیوم دیفیسیل» — توکسین‌های دیفیسیل Rho را گلوکوزیله می‌کنند و در مخاط روده کولیت می‌دهند؛ اثری در سیناپس نخاعی ندارند.\nد) «باسیلوس آنتراسیس» — باسیلوس آنتراسیس EF آدنیلات سیکلاز و LF پروتئاز MAPKK است؛ هیچ‌کدام وزیکول‌های مهاری نخاعی را هدف نمی‌گیرند.",
+  "sectionId": "ch5-s4",
+  "source": "basic-science",
+  "stemEn": "Toxin from which bacterium blocks inhibitory neurotransmitters in spinal synapses?",
+  "stemFa": "توکسین کدام‌یک از باکتری‌های زیر در سیناپس‌های نخاعی موجب غیرفعال شدن واسطه شیمیایی مهارکننده انقباض عضلات می‌شود؟ (آزمون دندانپزشکی دی ۹۹ – کشوری)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 1,
+  "id": "m5-op-18",
+  "options": [
+   {
+    "en": "K. pneumoniae",
+    "fa": "Klebsiella pneumoniae"
+   },
+   {
+    "en": "Campylobacter jejuni",
+    "fa": "Campylobacter jejuni"
+   },
+   {
+    "en": "S. typhi",
+    "fa": "Salmonella typhi"
+   },
+   {
+    "en": "H. pylori",
+    "fa": "Helicobacter pylori"
+   }
+  ],
+  "rationaleEn": "Correct answer: B — \"Campylobacter jejuni\"\nExplanation: Campylobacter jejuni LOS mimics peripheral-nerve myelin gangliosides, so cross-reacting antibodies cause Guillain-Barré syndrome with ascending weakness.\nWhy the other options are wrong:\nA) \"K. pneumoniae\" — Klebsiella pneumoniae causes lobar pneumonia, liver abscess and urinary infection and has no known association with GBS.\nC) \"S. typhi\" — Salmonella Typhi causes typhoid fever; the classic GBS associations described are Campylobacter, cytomegalovirus, EBV and Mycoplasma.\nD) \"H. pylori\" — Helicobacter pylori causes gastritis, gastric and duodenal ulcer and MALT lymphoma and is not associated with GBS.",
+  "rationaleFa": "گزینه صحیح: ب — «Campylobacter jejuni»\nتحلیل علمی: لیپواولیگوساکارید (LOS) کمپیلوباکتر ژژونی به گانگلیوزیدهای میلین اعصاب محیطی شبیه است؛ آنتی‌بادی‌های ضد آن با میلین واکنش متقاطع کرده و سندروم گیلن-باره با ضعف صعودی از اندام‌های تحتانی و اختلال تنفسی ایجاد می‌کنند. این نمونهٔ کلاسیک تقلید آنتی‌ژنی در فصل است. دیگر باکتری‌های گزینه‌ها چنین ارتباط کلاسیکی با GBS ندارند.\nرد سایر گزینه‌ها:\nالف) «Klebsiella pneumoniae» — کلبسیلا پنومونیه پنومونی لوبار، آبسهٔ کبدی و عفونت ادراری می‌دهد و ارتباط شناخته‌شده‌ای با GBS ندارد.\nج) «Salmonella typhi» — سالمونلا تیفی عامل تب تیفوئید است؛ ارتباط کلاسیک GBS با کمپیلوباکتر، سیتومگالوویروس، EBV و مایکوپلاسما توصیف شده است.\nد) «Helicobacter pylori» — هلیکوباکتر پیلوری گاستریت، اولسر معده و دئودنوم و MALT lymphoma می‌دهد و با GBS مرتبط نیست.",
+  "sectionId": "ch5-s3",
+  "source": "basic-science",
+  "stemEn": "Infection with which bacterium is associated with Guillain-Barré syndrome (GBS)?",
+  "stemFa": "عفونت با کدام‌یک از باکتری‌های زیر مرتبط با سندرم گیلن-باره (GBS) است؟ (پزشکی و دندانپزشکی ۹۴ تا ۹۷ – قطب‌های متعدد)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 0,
+  "id": "m5-op-20",
+  "options": [
+   {
+    "en": "S. pyogenes (rheumatic fever / glomerulonephritis) and M. tuberculosis (caseation necrosis)",
+    "fa": "S. pyogenes (تب روماتیسمی / گلومرولونفریت) و M. tuberculosis (نکروز پنیری با ایمنی سلولی)"
+   },
+   {
+    "en": "S. aureus and V. cholerae",
+    "fa": "S. aureus و V. cholerae"
+   },
+   {
+    "en": "Shigella and C. botulinum",
+    "fa": "Shigella و C. botulinum"
+   },
+   {
+    "en": "N. gonorrhoeae and E. coli",
+    "fa": "N. gonorrhoeae و E. coli"
+   }
+  ],
+  "rationaleEn": "Correct answer: A — \"S. pyogenes (rheumatic fever / glomerulonephritis) and M. tuberculosis (caseation necrosis)\"\nExplanation: Rheumatic fever/glomerulonephritis after S. pyogenes and caseating granuloma in tuberculosis are classic immunopathogenic host responses; the other pairings describe suppurative or toxin-mediated disease.\nWhy the other options are wrong:\nB) \"S. aureus and V. cholerae\" — Staphylococcus causes purulent abscess and toxic shock and cholera is toxin-mediated secretory diarrhea; neither shows the non-purulent cardiac-renal pattern or caseating granuloma.\nC) \"Shigella and C. botulinum\" — Shigella causes invasive bloody diarrhea with purulent mucosal inflammation and botulinum presents with flaccid paralysis; neither is the immunopathogenesis asked about.\nD) \"N. gonorrhoeae and E. coli\" — Gonococcus causes purulent urethritis and E. coli purulent/septic infections; this pattern is unrelated to granuloma and the stated non-purulent reaction.",
+  "rationaleFa": "گزینه صحیح: الف — «S. pyogenes (تب روماتیسمی / گلومرولونفریت) و M. tuberculosis (نکروز پنیری با ایمنی سلولی)»\nتحلیل علمی: در تب روماتیسمی حاد، پروتئین M استرپتوکوک با میوکارد و دریچه‌های قلب تقلید آنتی‌ژنی می‌کند و گلومرولونفریت حاد با رسوب کمپلکس ایمنی رخ می‌دهد؛ هر دو غیرچرکی‌اند. در سل، گرانولوم و نکروز پنیری نتیجهٔ ایمنی سلولی (Th1 و ماکروفاژ فعال) و مرگ فاگوسیت‌ها با آزادسازی آنزیم‌های لیزوزومی است. بنابراین هر دو بخش این گزینه نمونهٔ ایمونوپاتوژنز میزبان‌اند.\nرد سایر گزینه‌ها:\nب) «S. aureus و V. cholerae» — استافیلوکوک آبسهٔ چرکی و شوک توکسیک می‌دهد و وبا اسهال ترشحی توکسینی است؛ هیچ‌کدام الگوی غیرچرکی قلبی-کلیوی یا گرانولوم پنیری ندارد.\nج) «Shigella و C. botulinum» — شیگلا اسهال خونی تهاجمی با التهاب چرکی مخاط ایجاد می‌کند و بوتولینوم با فلج شل عصبی خودنمایی می‌کند؛ هیچ‌کدام ایمونوپاتوژنز مورد سؤال نیستند.\nد) «N. gonorrhoeae و E. coli» — گنوکوک اورتریت چرکی و E. coli عفونت‌های چرکی/سپتیک می‌دهند؛ این الگو به گرانولوم و واکنش غیرچرکی ذکرشده مربوط نیست.",
+  "sectionId": "ch5-s3",
+  "source": "basic-science",
+  "stemEn": "Which pair exemplifies immunopathogenesis via non-purulent cardiac/renal sequelae and cell-mediated caseation necrosis?",
+  "stemFa": "بیماری‌زایی کدام باکتری‌ها با واکنش غیرچرکی قلب و کلیه یا نکروز پنیری گرانولوم از طریق ایمونوپاتوژنز همراه است؟ (آزمون پزشکی ۹۳ تا ۹۸ – قطب‌های متعدد)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 1,
+  "id": "m5-op-26",
+  "options": [
+   {
+    "en": "Bacterial motility",
+    "fa": "موجب حرکت باکتری می‌شود"
+   },
+   {
+    "en": "Adherence to host cells and biofilm formation",
+    "fa": "در اتصال به سلول میزبان و ایجاد بیوفیلم نقش دارد"
+   },
+   {
+    "en": "Peptidoglycan synthesis",
+    "fa": "در سنتز دیواره پپتیدوگلیکان نقش دارد"
+   },
+   {
+    "en": "Endotoxin activity",
+    "fa": "به‌عنوان اندوتوکسین عمل می‌کند"
+   }
+  ],
+  "rationaleEn": "Fimbriae/pili are adhesins that attach to host receptors and promote aggregation and biofilm formation; motility belongs to flagella and endotoxin to LPS.",
+  "rationaleFa": "گزینه صحیح: ب — «در اتصال به سلول میزبان و ایجاد بیوفیلم نقش دارد»\nتحلیل علمی: فیمبریه (پیلی) ادهزین‌های پروتئینی سطح باکتری هستند که به گیرنده‌های سلول میزبان (مانند اوروپلاکین‌های مثانه در UPEC) متصل شده، از شسته شدن باکتری جلوگیری می‌کنند و در تجمع سلولی و تشکیل بیوفیلم نقش دارند. همین چسبندگی نخستین گام کلونیزاسیون است. سایر گزینه‌ها عملکردهای اندام‌های دیگر را به پیلی نسبت می‌دهند.\nرد سایر گزینه‌ها:\nالف) «موجب حرکت باکتری می‌شود» — حرکت باکتری کار فلاژل است؛ پیلی ساختار تحرک نیست و بسیاری از باکتری‌های دارای پیلی متحرک هم نیستند.\nج) «در سنتز دیواره پپتیدوگلیکان نقش دارد» — سنتز دیوارهٔ پپتیدوگلیکان را ترانس‌گلیکوزیلازها و ترانس‌پپتیدازها (PBPs) انجام می‌دهند، نه پیلی.\nد) «به‌عنوان اندوتوکسین عمل می‌کند» — اندوتوکسین LPS است، نه پیلی که ساختار پروتئینی دارد.",
+  "sectionId": "ch5-s2",
+  "source": "basic-science",
+  "stemEn": "What is the primary role of fimbriae (pili) in bacterial pathogenesis?",
+  "stemFa": "نقش اصلی فیمبریه (پیلوس) در بیماری‌زایی باکتری‌ها کدام است؟ (آزمون دندانپزشکی اسفند ۱۴۰۰ – کشوری)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 2,
+  "id": "m5-op-32",
+  "options": [
+   {
+    "en": "B. fragilis",
+    "fa": "Bacteroides fragilis"
+   },
+   {
+    "en": "N. gonorrhoeae",
+    "fa": "Neisseria gonorrhoeae"
+   },
+   {
+    "en": "Corynebacterium diphtheriae",
+    "fa": "Corynebacterium diphtheriae"
+   },
+   {
+    "en": "T. pallidum",
+    "fa": "Treponema pallidum"
+   }
+  ],
+  "rationaleEn": "Correct answer: C — \"Corynebacterium diphtheriae\"\nExplanation: Diphtheria toxin is encoded by the tox gene carried by lysogenic β-bacteriophage, so toxigenicity arises by lysogenic conversion.\nWhy the other options are wrong:\nA) \"B. fragilis\" — Bacteroides virulence depends mainly on its polysaccharide capsule and abscess-forming enzymes, not on a lysogenic-phage-encoded toxin.\nB) \"N. gonorrhoeae\" — Gonococcus has pilus antigenic variation and IgA protease, but its protein-toxin production is not known to arise by lysogenic conversion.\nD) \"T. pallidum\" — Treponema pallidum does not grow in culture and produces no known toxin; its disease is invasion and antigenic mimicry.",
+  "rationaleFa": "گزینه صحیح: ج — «Corynebacterium diphtheriae»\nتحلیل علمی: ژن tox توکسین دیفتری روی باکتریوفاژ β قرار دارد و سویه‌های غیرتوکسین‌زای کورینه‌باکتریوم پس از عفونت با فاژ لیزوژنیک توکسین‌زا می‌شوند؛ این پدیده تبدیل لیزوژنیک است و دیفتری مثال کلاسیک آن است. بنابراین تنها گزینه‌ای که تولید توکسین آن محصول فاژ است C. diphtheriae است.\nرد سایر گزینه‌ها:\nالف) «Bacteroides fragilis» — ویرولانس باکتروئیدس عمدتاً به کپسول پلی‌ساکاریدی و آنزیم‌های آبسه‌ساز وابسته است، نه به توکسین کدشده توسط فاژ لیزوژنیک.\nب) «Neisseria gonorrhoeae» — گنوکوک تنوع آنتی‌ژنی پیلی و IgA پروتئاز دارد اما تولید توکسین پروتئینی آن به تبدیل لیزوژنیک شناخته نیست.\nد) «Treponema pallidum» — ترپونما پالیدوم در محیط کشت نمی‌شود و توکسین شناخته‌شده‌ای تولید نمی‌کند؛ بیماری آن تهاجم و تقلید آنتی‌ژنی است.",
+  "sectionId": "ch5-s4",
+  "source": "basic-science",
+  "stemEn": "Toxin production in which bacterium results from lysogenic conversion by a bacteriophage?",
+  "stemFa": "تولید توکسین در کدام‌یک از باکتری‌های زیر ماحصل فرآیند لیزوژنیک (Lysogenic conversion) توسط باکتریوفاژ است؟ (پزشکی اسفند ۹۴ – قطب زنجان)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 3,
+  "id": "m5-op-33",
+  "options": [
+   {
+    "en": "Protein in nature",
+    "fa": "ساختمان پروتئینی دارد"
+   },
+   {
+    "en": "Can be converted to toxoids",
+    "fa": "قابلیت تبدیل شدن به توکسوئید دارد"
+   },
+   {
+    "en": "Strongly antigenic",
+    "fa": "خاصیت آنتی‌ژنیک قوی دارد"
+   },
+   {
+    "en": "Produced exclusively by Gram-positive bacteria",
+    "fa": "فقط توسط باکتری‌های گرم‌مثبت تولید می‌شود"
+   }
+  ],
+  "rationaleEn": "Exotoxins are heat-labile proteins that are strongly antigenic and convertible to toxoids, but they are produced by both Gram-positive and Gram-negative bacteria.",
+  "rationaleFa": "گزینه صحیح: د — «فقط توسط باکتری‌های گرم‌مثبت تولید می‌شود»\nتحلیل علمی: اگزوتوکسین‌ها پروتئینی، بسیار ایمنی‌زا و قابل تبدیل به توکسوئیدند اما منحصر به گرم‌مثبت‌ها نیستند: به‌عنوان مثال کلراتوکسین ویبریو کلرا توسط یک باکتری گرم‌منفی ساخته می‌شود. پس گزارهٔ «فقط گرم‌مثبت» نادرست است و پاسخ سؤال «به‌جز» همین است.\nرد سایر گزینه‌ها:\nالف) «ساختمان پروتئینی دارد» — ساختمان پروتئینی ویژگی درست اگزوتوکسین‌هاست (A-B، منفذساز یا سوپرآنتی‌ژن).\nب) «قابلیت تبدیل شدن به توکسوئید دارد» — تبدیل به توکسوئید درست است؛ واکسن‌های دیفتری و کزاز توکسوئیدند.\nج) «خاصیت آنتی‌ژنیک قوی دارد» — ایمنی‌زایی قوی درست است و همین دلیل تبدیل آن‌ها به توکسوئید است.",
+  "sectionId": "ch5-s4",
+  "source": "basic-science",
+  "stemEn": "All of the following statements about exotoxins are true, EXCEPT:",
+  "stemFa": "در مورد اگزوتوکسین تمام موارد صحیح است، به‌جز: (دندانپزشکی شهریور ۹۵ – مشترک کشوری)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 0,
+  "id": "m5-op-34",
+  "options": [
+   {
+    "en": "Cholesterol phosphate",
+    "fa": "کلسترول فسفات"
+   },
+   {
+    "en": "Beta-hydroxymyristic acid",
+    "fa": "اسید چرب بتاهیدروکسی‌میریستیک اسید"
+   },
+   {
+    "en": "Two phosphate groups",
+    "fa": "دو مولکول فسفات"
+   },
+   {
+    "en": "Glucosamine disaccharide",
+    "fa": "گلوکزآمین دی‌ساکارید"
+   }
+  ],
+  "rationaleEn": "Lipid A is a diphosphorylated glucosamine disaccharide with myristic acid chains; cholesterol phosphate is a eukaryotic membrane lipid and is absent.",
+  "rationaleFa": "گزینه صحیح: الف — «کلسترول فسفات»\nتحلیل علمی: لیپید A از اسکلت دای‌گلوکزآمین با دو گروه فسفات و زنجیره‌های اسید چرب (از جمله بتاهیدروکسی‌میریستیک اسید ۱۴ کربنه) تشکیل شده است و در آن هیچ کلسترولی وجود ندارد؛ کلسترول مولکول استرولی غشای سلول‌های جانوری است. بنابراین تنها ترکیبی که در لیپید A وجود ندارد کلسترول فسفات است.\nرد سایر گزینه‌ها:\nب) «اسید چرب بتاهیدروکسی‌میریستیک اسید» — بتاهیدروکسی میریستیک اسید جزء واقعی زنجیره‌های چرب لیپید A است.\nج) «دو مولکول فسفات» — دو مولکول فسفات در لیپید A حضور دارند و بخش باردار آن را می‌سازند.\nد) «گلوکزآمین دی‌ساکارید» — دی‌ساکارید گلوکزآمین اسکلت قندی لیپید A است.",
+  "sectionId": "ch5-s4",
+  "source": "basic-science",
+  "stemEn": "Which component is ABSENT from the Lipid A structure of Gram-negative LPS?",
+  "stemFa": "کدام‌یک از ترکیبات زیر در ساختار لیپید A در لیپوپلی‌ساکارید باکتری‌های گرم‌منفی وجود ندارد؟ (دندانپزشکی اسفند ۹۷ – قطب مشهد)",
+  "type": "basic-science"
+ },
+ {
+  "correctIndex": 2,
+  "id": "m5-op-35",
+  "options": [
+   {
+    "en": "Possesses endotoxic activity",
+    "fa": "خاصیت اندوتوکسینی دارند"
+   },
+   {
+    "en": "Located in the outer leaflet of the Gram-negative outer membrane",
+    "fa": "مربوط به لایه خارجی غشای خارجی گرم‌منفی‌ها است"
+   },
+   {
+    "en": "Cleaves secretory IgA molecules",
+    "fa": "موجب شکسته شدن مولکول‌های IgA ترشحی می‌شوند"
+   },
+   {
+    "en": "Side-chain polysaccharides (O antigen) are antigenic",
+    "fa": "پلی‌ساکاریدهای جانبی (آنتی‌ژن O) خاصیت آنتی‌ژنی دارند"
+   }
+  ],
+  "rationaleEn": "Correct answer: C — \"Cleaves secretory IgA molecules\"\nExplanation: LPS does not cleave secretory IgA; bacterial IgA protease does. The other LPS statements are true.\nWhy the other options are wrong:\nA) \"Possesses endotoxic activity\" — Endotoxic activity of LPS is real: lipid A, by stimulating macrophage CD14 and cytokines, causes inflammation and shock.\nB) \"Located in the outer leaflet of the Gram-negative outer membrane\" — LPS is located in the outer leaflet of the Gram-negative outer membrane, so this statement is true.\nD) \"Side-chain polysaccharides (O antigen) are antigenic\" — The O antigen is the immunogenic side-chain polysaccharide, against which O-type antibodies are made.",
+  "rationaleFa": "گزینه صحیح: ج — «موجب شکسته شدن مولکول‌های IgA ترشحی می‌شوند»\nتحلیل علمی: شکستن IgA ترشحی کار آنزیم IgA پروتئاز باکتریایی است، نه LPS؛ LPS هیچ فعالیت پروتئازی اختصاصی علیه IgA ندارد. سه گزارهٔ دیگر دربارهٔ LPS درست است: اندوتوکسین برگچهٔ خارجی غشای خارجی گرم‌منفی، با لیپید A سمی و آنتی‌ژن O ایمنی‌زا. بنابراین تنها گزارهٔ نادرست همین است.\nرد سایر گزینه‌ها:\nالف) «خاصیت اندوتوکسینی دارند» — خاصیت اندوتوکسینی LPS واقعی است؛ لیپید A با تحریک گیرندهٔ CD14 ماکروفاژها و سایتوکاین‌ها التهاب و شوک ایجاد می‌کند.\nب) «مربوط به لایه خارجی غشای خارجی گرم‌منفی‌ها است» — جایگاه LPS در برگچهٔ خارجی غشای خارجی گرم‌منفی‌ها است و این گزاره درست است.\nد) «پلی‌ساکاریدهای جانبی (آنتی‌ژن O) خاصیت آنتی‌ژنی دارند» — آنتی‌ژن O پلی‌ساکاریدهای جانبی و ایمنی‌زاست و آنتی‌بادی‌های نوع O علیه آن ساخته می‌شوند.",
+  "sectionId": "ch5-s4",
+  "source": "basic-science",
+  "stemEn": "Which statement regarding bacterial lipopolysaccharide (LPS) is FALSE?",
+  "stemFa": "کدام‌یک از موارد زیر در ارتباط با مولکول‌های لیپوپلی‌ساکارید (LPS) باکتری‌ها غلط است؟ (پزشکی کلاسیک شهریور ۹۸ – قطب آزاد)",
+  "type": "basic-science"
+ }
 ]

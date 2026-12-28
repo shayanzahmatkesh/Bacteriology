@@ -1,0 +1,229 @@
+/* ==========================================================================
+   FONT-SIZE CONTROL — single-source scaling (loaded AFTER css/style.css)
+   --------------------------------------------------------------------------
+   Audit of the previous implementation:
+   - Desktop: only body / p / li / .blk-paragraph / .blk-list / .fc-stem /
+     .fc-rationale / .fc-opt-btn multiplied by --font-scale. Every other
+     size in style.css is rem-based (≈330 font-size declarations: headings,
+     tables, captions, callouts, summaries, quiz, TOC, buttons, meta) and
+     the root font-size never changed on desktop, so A−/A+ barely moved
+     most of the page.
+   - Mobile (≤768px) already scaled the root (16.5px × --font-scale), so
+     rem text scaled there — inconsistent with desktop.
+   - Range was 85–140% in coarse 10% steps, with no percent display,
+     no reset, and no disabled state at the limits.
+
+   Mechanism (one source of truth, no double-scaling):
+   - html font-size = calc(16px × --font-scale) on desktop and
+     calc(16.5px × --font-scale) on mobile (the existing mobile baseline,
+     preserved). Because virtually every component size in style.css is in
+     rem (and em sizes inherit from rem parents), this one calc() scales
+     body, headings, tables, figure captions, callouts, summaries, quiz,
+     flashcards, TOC, buttons/meta, search, lightbox and MathJax (em-based)
+     uniformly in FA, EN and bilingual modes.
+   - The handful of rules in style.css that ALSO multiply by --font-scale
+     are re-declared below in plain rem, so they scale exactly once via
+     the root instead of twice (scale²).
+   - clamp(rem, vw, rem) headings would only scale at their bounds (the vw
+     term ignores --font-scale); they are re-declared with px bounds ×
+     --font-scale, identical at 100% and fully proportional at any scale.
+   - Spacing in rem scales with the text, like browser text zoom, which
+     keeps line length / padding proportions instead of cramming larger
+     glyphs into 100% boxes. Overflow guards at the end keep the header,
+     tables and flashcards inside the viewport at 160%.
+   Range / steps / persistence live in js/app.js (80–160%, 5% steps,
+   localStorage "bact_font_scale").
+   ========================================================================== */
+
+:root { --font-scale: 1; }
+
+html {
+  font-size: calc(16px * var(--font-scale, 1));
+}
+/* Smooth step transitions, enabled by JS only after the stored value has
+   been applied, so first paint never animates from 100%. */
+html.font-scale-ready {
+  transition: font-size 160ms ease;
+}
+@media (prefers-reduced-motion: reduce) {
+  html.font-scale-ready { transition: none; }
+}
+@media (max-width: 768px) {
+  /* Preserve the existing mobile baseline; !important matches (and, being
+     loaded later, replaces) the ≤768px root rule in style.css. It also
+     supersedes the ≤640px 17px root rule there, which never took effect
+     because the 16.5px !important rule already won. */
+  html { font-size: calc(16.5px * var(--font-scale, 1)) !important; }
+}
+
+/* --- Neutralise double-scaling -------------------------------------------
+   style.css tail rules multiply these by --font-scale on top of rem; with
+   the root now scaling, plain rem gives the identical size at every scale
+   to what those rules produced before (and fixes scale² on mobile). */
+body { font-size: 1rem; }
+.lesson-body, .blk-paragraph, .blk-list, p, li { font-size: 1.02rem; }
+.fc-stem { font-size: 1.02rem; }
+.fc-stem.is-big { font-size: 1.22rem; }
+.fc-rationale, .fc-opt-btn { font-size: 0.95rem; }
+@media (max-width: 640px) {
+  .blk-paragraph, .blk-list, p, li { font-size: 1.06rem; line-height: 1.95; }
+}
+
+/* --- clamp() headings: px bounds × scale (identical at 100%) ------------ */
+.hero-title .lang-fa        { font-size: calc(clamp(24.8px, 2.8vw, 34.4px) * var(--font-scale, 1)); }
+.hero-title .lang-en        { font-size: calc(clamp(16.8px, 1.8vw, 22.08px) * var(--font-scale, 1)); }
+.chapter-title-fa           { font-size: calc(clamp(19.2px, 2vw, 24.32px) * var(--font-scale, 1)); }
+.chapter-title-en           { font-size: calc(clamp(15.2px, 1.3vw, 17.28px) * var(--font-scale, 1)); }
+.special-title-fa           { font-size: calc(clamp(20.48px, 2.2vw, 26.4px) * var(--font-scale, 1)); }
+.portal-hero-title .lang-fa { font-size: calc(clamp(27.2px, 3.3vw, 38.4px) * var(--font-scale, 1)); }
+.portal-hero-title .lang-en { font-size: calc(clamp(16.8px, 1.8vw, 21.6px) * var(--font-scale, 1)); }
+@media (max-width: 768px) {
+  /* Mobile clamp baselines (rem × 16.5px), fully proportional. */
+  .portal-hero-title .lang-fa { font-size: calc(clamp(20.13px, 5.2vw, 25.08px) * var(--font-scale, 1)); }
+  .hero-title .lang-fa        { font-size: calc(clamp(19.47px, 5vw, 23.93px) * var(--font-scale, 1)); }
+  /* Restore the plain-rem mobile sizes style.css sets for these, which the
+     desktop clamp rules above would otherwise override; rem scales via
+     the root. (.chapter-title-fa keeps its mobile 1.28rem !important.) */
+  .portal-hero-title .lang-en { font-size: 0.86rem; }
+  .hero-title .lang-en        { font-size: 0.86rem; }
+  .chapter-title-en           { font-size: 0.8rem; }
+  .special-title-fa           { font-size: 1.12rem; }
+}
+
+/* --- The control itself ---------------------------------------------------
+   Sized in px on purpose: the A− / % / A+ control stays the same reachable
+   size at 80% and at 160% (every other button/meta text scales via rem).
+   Segmented-pill look matching .segmented-control in the header. */
+.font-size-control {
+  display: inline-flex;
+  align-items: stretch;
+  gap: 2px;
+  padding: 2px;
+  flex-shrink: 0;
+  direction: ltr;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm, 10px);
+  background: var(--surface-subtle);
+}
+.font-size-control button {
+  appearance: none;
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  font-family: var(--font-en);
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 1;
+  min-height: 28px;
+  padding: 0 7px;
+  border-radius: 7px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 140ms ease, color 140ms ease, opacity 140ms ease;
+}
+.font-size-control button:hover:not(:disabled) {
+  background: var(--surface-card);
+  color: var(--accent-primary);
+}
+.font-size-control button:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 1px;
+}
+.font-size-control button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+/* Percent = reset button (click → 100%). Fixed min-width + tabular figures
+   so the header does not jitter while stepping. */
+.font-size-control [data-font-scale-reset] {
+  min-width: 46px;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  color: var(--accent-primary);
+}
+.font-size-control [data-font-scale-reset]:disabled {
+  color: var(--text-muted);
+  opacity: 0.75; /* still readable at 100%; only the action is inert */
+}
+
+/* Sidebar instance (synced with the header one by js/app.js). */
+.font-size-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.75rem;
+  padding: 0.5rem 0.8rem;
+  background: var(--surface-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm, 10px);
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+}
+
+/* --- Overflow guards at large scales (160%) ------------------------------ */
+/* Header: let brand / search / actions wrap instead of overflowing. */
+.header-inner { flex-wrap: wrap; }
+/* flex-shrink:1 + max-width override style.css flex-shrink:0, which pushed
+   the actions row off-screen in bilingual mode at 160% on desktop. */
+.header-actions { flex-wrap: wrap; flex: 0 1 auto; min-width: 0; max-width: 100%; justify-content: flex-end; }
+.header-search-wrap { min-width: 0; }
+.brand-text { min-width: 0; }
+
+/* Grid/flex children must be allowed to shrink below content size. */
+.pmod-card, .quick-nav-card, .summary-card, .summary-card-box,
+.quiz-card-item, .blk-callout, .blk-callout-body, .fc-face,
+.fc-title-wrap, .fc-grade-btn, .portal-pdf-btn, .credit-pill {
+  min-width: 0;
+}
+.fc-title-wrap { flex: 1 1 220px; }
+.fc-grade-btn { overflow-wrap: break-word; }
+
+/* Long unbroken terms wrap instead of pushing the page sideways. */
+.blk-paragraph, .blk-list, .bi-block, .callout, .summary-bullets,
+.quiz-q-fa, .quiz-q-en, .quiz-opt-fa, .quiz-exp-fa, .quiz-exp-en,
+.gallery-footer, .toc-link, .pmod-desc, .fc-stem, .fc-rationale {
+  overflow-wrap: break-word;
+}
+
+/* Tables keep their own horizontal scroll area at any scale. */
+.atlas-table-wrap, .atlas-table-scroll, .table-wrap, .table-scroll,
+.blk-table-wrap {
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Flashcard chapter picker: long chapter names must not widen the modal. */
+.fc-select { flex: 1 1 160px; min-width: 0; max-width: 100%; }
+
+/* Gallery prev/next share the row instead of overflowing it at 160%. */
+.gallery-mob-btn { flex: 1 1 0; min-width: 0; }
+
+/* Long formulas scroll inside their container instead of being clipped
+   (same treatment style.css already gives .mt-formula). */
+mjx-container { max-width: 100%; overflow-x: auto; overflow-y: hidden; scrollbar-width: thin; }
+
+/* At large scales only, a nowrap LTR term (bdi.ltr-inline, e.g. a species
+   name) can be wider than a phone line; let it wrap then. ≤125% keeps the
+   existing nowrap bidi behaviour untouched. */
+html[data-font-scale-value="1.3"] bdi.ltr-inline,
+html[data-font-scale-value="1.35"] bdi.ltr-inline,
+html[data-font-scale-value="1.4"] bdi.ltr-inline,
+html[data-font-scale-value="1.45"] bdi.ltr-inline,
+html[data-font-scale-value="1.5"] bdi.ltr-inline,
+html[data-font-scale-value="1.55"] bdi.ltr-inline,
+html[data-font-scale-value="1.6"] bdi.ltr-inline {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+/* Print/PDF output is independent of the on-screen scale. */
+@media print {
+  html { font-size: 16px !important; transition: none; }
+  .font-size-control, .font-size-row { display: none !important; }
+}

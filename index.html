@@ -4,17 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <meta name="description" content="پورتال جامع و دوزبانهٔ باکتری‌شناسی پزشکی — استاد: دکتر امید پژند | نویسنده: شایان زحمت‌کش — دانشگاه علوم پزشکی سمنان">
+  <meta name="description" content="پورتال جامع و دوزبانهٔ باکتری‌شناسی پزشکی — استاد: دکتر امید پژند | نویسندگان: شایان زحمت‌کش و آرین دهینی — دانشگاه علوم پزشکی سمنان">
   <title>پورتال جامع باکتری‌شناسی پزشکی | Medical Bacteriology Portal</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='18' fill='%230d7377'/%3E%3Cg stroke='%23f1f9fa' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M32 6v8m0 36v8M6 32h8m36 0h8M14 14l6 6m24 24 6 6M14 50l6-6m24-24 6-6'/%3E%3C/g%3E%3Ccircle cx='26' cy='28' r='3' fill='%23f1f9fa'/%3E%3Ccircle cx='38' cy='31' r='3' fill='%23f1f9fa'/%3E%3Ccircle cx='30' cy='40' r='3' fill='%23f1f9fa'/%3E%3C/svg%3E">
   <link rel="preload" href="assets/fonts/vazirmatn-400.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" href="assets/fonts/vazirmatn-700.woff" as="font" type="font/woff" crossorigin>
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/font-scale.css">
+  <link rel="stylesheet" href="css/annotation.css">
 <script>
     window.MathJax = {
       tex: {
-        inlineMath: [['$', '$'], ['\\(', '\\)']],
-        displayMath: [['$$', '$$'], ['\\[', '\\]']],
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
         processEscapes: true,
         processEnvironments: true,
         tags: 'none'
@@ -63,7 +65,7 @@
   <header id="atlasHeader" class="atlas-header">
     <div class="header-inner">
       <div class="header-brand-group">
-        <button id="tocToggleBtn" class="icon-btn module-only-ctrl" type="button" title="فهرست مطالب / Table of Contents">
+        <button id="tocToggleBtn" class="icon-btn module-only-ctrl" type="button" aria-label="فهرست مطالب / Table of Contents" title="فهرست مطالب / Table of Contents">
           <span aria-hidden="true" style="font-size:1.15rem;line-height:1">☰</span>
         </button>
         <button id="goHomeBtn" class="portal-home-btn module-only-ctrl" type="button" title="بازگشت به صفحه اصلی / Back to Home">
@@ -85,27 +87,28 @@
       <div class="header-search-wrap module-only-ctrl" role="search">
         <div class="search-input-box">
           <span aria-hidden="true" style="font-size:0.95rem">🔍</span>
-          <input id="globalSearchInput" type="search" placeholder="جست‌وجو / Search..." autocomplete="off">
+          <input id="globalSearchInput" type="search" placeholder="جست‌وجو / Search..." autocomplete="off" aria-label="جست‌وجو در این فصل / Search this chapter">
           <div id="searchControls" class="search-controls hidden">
             <span id="searchMatchCount" class="search-count">0/0</span>
-            <button id="searchPrevBtn" class="search-nav-btn" type="button" title="قبلی / Prev">▲</button>
-            <button id="searchNextBtn" class="search-nav-btn" type="button" title="بعدی / Next">▼</button>
-            <button id="searchClearBtn" class="search-nav-btn" type="button" title="پاک کردن / Clear">×</button>
+            <button id="searchPrevBtn" class="search-nav-btn" type="button" aria-label="نتیجهٔ قبلی / Previous result" title="قبلی / Prev">▲</button>
+            <button id="searchNextBtn" class="search-nav-btn" type="button" aria-label="نتیجهٔ بعدی / Next result" title="بعدی / Next">▼</button>
+            <button id="searchClearBtn" class="search-nav-btn" type="button" aria-label="پاک کردن جست‌وجو / Clear search" title="پاک کردن / Clear">×</button>
           </div>
         </div>
       </div>
 
       <div class="header-actions">
+        <span class="font-size-control no-print" role="group" aria-label="اندازهٔ قلم / Font size"><button type="button" data-font-scale-step="-1" aria-label="کوچک‌تر کردن قلم / Decrease font size" title="کوچک‌تر کردن قلم (Ctrl+−) / Decrease font size (Ctrl+−)">A−</button><button type="button" data-font-scale-reset aria-label="بازنشانی اندازهٔ قلم / Reset font size" title="بازنشانی اندازهٔ قلم ۱۰۰٪ (Ctrl+0) / Reset font size 100% (Ctrl+0)"><span data-font-scale-display aria-live="polite">100%</span></button><button type="button" data-font-scale-step="1" aria-label="بزرگ‌تر کردن قلم / Increase font size" title="بزرگ‌تر کردن قلم (Ctrl++) / Increase font size (Ctrl++)">A+</button></span>
         <div class="segmented-control" role="group" aria-label="Language Mode">
-          <button type="button" class="seg-btn" data-lang-switch="bilingual">دوزبانه</button>
-          <button type="button" class="seg-btn active" data-lang-switch="fa">FA</button>
-          <button type="button" class="seg-btn" data-lang-switch="en">EN</button>
+          <button type="button" class="seg-btn" data-lang-switch="bilingual" aria-pressed="false" aria-label="حالت دوزبانه / Bilingual mode">دوزبانه</button>
+          <button type="button" class="seg-btn active" data-lang-switch="fa" aria-pressed="true" aria-label="فارسی / Persian">FA</button>
+          <button type="button" class="seg-btn" data-lang-switch="en" aria-pressed="false" aria-label="English">EN</button>
         </div>
 
         <div class="segmented-control" role="group" aria-label="Theme Mode">
-          <button type="button" class="seg-btn active" data-theme-switch="light" title="روشن / Light">☀</button>
-          <button type="button" class="seg-btn" data-theme-switch="auto" title="خودکار / Auto">Auto</button>
-          <button type="button" class="seg-btn" data-theme-switch="dark" title="تیره / Dark">☾</button>
+          <button type="button" class="seg-btn active" data-theme-switch="light" aria-pressed="true" aria-label="پوستهٔ روشن / Light theme" title="روشن / Light">☀</button>
+          <button type="button" class="seg-btn" data-theme-switch="auto" aria-pressed="false" aria-label="پوستهٔ خودکار / Auto theme" title="خودکار / Auto">Auto</button>
+          <button type="button" class="seg-btn" data-theme-switch="dark" aria-pressed="false" aria-label="پوستهٔ تیره / Dark theme" title="تیره / Dark">☾</button>
         </div>
 
         <button id="snowToggleBtn" class="action-pill-btn snow-toggle-btn active" type="button" aria-pressed="true" title="برف / Snow">
@@ -128,57 +131,11 @@
           <span class="btn-label lang-fa">PDF / چاپ فصل</span>
           <span class="btn-label lang-en">Chapter PDF</span>
         </a>
-        <button id="toggleStudyBarBtn" class="action-pill-btn module-only-ctrl" type="button" title="ابزارهای مطالعه / Study Tools">
-          <span>🖍</span>
-          <span class="btn-label lang-fa">مطالعه</span>
-          <span class="btn-label lang-en">Study</span>
-        </button>
 
       </div>
     </div>
 
-    <!-- COMPACT SINGLE-ROW STUDY TOOLBAR -->
-    <div id="studyToolbar" class="study-toolbar hidden" role="toolbar">
-      <div class="study-toolbar-inner">
-        <div class="tool-group">
-          <button type="button" class="tool-btn active" data-study-tool="select"><span class="lang-fa">نشانگر</span><span class="lang-en">Cursor</span></button>
-          <button type="button" class="tool-btn" data-study-tool="highlight"><span class="lang-fa">هایلایت</span><span class="lang-en">Highlight</span></button>
-          <button type="button" class="tool-btn" data-study-tool="underline"><span class="lang-fa">زیرخط</span><span class="lang-en">Underline</span></button>
-          <button type="button" class="tool-btn" data-study-tool="pen"><span class="lang-fa">قلم</span><span class="lang-en">Pen</span></button>
-          <button type="button" class="tool-btn" data-study-tool="eraser"><span class="lang-fa">پاک‌کن</span><span class="lang-en">Eraser</span></button>
-        </div>
-        <span class="et-sep"></span>
-        <div class="tool-group">
-          <button type="button" class="color-swatch active" data-color="yellow" style="--swatch:#fde047" title="زرد / Yellow"></button>
-          <button type="button" class="color-swatch" data-color="mint" style="--swatch:#6ee7b7" title="سبز نعنایی / Mint"></button>
-          <button type="button" class="color-swatch" data-color="emerald" style="--swatch:#10b981" title="سبز جنگلی / Emerald"></button>
-          <button type="button" class="color-swatch" data-color="sky" style="--swatch:#7dd3fc" title="آبی آسمانی / Sky"></button>
-          <button type="button" class="color-swatch" data-color="blue" style="--swatch:#2563eb" title="آبی کاربنی / Blue"></button>
-          <button type="button" class="color-swatch" data-color="violet" style="--swatch:#a78bfa" title="بنفش / Violet"></button>
-          <button type="button" class="color-swatch" data-color="pink" style="--swatch:#f472b6" title="صورتی / Pink"></button>
-          <button type="button" class="color-swatch" data-color="orange" style="--swatch:#fb923c" title="نارنجی / Orange"></button>
-          <button type="button" class="color-swatch" data-color="crimson" style="--swatch:#dc2626" title="قرمز / Red"></button>
-          <button type="button" class="color-swatch" data-color="ink" style="--swatch:#1e293b" title="مشکی / Ink"></button>
-          <label class="custom-color-wrap" title="انتخاب رنگ دلخواه / Custom Color">
-            <input id="customPenColor" type="color" value="#0d7377" aria-label="رنگ دلخواه قلم">
-            <span aria-hidden="true">🎨</span>
-          </label>
-          <input id="penSizeRange" type="range" min="1.5" max="10" step="0.5" value="2.5" style="width:65px" title="ضخامت قلم / Pen Width">
-        </div>
-        <span class="et-sep"></span>
-        <div class="tool-group">
-          <button id="undoPenBtn" type="button" class="tool-btn"><span class="lang-fa">بازگردانی قلم</span><span class="lang-en">Undo Pen</span></button>
-          <button id="clearCanvasBtn" type="button" class="tool-btn"><span class="lang-fa">پاک‌سازی قلم</span><span class="lang-en">Clear Pen</span></button>
-          <button id="clearHighlightsBtn" type="button" class="tool-btn"><span class="lang-fa">پاک‌سازی هایلایت‌ها</span><span class="lang-en">Clear Marks</span></button>
-          <button id="exportJsonBtn" type="button" class="tool-btn">JSON ⬇</button>
-          <label class="tool-btn" style="cursor:pointer">JSON ⬆<input id="importJsonInput" type="file" accept="application/json" hidden=""></label>
-          <button id="closeStudyBarBtn" type="button" class="tool-btn active">✓</button>
-        </div>
-      </div>
-    </div>
-
-    <!-- ULTRA-COMPACT SINGLE-ROW ADVANCED EDIT TOOLBAR -->
-  </header>
+</header>
 
   <div id="sidebarBackdrop" class="sidebar-backdrop hidden" aria-hidden="true"></div>
 
@@ -208,8 +165,8 @@
         </div>
         <div class="credit-pill">
           <span class="credit-icon">✍️</span>
-          <span class="lang-fa"><strong>نویسنده:</strong> شایان زحمت‌کش</span>
-          <span class="lang-en"><strong>Author:</strong> Shayan Zahmatkesh</span>
+          <span class="lang-fa"><strong>نویسندگان:</strong> شایان زحمت‌کش و آرین دهینی</span>
+          <span class="lang-en"><strong>Authors:</strong> Shayan Zahmatkesh &amp; Aryan Dehini</span>
         </div>
         <a href="https://t.me/semums_med59jozve" target="_blank" rel="noopener noreferrer" class="credit-pill tg-credit-pill">
           <svg class="tg-icon" viewBox="0 0 24 24" fill="currentColor" width="16" height="16" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
@@ -219,29 +176,55 @@
       </div>
 
 
-      <div class="portal-pdf-bar" aria-label="دانلود جزوه PDF و فلش‌کارت تعاملی">
+      <div class="portal-pdf-bar" aria-label="دانلود PDF جزوه، بانک سؤالات و مقالات و فلش‌کارت تعاملی">
         <div class="portal-pdf-head">
           <span class="portal-pdf-icon" aria-hidden="true">📄</span>
           <div>
-            <strong class="lang-fa">دانلود جزوهٔ کم‌حجم PDF (بدون سؤالات) و مرور تعاملی با فلش‌کارت</strong>
-            <strong class="lang-en">Download Compact Lecture PDF (No MCQs) &amp; Interactive Flashcards</strong>
-            <span class="portal-pdf-sub lang-fa">۱۹ فصل تدریس‌شدهٔ استاد با ۲۶۷ شکل ارجاع‌داده‌شده در متن • PDF مجزای قابل چاپ برای هر فصل روی کارت همان مبحث</span>
-            <span class="portal-pdf-sub lang-en">19 professor-taught chapters with 267 inline-referenced figures • Per-chapter printable PDFs on every module card</span>
+            <strong class="lang-fa">دانلود PDF جزوهٔ فارسی، بانک سؤالات و مقالات + مرور تعاملی با فلش‌کارت</strong>
+            <strong class="lang-en">Download Persian Handout, Question Bank &amp; Articles PDFs + Interactive Flashcards</strong>
+            <span class="portal-pdf-sub lang-fa">۱۹ فصل تدریس‌شدهٔ استاد با ۲۵۵ شکل ارجاع‌داده‌شده در متن • PDF مجزای قابل چاپ برای هر فصل در پایین همین بخش و روی کارت همان مبحث</span>
+            <span class="portal-pdf-sub lang-en">19 professor-taught chapters with 255 inline-referenced figures • Per-chapter printable PDFs below and on every module card</span>
           </div>
         </div>
         <div class="portal-pdf-actions">
           <a href="exports/bacteriology_handout_fa.pdf" target="_blank" rel="noopener noreferrer" download class="pdf-dl-btn is-primary">
-            <span class="pdf-dl-title"><span class="lang-fa">📘 دانلود PDF جزوهٔ کامل (۱۹ فصل)</span><span class="lang-en">📘 Complete Lecture Handout PDF</span></span>
-            <span class="pdf-dl-meta"><span class="lang-fa">بدون سؤالات علوم پایه • ۲۶۷ شکل اسلاید • ۲۰۷ صفحه (۲۱٫۹ MB)</span><span class="lang-en">19 Chapters • 267 Slide Figures • 207 pp (21.9 MB)</span></span>
+            <span class="pdf-dl-title"><span class="lang-fa">📘 دانلود PDF جزوهٔ فارسی کامل (۱۹ فصل)</span><span class="lang-en">📘 Complete Persian Lecture Handout PDF</span></span>
+            <span class="pdf-dl-meta" data-pdf-meta="handout"><span class="lang-fa">۱۹ فصل • بدون سؤالات • ۳۳۷ صفحه (۲۸٫۳۲ MB)</span><span class="lang-en">19 chapters • No MCQs • 337 pp (28.32 MB)</span></span>
+          </a>
+          <a href="exports/bacteriology_questions.pdf" target="_blank" rel="noopener noreferrer" download class="pdf-dl-btn">
+            <span class="pdf-dl-title"><span class="lang-fa">📝 دانلود PDF بانک سؤالات (۱۹ فصل)</span><span class="lang-en">📝 Question Bank PDF (19 Chapters)</span></span>
+            <span class="pdf-dl-meta" data-pdf-meta="questions"><span class="lang-fa">سؤالات هر ۱۹ فصل با پاسخ‌نامهٔ تشریحی • ۲۸۷ صفحه (۵٫۵۲ MB)</span><span class="lang-en">MCQs for all 19 chapters with descriptive answer keys • 287 pp (5.52 MB)</span></span>
           </a>
           <button type="button" id="openFlashcardsBtn" data-open-fc="all" class="pdf-dl-btn is-fc">
             <span class="pdf-dl-title"><span class="lang-fa">🃏 فلش‌کارت تعاملی هوشمند (داخل سایت)</span><span class="lang-en">🃏 Native Interactive Flashcards</span></span>
-            <span class="pdf-dl-meta"><span class="lang-fa">مرور ۵۷۱ سؤال علوم پایه + خلاصه‌های شب‌امتحانی با الگوریتم تکرار فاصله‌دار</span><span class="lang-en">571 Basic Sciences MCQs + Exam Summaries (SM-2 Spaced Repetition)</span></span>
+            <span class="pdf-dl-meta"><span class="lang-fa">مرور ۴۷۳ سؤال (۴۶۳ علوم پایه + ۱۰ تألیفی) + خلاصه‌های شب‌امتحانی با الگوریتم تکرار فاصله‌دار</span><span class="lang-en">473 MCQs (463 basic-science + 10 authored) + Exam Summaries (SM-2 Spaced Repetition)</span></span>
           </button>
           <a href="exports/bacteriology_articles_fa.pdf" target="_blank" rel="noopener noreferrer" download class="pdf-dl-btn">
             <span class="pdf-dl-title"><span class="lang-fa">📑 دانلود PDF ترجمهٔ فارسی مقالات</span><span class="lang-en">📑 Translated Persian Articles PDF</span></span>
-            <span class="pdf-dl-meta"><span class="lang-fa">ترجمهٔ کامل ۳ مقالهٔ علمی درس • ۱۱ صفحه (۰٫۶ MB)</span><span class="lang-en">All 3 Course Articles in Persian • 11 pp (0.6 MB)</span></span>
+            <span class="pdf-dl-meta" data-pdf-meta="articles"><span class="lang-fa">ترجمهٔ کامل ۳ مقالهٔ علمی درس • ۱۳ صفحه (۰٫۴۶ MB)</span><span class="lang-en">All 3 Course Articles in Persian • 13 pp (0.46 MB)</span></span>
           </a>
+        </div>
+        <div class="portal-chapter-pdfs" aria-label="دانلود PDF مجزای هر فصل">
+          <span class="portal-chapter-pdfs-label"><span class="lang-fa">PDF مجزای هر فصل (قابل چاپ):</span><span class="lang-en">Per-chapter printable PDFs:</span></span>
+          <a href="exports/chapters/ch01.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۱ • ۳۶ صفحه (۱٫۹۶ MB) / Chapter 1 PDF • 36 pp (1.96 MB)"><span class="lang-fa">📄 فصل ۱</span><span class="lang-en">📄 Ch. 1</span></a>
+          <a href="exports/chapters/ch02.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۲ • ۶۱ صفحه (۲٫۵۱ MB) / Chapter 2 PDF • 61 pp (2.51 MB)"><span class="lang-fa">📄 فصل ۲</span><span class="lang-en">📄 Ch. 2</span></a>
+          <a href="exports/chapters/ch03.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۳ • ۴۷ صفحه (۲٫۰۹ MB) / Chapter 3 PDF • 47 pp (2.09 MB)"><span class="lang-fa">📄 فصل ۳</span><span class="lang-en">📄 Ch. 3</span></a>
+          <a href="exports/chapters/ch04.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۴ • ۴۳ صفحه (۱٫۸۳ MB) / Chapter 4 PDF • 43 pp (1.83 MB)"><span class="lang-fa">📄 فصل ۴</span><span class="lang-en">📄 Ch. 4</span></a>
+          <a href="exports/chapters/ch05.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۵ • ۴۶ صفحه (۲٫۹۶ MB) / Chapter 5 PDF • 46 pp (2.96 MB)"><span class="lang-fa">📄 فصل ۵</span><span class="lang-en">📄 Ch. 5</span></a>
+          <a href="exports/chapters/ch06.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۶ • ۲۹ صفحه (۱٫۴۵ MB) / Chapter 6 PDF • 29 pp (1.45 MB)"><span class="lang-fa">📄 فصل ۶</span><span class="lang-en">📄 Ch. 6</span></a>
+          <a href="exports/chapters/ch07.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۷ • ۸۰ صفحه (۲٫۶۵ MB) / Chapter 7 PDF • 80 pp (2.65 MB)"><span class="lang-fa">📄 فصل ۷</span><span class="lang-en">📄 Ch. 7</span></a>
+          <a href="exports/chapters/ch08.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۸ • ۵۶ صفحه (۱٫۸۵ MB) / Chapter 8 PDF • 56 pp (1.85 MB)"><span class="lang-fa">📄 فصل ۸</span><span class="lang-en">📄 Ch. 8</span></a>
+          <a href="exports/chapters/ch09.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۹ • ۵۱ صفحه (۱٫۶۶ MB) / Chapter 9 PDF • 51 pp (1.66 MB)"><span class="lang-fa">📄 فصل ۹</span><span class="lang-en">📄 Ch. 9</span></a>
+          <a href="exports/chapters/ch10.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۱۰ • ۴۸ صفحه (۱٫۹۸ MB) / Chapter 10 PDF • 48 pp (1.98 MB)"><span class="lang-fa">📄 فصل ۱۰</span><span class="lang-en">📄 Ch. 10</span></a>
+          <a href="exports/chapters/ch11.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۱۱ • ۵۵ صفحه (۲٫۳۷ MB) / Chapter 11 PDF • 55 pp (2.37 MB)"><span class="lang-fa">📄 فصل ۱۱</span><span class="lang-en">📄 Ch. 11</span></a>
+          <a href="exports/chapters/ch12.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۱۲ • ۶۳ صفحه (۳٫۴۳ MB) / Chapter 12 PDF • 63 pp (3.43 MB)"><span class="lang-fa">📄 فصل ۱۲</span><span class="lang-en">📄 Ch. 12</span></a>
+          <a href="exports/chapters/ch13.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۱۳ • ۴۸ صفحه (۱٫۷۹ MB) / Chapter 13 PDF • 48 pp (1.79 MB)"><span class="lang-fa">📄 فصل ۱۳</span><span class="lang-en">📄 Ch. 13</span></a>
+          <a href="exports/chapters/ch14.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۱۴ • ۵۷ صفحه (۳٫۰۹ MB) / Chapter 14 PDF • 57 pp (3.09 MB)"><span class="lang-fa">📄 فصل ۱۴</span><span class="lang-en">📄 Ch. 14</span></a>
+          <a href="exports/chapters/ch15.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۱۵ • ۳۲ صفحه (۲٫۲۵ MB) / Chapter 15 PDF • 32 pp (2.25 MB)"><span class="lang-fa">📄 فصل ۱۵</span><span class="lang-en">📄 Ch. 15</span></a>
+          <a href="exports/chapters/ch16.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۱۶ • ۳۲ صفحه (۱٫۳۰ MB) / Chapter 16 PDF • 32 pp (1.30 MB)"><span class="lang-fa">📄 فصل ۱۶</span><span class="lang-en">📄 Ch. 16</span></a>
+          <a href="exports/chapters/ch17.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۱۷ • ۳۰ صفحه (۱٫۰۰ MB) / Chapter 17 PDF • 30 pp (1.00 MB)"><span class="lang-fa">📄 فصل ۱۷</span><span class="lang-en">📄 Ch. 17</span></a>
+          <a href="exports/chapters/ch18.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۱۸ • ۴۶ صفحه (۲٫۲۲ MB) / Chapter 18 PDF • 46 pp (2.22 MB)"><span class="lang-fa">📄 فصل ۱۸</span><span class="lang-en">📄 Ch. 18</span></a>
+          <a href="exports/chapters/ch19.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۱۹ • ۳۹ صفحه (۱٫۸۰ MB) / Chapter 19 PDF • 39 pp (1.80 MB)"><span class="lang-fa">📄 فصل ۱۹</span><span class="lang-en">📄 Ch. 19</span></a>
         </div>
       </div>
 
@@ -272,23 +255,13 @@
         <div class="portal-art-pdfs" aria-label="دانلود فایل‌های PDF مقالات">
           <a href="exports/bacteriology_articles_fa.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip is-accent">
             <span>⬇️</span>
-            <span class="lang-fa">PDF ترجمهٔ فارسی هر ۳ مقاله (۱۱ صفحه • ۰٫۶ MB)</span>
-            <span class="lang-en">Translated Persian Articles PDF (11 pp • 0.6 MB)</span>
+            <span class="lang-fa">PDF ترجمهٔ فارسی هر ۳ مقاله (۱۳ صفحه • ۰٫۴۶ MB)</span>
+            <span class="lang-en">Translated Persian Articles PDF (13 pp • 0.46 MB)</span>
           </a>
-          <a href="exports/articles/teichoic_acids_roles.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip">
+          <a href="articles.html" target="_blank" rel="noopener noreferrer" class="art-pdf-chip">
             <span>📎</span>
-            <span class="lang-fa">PDF اصلی مقالهٔ ۱ (Teichoic Acids • ۱٫۳ MB)</span>
-            <span class="lang-en">Original PDF 1: Teichoic Acids (1.3 MB)</span>
-          </a>
-          <a href="exports/articles/silva_2012_intracellular_extracellular_lifestyle.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip">
-            <span>📎</span>
-            <span class="lang-fa">PDF اصلی مقالهٔ ۲ (Silva 2012 • ۰٫۹ MB)</span>
-            <span class="lang-en">Original PDF 2: Silva 2012 (0.9 MB)</span>
-          </a>
-          <a href="exports/articles/szychowiak_2022_icu_microbiota.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip">
-            <span>📎</span>
-            <span class="lang-fa">PDF اصلی مقالهٔ ۳ (Szychowiak 2022 • ۲٫۲ MB)</span>
-            <span class="lang-en">Original PDF 3: Szychowiak 2022 (2.2 MB)</span>
+            <span class="lang-fa">متن کامل هر ۳ مقاله در بخش مقالات (PDF اصلی در دسترس نیست)</span>
+            <span class="lang-en">Full text of all 3 articles in the articles section (original PDFs unavailable)</span>
           </a>
         </div>
       </div>
@@ -302,25 +275,25 @@
       </h2>
       <span>
         <span class="lang-fa">۱۹ فصل تدریس‌شدهٔ استاد با شکل‌های اسلاید و بانک سؤالات علوم پایه</span>
-        <span class="lang-en">20 professor-taught modules with lecture figures &amp; Basic Sciences MCQs</span>
+        <span class="lang-en">19 professor-taught modules with lecture figures &amp; Exam MCQs</span>
       </span>
     </div>
 
     <div id="portalCategoryFilter" class="portal-cat-filter" role="tablist" aria-label="دسته‌بندی مباحث">
-      <button type="button" class="cat-pill active" data-pcat="all"><span class="lang-fa">همهٔ فصل‌ها (۲۰)</span><span class="lang-en">All Modules (20)</span></button>
+      <button type="button" class="cat-pill active" data-pcat="all"><span class="lang-fa">همهٔ فصل‌ها (۱۹)</span><span class="lang-en">All Modules (19)</span></button>
       <button type="button" class="cat-pill" data-pcat="foundations"><span class="lang-fa">مبانی، ژنتیک و آنتی‌بیوتیک</span><span class="lang-en">Foundations &amp; Antibiotics</span></button>
       <button type="button" class="cat-pill" data-pcat="gram-neg"><span class="lang-fa">گرم‌منفی‌های بالینی</span><span class="lang-en">Gram-Negative</span></button>
       <button type="button" class="cat-pill" data-pcat="gram-pos"><span class="lang-fa">گرم‌مثبت‌های بالینی</span><span class="lang-en">Gram-Positive</span></button>
-      <button type="button" class="cat-pill" data-pcat="special"><span class="lang-fa">مایکوباکتریوم، کلامیدیا و مایکوپلاسما</span><span class="lang-en">Mycobacteria, Chlamydia &amp; Mycoplasma</span></button>
+      <button type="button" class="cat-pill" data-pcat="special"><span class="lang-fa">مایکوباکتریوم و کلامیدیاسه</span><span class="lang-en">Mycobacteria &amp; Chlamydiaceae</span></button>
     </div>
 
-    <!-- 20 THEMATIC MODULE CARDS (rendered by app.js) -->
+    <!-- 19 THEMATIC MODULE CARDS (rendered by app.js) -->
     <div id="portalModulesGrid" class="portal-active-grid"></div>
 
     <footer class="atlas-footer" style="margin-top:2.2rem">
       <div>
-        <span class="lang-fa">پورتال جامع باکتری‌شناسی پزشکی • استاد: دکتر امید پژند • نویسنده: شایان زحمت‌کش</span> <a href="https://t.me/semums_med59jozve" target="_blank" rel="noopener noreferrer" class="footer-tg-link"><svg class="tg-icon" viewBox="0 0 24 24" fill="currentColor" width="16" height="16" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg> <span dir="ltr">@semums_med59jozve</span></a>
-        <span class="lang-en">Medical Bacteriology Portal • Instructor: Dr. Omid Pajand • Authors: Shayan Zahmatkesh</span>
+        <span class="lang-fa">پورتال جامع باکتری‌شناسی پزشکی • استاد: دکتر امید پژند • نویسندگان: شایان زحمت‌کش و آرین دهینی</span> <a href="https://t.me/semums_med59jozve" target="_blank" rel="noopener noreferrer" class="footer-tg-link"><svg class="tg-icon" viewBox="0 0 24 24" fill="currentColor" width="16" height="16" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg> <span dir="ltr">@semums_med59jozve</span></a>
+        <span class="lang-en">Medical Bacteriology Portal • Instructor: Dr. Omid Pajand • Authors: Shayan Zahmatkesh &amp; Aryan Dehini</span>
       </div>
       <span style="font-family:var(--font-en);font-size:0.78rem">SEMUMS • Medical Bacteriology</span>
     </footer>
@@ -336,7 +309,7 @@
           <span class="lang-fa">فهرست مطالب</span>
           <span class="lang-en">Contents</span>
         </strong>
-        <button id="closeSidebarBtn" class="icon-btn mobile-only" type="button">✕</button>
+        <button id="closeSidebarBtn" class="icon-btn mobile-only" type="button" aria-label="بستن فهرست مطالب / Close contents">✕</button>
       </div>
       <div class="sidebar-progress-card">
         <div class="progress-meta">
@@ -345,16 +318,19 @@
         </div>
         <div class="progress-bar-bg"><div id="tocProgressFill" class="progress-bar-fill"></div></div>
       </div>
+      <div class="font-size-row no-print">
+        <span><span class="lang-fa">اندازهٔ قلم</span><span class="lang-en">Font Size</span></span>
+        <span class="font-size-control" role="group" aria-label="اندازهٔ قلم / Font size"><button type="button" data-font-scale-step="-1" aria-label="کوچک‌تر کردن قلم / Decrease font size" title="کوچک‌تر کردن قلم (Ctrl+−) / Decrease font size (Ctrl+−)">A−</button><button type="button" data-font-scale-reset aria-label="بازنشانی اندازهٔ قلم / Reset font size" title="بازنشانی اندازهٔ قلم ۱۰۰٪ (Ctrl+0) / Reset font size 100% (Ctrl+0)"><span data-font-scale-display aria-live="polite">100%</span></button><button type="button" data-font-scale-step="1" aria-label="بزرگ‌تر کردن قلم / Increase font size" title="بزرگ‌تر کردن قلم (Ctrl++) / Increase font size (Ctrl++)">A+</button></span>
+      </div>
       <nav aria-label="فهرست فصل‌ها"><ol id="tocList" class="toc-list"></ol></nav>
     </aside>
 
     <main id="atlasMain" class="atlas-main">
-      <svg id="drawingLayer" class="drawing-layer" aria-hidden="true"></svg>
 
       <section id="atlasHero" class="atlas-hero">
         <div class="module-meta-strip">
-          <span class="lang-fa">استاد: دکتر امید پژند • نویسنده: شایان زحمت‌کش</span>
-          <span class="lang-en">Instructor: Dr. Omid Pajand • Authors: Shayan Zahmatkesh</span>
+          <span class="lang-fa">استاد: دکتر امید پژند • نویسندگان: شایان زحمت‌کش و آرین دهینی</span>
+          <span class="lang-en">Instructor: Dr. Omid Pajand • Authors: Shayan Zahmatkesh &amp; Aryan Dehini</span>
         </div>
         <h1 id="heroTitle" class="hero-title"></h1>
         <p id="heroLead" class="hero-lead"></p>
@@ -396,18 +372,18 @@
               <span id="qnavQuizBadge" class="qnav-badge"></span>
             </div>
             <span class="qnav-sub">
-              <span class="lang-fa">سؤالات رسمی آزمون علوم پایه با پاسخنامهٔ تشریحی ساختاریافته</span>
-              <span class="lang-en">Official Basic Sciences MCQs with structured rationales</span>
+              <span class="lang-fa">سؤالات رسمی آزمون با پاسخنامهٔ تشریحی ساختاریافته</span>
+              <span class="lang-en">Official Exam MCQs with structured rationales</span>
             </span>
           </a>
           <a id="qnavMindmapCard" href="mindmap.html?mod=mod1" target="_blank" rel="noopener" class="quick-nav-card mindmap-card">
             <div class="qnav-top">
-              <strong class="qnav-title"><span class="lang-fa">🧠 مایندمپ مبحث</span><span class="lang-en">🧠 Module Mindmap</span></strong>
+              <strong class="qnav-title"><span class="lang-fa">🗺️ مایندمپ مبحث</span><span class="lang-en">🗺️ Module Mindmap</span></strong>
               <span class="qnav-badge"><span class="lang-fa">تب جدید ↗</span><span class="lang-en">New Tab ↗</span></span>
             </div>
             <span class="qnav-sub">
-              <span class="lang-fa">نقشهٔ ذهنی تعاملی با دانلود PNG، PDF و Word (سایز A4 افقی)</span>
-              <span class="lang-en">Interactive mindmap with PNG, PDF &amp; Word (A4 landscape) export</span>
+              <span class="lang-fa">نقشهٔ ذهنی تعاملی با دانلود PNG، PDF و Word (سایز A4 عمودی)</span>
+              <span class="lang-en">Interactive mindmap with PNG, PDF &amp; Word (A4 portrait) export</span>
             </span>
           </a>
         </nav>
@@ -558,8 +534,27 @@
 window.PORTAL_STORAGE_PREFIX = 'bact_public_';
 window.PORTAL_MODULES = window.PORTAL_MODULES || {};</script>
   <script src="js/modules/catalog.js"></script>
-  <script>window.GI_MODULES = window.GI_MODULES || [];</script>
+  <script>window.BACT_MODULES = window.BACT_MODULES || [];</script>
   <script src="js/app.js"></script>
   <script src="js/flashcards.js"></script>
+<script>
+  /* PDF metadata — single source of truth; update here after PDF regeneration. */
+  window.PDF_META = {
+    handout: { fa: '۱۹ فصل • بدون سؤالات • ۳۳۷ صفحه (۲۸٫۳۲ MB)',
+               en: '19 chapters • No MCQs • 337 pp (28.32 MB)' },
+    questions: { fa: 'سؤالات هر ۱۹ فصل با پاسخ‌نامهٔ تشریحی • ۲۸۷ صفحه (۵٫۵۲ MB)',
+                 en: 'MCQs for all 19 chapters with descriptive answer keys • 287 pp (5.52 MB)' },
+    articles: { fa: 'ترجمهٔ کامل ۳ مقالهٔ علمی درس • ۱۳ صفحه (۰٫۴۶ MB)',
+                en: 'All 3 Course Articles in Persian • 13 pp (0.46 MB)' }
+  };
+  document.querySelectorAll('[data-pdf-meta]').forEach(function (el) {
+    var meta = window.PDF_META[el.getAttribute('data-pdf-meta')];
+    if (!meta) return;
+    var fa = el.querySelector('.lang-fa'), en = el.querySelector('.lang-en');
+    if (fa) fa.textContent = meta.fa;
+    if (en) en.textContent = meta.en;
+  });
+  </script>
+  <script src="js/annotation.js"></script>
 </body>
 </html>

@@ -1,11 +1,12 @@
 {
-  "name": "پورتال جامع باکتری‌شناسی پزشکی | Medical Bacteriology Portal",
-  "short_name": "باکتری‌شناسی پزشکی",
-  "description": "پورتال مرجع و دوزبانه باکتری‌شناسی پزشکی مطابق تدریس دکتر امید پژند — ۱۹ فصل آموزشی، مقالات علمی با ترجمه فارسی، شکل‌های اسلاید استاد و بانک سؤالات علوم پایه",
-  "start_url": "./index.html",
-  "display": "standalone",
-  "background_color": "#f1f9fa",
-  "theme_color": "#0b7a75",
-  "dir": "rtl",
-  "lang": "fa"
+ "background_color": "#f1f9fa",
+ "description": "پورتال مرجع و دوزبانه باکتری‌شناسی پزشکی مطابق تدریس دکتر امید پژند — ۱۹ فصل آموزشی، مقالات علمی با ترجمه فارسی، شکل‌های اسلاید استاد و بانک سؤالات جامع — تهیه و تنظیم: شایان زحمت‌کش و آرین دهینی (Shayan Zahmatkesh & Aryan Dehini)",
+ "dir": "rtl",
+ "display": "standalone",
+ "lang": "fa",
+ "name": "پورتال جامع باکتری‌شناسی پزشکی | Medical Bacteriology Portal",
+ "short_name": "باکتری‌شناسی پزشکی",
+ "start_url": "./index.html",
+ "theme_color": "#0b7a75",
+ "author": "Shayan Zahmatkesh & Aryan Dehini"
 }

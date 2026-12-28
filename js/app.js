@@ -1,14 +1,88 @@
 /* ==========================================================================
    MEDICAL BACTERIOLOGY PORTAL — CORE APPLICATION ENGINE (js/app.js)
-   Instructor: Dr. Omid Pajand | Authors: Shayan Zahmatkesh | SEMUMS
+   Instructor: Dr. Omid Pajand | Authors: Shayan Zahmatkesh & Aryan Dehini | SEMUMS
    ========================================================================== */
 (function () {
   'use strict';
 
-  const STORAGE_PREFIX = window.PORTAL_STORAGE_PREFIX || 'viro_portal_v1_';
+  const STORAGE_PREFIX = window.PORTAL_STORAGE_PREFIX || 'bact_portal_v1_';
+  // migrate legacy storage keys to bact_ without losing progress
+  try { Object.keys(localStorage).filter(k=>k.startsWith('viro_portal_v1_')).forEach(k=>{ const nk='bact_portal_v1_'+k.slice('viro_portal_v1_'.length); if(!localStorage.getItem(nk)) localStorage.setItem(nk, localStorage.getItem(k)); }); } catch(e) {}
+  // Font-size control: 80–160% in smooth 5% steps, persisted, with a
+  // percent/reset button. Scaling itself is one calc() on the root in
+  // css/font-scale.css; this only owns the value and keeps every control
+  // instance (header + sidebar) in sync. Storage key is unchanged, so a
+  // value saved by the old 85–140% control carries over (clamped/snapped).
+  (function initFontScale() {
+    const FS_MIN = 0.8, FS_MAX = 1.6, FS_STEP = 0.05, FS_KEY = 'bact_font_scale';
+    let current = 1;
+    // Snap to the step grid so repeated clicks never accumulate float drift
+    // (0.8500000001) and the percent display is always a clean multiple of 5.
+    const normalize = v => {
+      v = parseFloat(v);
+      if (!isFinite(v) || v <= 0) v = 1;
+      v = Math.min(FS_MAX, Math.max(FS_MIN, v));
+      return Math.round(Math.round(v / FS_STEP) * FS_STEP * 100) / 100;
+    };
+    const syncControls = () => {
+      const pct = Math.round(current * 100) + '%';
+      document.querySelectorAll('[data-font-scale-display]').forEach(el => { el.textContent = pct; });
+      document.querySelectorAll('[data-font-scale-step]').forEach(b => {
+        const step = parseFloat(b.getAttribute('data-font-scale-step')) || 0;
+        b.disabled = step < 0 ? current <= FS_MIN : current >= FS_MAX;
+      });
+      document.querySelectorAll('[data-font-scale-reset]').forEach(b => { b.disabled = current === 1; });
+    };
+    const apply = (v, persist) => {
+      current = normalize(v);
+      document.documentElement.style.setProperty('--font-scale', String(current));
+      document.documentElement.setAttribute('data-font-scale-value', String(current));
+      if (persist) { try { localStorage.setItem(FS_KEY, String(current)); } catch (e) {} }
+      syncControls();
+      document.dispatchEvent(new CustomEvent('bact:font-scale', { detail: { scale: current, percent: Math.round(current * 100) } }));
+      return current;
+    };
+    window.BACT_setFontScale = v => apply(v, true);
+    window.BACT_getFontScale = () => current;
+    window.BACT_resetFontScale = () => apply(1, true);
+    let stored = NaN;
+    try { stored = parseFloat(localStorage.getItem(FS_KEY)); } catch (e) {}
+    apply(isFinite(stored) ? stored : 1, false);
+    // Enable the smooth transition only after the stored value is in place,
+    // so first paint does not animate from 100%.
+    requestAnimationFrame(() => requestAnimationFrame(() => document.documentElement.classList.add('font-scale-ready')));
+    document.addEventListener('DOMContentLoaded', syncControls);
+    document.addEventListener('click', e => {
+      const t = e.target.closest && e.target.closest('[data-font-scale-step], [data-font-scale-reset], [data-font-scale]');
+      if (!t || t.disabled) return;
+      if (t.hasAttribute('data-font-scale-reset')) { apply(1, true); return; }
+      if (t.hasAttribute('data-font-scale-step')) {
+        apply(current + (parseFloat(t.getAttribute('data-font-scale-step')) || 0) * FS_STEP, true);
+        return;
+      }
+      // Legacy delta buttons (data-font-scale="-0.1" / "0.1"), if any remain.
+      apply(current + (parseFloat(t.getAttribute('data-font-scale')) || 0), true);
+    });
+    // Keyboard: Ctrl/Cmd + + / − / 0 steps or resets the font size.
+    // preventDefault keeps the browser zoom from also firing, so the
+    // shortcut does exactly one thing; ignored while typing in a field.
+    document.addEventListener('keydown', e => {
+      if (!(e.ctrlKey || e.metaKey) || e.altKey) return;
+      const t = e.target;
+      if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
+      if (e.key === '+' || e.key === '=') { e.preventDefault(); apply(current + FS_STEP, true); }
+      else if (e.key === '-' || e.key === '_') { e.preventDefault(); apply(current - FS_STEP, true); }
+      else if (e.key === '0') { e.preventDefault(); apply(1, true); }
+    });
+    // Keep open tabs in sync.
+    window.addEventListener('storage', e => {
+      if (e.key === FS_KEY) apply(parseFloat(e.newValue) || 1, false);
+    });
+  })();
+
   const IS_PUBLIC = !!window.IS_PUBLIC_RELEASE;
-  const PORTAL_AUTHORS_FA = 'شایان زحمت‌کش';
-  const PORTAL_AUTHORS_EN = 'Shayan Zahmatkesh';
+  const PORTAL_AUTHORS_FA = 'شایان زحمت‌کش و آرین دهینی';
+  const PORTAL_AUTHORS_EN = 'Shayan Zahmatkesh & Aryan Dehini';
   const PORTAL_INSTRUCTOR_FA = 'دکتر امید پژند';
   const PORTAL_INSTRUCTOR_EN = 'Dr. Omid Pajand';
 
@@ -22,7 +96,7 @@
      several GB). localStorage is only kept for tiny settings (lang/theme)
      and as a last-resort fallback when IndexedDB is unavailable.
      ========================================================================== */
-  const DB_NAME = 'viro_portal_store';
+  const DB_NAME = 'bact_portal_store';
   const DB_VERSION = 1;
   const DB_STORE = 'kv';
   const memStore = new Map(); // in-memory mirror so rendering stays synchronous
@@ -237,10 +311,6 @@
   const state = {
     activeModId: null,
     editMode: false,
-    studyBarOpen: false,
-    studyTool: 'select',
-    studyColor: 'yellow',
-    penSize: 2.5,
     langMode: getInitialLangMode(),
     themeMode: localStorage.getItem(STORAGE_PREFIX + 'theme') || 'light',
     searchMatches: [],
@@ -250,9 +320,6 @@
     lastQuizQuestionId: null,
     pastedImageDataUrl: null,
     lightbox: { figures: [], index: 0 },
-    penStrokes: [],
-    drawing: false,
-    currentStroke: null,
     savedRange: null
   };
 
@@ -262,7 +329,7 @@
   /* ==========================================================================
      LEGACY DATA ADAPTER
      --------------------------------------------------------------------------
-     The modular data files populate window.GI_MODULES (legacy schema:
+     The modular data files populate window.BACT_MODULES (legacy schema:
      sections / summary.points / quiz with stemFa/options/correctIndex).
      This adapter converts them to the reference portal schema
      (window.PORTAL_MODULES) used by the engine, export builder and editor.
@@ -295,7 +362,7 @@
     mod24: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>'
   };
 
-  function giIconMarkup(modId, fallback) {
+  function bactIconMarkup(modId, fallback) {
     const svg = MICRO_SVG_ICONS[modId];
     if (svg) return `<span class="micro-svg-icon" aria-hidden="true">${svg}</span>`;
     return fallback || '';
@@ -371,14 +438,14 @@
     return blocks;
   }
 
-  function adaptGiModules() {
-    if (!window.GI_MODULES || !window.GI_MODULES.length) return;
+  function adaptBactModules() {
+    if (!window.BACT_MODULES || !window.BACT_MODULES.length) return;
     const sourceLabels = {
       prof: { fa: 'سؤالات استاد', en: 'Professor’s Questions' },
-      olumpaye: { fa: 'سؤالات علوم پایه', en: 'Basic Sciences Questions' }, authored: { fa: 'سؤالات علوم پایه', en: 'Basic Sciences Questions' }
+      olumpaye: { fa: 'سؤالات علوم پایه', en: 'Basic Science Questions' }, authored: { fa: 'سؤالات تألیفی', en: 'Authored Questions' }, 'basic-science': { fa: 'سؤالات علوم پایه', en: 'Basic Science Questions' }
     };
     const out = window.PORTAL_MODULES || {};
-    window.GI_MODULES.forEach((m, mIdx) => {
+    window.BACT_MODULES.forEach((m, mIdx) => {
       const existing = out[m.id];
       // Already adapted (the full module data is present): nothing to do.
       if (existing && existing.data && Array.isArray(existing.data.chapters)) return;
@@ -390,7 +457,11 @@
         const sectionHtml = sec.html || '';
         // Figures already placed inline in the prose must not be repeated in the
         // gallery at the end of the section.
-        const galleryFigures = allFigures.filter(f => !(f && f.src && sectionHtml.includes(f.src)));
+        const seenFigSrc = new Set();
+        const galleryFigures = allFigures.filter(f => {
+          if (!f || !f.src || sectionHtml.includes(f.src) || seenFigSrc.has(f.src)) return false;
+          seenFigSrc.add(f.src); return true;
+        });
         return {
         id: sec.id,
         indexLabel: String(sIdx + 1).padStart(2, '0'),
@@ -412,7 +483,7 @@
       out[m.id] = {
         id: m.id,
         order,
-        icon: giIconMarkup(m.id, m.icon),
+        icon: bactIconMarkup(m.id, m.icon),
         titleFa: m.titleFa,
         titleEn: m.titleEn,
         descFa: m.shortDescFa || (existing && existing.descFa) || '',
@@ -434,7 +505,7 @@
           bullets: (card.points || card.bullets || []).map(pt => ({ fa: pt.fa || '', en: pt.en || '' }))
         })),
         quiz: (m.quiz || []).map(q => {
-          const srcKey = q.source === 'prof' ? 'prof' : (q.source === 'olumpaye' ? 'olumpaye' : 'authored');
+          const srcKey = q.source === 'prof' ? 'prof' : ((q.source === 'olumpaye' || q.source === 'basic-science') ? 'basic-science' : 'authored');
           const srcLabel = sourceLabels[srcKey] || sourceLabels.authored;
           const sec = sectionById[q.sectionId];
           return {
@@ -448,7 +519,7 @@
             ans: q.correctIndex !== undefined ? q.correctIndex : q.ans,
             expFa: q.rationaleFa || q.expFa || '',
             expEn: q.rationaleEn || q.expEn || '',
-            refSpreadId: srcKey === 'olumpaye' ? '' : (sec ? (sec.id + '-spread') : ''),
+            refSpreadId: srcKey === 'basic-science' ? '' : (sec ? (sec.id + '-spread') : ''),
             refAnchorId: q.refAnchorId || '',
             refAnchorEn: q.refAnchorEn || '',
             refQuoteFa: q.refQuoteFa || '',
@@ -771,7 +842,7 @@
         const runStart = i + raw.indexOf(run);
         if (!parts) parts = [];
         if (runStart > last) parts.push(document.createTextNode(text.slice(last, runStart)));
-        const span = document.createElement('span');
+        const span = document.createElement('bdi');
         span.className = run.length <= 24 ? 'ltr-inline' : 'ltr-inline ltr-flow';
         span.setAttribute('dir', 'ltr');
         span.textContent = run;
@@ -787,6 +858,44 @@
       }
     });
     lockParens(root);
+    lockFigRefs(root);
+  }
+
+  // Keep "(شکل ۱)" / "(Figure 1)" on one line: wrap each reference in a nowrap span.
+  function lockFigRefs(root) {
+    if (!root || !root.querySelectorAll) return;
+    const FIG_RE = /\(\s*(?:شکل\s*[۰-۹0-9]+|Figure\s*[0-9]+)\s*\)/g;
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+      acceptNode(node) {
+        const p = node.parentElement;
+        if (!p) return NodeFilter.FILTER_REJECT;
+        if (p.closest('.fig-ref, .mt-formula, .auto-math, mjx-container, code, pre, textarea, script, style, [contenteditable="true"]')) {
+          return NodeFilter.FILTER_REJECT;
+        }
+        return node.nodeValue && FIG_RE.test(node.nodeValue) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
+      }
+    });
+    const nodes = [];
+    let n;
+    while ((n = walker.nextNode())) nodes.push(n);
+    nodes.forEach(node => {
+      const text = node.nodeValue;
+      FIG_RE.lastIndex = 0;
+      let m, last = 0, frag = null;
+      while ((m = FIG_RE.exec(text))) {
+        if (!frag) frag = document.createDocumentFragment();
+        if (m.index > last) frag.appendChild(document.createTextNode(text.slice(last, m.index)));
+        const span = document.createElement('span');
+        span.className = 'fig-ref';
+        span.textContent = m[0].replace(/\s+/g, '\u00A0');
+        frag.appendChild(span);
+        last = m.index + m[0].length;
+      }
+      if (frag) {
+        if (last < text.length) frag.appendChild(document.createTextNode(text.slice(last)));
+        node.parentNode.replaceChild(frag, node);
+      }
+    });
   }
 
   // Parentheses wrapping an inline-block formula/term (e.g. "(pKa ≈ 3.7)")
@@ -836,14 +945,14 @@
         const openText = openTxt.nodeValue.slice(openIdx);
         openTxt.nodeValue = openTxt.nodeValue.slice(0, openIdx);
         if (!openTxt.nodeValue) openTxt.remove();
-        lock.appendChild(document.createTextNode(openText));
+        lock.appendChild(document.createTextNode(openText + '\u2060'));
       }
       lock.appendChild(unit);
       if (closeTxt && closeEnd > 0) {
         const closeText = closeTxt.nodeValue.slice(0, closeEnd);
         closeTxt.nodeValue = closeTxt.nodeValue.slice(closeEnd);
         if (!closeTxt.nodeValue) closeTxt.remove();
-        lock.appendChild(document.createTextNode(closeText));
+        lock.appendChild(document.createTextNode('\u2060' + closeText));
       }
     };
     const els = Array.from(root.querySelectorAll('.mt-formula, .auto-math, .ltr-inline, .chem'));
@@ -909,12 +1018,17 @@
     nodes.forEach(node => {
       const text = node.nodeValue;
       // Isolate every explicit formula before automatic formula/bidi handling.
-      const re = /\$\$([\s\S]+?)\$\$|\$([^$\n]+?)\$|\\\[([\s\S]+?)\\\]|\\\(([\s\S]+?)\\\)/g;
+      const re = /(?<!\\)\$\$([\s\S]+?)\$\$|(?<!\\)\$([^$\n]+?)\$|\\\[([\s\S]+?)\\\]|\\\(([\s\S]+?)\\\)/g;
       let m, last = 0, frag = null;
       while ((m = re.exec(text))) {
         const display = m[1] !== undefined || m[3] !== undefined;
         const tex = (m[1] ?? m[2] ?? m[3] ?? m[4]).trim();
         if (!tex) continue;
+        // A lone currency/prose $ must not pair with a later $ and swallow
+        // Persian prose into a formula: $-delimited content must look like TeX.
+        if ((m[1] !== undefined || m[2] !== undefined) &&
+            (/[\u0600-\u06FF]/.test(tex) || !/[\\^_={}0-9%+\-*/<>|]/.test(tex) ||
+             (tex.split(/\s+/).length > 4 && !tex.includes('\\')))) continue;
         if (!frag) frag = document.createDocumentFragment();
         if (m.index > last) frag.appendChild(document.createTextNode(text.slice(last, m.index)));
         const formula = makeMathSpan('mt-formula', tex);
@@ -982,8 +1096,14 @@
         if (!target.isConnected) return;
         target.querySelectorAll('.mt-formula, .auto-math').forEach(el => {
           if (el.querySelector('mjx-container')) return;
-          const src = el.textContent.trim();
-          if (src) el.setAttribute('data-tex', src);
+          let src = el.textContent.trim();
+          // Authored <bdi class="mt-formula">$…$</bdi> bypasses wrapDollarMath;
+          // normalize $ delimiters to \( \) so MathJax config needs no $.
+          const dm = src.match(/^\$\$([\s\S]+)\$\$$/);
+          const im = !dm && src.match(/^\$([^$]+)\$$/);
+          if (dm) src = '\\[' + dm[1].trim() + '\\]';
+          else if (im) src = '\\(' + im[1].trim() + '\\)';
+          if (src) { el.textContent = src; el.setAttribute('data-tex', src); }
         });
         return mj.typesetPromise([target]);
       }).then(() => {
@@ -995,6 +1115,8 @@
       console.warn('[bact-portal] MathJax unavailable:', err);
     });
   }
+
+  window.BACT_typesetMath = typesetMath;
 
   function untypesetMath(root) {
     (root || document).querySelectorAll('.mt-formula, .auto-math').forEach(el => {
@@ -1114,7 +1236,7 @@
       script.async = true;
       script.onload = () => {
         script.remove();
-        try { adaptGiModules(); } catch (e) { delete moduleLoadPromises[modId]; reject(e); return; }
+        try { adaptBactModules(); } catch (e) { delete moduleLoadPromises[modId]; reject(e); return; }
         if (isModuleLoaded(modId)) resolve();
         else { delete moduleLoadPromises[modId]; reject(new Error('Module failed to register: ' + modId)); }
       };
@@ -1183,7 +1305,7 @@
     document.documentElement.setAttribute('dir', mode === 'en' ? 'ltr' : 'rtl');
     document.documentElement.setAttribute('lang', mode === 'en' ? 'en' : 'fa');
     localStorage.setItem(STORAGE_PREFIX + 'lang', mode);
-    $$('[data-lang-switch]').forEach(b => b.classList.toggle('active', b.dataset.langSwitch === mode));
+    $$('[data-lang-switch]').forEach(b => { const on = b.dataset.langSwitch === mode; b.classList.toggle('active', on); b.setAttribute('aria-pressed', String(on)); });
     localizeAttributes(mode);
   }
 
@@ -1221,60 +1343,10 @@
       resolved = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
     }
     document.documentElement.setAttribute('data-theme', resolved);
-    $$('[data-theme-switch]').forEach(b => b.classList.toggle('active', b.dataset.themeSwitch === mode));
+    $$('[data-theme-switch]').forEach(b => { const on = b.dataset.themeSwitch === mode; b.classList.toggle('active', on); b.setAttribute('aria-pressed', String(on)); });
   }
 
   // ---------- Homepage Rendering ----------
-  function buildWinterCardDecor(idx) {
-    // Festive Gift-Box cards on landmark/periodic modules; Snow-Capped winter cards on the rest
-    const giftIndices = new Set([0, 4, 7, 10, 13, 17, 20, 23]);
-    if (giftIndices.has(idx)) {
-      const variants = ['gift-crimson', 'gift-gold', 'gift-teal'];
-      const v = variants[idx % variants.length];
-      return {
-        cls: `winter-card-gift ${v}`,
-        badgeIcon: '🎁',
-        html: `
-          <span class="winter-gift-ribbon" aria-hidden="true"></span>
-          <span class="winter-gift-bow" aria-hidden="true">
-            <svg viewBox="0 0 80 34" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M40 20 C31 6, 12 4, 14 16 C16 24, 30 23, 40 21 Z" fill="var(--gift-ribbon)"/>
-              <path d="M40 20 C33 11, 20 9, 20 16 C20 20, 31 20, 40 20 Z" fill="var(--gift-ribbon-light)" opacity="0.55"/>
-              <path d="M40 20 C49 6, 68 4, 66 16 C64 24, 50 23, 40 21 Z" fill="var(--gift-ribbon)"/>
-              <path d="M40 20 C47 11, 60 9, 60 16 C60 20, 49 20, 40 20 Z" fill="var(--gift-ribbon-light)" opacity="0.55"/>
-              <path d="M36 21 L27 32 L34 30 L39 22 Z" fill="var(--gift-ribbon)"/>
-              <path d="M44 21 L53 32 L46 30 L41 22 Z" fill="var(--gift-ribbon)"/>
-              <rect x="35" y="15" width="10" height="9" rx="4" fill="var(--gift-ribbon-light)"/>
-              <rect x="36.5" y="16.5" width="7" height="6" rx="3" fill="var(--gift-ribbon)"/>
-            </svg>
-          </span>
-        `
-      };
-    }
-    const snowPath = (idx % 2 === 0)
-      ? `<path class="snow-fill-shade" d="M0 13 Q35 2 75 11 T155 9 T235 12 T315 8 T400 13 L400 18 Q365 25 330 16 Q295 26 260 17 Q215 24 175 15 Q130 25 90 16 Q45 24 0 17 Z"/>
-         <path class="snow-fill-main" d="M0 11 Q35 0 75 9 T155 7 T235 10 T315 6 T400 11 L400 15 Q365 21 330 13 Q295 22 260 14 Q215 20 175 12 Q130 21 90 13 Q45 20 0 14 Z"/>
-         <path class="snow-icicle" d="M58 17 L62 27 L66 17 Z M188 15 L191 25 L195 15 Z M336 16 L340 27 L344 16 Z"/>`
-      : `<path class="snow-fill-shade" d="M0 12 Q45 3 95 11 T195 8 T295 12 T400 10 L400 17 Q355 24 310 15 Q265 25 220 16 Q170 25 125 15 Q65 24 0 16 Z"/>
-         <path class="snow-fill-main" d="M0 10 Q45 1 95 9 T195 6 T295 10 T400 8 L400 14 Q355 20 310 12 Q265 21 220 13 Q170 21 125 12 Q65 20 0 13 Z"/>
-         <path class="snow-icicle" d="M96 15 L99 26 L103 15 Z M264 17 L268 27 L272 17 Z"/>`;
-    return {
-      cls: 'winter-card-snow',
-      badgeIcon: '❄️',
-      html: `
-        <span class="winter-snow-cap" aria-hidden="true">
-          <svg viewBox="0 0 400 30" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">${snowPath}</svg>
-        </span>
-        <span class="winter-flake-corner" aria-hidden="true">
-          <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
-            <path d="M16 3v26M3 16h26M6.8 6.8l18.4 18.4M25.2 6.8L6.8 25.2"/>
-            <path d="M13 6l3 3 3-3M13 26l3-3 3 3M6 13l3 3-3 3M26 13l-3 3 3 3"/>
-          </svg>
-        </span>
-      `
-    };
-  }
-
   function buildWinterCardDecor(idx) {
     const snowPath = (idx % 2 === 0)
       ? `<path class="snow-fill-shade" d="M0 13 Q35 2 75 11 T155 9 T235 12 T315 8 T400 13 L400 18 Q365 25 330 16 Q295 26 260 17 Q215 24 175 15 Q130 25 90 16 Q45 24 0 17 Z"/>
@@ -1358,8 +1430,8 @@
             <span class="lang-en">📄 Print PDF</span>
           </a>
           <a href="mindmap.html?mod=${id}" target="_blank" rel="noopener" class="pmod-btn mindmap-btn" title="باز کردن مایندمپ مبحث در تب جدید">
-            <span class="lang-fa">🧠 مایندمپ</span>
-            <span class="lang-en">🧠 Mindmap</span>
+            <span class="lang-fa">🗺️ مایندمپ</span>
+            <span class="lang-en">🗺️ Mindmap</span>
           </a>
         </div>
       `;
@@ -1497,7 +1569,6 @@
     renderSummary(freshMod);
     renderQuiz(freshMod);
     renderTOC(currentData, freshMod);
-    loadStudyPenStrokes(modId);
     showModuleLoading(false);
 
     setTimeout(() => {
@@ -1590,7 +1661,7 @@
     mmLink.href = 'mindmap.html?mod=' + encodeURIComponent(mod.id);
     mmLink.target = '_blank';
     mmLink.rel = 'noopener';
-    mmLink.innerHTML = '<span>🧠</span><span class="lang-fa">مایندمپ مبحث (تب جدید ↗)</span><span class="lang-en">Module Mindmap (New Tab ↗)</span>';
+    mmLink.innerHTML = '<span>🗺️</span><span class="lang-fa">مایندمپ مبحث (تب جدید ↗)</span><span class="lang-en">Module Mindmap (New Tab ↗)</span>';
     list.appendChild(mmLink);
     fixBidi(list);
   }
@@ -1783,11 +1854,31 @@
     const fa = fig[base + 'Fa'] || '';
     const en = fig[base + 'En'] || '';
     if (fa && en) {
+      if (fa.trim() === en.trim()) return galleryLangText(fa, 'fa');
       return `<span class="lang-fa">${galleryLangText(fa, 'fa')}</span><span class="lang-en">${galleryLangText(en, 'en')}</span>`;
     }
     if (fa) return `<span class="lang-fa">${galleryLangText(fa, 'fa')}</span>`;
     if (en) return `<span class="lang-en">${galleryLangText(en, 'en')}</span>`;
     return galleryText(typeof fig[base] === 'string' ? fig[base] : '');
+  }
+
+  // Caption identical to the figure title is shown once (as the title) only.
+  function figCaptionText(fig) {
+    if (!fig) return '';
+    const norm = v => String(v || '').replace(/\s+/g, ' ').trim();
+    const capFa = norm(fig.captionFa), capEn = norm(fig.captionEn);
+    const tagFa = norm(fig.tagFa), tagEn = norm(fig.tagEn);
+    const dupFa = !capFa || capFa === tagFa || capFa === tagEn;
+    const dupEn = !capEn || capEn === tagEn || capEn === tagFa;
+    if (dupFa && dupEn) {
+      const legacy = norm(typeof fig.caption === 'string' ? fig.caption : '');
+      return (legacy && legacy !== tagFa && legacy !== tagEn) ? figText(fig, 'caption') : '';
+    }
+    return figText(fig, 'caption');
+  }
+  function galleryFiguresOf(sp) {
+    return (sp && Array.isArray(sp.galleryFigures) && sp.galleryFigures.length)
+      ? sp.galleryFigures : ((sp && sp.figures) || []);
   }
 
   function buildGalleryHTML(chIdx, spIdx, figures) {
@@ -1855,7 +1946,7 @@
               <h4 class="gallery-fig-tag">${figText(f, 'tag') || 'تصویر آموزشی'}</h4>
               
             </div>
-            <div class="gallery-cap-text">${figText(f, 'caption')}${figureSourceLink(f)}</div>
+            <div class="gallery-cap-text">${figCaptionText(f)}${figureSourceLink(f)}</div>
           </div>
           ${thumbs}
         </div>
@@ -2030,7 +2121,7 @@
 
   // ---------- Interactive Quiz ----------
   const quizTopics = {
-    'سؤالات استاد':'Professor’s Questions', 'سؤالات علوم پایه':'Basic Sciences Questions', 'سؤالات تألیفی':'Authored Questions',
+    'سؤالات استاد':'Professor’s Questions', 'سؤالات علوم پایه':'Basic Science Questions', 'سؤالات تألیفی':'Authored Questions',
     'ایمنی و مقررات':'Lab safety', 'میکروسکوپ نوری':'Light microscopy',
     'کلیات خون و گسترش':'Blood & smears', 'رنگ‌آمیزی گیمسا':'Giemsa staining',
     'فرمول لکوسیتر (DLC)':'Differential count (DLC)', 'شمارش RBC':'RBC count',
@@ -2142,7 +2233,7 @@
         } else if (/^(?:الف|ب|ج|د)\s*[\)\.]/.test(line)) {
           elimItems.push(line);
         } else if (/^(?:نکته|کلید|جمع[‌\s]*بندی)/.test(line)) {
-          htmlOut += `<div class="rat-section rat-pearl"><div class="rat-sec-title">💡 نکتهٔ طلایی آزمون</div><p class="rat-para">${line.replace(/^[^:]+:\s*/, '')}</p></div>`;
+          htmlOut += `<div class="rat-section rat-pearl"><div class="rat-sec-title">💡 نکتهٔ آزمون</div><p class="rat-para">${line.replace(/^[^:]+:\s*/, '')}</p></div>`;
         } else if (line.includes('رد سایر گزینه')) {
           const [before, after] = line.split(/رد سایر گزینه[‌\s]*ها\s*:?/);
           if (before && before.trim()) {
@@ -2174,7 +2265,7 @@
 
     let expHtml = '';
     if (showKey) {
-      const refBtn = (q.source !== 'olumpaye' && q.refSpreadId) ? `
+      const refBtn = (q.source !== 'basic-science' && q.source !== 'olumpaye' && q.refSpreadId) ? `
         <div class="quiz-ref-row">
           <button type="button" class="quiz-ref-btn" data-jump-spread="${q.refSpreadId}" data-from-q="${q.id}">
             <span class="quiz-ref-icon" aria-hidden="true" style="font-size:0.85em;line-height:1">↗</span>
@@ -2342,64 +2433,6 @@
     el.classList.add('active');
     el.scrollIntoView({ behavior: 'smooth', block: 'center' });
     $('#searchMatchCount').textContent = `${state.searchIdx + 1}/${state.searchMatches.length}`;
-  }
-
-  // ---------- Study Tools (Highlight, Underline, Pen, Eraser) ----------
-  function setStudyTool(tool) {
-    state.studyTool = tool;
-    $$('[data-study-tool]').forEach(b => b.classList.toggle('active', b.dataset.studyTool === tool));
-    document.body.classList.toggle('pen-active', tool === 'pen');
-    document.body.classList.toggle('eraser-active', tool === 'eraser');
-  }
-
-  function applyTextAnnotation(type) {
-    const sel = window.getSelection();
-    if (!sel || sel.isCollapsed || !sel.rangeCount) return;
-    const range = sel.getRangeAt(0);
-    if (!$('#atlasMain').contains(range.commonAncestorContainer)) return;
-    const span = document.createElement('span');
-    span.className = type === 'highlight' ? 'atlas-hl' : 'atlas-ul';
-    span.dataset.color = state.studyColor;
-    if (typeof state.studyColor === 'string' && state.studyColor.startsWith('#')) {
-      if (tool === 'highlight') span.style.background = state.studyColor + '55';
-      else span.style.textDecorationColor = state.studyColor;
-    }
-    try {
-      range.surroundContents(span);
-      sel.removeAllRanges();
-    } catch (e) {
-      toast('لطفاً متن را در یک پاراگراف واحد انتخاب کنید.');
-    }
-  }
-
-  function renderPenStrokes() {
-    const svg = $('#drawingLayer');
-    if (!svg) return;
-    svg.innerHTML = '';
-    const colors = { yellow: '#eab308', mint: '#34d399', emerald: '#10b981', sky: '#0284c7', blue: '#2563eb', violet: '#7c3aed', pink: '#db2777', orange: '#ea580c', rose: '#e8ac83', crimson: '#dc2626', ink: '#1e293b' };
-    state.penStrokes.forEach((st, idx) => {
-      const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
-      path.setAttribute('d', st.d);
-      path.setAttribute('fill', 'none');
-      path.setAttribute('stroke', (typeof st.color === 'string' && st.color.startsWith('#')) ? st.color : (colors[st.color] || '#dc2626'));
-      path.setAttribute('stroke-width', st.size || 2.5);
-      path.setAttribute('stroke-linecap', 'round');
-      path.setAttribute('stroke-linejoin', 'round');
-      path.dataset.strokeIdx = idx;
-      svg.appendChild(path);
-    });
-  }
-
-  function saveStudyPenStrokes() {
-    if (!state.activeModId) return;
-    persistEntry(STORAGE_PREFIX + 'pen_' + state.activeModId, state.penStrokes);
-  }
-
-  async function loadStudyPenStrokes(modId) {
-    const saved = await readEntryAsync(STORAGE_PREFIX + 'pen_' + modId);
-    if (state.activeModId !== modId) return;
-    state.penStrokes = Array.isArray(saved) ? saved : [];
-    renderPenStrokes();
   }
 
   // ---------- Edit Mode & Sync ----------
@@ -2662,7 +2695,7 @@
     await inlineAssets(clone);
     const pubScript = clone.querySelector('#publishedStateScript');
     pubScript.textContent = `window.IS_PUBLIC_RELEASE = ${isPublicRelease};\n` +
-      `window.PORTAL_STORAGE_PREFIX = 'viro_${Date.now()}_';\n` +
+      `window.PORTAL_STORAGE_PREFIX = 'bact_${Date.now()}_';\n` +
       'window.PORTAL_MODULES = ' + JSON.stringify(modules).replaceAll('<', '\\u003c') + ';';
 
     // If Public Release: strip ALL editor UI elements automatically
@@ -2724,9 +2757,9 @@
     }
   }
 
-  function openLightbox(chIdx, spIdx, figIdx) {
+  function openLightbox(chIdx, spIdx, figIdx, figuresOverride) {
     const sp = currentData.chapters[chIdx].spreads[spIdx];
-    state.lightbox = { figures: sp.figures || [], index: figIdx };
+    state.lightbox = { figures: figuresOverride || sp.figures || [], index: figIdx };
     const overlay = $('#imageLightbox');
     if (!overlay) return;
     renderLightbox(true);
@@ -2787,7 +2820,7 @@
     if (!f) return;
     $('#lightboxCounter').textContent = `${index + 1} / ${figures.length}`;
     $('#lightboxTitle').innerHTML = figText(f, 'tag') || 'تصویر';
-    $('#lightboxCaption').innerHTML = figText(f, 'caption');
+    $('#lightboxCaption').innerHTML = figCaptionText(f);
     const prev = $('#lightboxPrevBtn');
     const next = $('#lightboxNextBtn');
     if (prev) prev.classList.toggle('hidden', figures.length < 2);
@@ -2815,6 +2848,7 @@
       resetLightboxView();
     }
     updateLightboxZoomLabel();
+    typesetMath($('#imageLightbox'));
   }
 
   function updateLightboxMaxScale() {
@@ -3176,156 +3210,20 @@
       toast(state.langMode === 'en' ? 'Quiz reset.' : 'آزمون از نو شروع شد.');
     });
 
-    // Study Toolbar
-    $('#toggleStudyBarBtn').addEventListener('click', () => {
-      state.studyBarOpen = !state.studyBarOpen;
-      $('#studyToolbar').classList.toggle('hidden', !state.studyBarOpen);
-      $('#toggleStudyBarBtn').classList.toggle('active', state.studyBarOpen);
-      if (!state.studyBarOpen) setStudyTool('select');
-    });
-    $('#closeStudyBarBtn').addEventListener('click', () => {
-      state.studyBarOpen = false;
-      $('#studyToolbar').classList.add('hidden');
-      $('#toggleStudyBarBtn').classList.remove('active');
-      setStudyTool('select');
-    });
-    $$('[data-study-tool]').forEach(b => b.addEventListener('click', () => setStudyTool(b.dataset.studyTool)));
-    $$('.color-swatch').forEach(b => b.addEventListener('click', () => {
-      state.studyColor = b.dataset.color;
-      $$('.color-swatch').forEach(x => x.classList.toggle('active', x === b));
-      const cw = $('.custom-color-wrap');
-      if (cw) cw.classList.remove('active');
-    }));
-    const customPicker = $('#customPenColor');
-    if (customPicker) {
-      const applyCustom = () => {
-        state.studyColor = customPicker.value;
-        $$('.color-swatch').forEach(x => x.classList.remove('active'));
-        const cw = $('.custom-color-wrap');
-        if (cw) {
-          cw.classList.add('active');
-          cw.style.background = customPicker.value;
-        }
-      };
-      customPicker.addEventListener('input', applyCustom);
-      customPicker.addEventListener('change', applyCustom);
-    }
-    $('#penSizeRange').addEventListener('input', e => { state.penSize = Number(e.target.value); });
-    $('#atlasMain').addEventListener('mouseup', () => {
-      if (state.studyTool === 'highlight' || state.studyTool === 'underline') applyTextAnnotation(state.studyTool);
-    });
-    // Eraser: removes pen strokes by geometric hit-testing and text marks by click/drag.
-    function strokePoints(d) {
-      const pts = [];
-      const re = /[ML]\s*(-?\d+(?:\.\d+)?)\s+(-?\d+(?:\.\d+)?)/g;
-      let m;
-      while ((m = re.exec(d || ''))) pts.push([Number(m[1]), Number(m[2])]);
-      return pts;
-    }
-    function strokeHit(st, x, y, radius) {
-      const pts = strokePoints(st.d);
-      if (!pts.length) return false;
-      const r2 = (radius + (Number(st.size) || 2.5) / 2) ** 2;
-      if (pts.length === 1) return (pts[0][0] - x) ** 2 + (pts[0][1] - y) ** 2 <= r2;
-      for (let i = 1; i < pts.length; i++) {
-        const ax = pts[i - 1][0], ay = pts[i - 1][1];
-        const bx = pts[i][0], by = pts[i][1];
-        const dx = bx - ax, dy = by - ay;
-        const len2 = dx * dx + dy * dy;
-        let t = len2 ? ((x - ax) * dx + (y - ay) * dy) / len2 : 0;
-        t = Math.max(0, Math.min(1, t));
-        const cx = ax + t * dx, cy = ay + t * dy;
-        if ((x - cx) ** 2 + (y - cy) ** 2 <= r2) return true;
-      }
-      return false;
-    }
-    function eraseTextMarkAt(el) {
-      const mark = el && el.closest ? el.closest('.atlas-hl, .atlas-ul') : null;
-      if (!mark || !mark.parentNode) return false;
-      const p = mark.parentNode;
-      p.replaceChild(document.createTextNode(mark.textContent), mark);
-      p.normalize();
-      return true;
-    }
-    function erasePenStrokesAt(clientX, clientY) {
-      const svg = $('#drawingLayer');
-      if (!svg || !state.penStrokes.length) return false;
-      const rect = svg.getBoundingClientRect();
-      const x = clientX - rect.left;
-      const y = clientY - rect.top;
-      const before = state.penStrokes.length;
-      state.penStrokes = state.penStrokes.filter(st => !strokeHit(st, x, y, 12));
-      if (state.penStrokes.length === before) return false;
-      renderPenStrokes();
-      saveStudyPenStrokes();
-      return true;
-    }
-    function eraseAtEvent(e) {
-      if (state.studyTool !== 'eraser') return;
-      eraseTextMarkAt(e.target);
-      erasePenStrokesAt(e.clientX, e.clientY);
-    }
-    $('#atlasMain').addEventListener('pointerdown', e => {
-      if (state.studyTool !== 'eraser' || (typeof e.button === 'number' && e.button !== 0)) return;
-      state.erasing = true;
-      eraseAtEvent(e);
-    });
-    $('#atlasMain').addEventListener('pointermove', e => {
-      if (!state.erasing || state.studyTool !== 'eraser') return;
-      eraseAtEvent(e);
-    });
-    window.addEventListener('pointerup', () => { state.erasing = false; });
-    window.addEventListener('pointercancel', () => { state.erasing = false; });
-    $('#undoPenBtn').addEventListener('click', () => { state.penStrokes.pop(); renderPenStrokes(); saveStudyPenStrokes(); });
-    $('#clearCanvasBtn').addEventListener('click', () => { state.penStrokes = []; renderPenStrokes(); saveStudyPenStrokes(); });
-    $('#clearHighlightsBtn').addEventListener('click', () => {
-      $$('.atlas-hl, .atlas-ul').forEach(m => {
-        const p = m.parentNode;
-        p.replaceChild(document.createTextNode(m.textContent), m);
-        p.normalize();
-      });
-    });
-
-    // Pen Drawing on SVG
-    const svg = $('#drawingLayer');
-    svg.addEventListener('pointerdown', e => {
-      if (state.studyTool !== 'pen') return;
-      state.drawing = true;
-      const rect = svg.getBoundingClientRect();
-      const x = (e.clientX - rect.left).toFixed(1);
-      const y = (e.clientY - rect.top).toFixed(1);
-      state.currentStroke = { color: state.studyColor, size: state.penSize, d: `M ${x} ${y}` };
-      state.penStrokes.push(state.currentStroke);
-      svg.setPointerCapture(e.pointerId);
-    });
-    svg.addEventListener('pointermove', e => {
-      if (!state.drawing || !state.currentStroke) return;
-      const rect = svg.getBoundingClientRect();
-      const x = (e.clientX - rect.left).toFixed(1);
-      const y = (e.clientY - rect.top).toFixed(1);
-      state.currentStroke.d += ` L ${x} ${y}`;
-      renderPenStrokes();
-    });
-    svg.addEventListener('pointerup', () => {
-      if (!state.drawing) return;
-      state.drawing = false;
-      state.currentStroke = null;
-      saveStudyPenStrokes();
-    });
-
     // Gallery Navigation & Lightbox
     $('#atlasContent').addEventListener('click', e => {
       const lb = e.target.closest('[data-open-lightbox]');
       if (lb) {
         const [c, s, i] = lb.dataset.openLightbox.split(',').map(Number);
-        openLightbox(c, s, i);
+        const sp = currentData.chapters[c].spreads[s];
+        openLightbox(c, s, i, lb.closest('.figure-gallery-box') ? galleryFiguresOf(sp) : null);
         return;
       }
       const nav = e.target.closest('[data-gal-nav]');
       if (nav) {
         const [c, s, dir] = nav.dataset.galNav.split(',').map(Number);
         const box = nav.closest('.figure-gallery-box');
-        const figs = currentData.chapters[c].spreads[s].figures;
+        const figs = galleryFiguresOf(currentData.chapters[c].spreads[s]);
         const next = (Number(box.dataset.cur) + dir + figs.length) % figs.length;
         updateGalleryBox(box, c, s, next);
         return;
@@ -3364,7 +3262,7 @@
       const c = Number(box.dataset.galCh);
       const s = Number(box.dataset.galSp);
       const figs = currentData && currentData.chapters[c] && currentData.chapters[c].spreads[s]
-        ? currentData.chapters[c].spreads[s].figures : null;
+        ? galleryFiguresOf(currentData.chapters[c].spreads[s]) : null;
       if (!figs || figs.length < 2) return;
       const isRtl = document.documentElement.dir === 'rtl';
       const dir = (dx < 0) ? (isRtl ? -1 : 1) : (isRtl ? 1 : -1);
@@ -3789,7 +3687,7 @@
   }
 
   function updateGalleryBox(box, chIdx, spIdx, idx) {
-    const figs = currentData.chapters[chIdx].spreads[spIdx].figures;
+    const figs = galleryFiguresOf(currentData.chapters[chIdx].spreads[spIdx]);
     const f = figs[idx];
     if (!f) return;
     box.dataset.cur = idx;
@@ -3804,9 +3702,10 @@
     const zoomBtn = $('.gallery-zoom-btn', box);
     if (zoomBtn) zoomBtn.dataset.openLightbox = `${chIdx},${spIdx},${idx}`;
     
-    $('.gallery-cap-text', box).innerHTML = figText(f, 'caption') + figureSourceLink(f);
+    $('.gallery-cap-text', box).innerHTML = figCaptionText(f) + figureSourceLink(f);
     const del = $('[data-gal-del]', box);
     if (del) del.dataset.galDel = `${chIdx},${spIdx},${idx}`;
+    typesetMath(box);
     $$('.gallery-thumb', box).forEach((t, i) => {
       t.classList.toggle('active', i === idx);
       if (i === idx && t.scrollIntoView) {
@@ -3816,8 +3715,8 @@
   }
 
 
-  // ---------- Christmas Snowfall, Reading Progress & Study Key Toggle ----------
-  function initChristmasEffects() {
+  // ---------- Homepage Snowfall, Reading Progress & Study Key Toggle ----------
+  function initPortalEffects() {
     const studyKeyBtn = $('#quizStudyModeBtn');
     if (studyKeyBtn) {
       studyKeyBtn.addEventListener('click', () => {
@@ -3869,7 +3768,7 @@
 
   // ---------- Init ----------
   async function init() {
-    adaptGiModules();
+    adaptBactModules();
     try {
       await initStorage();
     } catch (e) {
@@ -3879,7 +3778,7 @@
     applyTheme(state.themeMode);
     renderHomepage();
     bindEvents();
-    initChristmasEffects();
+    initPortalEffects();
     updateStorageUsage();
 
     // Restore route from URL hash on initial load (supports deep links & Back/Forward)

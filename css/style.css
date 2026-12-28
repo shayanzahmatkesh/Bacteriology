@@ -29,7 +29,7 @@
 }
 
 /* ==========================================================================
-   VIROLOGY PORTAL — MINIMAL FOREST-GREEN EDITORIAL THEME
+   BACTERIOLOGY PORTAL — TEAL SNOW EDITORIAL THEME
    Instructor: Dr. Omid Pajand | Author: Shayan Zahmatkesh | SEMUMS
    ========================================================================== */
 :root {
@@ -159,7 +159,7 @@ body {
   background: var(--bg-page);
   color: var(--text-primary);
   font-family: var(--font-fa);
-  font-size: 15.5px;
+  font-size: calc(17px * var(--font-scale, 1));
   line-height: 1.9;
   -webkit-font-smoothing: antialiased;
   transition: background-color var(--transition-base), color var(--transition-base);
@@ -437,39 +437,6 @@ mark.search-match.active { background: var(--search-hit-active-bg); color: var(-
 .edit-toolbar.collapsed .edit-toolbar-row > *:not(.et-collapse-keep) { display: none !important; }
 .edit-toolbar.collapsed { padding: 0.18rem 0.85rem; }
 
-/* Study Toolbar */
-.study-toolbar { border-top: 1px solid var(--border-subtle); background: var(--surface-card); padding: 0.32rem 0.85rem; }
-.study-toolbar-inner { max-width: 1520px; margin: 0 auto; display: flex; align-items: center; gap: 0.4rem; overflow-x: auto; }
-.tool-group { display: inline-flex; align-items: center; gap: 0.25rem; flex-shrink: 0; }
-.tool-btn {
-  height: 28px; padding: 0 0.55rem; border-radius: 6px;
-  border: 1px solid var(--border-subtle); background: var(--surface-subtle);
-  color: var(--text-secondary); font-size: 0.76rem; font-weight: 700;
-  display: inline-flex; align-items: center; gap: 0.3rem; white-space: nowrap;
-}
-.tool-btn.active { background: var(--accent-primary); border-color: var(--accent-primary); color: var(--text-inverse); }
-.color-swatch {
-  width: 20px; height: 20px; border-radius: 50%; border: 2px solid transparent;
-  background: var(--swatch); box-shadow: inset 0 0 0 1px rgba(0,0,0,0.15);
-}
-.color-swatch.active { border-color: var(--text-primary); transform: scale(1.12); }
-
-/* Highlights & Underlines */
-.atlas-hl { border-radius: 3px; padding: 0.02em 0.1em; }
-.atlas-hl[data-color="yellow"]  { background: var(--hl-yellow); }
-.atlas-hl[data-color="mint"]    { background: var(--hl-mint); }
-.atlas-hl[data-color="sky"]     { background: var(--hl-sky); }
-.atlas-hl[data-color="rose"]    { background: var(--hl-rose); }
-.atlas-hl[data-color="crimson"] { background: var(--hl-crimson); }
-.atlas-ul { text-decoration: underline; text-decoration-thickness: 2.2px; text-underline-offset: 4px; }
-.atlas-ul[data-color="yellow"]  { text-decoration-color: var(--ul-yellow); }
-.atlas-ul[data-color="mint"]    { text-decoration-color: var(--ul-mint); }
-.atlas-ul[data-color="sky"]     { text-decoration-color: var(--ul-sky); }
-.atlas-ul[data-color="rose"]    { text-decoration-color: var(--ul-rose); }
-.atlas-ul[data-color="crimson"] { text-decoration-color: var(--ul-crimson); }
-body.eraser-active { cursor: crosshair; }
-body.eraser-active .atlas-hl, body.eraser-active .atlas-ul { cursor: pointer; outline: 1.5px dashed var(--accent-rose); outline-offset: 1px; }
-
 /* Main Shell */
 .atlas-shell { max-width: 1520px; margin: 0 auto; display: flex; align-items: flex-start; position: relative; }
 .atlas-sidebar {
@@ -516,10 +483,6 @@ body.sidebar-collapsed .atlas-sidebar { width: 0; padding-inline: 0; overflow: h
   padding: 1.75rem clamp(1.1rem, 3.2vw, 3rem) 4rem;
   min-height: calc(100vh - var(--header-height));
 }
-.drawing-layer { position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 650; pointer-events: none; overflow: visible; touch-action: none; }
-body.pen-active .drawing-layer { pointer-events: auto; cursor: crosshair; }
-body.pen-active, body.eraser-active { user-select: none; -webkit-user-select: none; }
-
 /* Module Hero */
 .atlas-hero {
   max-width: var(--content-max-width); margin: 0 auto 2.25rem;
@@ -1181,6 +1144,14 @@ body:not(.on-home) .portal-home-view { display: none !important; }
 .math-preset-btn:hover { border-color: var(--accent-primary); background: var(--accent-primary-soft); color: var(--accent-primary); }
 .math-preview-box { min-height: 58px; padding: 0.85rem 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-strong); background: var(--bg-canvas); display: flex; align-items: center; justify-content: center; font-size: 1.15rem; direction: ltr; }
 .mt-formula { direction: ltr; unicode-bidi: isolate; display: inline-block; padding: 0 0.06em; margin: 0 0.08em; vertical-align: middle; color: inherit; font-weight: inherit; line-height: 1.2; }
+/* Long formulas (e.g. mod7 folate pathway, ~1050px) must never overflow the page:
+   cap at container width, scroll horizontally inside the formula box, scale SVG down. */
+.mt-formula, .auto-math { max-width: 100%; overflow-x: auto; overflow-y: hidden; scrollbar-width: thin; }
+.mt-formula mjx-container, .auto-math mjx-container { max-width: 100%; }
+mjx-container[jax="SVG"] > svg { max-width: 100% !important; height: auto; }
+.formula-block { max-width: 100%; overflow-x: auto; }
+/* Figure references (شکل N) / (Figure N) never split across lines */
+.fig-ref { white-space: nowrap; }
 .mt-formula mjx-container, .auto-math mjx-container, .math-preview-box mjx-container { display: inline-block; direction: ltr; unicode-bidi: isolate; margin: 0 !important; }
 .mt-formula:empty, .auto-math:empty { display: none; }
 .auto-math { direction: ltr; unicode-bidi: isolate; display: inline-block; vertical-align: middle; margin: 0 0.08em; }
@@ -1439,7 +1410,7 @@ html.lightbox-open, body.lightbox-open { overflow: hidden; }
   text-underline-offset: 2px;
 }
 
-/* Basic Sciences Exam Pearl Callout Box (در آزمون علوم پایه) */
+/* Exam Pearl Callout Box */
 .olumpaye-box {
   background: linear-gradient(135deg, #f0f5fc 0%, #e7effa 100%);
   border: 1px solid #b8cde8;
@@ -1465,52 +1436,6 @@ html.lightbox-open, body.lightbox-open { overflow: hidden; }
 [data-theme="dark"] .olumpaye-box .box-title {
   color: #8cc2f5;
 }
-
-/* Expanded 10-Color Study & Pen Palette + Custom Picker */
-.atlas-hl[data-color="emerald"] { background: rgba(16, 185, 129, 0.42); }
-.atlas-hl[data-color="blue"]    { background: rgba(37, 99, 235, 0.30); }
-.atlas-hl[data-color="violet"]  { background: rgba(167, 139, 250, 0.44); }
-.atlas-hl[data-color="pink"]    { background: rgba(244, 114, 182, 0.40); }
-.atlas-hl[data-color="orange"]  { background: rgba(251, 146, 60, 0.44); }
-.atlas-hl[data-color="ink"]     { background: rgba(30, 41, 59, 0.22); }
-.atlas-ul[data-color="emerald"] { text-decoration-color: #10b981; }
-.atlas-ul[data-color="blue"]    { text-decoration-color: #2563eb; }
-.atlas-ul[data-color="violet"]  { text-decoration-color: #7c3aed; }
-.atlas-ul[data-color="pink"]    { text-decoration-color: #db2777; }
-.atlas-ul[data-color="orange"]  { text-decoration-color: #ea580c; }
-.atlas-ul[data-color="ink"]     { text-decoration-color: #1e293b; }
-[data-theme="dark"] .atlas-hl[data-color="ink"] { background: rgba(226, 232, 240, 0.24); }
-[data-theme="dark"] .atlas-ul[data-color="ink"] { text-decoration-color: #e2e8f0; }
-
-.custom-color-wrap {
-  position: relative;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 24px;
-  height: 24px;
-  border-radius: 50%;
-  border: 1.5px solid var(--border-strong);
-  background: var(--surface-card);
-  cursor: pointer;
-  font-size: 0.78rem;
-  overflow: hidden;
-  transition: transform var(--transition-fast), border-color var(--transition-fast);
-}
-.custom-color-wrap:hover,
-.custom-color-wrap.active {
-  border-color: var(--accent-primary);
-  transform: scale(1.12);
-}
-.custom-color-wrap input[type="color"] {
-  position: absolute;
-  inset: 0;
-  opacity: 0;
-  width: 100%;
-  height: 100%;
-  cursor: pointer;
-}
-
 
 /* ==================== BACTERIOLOGY TEXTBOOK ENHANCEMENTS ==================== */
 .sec-subhead {
@@ -1642,7 +1567,7 @@ html.lightbox-open, body.lightbox-open { overflow: hidden; }
 .topic-figure + p, .topic-figure + ul, .topic-figure + ol { margin-top: 0.8rem; }
 
 
-/* === MODERN TURQUOISE CHRISTMAS WEB APP UPGRADE === */
+/* === BACTERIOLOGY TEAL SNOW WEB APP UPGRADE === */
 /* Editorial Medical Atlas Design System — AMBOSS / Nature Medicine inspired */
 
 :root {
@@ -1717,16 +1642,6 @@ body:not(.on-home) #snowCanvas {
   background: var(--accent);
   transition: width 0.1s linear;
   pointer-events: none;
-}
-
-/* Homepage-only Gentle Snowfall Canvas */
-.christmas-snow-canvas {
-  position: fixed;
-  inset: 0;
-  width: 100vw;
-  height: 100vh;
-  pointer-events: none;
-  z-index: 950;
 }
 
 /* Refined Editorial Header */
@@ -2414,43 +2329,11 @@ html[data-theme="dark"] .rat-opt-badge { background: rgba(248, 113, 113, 0.18); 
 @media (max-width: 768px) {
   .yt-grid { grid-template-columns: 1fr; }
 }
-
-
-/* True Christmas-Turquoise Homepage Backdrop (ONLY visible on body.on-home) */
-.christmas-home-backdrop {
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  z-index: 0;
-  overflow: hidden;
-  display: none;
-}
-body.on-home .christmas-home-backdrop {
-  display: block;
-}
-.xmas-ornaments-top {
-  position: absolute;
-  top: 52px;
-  left: 0;
-  width: 100%;
-  height: 220px;
-}
-.xmas-pines-bottom {
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  width: 100%;
-  height: 200px;
-}
 body.on-home .portal-home-view,
 body.on-home #portalHomeView,
 body.on-home main {
   position: relative;
   z-index: 2;
-}
-html[data-theme="dark"] .xmas-pines-bottom path:nth-child(2) {
-  fill: #0f252e;
-  fill-opacity: 0.7;
 }
 
 /* Larger cinematic vertical YouTube cards + file:// friendly fallback */
@@ -2565,14 +2448,6 @@ html[data-theme="dark"] .xmas-pines-bottom path:nth-child(2) {
 bdi[dir="ltr"] {
   unicode-bidi: isolate;
 }
-
-/* ==========================================================================
-   HOMEPAGE WINTER SNOW & FESTIVE GIFT-BOX TOPIC CARDS (Desktop + Mobile)
-   ========================================================================== */
-.portal-active-grid {
-  row-gap: 1.55rem;
-  padding-top: 0.45rem;
-}
 .portal-mod-card {
   position: relative;
   overflow: visible !important;
@@ -2628,88 +2503,6 @@ html[data-theme="dark"] .winter-snow-cap .snow-icicle { fill: #67e8f9; opacity: 
 .portal-mod-card.winter-card-snow:hover .winter-flake-corner {
   transform: rotate(30deg) scale(1.1);
   opacity: 0.3;
-}
-
-/* ---- Festive Gift-Box Cards ---- */
-.portal-mod-card.winter-card-gift {
-  --gift-ribbon: #c83e4d;
-  --gift-ribbon-light: #ef6f7b;
-  --gift-ribbon-soft: rgba(200, 62, 77, 0.10);
-  --gift-ribbon-border: rgba(200, 62, 77, 0.30);
-  border-color: var(--gift-ribbon-border) !important;
-  background: linear-gradient(180deg, var(--gift-ribbon-soft) 0%, var(--surface-card) 22%) !important;
-}
-.portal-mod-card.winter-card-gift.gift-gold {
-  --gift-ribbon: #c98a1c;
-  --gift-ribbon-light: #f3c453;
-  --gift-ribbon-soft: rgba(201, 138, 28, 0.10);
-  --gift-ribbon-border: rgba(201, 138, 28, 0.34);
-}
-.portal-mod-card.winter-card-gift.gift-teal {
-  --gift-ribbon: #0b8a84;
-  --gift-ribbon-light: #38d1c9;
-  --gift-ribbon-soft: rgba(11, 138, 132, 0.11);
-  --gift-ribbon-border: rgba(11, 138, 132, 0.34);
-}
-html[data-theme="dark"] .portal-mod-card.winter-card-gift {
-  --gift-ribbon: #e15b69;
-  --gift-ribbon-light: #fda4af;
-  --gift-ribbon-soft: rgba(225, 91, 105, 0.12);
-  --gift-ribbon-border: rgba(225, 91, 105, 0.36);
-}
-html[data-theme="dark"] .portal-mod-card.winter-card-gift.gift-gold {
-  --gift-ribbon: #e5a93c;
-  --gift-ribbon-light: #fde047;
-  --gift-ribbon-soft: rgba(229, 169, 60, 0.12);
-  --gift-ribbon-border: rgba(229, 169, 60, 0.36);
-}
-html[data-theme="dark"] .portal-mod-card.winter-card-gift.gift-teal {
-  --gift-ribbon: #2dd4bf;
-  --gift-ribbon-light: #99f6e4;
-  --gift-ribbon-soft: rgba(45, 212, 191, 0.12);
-  --gift-ribbon-border: rgba(45, 212, 191, 0.36);
-}
-.winter-gift-ribbon {
-  position: absolute;
-  top: 0;
-  inset-inline: 0;
-  height: 7px;
-  border-radius: 15px 15px 0 0;
-  background: linear-gradient(90deg, var(--gift-ribbon), var(--gift-ribbon-light), var(--gift-ribbon));
-  pointer-events: none;
-  z-index: 3;
-}
-.winter-gift-ribbon::after {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 14px;
-  height: 22px;
-  background: linear-gradient(180deg, var(--gift-ribbon), transparent);
-  opacity: 0.28;
-  border-radius: 0 0 6px 6px;
-}
-.winter-gift-bow {
-  position: absolute;
-  top: -15px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 64px;
-  height: 28px;
-  pointer-events: none;
-  z-index: 5;
-  filter: drop-shadow(0 3px 5px rgba(0, 0, 0, 0.16));
-  transition: transform 0.25s var(--ease-out);
-}
-.portal-mod-card.winter-card-gift:hover .winter-gift-bow {
-  transform: translateX(-50%) translateY(-2px) scale(1.06);
-}
-.portal-mod-card.winter-card-gift .pmod-status {
-  background: var(--gift-ribbon-soft);
-  color: var(--gift-ribbon);
-  border: 1px solid var(--gift-ribbon-border);
 }
 
 /* ==========================================================================
@@ -2812,14 +2605,6 @@ html[data-theme="dark"] .portal-mod-card.winter-card-gift.gift-teal {
     font-size: 0.8rem;
     padding: 0.12rem 0;
   }
-  .study-toolbar {
-    padding: 0.28rem 0.55rem;
-  }
-  .tool-btn {
-    height: 26px;
-    padding: 0 0.45rem;
-    font-size: 0.72rem;
-  }
 
   /* Homepage mobile layout */
   .portal-home-view {
@@ -2884,13 +2669,6 @@ html[data-theme="dark"] .portal-mod-card.winter-card-gift.gift-teal {
     font-size: 0.76rem;
     border-radius: 9px;
   }
-
-  /* Homepage winter & gift cards on mobile */
-  .portal-active-grid {
-    grid-template-columns: 1fr;
-    gap: 1.3rem;
-    margin-bottom: 1.5rem;
-  }
   .portal-mod-card {
     padding: 1.3rem 0.95rem 0.95rem !important;
     gap: 0.65rem;
@@ -2935,19 +2713,6 @@ html[data-theme="dark"] .portal-mod-card.winter-card-gift.gift-teal {
   .winter-snow-cap {
     top: -6px;
     height: 24px;
-  }
-  .winter-gift-bow {
-    top: -13px;
-    width: 56px;
-    height: 24px;
-  }
-  .xmas-ornaments-top {
-    height: 130px;
-    opacity: 0.65;
-  }
-  .xmas-pines-bottom {
-    height: 110px;
-    opacity: 0.7;
   }
 
   /* Module reading canvas & typography */
@@ -3198,7 +2963,7 @@ html[data-theme="dark"] .portal-mod-card.winter-card-gift.gift-teal {
 
 @media (max-width: 480px) {
   html {
-    font-size: 13.5px;
+    font-size: calc(17px * var(--font-scale, 1));
   }
   body {
     font-size: 1rem;
@@ -3297,7 +3062,7 @@ html[data-theme="dark"] .portal-mod-card.winter-card-gift.gift-teal {
 /* ===== MOBILE READABILITY & LARGER FONT UPGRADE (<=768px) ===== */
 @media (max-width: 768px) {
   html {
-    font-size: 16.5px !important;
+    font-size: calc(16.5px * var(--font-scale, 1)) !important;
     -webkit-text-size-adjust: 100%;
     overflow-x: clip !important;
   }
@@ -3532,8 +3297,25 @@ html[data-theme="dark"] .portal-mod-card.winter-card-gift.gift-teal {
 }
 .portal-pdf-actions {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.65rem;
+}
+.portal-chapter-pdfs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: 0.72rem;
+  padding-top: 0.72rem;
+  border-top: 1px dashed rgba(13, 115, 119, 0.22);
+}
+.portal-chapter-pdfs-label {
+  font-size: 0.83rem;
+  font-weight: 800;
+  color: var(--teal-dark, #094447);
+}
+[data-theme="dark"] .portal-chapter-pdfs-label {
+  color: #b2f5ea;
 }
 .pdf-dl-btn {
   display: flex;
@@ -3644,6 +3426,11 @@ html[data-theme="dark"] .portal-mod-card.winter-card-gift.gift-teal {
     justify-content: center;
     font-size: 0.85rem;
     padding: 0.5rem 0.8rem;
+  }
+  .portal-chapter-pdfs .chapter-pdf-chip {
+    width: auto;
+    font-size: 0.81rem;
+    padding: 0.4rem 0.75rem;
   }
 }
 
@@ -3987,4 +3774,308 @@ mjx-container { direction: ltr !important; unicode-bidi: isolate; display: inlin
   .fc-grade-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .fc-modal { padding: 0.4rem; }
   .fc-shell { max-height: 96vh; border-radius: 14px; }
+}
+
+/* --- Bacteriology fix pass: font scale, bidi lock, print (per-chapter PDF only) --- */
+:root{--font-scale:1}
+body{font-size:calc(1rem * var(--font-scale,1))}
+.lesson-body,.blk-paragraph,.blk-list,p,li{font-size:calc(1.02rem * var(--font-scale,1))}
+.fc-stem{font-size:calc(1.02rem * var(--font-scale,1))}
+.fc-stem.is-big{font-size:calc(1.22rem * var(--font-scale,1))}
+.fc-rationale,.fc-opt-btn{font-size:calc(.95rem * var(--font-scale,1))}
+@media (max-width:640px){ html{font-size:calc(17px * var(--font-scale,1))} .blk-paragraph,.blk-list,p,li{font-size:calc(1.06rem * var(--font-scale,1));line-height:1.95} }
+bdi[dir="ltr"],.ltr-inline,.ltr-paren,.mt-formula{direction:ltr;unicode-bidi:isolate}
+bdi.ltr-inline{white-space:nowrap}
+bdi.ltr-inline.ltr-flow{white-space:normal;overflow-wrap:anywhere}
+/* Parenthesis lock: word-joiners (injected by lockParens) glue each paren to
+   its term on desktop AND mobile, while a long term may still wrap inside. */
+.paren-lock{white-space:normal;overflow-wrap:anywhere}
+@media (max-width:768px){
+  .paren-lock{white-space:normal;overflow-wrap:anywhere}
+  bdi.ltr-inline{white-space:nowrap}
+  bdi.ltr-inline.ltr-flow{white-space:normal;overflow-wrap:anywhere}
+}
+.fig-refs{font-size:.92em;color:var(--text-secondary)}
+.font-size-control{display:inline-flex;gap:.25rem;align-items:center;flex-shrink:0}
+.font-size-control button{cursor:pointer;border:1px solid var(--border-subtle);background:var(--surface);border-radius:7px;padding:.15rem .5rem;font-weight:800;color:inherit}
+@media print{
+  header,nav,.snow,.snow-canvas,.no-print,.font-size-control,button{display:none!important}
+  body{background:#fff;color:#000;font-size:11pt}
+  section,.spread,.quiz-card,figure,table{page-break-inside:avoid}
+  a{color:#000;text-decoration:none}
+}
+
+/* ==========================================================================
+   BIDI PARENTHESIS LOCK (2026-12-28) — appended block, bdi rules only.
+   Root cause of detached/reversed English parentheticals in Persian text:
+   the outer <bdi class="ltr-paren">( <bdi class="ltr-inline">Term</bdi> )</bdi>
+   and the runtime .paren-lock wrapper had white-space:normal (and
+   overflow-wrap:anywhere on mobile / in the fix pass above), so a line could
+   break between "(" and the term or between the term and ")" — e.g. "(" left
+   at the end of a line with "Bacteriology)" starting the next. A word joiner
+   does not prevent a break next to an atomic inline-block, so the whole
+   parenthetical must be nowrap. Long parentheticals (>30 chars, marked
+   .ltr-flow in the data, or runtime LTR runs >24 chars) may wrap *inside*:
+   their inner terms become plain inline so the Unicode line-break rules for
+   opening/closing punctuation keep "(" glued to the first word and ")" to
+   the last. Per W3C inline-bidi guidance every opposite-direction phrase is
+   tightly wrapped in dir="ltr" markup, which also isolates it.
+   ========================================================================== */
+bdi[dir="ltr"],
+.ltr-paren,
+.ltr-inline,
+.paren-lock {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+.paren-lock { direction: inherit; }
+.ltr-paren,
+.paren-lock {
+  white-space: nowrap;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+bdi[dir="ltr"],
+bdi.ltr-inline,
+.ltr-inline {
+  white-space: nowrap;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+/* Plain inline (not inline-block): an atomic box allows a line break between
+   it and an adjacent "(" or ")", inline text does not (OP/CL line-break
+   rules), so open/close-only parentheticals stay glued too. */
+bdi.ltr-inline,
+.ltr-inline {
+  display: inline;
+}
+/* Long parenthetical / long LTR run: wrap inside, never detach the parens. */
+.ltr-paren.ltr-flow {
+  white-space: normal;
+  overflow-wrap: break-word;
+}
+.ltr-paren.ltr-flow .ltr-inline,
+.paren-lock .ltr-inline.ltr-flow,
+bdi.ltr-inline.ltr-flow,
+.ltr-inline.ltr-flow {
+  display: inline;
+  white-space: normal;
+  overflow-wrap: break-word;
+}
+@media (max-width: 768px) {
+  /* Override the earlier mobile overflow-wrap:anywhere, which split
+     parentheticals (and single English terms) across lines. */
+  .ltr-paren,
+  .paren-lock,
+  bdi.ltr-inline,
+  .ltr-inline {
+    white-space: nowrap;
+    overflow-wrap: normal;
+    word-break: normal;
+  }
+  .ltr-paren.ltr-flow,
+  .ltr-paren.ltr-flow .ltr-inline,
+  .paren-lock .ltr-inline.ltr-flow,
+  bdi.ltr-inline.ltr-flow,
+  .ltr-inline.ltr-flow {
+    white-space: normal;
+    overflow-wrap: break-word;
+  }
+}
+
+/* ==========================================================================
+   V8 (2026-12-28) — compact header, styled tables, focus & print polish
+   --------------------------------------------------------------------------
+   1) Header slightly smaller on desktop + mobile, no overlap: tighter
+      padding/gaps, 30px controls, smaller brand mark; search keeps its
+      own row on mobile, actions wrap instead of overflowing.
+   2) ALL tables styled. Root cause of the plain-text tables: the 208
+      content tables use class "md-table fa-table/en-table" inside
+      .table-wrap and had NO CSS at all (1px cell padding, no borders).
+      One shared rule set now covers .md-table, .atlas-table, .med-table
+      and any bare table in the reading column / summary / quiz /
+      articles: theme header shading, borders, zebra rows, padding,
+      per-language alignment (FA right / EN left), horizontal scroll on
+      mobile, repeated header + no mid-word breaking in print.
+   3) Visible keyboard focus on header/sidebar controls; print hides
+      every tool (header, annotation, flashcards, lightbox, toasts).
+   ========================================================================== */
+
+/* ---- 1) Compact header ---- */
+:root { --header-height: 50px; }
+html { scroll-padding-top: 96px; }
+.header-inner { padding: 0.28rem 0.85rem; gap: 0.55rem; }
+.header-brand-group { gap: 0.45rem; }
+.brand-identity { gap: 0.45rem; }
+.brand-mark { width: 31px; height: 31px; }
+.brand-mark span { font-size: 1.02rem !important; }
+.brand-title-fa { font-size: 0.88rem; }
+.brand-title-en { font-size: 0.64rem; }
+.header-actions { gap: 0.34rem; }
+.icon-btn { width: 30px; height: 30px; }
+.action-pill-btn { height: 30px; padding: 0 0.6rem; font-size: 0.76rem; gap: 0.28rem; }
+.portal-home-btn { height: 30px; padding: 0 0.55rem; font-size: 0.74rem; }
+.seg-btn { font-size: 0.7rem; padding: 0.16rem 0.42rem; }
+.search-input-box { padding: 0.14rem 0.65rem; }
+#globalSearchInput { font-size: 0.8rem; padding: 0.1rem 0; }
+
+@media (max-width: 768px) {
+  :root { --header-height: 44px; }
+  html { scroll-padding-top: 84px; }
+  .atlas-header { min-height: 44px; }
+  .header-inner { padding: 0.26rem 0.5rem !important; gap: 0.3rem !important; min-height: 42px; }
+  .brand-mark { width: 26px; height: 26px; border-radius: 7px; }
+  .brand-mark span { font-size: 0.88rem !important; }
+  .brand-title-fa { font-size: 0.8rem !important; }
+  .header-actions { gap: 0.22rem !important; }
+  .icon-btn, .action-pill-btn, .portal-home-btn {
+    height: 27px; padding: 0 0.34rem; font-size: 0.72rem; border-radius: 7px;
+  }
+  .icon-btn { width: 27px; padding: 0; }
+  .seg-btn { font-size: 0.68rem; padding: 0.13rem 0.3rem; }
+  .search-input-box { padding: 0.12rem 0.55rem; }
+  #globalSearchInput { font-size: 0.78rem; }
+}
+
+/* ---- 2) Styled tables (every table, one rule set) ---- */
+.table-wrap, .atlas-table-wrap {
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--surface-card);
+  box-shadow: var(--shadow-xs);
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+  max-width: 100%;
+  scrollbar-width: thin;
+}
+.md-table, .atlas-table, .med-table,
+.atlas-main table, .summary-grid table, .quiz-list table {
+  width: 100%;
+  border-collapse: collapse;
+  border-spacing: 0;
+  font-size: 0.88rem;
+  line-height: 1.68;
+  color: var(--text-primary);
+  background: var(--surface-card);
+}
+.md-table thead, .atlas-table thead, .med-table thead,
+.atlas-main table thead { display: table-header-group; }
+.md-table th, .atlas-table th, .med-table thead th,
+.atlas-main table th, .summary-grid table th, .quiz-list table th {
+  background: var(--accent-primary-soft);
+  color: var(--text-primary);
+  font-weight: 800;
+  text-align: start;
+  vertical-align: middle;
+  padding: 0.55rem 0.7rem;
+  border: 1px solid var(--border-subtle);
+  border-bottom: 2px solid var(--accent-primary);
+  overflow-wrap: break-word;
+  word-break: normal;
+  hyphens: none;
+}
+.md-table td, .atlas-table td, .med-table tbody td,
+.atlas-main table td, .summary-grid table td, .quiz-list table td {
+  padding: 0.5rem 0.7rem;
+  border: 1px solid var(--border-subtle);
+  text-align: start;
+  vertical-align: top;
+  overflow-wrap: break-word;
+  word-break: normal;
+  hyphens: none;
+}
+.md-table tbody tr:nth-child(even), .atlas-table tbody tr:nth-child(even),
+.med-table tbody tr:nth-child(even),
+.atlas-main table tbody tr:nth-child(even) { background: var(--surface-subtle); }
+.md-table tbody tr:hover, .atlas-table tbody tr:hover,
+.med-table tbody tr:hover { background: var(--surface-hover); }
+/* First column reads as the row label in comparison tables. */
+.md-table tbody td:first-child, .atlas-table tbody td:first-child { font-weight: 700; }
+.md-table caption, .atlas-table caption, .med-table caption {
+  caption-side: top; text-align: start; font-weight: 800;
+  color: var(--accent-primary); padding: 0.5rem 0.7rem 0.35rem;
+}
+/* Per-language direction/alignment: FA tables RTL, EN tables LTR,
+   whichever the page language mode is. */
+.md-table.fa-table { direction: rtl; }
+.md-table.fa-table th, .md-table.fa-table td { text-align: right; }
+.md-table.en-table { direction: ltr; font-family: var(--font-en); }
+.md-table.en-table th, .md-table.en-table td { text-align: left; }
+html[data-lang-mode="en"] .atlas-table th, html[data-lang-mode="en"] .atlas-table td,
+html[data-lang-mode="en"] .med-table th, html[data-lang-mode="en"] .med-table td { text-align: left; }
+.md-table td .lang-en, .md-table th .lang-en { direction: ltr; unicode-bidi: isolate; }
+.md-table td ul, .md-table td ol, .atlas-table td ul, .atlas-table td ol {
+  margin: 0.15rem 0; padding-inline-start: 1.15rem;
+}
+.md-table td p, .atlas-table td p { margin: 0 0 0.3rem; }
+.md-table td p:last-child, .atlas-table td p:last-child { margin-bottom: 0; }
+
+@media (max-width: 768px) {
+  /* Wide tables scroll sideways inside their wrapper instead of
+     crushing columns or breaking words; page itself never overflows. */
+  .md-table, .atlas-table, .med-table { min-width: 520px; font-size: 0.84rem !important; line-height: 1.6 !important; }
+  .md-table th, .md-table td, .atlas-table th, .atlas-table td,
+  .med-table thead th, .med-table tbody td { padding: 0.42rem 0.55rem !important; }
+  .table-wrap, .atlas-table-wrap {
+    margin: 0.75rem 0 0.95rem;
+    box-shadow: inset -14px 0 14px -14px rgba(11, 122, 117, 0.35), var(--shadow-xs);
+  }
+}
+
+/* ---- 3) Keyboard focus + reduced motion + print ---- */
+.atlas-header button:focus-visible, .atlas-header a:focus-visible,
+.atlas-header input:focus-visible, .atlas-sidebar button:focus-visible,
+.atlas-sidebar a:focus-visible, .cat-pill:focus-visible,
+.pmod-card:focus-visible, .quick-nav-card:focus-visible,
+.back-to-top-btn:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 2px;
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  .reading-progress-fill { transition: none !important; }
+}
+@media print {
+  .atlas-header, .atlas-sidebar, .sidebar-backdrop, .reading-progress-track,
+  .annot-fab, .annot-bar, .annot-apply-chip, #annotCanvas,
+  .fc-modal, .toast-container, #imageLightbox, .back-to-top-btn,
+  .quiz-filters, .quiz-header-actions, .return-quiz-fab,
+  #snowCanvas, .snow-canvas { display: none !important; }
+  .table-wrap, .atlas-table-wrap { overflow: visible !important; box-shadow: none; border: none; }
+  .md-table, .atlas-table, .med-table, .atlas-main table {
+    min-width: 0 !important; width: 100%; font-size: 9.5pt; line-height: 1.5;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  .md-table thead, .atlas-table thead, .med-table thead { display: table-header-group; }
+  .md-table tr, .atlas-table tr, .med-table tr { break-inside: avoid; }
+  .md-table th, .atlas-table th, .med-table thead th {
+    background: #e6f4f4 !important; border-bottom: 1.6pt solid #0d7377;
+  }
+  .md-table td, .atlas-table td, .med-table tbody td { border: 0.6pt solid #b9d6da; }
+  .md-table tbody tr:nth-child(even), .atlas-table tbody tr:nth-child(even),
+  .med-table tbody tr:nth-child(even) { background: #f2f9fa !important; }
+}
+
+/* V8 mobile header: keep every control on two rows (brand / actions /
+   search in a chapter) instead of one icon wrapping to a third row. */
+@media (max-width: 560px) {
+  .header-actions { gap: 0.18rem !important; }
+  .header-actions .font-size-control button { padding: 0 5px; min-height: 26px; font-size: 12px; }
+  .header-actions .font-size-control [data-font-scale-reset] { min-width: 40px; font-size: 11px; }
+  .seg-btn { font-size: 0.64rem; padding: 0.1rem 0.24rem; }
+  .icon-btn, .action-pill-btn, .portal-home-btn { height: 26px; padding: 0 0.28rem; }
+  .icon-btn { width: 26px; padding: 0; }
+  .segmented-control { padding: 1px; gap: 1px; }
+}
+
+/* V8 header wrap fix: brand group basis 0 + shrinkable search, so a long
+   chapter title ellipsises instead of pushing the actions to a 2nd row
+   (desktop header was 88px on long-title chapters, 51px on short ones). */
+.header-brand-group { flex: 1 1 0; min-width: 0; }
+.brand-identity { min-width: 0; overflow: hidden; }
+.brand-text { overflow: hidden; }
+.header-search-wrap { flex: 0 1 300px; min-width: 130px; }
+@media (max-width: 768px) {
+  .header-search-wrap { flex: 1 0 100% !important; }
 }

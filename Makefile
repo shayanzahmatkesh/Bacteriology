@@ -1,24 +1,20 @@
 # Medical Bacteriology Portal — Build & Maintenance Makefile
-PYTHON ?= python
+# Live source of truth: js/modules/mod*.js. The content/ tree is a generated
+# export (see content/README.md); never build the site from it, so pruned
+# content cannot be resurrected by a rebuild.
+PYTHON ?= python3
 PORT ?= 8000
 
-.PHONY: all modules mindmaps serve validate clean
+.PHONY: all content serve validate
 
-all: modules mindmaps
+all: content
 
-modules:
-	$(PYTHON) python/build_bacteriology_modules.py
-
-mindmaps:
-	$(PYTHON) python/generate_mindmaps.py
+content:
+	$(PYTHON) scripts/regenerate_content.py
 
 serve:
-	$(PYTHON) python/server.py $(PORT)
+	$(PYTHON) -m http.server $(PORT)
 
 validate:
-	$(PYTHON) python/validate_portal.py
-	$(PYTHON) python/validate_bilingual.py
-	$(PYTHON) python/validate_content_quality.py
-
-clean:
-	rm -rf exports/mindmaps/*
+	@for f in js/modules/*.js js/app.js js/flashcards.js; do node --check $$f || exit 1; done
+	$(PYTHON) -c "import glob, json; [json.load(open(f)) for f in glob.glob('content/**/*.json', recursive=True)]; print('content JSON valid')"
