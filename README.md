@@ -1,18 +1,39 @@
-# پورتال جامع باکتری‌شناسی پزشکی
+# Medical Bacteriology
 
-جزوهٔ تعاملی و دوزبانهٔ (فارسی/انگلیسی) باکتری‌شناسی پزشکی — منطبق بر تدریس **دکتر امید پژند**، گروه میکروب‌شناسی، دانشکدهٔ پزشکی، دانشگاه علوم پزشکی سمنان.
+A bilingual (Persian/English) study portal for medical bacteriology, following the lectures of **Dr. Omid Pajand**, Department of Microbiology, School of Medicine, Semnan University of Medical Sciences (SEMUMS).
 
-- **استاد درس:** دکتر امید پژند (Dr. Omid Pajand)
-- **نویسنده:** شایان زحمت‌کش
-- **کانال تلگرام:** [@semums_med59jozve](https://t.me/semums_med59jozve)
+**Live site:** https://shayanzahmatkesh.github.io/Bacteriology/
 
-## ساختار پورتال (پالایش‌شده صرفاً مطابق تدریس استاد)
-- **۱۹ فصل تدریس‌شدهٔ استاد (`mod01` تا `mod19`):** شامل مبانی، تاریخچه و تاکسونومی، ساختار سلول و رنگ‌آمیزی، رشد و بیوفیلم، استریل‌سازی و بیوسیدها، مکانیسم‌های بیماری‌زایی، ژنتیک، آنتی‌بیوتیک‌ها، فلور نرمال، انتروباکتریاسه (۱ و ۲)، استافیلوکوک، استرپتوکوک و انتروکوک، نایسریا و موراکسلا، باسیل‌های گرم‌مثبت، ویبریو/کمپیلوباکتر/هلیکوباکتر، پسودوموناس/بورخولدریا/اسینتوباکتر، باسیل‌های گرم‌منفی سخت‌رشد، مایکوباکتریوم و کلامیدیاسه.
-- **مباحث تدریس‌نشده** (مایکوپلاسما، اسپیروکت‌ها، ریکتزیاها، بی‌هوازی‌های غیراسپوردار و زیربخش‌های خارج از پوشهٔ استاد) به‌طور کامل حذف شده‌اند.
-- **بخش مستقل مقالات علمی استاد ([articles.html](articles.html) — بازشدن در تب جدید):** هر ۳ مقالهٔ مرجع کلاس با ترجمهٔ کامل فارسی، متن انگلیسی، **فایل PDF اصلی هر ۳ مقاله (`exports/articles/`)** و **PDF ترجمهٔ کامل فارسی (`exports/bacteriology_articles_fa.pdf` — ۱۱ صفحه)** در دسترس‌اند.
-- **نسخه‌های کم‌حجم و قابل چاپ PDF (بدون سؤالات علوم پایه • جلد مینیمال با ۲ کد QR وبسایت و کانال تلگرام • شماره‌صفحهٔ دایره‌ای فیروزه‌ای):**
-  - `exports/bacteriology_handout_fa.pdf` — جزوهٔ درسی کامل ۱۹ فصل + ۲۶۷ شکل ارجاع‌داده‌شده در متن (۲۰۷ صفحه • ۲۱٫۹ MB)
-  - `exports/chapters/ch01.pdf` تا `exports/chapters/ch19.pdf` — ۱۹ فایل PDF مجزای قابل چاپ برای تک‌تک فصول (هر فصل ۶ تا ۱۵ صفحه)
-- **فلش‌کارت تعاملی هوشمند درون سایت (`js/flashcards.js`):** مرور ۵۷۱ سؤال علوم پایهٔ ویراستاری‌شده + خلاصه‌های شب‌امتحانی با الگوریتم تکرار فاصله‌دار (SM-2) بدون نیاز به Anki.
-- **۲۶۷ شکل برگرفته صرفاً از اسلایدها و جزوات استاد** (بدون تصاویر خارجی، ارجاع‌داده‌شده ۱۰۰٪ در متن با `(شکل X)` و فشرده‌سازی‌شده برای بارگذاری سریع روی اینترنت کند).
-- **تم برفی آبی فیروزه‌ای (روشن و تیره)** با **برف روی کارت‌های مباحث**، **فونت خودمیزبان Vazirmatn** (بدون CDN خارجی) و **تایپوگرافی خوانا و درشت برای گوشی موبایل**.
+The scope is deliberately strict: the portal covers the 19 chapters Dr. Pajand actually taught, in his order. Topics outside the course — mycoplasma, spirochetes, rickettsiae, non-spore-forming anaerobes — were left out on purpose, so what you study here matches what was covered in class.
+
+## Chapters
+
+Foundations first (history and taxonomy, cell structure and staining, growth and biofilms, sterilization and biocides, mechanisms of pathogenicity, bacterial genetics, antibiotics, normal flora), then the organisms: Enterobacteriaceae I–II, *Staphylococcus*, *Streptococcus* and *Enterococcus*, *Neisseria* and *Moraxella*, Gram-positive bacilli, *Vibrio* / *Campylobacter* / *Helicobacter*, *Pseudomonas* / *Burkholderia* / *Acinetobacter*, fastidious Gram-negative bacilli, *Mycobacterium*, and Chlamydiaceae.
+
+## Study tools
+
+- **571 basic-science questions** with full explanations, also available as SM-2 flashcards inside the site — no Anki deck to maintain separately.
+- **267 figures**, taken only from the instructor's slides and notes, each referenced from the text as `(Figure X)` and compressed so the site stays usable on a slow connection.
+- **The three papers from class** (`articles.html`): full Persian translation next to the English text, the original PDFs, and a print-ready Persian translation (`exports/bacteriology_articles_fa.pdf`, 11 pp.).
+- **Print editions:** a complete 19-chapter handout (207 pp.) and one PDF per chapter in `exports/chapters/`, for anyone who studies better on paper.
+- Exam-eve summaries and an interactive mindmap for last-night review.
+
+## Running it locally
+
+No build step. Clone the repository and serve the folder:
+
+```bash
+git clone https://github.com/shayanzahmatkesh/Bacteriology.git
+cd Bacteriology
+python -m http.server 8000
+```
+
+Open `http://localhost:8000`. The `python/` and `scripts/` folders hold the utilities used to extract figures and generate the print editions; they are not needed to read the site.
+
+## Credits
+
+- **Instructor:** Dr. Omid Pajand
+- **Author:** Shayan Zahmatkesh
+- **Course notes channel:** [@semums_med59jozve](https://t.me/semums_med59jozve)
+
+For educational use. Please credit the author and instructor if you reuse any part of it.
