@@ -29,7 +29,7 @@
 }
 
 /* ==========================================================================
-   BACTERIOLOGY PORTAL — TEAL SNOW EDITORIAL THEME
+   BACTERIOLOGY PORTAL — TEAL EDITORIAL THEME
    Instructor: Dr. Omid Pajand | Author: Shayan Zahmatkesh | SEMUMS
    ========================================================================== */
 :root {
@@ -1307,7 +1307,7 @@ html.lightbox-open, body.lightbox-open { overflow: hidden; }
 }
 @media print {
   .atlas-header, .atlas-sidebar, .spread-add-bar, .block-controls, .chapter-controls, .spread-controls, .atlas-footer, .quick-nav-grid, .quiz-filters, .return-quiz-fab,
-  #snowCanvas, .snow-canvas, .winter-snow-cap, .winter-flake-corner, .portal-pdf-bar, .portal-articles-bar, .fc-modal, .gallery-nav-btn, .gallery-thumbs, .gallery-mobile-nav, .gallery-zoom-btn, .lightbox-overlay, .toast-container { display: none !important; }
+  .portal-pdf-bar, .portal-articles-bar, .fc-modal, .gallery-nav-btn, .gallery-thumbs, .gallery-mobile-nav, .gallery-zoom-btn, .lightbox-overlay, .toast-container { display: none !important; }
   body.on-home { background: #ffffff !important; background-image: none !important; }
   .atlas-shell { display: block; }
   .atlas-main { padding: 0 !important; }
@@ -1315,7 +1315,7 @@ html.lightbox-open, body.lightbox-open { overflow: hidden; }
 
 
 /* ==========================================================================
-   VIROLOGY PORTAL ADDITIONS (content blocks, callouts & spread layout)
+   BACTERIOLOGY PORTAL ADDITIONS (content blocks, callouts & spread layout)
    ========================================================================== */
 .gi-svg { display: inline-block; width: 1.25em; height: 1.25em; vertical-align: middle; flex-shrink: 0; }
 .brand-mark .gi-svg { width: 21px; height: 21px; }
@@ -1567,7 +1567,7 @@ html.lightbox-open, body.lightbox-open { overflow: hidden; }
 .topic-figure + p, .topic-figure + ul, .topic-figure + ol { margin-top: 0.8rem; }
 
 
-/* === BACTERIOLOGY TEAL SNOW WEB APP UPGRADE === */
+/* === BACTERIOLOGY TEAL WEB APP UPGRADE === */
 /* Editorial Medical Atlas Design System — AMBOSS / Nature Medicine inspired */
 
 :root {
@@ -1607,7 +1607,7 @@ body {
   background-color: var(--surface-paper);
 }
 
-/* Bespoke Architectural Winter Frost Background — HOMEPAGE ONLY */
+/* Homepage background */
 body.on-home {
   background-color: #eef6f6;
   background-image:
@@ -1625,11 +1625,6 @@ html[data-theme="dark"] body.on-home {
     url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cg fill='none' stroke='%235eead4' stroke-opacity='0.05' stroke-width='1'%3E%3Cpath d='M80 18v124M18 80h124M36 36l88 88M124 36l-88 88'/%3E%3Ccircle cx='80' cy='80' r='16'/%3E%3C/g%3E%3C/svg%3E");
 }
 
-/* Snow toggle visible ONLY on homepage */
-body:not(.on-home) #snowToggleBtn,
-body:not(.on-home) #snowCanvas {
-  display: none !important;
-}
 
 /* Precision Top Reading Progress Bar */
 .reading-progress-bar {
@@ -2450,60 +2445,8 @@ bdi[dir="ltr"] {
 }
 .portal-mod-card {
   position: relative;
-  overflow: visible !important;
-  padding-top: 1.45rem !important;
 }
 
-/* ---- Snow-Capped Winter Cards ---- */
-.portal-mod-card.winter-card-snow {
-  background: linear-gradient(180deg, #f4fbfc 0%, var(--surface-card) 26%) !important;
-  border-color: rgba(14, 148, 152, 0.28) !important;
-}
-html[data-theme="dark"] .portal-mod-card.winter-card-snow {
-  background: linear-gradient(180deg, rgba(34, 211, 238, 0.08) 0%, var(--surface-card) 28%) !important;
-  border-color: rgba(103, 232, 249, 0.24) !important;
-}
-.winter-snow-cap {
-  position: absolute;
-  top: -7px;
-  inset-inline: -1px;
-  height: 28px;
-  pointer-events: none;
-  z-index: 4;
-  overflow: visible;
-}
-.winter-snow-cap svg {
-  width: 100%;
-  height: 100%;
-  display: block;
-  filter: drop-shadow(0 3px 4px rgba(11, 122, 117, 0.14));
-}
-html[data-theme="dark"] .winter-snow-cap svg {
-  filter: drop-shadow(0 3px 6px rgba(56, 189, 248, 0.26));
-}
-.winter-snow-cap .snow-fill-main { fill: #ffffff; }
-.winter-snow-cap .snow-fill-shade { fill: #dff5f8; }
-.winter-snow-cap .snow-icicle { fill: #bae6fd; opacity: 0.85; }
-html[data-theme="dark"] .winter-snow-cap .snow-fill-main { fill: #d8f3f8; }
-html[data-theme="dark"] .winter-snow-cap .snow-fill-shade { fill: #8ddce8; }
-html[data-theme="dark"] .winter-snow-cap .snow-icicle { fill: #67e8f9; opacity: 0.72; }
-
-.winter-flake-corner {
-  position: absolute;
-  top: 0.85rem;
-  inset-inline-end: 0.9rem;
-  width: 34px;
-  height: 34px;
-  pointer-events: none;
-  opacity: 0.16;
-  color: var(--accent);
-  z-index: 1;
-  transition: transform 0.35s var(--ease-out), opacity 0.25s ease;
-}
-.portal-mod-card.winter-card-snow:hover .winter-flake-corner {
-  transform: rotate(30deg) scale(1.1);
-  opacity: 0.3;
-}
 
 /* ==========================================================================
    COMPREHENSIVE MOBILE OPTIMIZATION (<= 768px & <= 480px)
@@ -2709,10 +2652,6 @@ html[data-theme="dark"] .winter-snow-cap .snow-icicle { fill: #67e8f9; opacity: 
     flex: 1 1 auto;
     text-align: center;
     justify-content: center;
-  }
-  .winter-snow-cap {
-    top: -6px;
-    height: 24px;
   }
 
   /* Module reading canvas & typography */
@@ -3436,102 +3375,6 @@ html[data-theme="dark"] .winter-snow-cap .snow-icicle { fill: #67e8f9; opacity: 
 
 
 
-/* ==================== TURQUOISE WINTER SNOWY THEME & CARD SNOW CAPS ==================== */
-body.on-home {
-  background-color: #eef9fa;
-  background-image:
-    radial-gradient(ellipse 90% 55% at 50% -10%, rgba(13, 115, 119, 0.16), transparent 65%),
-    radial-gradient(circle at 88% 16%, rgba(56, 189, 248, 0.18), transparent 42%),
-    radial-gradient(circle at 10% 74%, rgba(20, 184, 166, 0.13), transparent 48%),
-    radial-gradient(circle at 78% 88%, rgba(103, 232, 249, 0.16), transparent 40%),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cg fill='none' stroke='%230d7377' stroke-opacity='0.065' stroke-width='1'%3E%3Cpath d='M80 18v124M18 80h124M36 36l88 88M124 36l-88 88'/%3E%3Ccircle cx='80' cy='80' r='16'/%3E%3C/g%3E%3C/svg%3E");
-  background-attachment: fixed;
-}
-html[data-theme="dark"] body.on-home {
-  background-color: #081518;
-  background-image:
-    radial-gradient(ellipse 90% 55% at 50% -10%, rgba(46, 196, 201, 0.14), transparent 65%),
-    radial-gradient(circle at 88% 16%, rgba(56, 189, 248, 0.11), transparent 42%),
-    radial-gradient(circle at 12% 74%, rgba(13, 115, 119, 0.16), transparent 48%),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cg fill='none' stroke='%2367e8f9' stroke-opacity='0.05' stroke-width='1'%3E%3Cpath d='M80 18v124M18 80h124M36 36l88 88M124 36l-88 88'/%3E%3Ccircle cx='80' cy='80' r='16'/%3E%3C/g%3E%3C/svg%3E");
-}
-body:not(.on-home) #snowToggleBtn,
-body:not(.on-home) #snowCanvas {
-  display: none !important;
-}
-.snow-canvas {
-  position: fixed;
-  inset: 0;
-  width: 100vw;
-  height: 100vh;
-  pointer-events: none;
-  z-index: 950;
-}
-.snow-toggle-btn.active {
-  background: rgba(13, 115, 119, 0.14);
-  border-color: rgba(13, 115, 119, 0.38);
-  color: #094447;
-}
-html[data-theme="dark"] .snow-toggle-btn.active {
-  background: rgba(46, 196, 201, 0.18);
-  border-color: rgba(46, 196, 201, 0.4);
-  color: #ccfbf1;
-}
-
-/* Snow-Capped Module Cards */
-.portal-mod-card {
-  position: relative;
-  overflow: visible !important;
-}
-.portal-mod-card.winter-card-snow {
-  background: linear-gradient(180deg, #f2fbfc 0%, var(--surface-card, #ffffff) 28%) !important;
-  border-color: rgba(13, 115, 119, 0.28) !important;
-  padding-top: 1.55rem !important;
-}
-html[data-theme="dark"] .portal-mod-card.winter-card-snow {
-  background: linear-gradient(180deg, rgba(46, 196, 201, 0.10) 0%, var(--surface-card, #0f2125) 30%) !important;
-  border-color: rgba(103, 232, 249, 0.25) !important;
-}
-.winter-snow-cap {
-  position: absolute;
-  top: -7px;
-  inset-inline: -1px;
-  height: 28px;
-  pointer-events: none;
-  z-index: 4;
-  overflow: visible;
-}
-.winter-snow-cap svg {
-  width: 100%;
-  height: 100%;
-  display: block;
-  filter: drop-shadow(0 3px 4px rgba(13, 115, 119, 0.16));
-}
-html[data-theme="dark"] .winter-snow-cap svg {
-  filter: drop-shadow(0 3px 6px rgba(56, 189, 248, 0.28));
-}
-.winter-snow-cap .snow-fill-main { fill: #ffffff; }
-.winter-snow-cap .snow-fill-shade { fill: #d8f3f6; }
-.winter-snow-cap .snow-icicle { fill: #99e6f0; opacity: 0.88; }
-html[data-theme="dark"] .winter-snow-cap .snow-fill-main { fill: #d8f3f8; }
-html[data-theme="dark"] .winter-snow-cap .snow-fill-shade { fill: #8ddce8; }
-html[data-theme="dark"] .winter-snow-cap .snow-icicle { fill: #67e8f9; opacity: 0.72; }
-.winter-flake-corner {
-  position: absolute;
-  top: 0.9rem;
-  inset-inline-end: 0.9rem;
-  width: 32px;
-  height: 32px;
-  pointer-events: none;
-  opacity: 0.17;
-  color: #0d7377;
-  z-index: 1;
-  transition: transform 0.35s ease, opacity 0.35s ease;
-}
-.portal-mod-card:hover .winter-flake-corner {
-  transform: rotate(30deg) scale(1.08);
-  opacity: 0.3;
-}
 .pmod-btn.pdf-ch-btn {
   background: rgba(13, 115, 119, 0.08);
   border-color: rgba(13, 115, 119, 0.3);
@@ -3799,7 +3642,7 @@ bdi.ltr-inline.ltr-flow{white-space:normal;overflow-wrap:anywhere}
 .font-size-control{display:inline-flex;gap:.25rem;align-items:center;flex-shrink:0}
 .font-size-control button{cursor:pointer;border:1px solid var(--border-subtle);background:var(--surface);border-radius:7px;padding:.15rem .5rem;font-weight:800;color:inherit}
 @media print{
-  header,nav,.snow,.snow-canvas,.no-print,.font-size-control,button{display:none!important}
+  header,nav,.no-print,.font-size-control,button{display:none!important}
   body{background:#fff;color:#000;font-size:11pt}
   section,.spread,.quiz-card,figure,table{page-break-inside:avoid}
   a{color:#000;text-decoration:none}
@@ -4040,8 +3883,7 @@ html[data-lang-mode="en"] .med-table th, html[data-lang-mode="en"] .med-table td
   .atlas-header, .atlas-sidebar, .sidebar-backdrop, .reading-progress-track,
   .annot-fab, .annot-bar, .annot-apply-chip, #annotCanvas,
   .fc-modal, .toast-container, #imageLightbox, .back-to-top-btn,
-  .quiz-filters, .quiz-header-actions, .return-quiz-fab,
-  #snowCanvas, .snow-canvas { display: none !important; }
+  .quiz-filters, .quiz-header-actions, .return-quiz-fab { display: none !important; }
   .table-wrap, .atlas-table-wrap { overflow: visible !important; box-shadow: none; border: none; }
   .md-table, .atlas-table, .med-table, .atlas-main table {
     min-width: 0 !important; width: 100%; font-size: 9.5pt; line-height: 1.5;
@@ -4079,3 +3921,429 @@ html[data-lang-mode="en"] .med-table th, html[data-lang-mode="en"] .med-table td
 @media (max-width: 768px) {
   .header-search-wrap { flex: 1 0 100% !important; }
 }
+
+/* ==========================================================================
+   V10 TEAM 8 — CALM ACADEMIC DESIGN LAYER (audit §6, 2026-12-29)
+   Appended last in style.css so it wins over the duplicated legacy layers
+   above at equal specificity. rem-based: scales with css/font-scale.css.
+   Heading scale (distinct at every level, desktop + mobile):
+     chapter  h2.chapter-title-fa        1.55rem / 800 / ink + rule
+     section  h3.spread-subheading       1.22rem / 800 / accent-strong + hairline
+     subhead  h4.subhead / .sec-subhead  1.08rem / 800 / accent + start bar
+     sub-sub  h5.subhead                 1.00rem / 700 / ink + muted start bar
+   ========================================================================== */
+
+/* ---- §6.5 decorative excess removed (seasonal-effect CSS itself: removed by team 5) ---- */
+body.on-home, html[data-theme="dark"] body.on-home {
+  background-image: none;
+  background-attachment: scroll;
+}
+.portal-hero::before { display: none; }
+.portal-mod-card:hover, .module-card:hover, .quick-nav-card:hover { transform: none; }
+.reading-progress-fill { background: var(--accent-primary); }
+
+/* ---- §6.1 heading hierarchy ---- */
+.chapter-header-row {
+  border-bottom: 2px solid var(--accent-primary);
+  padding-bottom: 0.7rem;
+  margin-bottom: 1.35rem;
+}
+.chapter-title-fa {
+  font-size: 1.55rem; font-weight: 800; line-height: 1.45;
+  color: var(--text-primary); text-align: start; text-wrap: balance;
+}
+.chapter-title-en { font-size: 1rem; line-height: 1.5; text-align: start; }
+.spread-header-row {
+  border-bottom: 1px solid var(--border-strong);
+  padding-bottom: 0.45rem; margin-bottom: 0.35rem;
+}
+.spread-subheading { line-height: 1.5; text-align: start; }
+.spread-subheading .sub-fa {
+  font-size: 1.22rem; font-weight: 800; color: var(--accent-strong, var(--accent-primary));
+}
+.spread-subheading .sub-en { font-size: 0.92rem; font-weight: 600; color: var(--text-muted); }
+.spread-num { font-size: 0.95rem; color: var(--text-muted); }
+h4.subhead, .sec-subhead, .blk-heading {
+  font-size: 1.08rem; font-weight: 800; line-height: 1.55;
+  color: var(--accent-primary); text-align: start; text-wrap: balance;
+  margin: 1.55rem 0 0.55rem;
+  border-inline-start: 3px solid var(--accent-primary);
+  padding-inline-start: 0.65rem;
+}
+h5.subhead {
+  font-size: 1rem; font-weight: 700; line-height: 1.55;
+  color: var(--text-primary); text-align: start; text-wrap: balance;
+  margin: 1.2rem 0 0.45rem;
+  border-inline-start: 2px solid var(--border-strong);
+  padding-inline-start: 0.65rem;
+}
+.blk-heading { margin-top: 1.2rem; }
+.blk-heading h3, .blk-heading h4 { font: inherit; color: inherit; margin: 0; border: none; padding: 0; }
+/* Bilingual: the English twin reads as a smaller muted line, never equal
+   weight to the Persian heading; in EN-only mode it takes the full size. */
+html[data-lang-mode="bilingual"] h4.subhead.lang-en,
+html[data-lang-mode="bilingual"] h5.subhead.lang-en {
+  font-family: var(--font-en); font-size: 0.94rem; font-weight: 600;
+  color: var(--text-muted); border-inline-start-color: var(--border-subtle);
+  margin-top: 0.15rem;
+}
+h4.subhead.lang-en, h5.subhead.lang-en { font-family: var(--font-en); text-align: left; }
+html[dir="ltr"] h4.subhead, html[dir="ltr"] h5.subhead,
+html[dir="ltr"] .sec-subhead { text-align: left; }
+.summary-card-title { font-size: 1.08rem; }
+.special-title-fa { font-size: 1.4rem; line-height: 1.5; }
+/* A heading never strands at a page/screen break away from its text. */
+h2, h3, h4, h5, .sec-subhead, .spread-header-row, .chapter-header-row {
+  break-after: avoid; break-inside: avoid;
+}
+
+/* ---- §6.2 text rhythm + list numbering bidi ---- */
+.blk-paragraph, .bi-block, .markdown-content { line-height: 1.95; }
+.blk-paragraph p, .bi-block p, .markdown-content p { margin: 0 0 0.8em; text-wrap: pretty; }
+.lesson-list, .med-list, .med-olist, .blk-list {
+  margin: 0.45rem 0 1rem; padding-inline-start: 1.55rem; line-height: 1.9;
+}
+.lesson-list li, .med-list li, .med-olist li, .blk-list li { margin-bottom: 0.38rem; }
+.lesson-list li::marker, .med-list li::marker, .med-olist li::marker,
+.blk-list li::marker, .summary-bullets li::marker {
+  color: var(--accent-primary); font-weight: 700;
+}
+/* V11 list numbering (Shayan): Persian ordered lists use Persian digits
+   ۱. ۲. ۳. … with the marker at the inline-start (right) edge and the
+   suffix dot after the digit in RTL reading order (visually ".۱").
+   Do NOT isolate the marker as LTR: the old rule forced Latin "1." with
+   the dot on the wrong side for Persian. English lists keep Latin
+   "1. 2. 3." at the left edge. Verified in headless Chromium.
+   .toc-list (markerless) and classification cards (custom counter
+   badge below) are excluded; nested lists inside cards keep their
+   list-style:none !important dot design. */
+.lang-fa ol { list-style-type: persian; }
+.lang-en ol { list-style-type: decimal; }
+html[dir="rtl"] ol:not(.lang-en ol):not(.toc-list):not(.classification-cards) {
+  list-style-type: persian;
+}
+html[dir="ltr"] ol:not(.lang-fa ol):not(.toc-list):not(.classification-cards) {
+  list-style-type: decimal;
+}
+html[dir="rtl"] ol li { padding-inline-start: 0.3rem; }
+/* Room for two-digit Persian markers (۱۰. ۱۱.) so they never clip at
+   the inline-start edge; classification cards keep padding:0. */
+ol.lesson-list, ol.med-olist, ol.blk-list { padding-inline-start: 1.95rem; }
+/* Classification-card number badges follow the same digit rule. */
+html[dir="rtl"] .content-block:not(.lang-en)
+  .blk-list.classification-cards.is-ordered > li::before,
+.content-block.lang-fa .blk-list.classification-cards.is-ordered > li::before {
+  content: counter(classCard, persian);
+}
+.content-block.lang-en .blk-list.classification-cards.is-ordered > li::before {
+  content: counter(classCard, decimal);
+}
+.callout, .olumpaye-box, .exam-tip-box, .warning-box { margin: 1rem 0; line-height: 1.85; }
+
+/* ---- §6.3 tables: RTL order, mobile scroll, print ---- */
+.table-wrap, .atlas-table-wrap { margin: 1.1rem 0 1.35rem; }
+.md-table, .atlas-table, .med-table { font-size: 0.9rem; line-height: 1.7; }
+.md-table th, .atlas-table th, .med-table thead th { font-size: 0.9rem; padding: 0.6rem 0.75rem; }
+.md-table td, .atlas-table td, .med-table tbody td { padding: 0.55rem 0.75rem; }
+.md-table.fa-table, .atlas-table { direction: rtl; }
+html[dir="ltr"] .atlas-table, html[data-lang-mode="en"] .atlas-table { direction: ltr; }
+.md-table.en-table { direction: ltr; }
+@media (max-width: 768px) {
+  /* Keep the scroll-inside-wrapper behaviour; slightly smaller type so
+     3-column tables fit more often without sideways scrolling. */
+  .md-table, .atlas-table, .med-table { min-width: 500px; }
+  .table-wrap, .atlas-table-wrap { margin: 0.85rem 0 1.05rem; }
+}
+
+/* ---- §6.4 figures & captions ---- */
+.topic-figure { margin: 1.25rem auto 1.45rem; padding: 0.7rem 0.7rem 0.55rem; }
+.topic-figure img { max-height: min(72vh, 580px); margin-bottom: 0.6rem; }
+.topic-figure figcaption {
+  font-size: 0.88rem; line-height: 1.78; color: var(--text-secondary);
+  text-align: start; padding-inline: 0.25rem;
+}
+.topic-figure figcaption .lang-en { text-align: left; }
+.figure-gallery-box { margin: 1.1rem 0 1.35rem; }
+.gallery-cap-text { font-size: 0.88rem; line-height: 1.75; }
+.gallery-footer { padding: 0.7rem 0.9rem; }
+
+/* ---- parenthesis bidi hardening (headings + prose) ----
+   "(Bacterial Shapes)" inside a Persian heading is Unicode-correct
+   (paired-bracket rule: the pair takes the enclosed LTR level); the
+   fault to prevent is detachment/splitting, so keep the whole
+   parenthetical one nowrap isolate in headings too. Long ones
+   (.ltr-flow) may still wrap inside. */
+h2 .ltr-paren, h3 .ltr-paren, h4 .ltr-paren, h5 .ltr-paren,
+.subhead .ltr-paren, .sec-subhead .ltr-paren {
+  direction: ltr; unicode-bidi: isolate;
+  white-space: nowrap; overflow-wrap: normal; word-break: normal;
+}
+h2 .ltr-paren.ltr-flow, h3 .ltr-paren.ltr-flow,
+h4 .ltr-paren.ltr-flow, h5 .ltr-paren.ltr-flow {
+  white-space: normal; overflow-wrap: break-word;
+}
+
+/* ---- mobile: hierarchy stays distinct (legacy layer flattened h3=h4) ---- */
+@media (max-width: 768px) {
+  .chapter-title-fa { font-size: 1.32rem !important; line-height: 1.5 !important; }
+  .spread-subheading .sub-fa { font-size: 1.14rem !important; line-height: 1.55 !important; }
+  #atlasMain h4.subhead, #atlasMain .sec-subhead { font-size: 1.05rem !important; line-height: 1.6 !important; margin-top: 1.3rem; }
+  #atlasMain h5.subhead { font-size: 1rem !important; line-height: 1.6 !important; margin-top: 1.05rem; }
+  .topic-figure { margin: 1rem 0 1.2rem; padding: 0.5rem; }
+  .topic-figure figcaption, .gallery-cap-text { font-size: 0.92rem !important; line-height: 1.75 !important; }
+}
+
+/* ---- print: no stranded headings, no half-empty pages from avoid-all ---- */
+@media print {
+  body.on-home { background: #ffffff !important; background-image: none !important; }
+  .chapter-header-row, .spread-header-row { break-after: avoid; }
+  h2, h3, h4, h5, .sec-subhead { break-after: avoid; break-inside: avoid; }
+  /* Legacy rule forced section/table break-inside:avoid, which pushed
+     whole tables to the next page and left half-empty pages. */
+  section, .atlas-spread, .spread, table, .table-wrap, .atlas-table-wrap {
+    break-inside: auto; page-break-inside: auto;
+  }
+  .topic-figure, .figure-gallery-box { break-inside: avoid; margin: 0.9rem auto 1.1rem; box-shadow: none; }
+  .topic-figure img { max-height: 150mm; }
+  .topic-figure figcaption, .gallery-cap-text { font-size: 9.5pt; line-height: 1.6; }
+  p, li { orphans: 2; widows: 2; }
+  .md-table thead, .atlas-table thead, .med-table thead { display: table-header-group; }
+  .md-table tr, .atlas-table tr, .med-table tr { break-inside: avoid; }
+  .callout, .olumpaye-box { break-inside: avoid; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .portal-mod-card, .module-card, .quick-nav-card { transition: none !important; }
+}
+
+/* V10 team6 (audit §0.1): browser print is Persian-only regardless of
+   UI language; JS beforeprint also forces fa/rtl. */
+@media print {
+  html[data-lang-mode] .lang-en { display: none !important; }
+  html[data-lang-mode="en"] .lang-fa { display: revert !important; }
+}
+
+/* ---- V11 specialist C tiers, V12 specialist B downsizing ----
+   Tier per figure in js/figure-tiers.js (window.BACT_FIGURE_TIERS,
+   generated from work/v11-figure-tiers.json); app.js tags the gallery
+   stage .fig-tier-xl|l|m|s. XL = dense labelled diagram, L = detailed
+   labelled, M = simple diagram / labelled photo, S = simple photo.
+   V12 (Shayan: some figures hugely oversized): display caps cut from
+   XL 100%/760px, L 94%/620, M 74%/470, S 58%/360 so no figure
+   dominates the viewport; gallery lightbox/zoom still gives full
+   size on demand. Untagged figures keep max-height:460px. */
+.gallery-media.fig-tier-xl img { width: 86%; max-height: 620px; }
+.gallery-media.fig-tier-l img { width: 80%; max-height: 520px; }
+.gallery-media.fig-tier-m img { width: 64%; max-height: 410px; }
+.gallery-media.fig-tier-s img { width: 50%; max-height: 320px; }
+/* Inline topic figures (none in current module data; same tiers if added) */
+.topic-figure.fig-tier-xl { width: 86%; }
+.topic-figure.fig-tier-l { width: min(80%, 760px); }
+.topic-figure.fig-tier-m { width: min(64%, 560px); }
+.topic-figure.fig-tier-s { width: min(50%, 440px); }
+.topic-figure.fig-tier-xl img { width: 100%; max-height: 620px; }
+.topic-figure.fig-tier-l img { width: 100%; max-height: 520px; }
+.topic-figure.fig-tier-m img { width: 100%; max-height: 410px; }
+.topic-figure.fig-tier-s img { width: 100%; max-height: 320px; }
+@media (max-width: 768px) {
+  /* Small screens: legibility wins; only simple photos stay reduced. */
+  .gallery-media.fig-tier-xl img, .gallery-media.fig-tier-l img,
+  .gallery-media.fig-tier-m img { width: 100%; }
+  .gallery-media.fig-tier-s img { width: 86%; }
+  .topic-figure.fig-tier-m, .topic-figure.fig-tier-s { width: 100%; }
+}
+@media print {
+  /* Mirror pdf-engine V12 tier sizes (A4 text width 182mm; height
+     caps are the portrait ceilings). */
+  .gallery-media.fig-tier-xl img, .topic-figure.fig-tier-xl img { width: 70%; max-height: 108mm; }
+  .gallery-media.fig-tier-l img, .topic-figure.fig-tier-l img { width: 58%; max-height: 86mm; }
+  .gallery-media.fig-tier-m img, .topic-figure.fig-tier-m img { width: 46%; max-height: 62mm; }
+  .gallery-media.fig-tier-s img, .topic-figure.fig-tier-s img { width: 38%; max-height: 50mm; }
+}
+
+/* ==========================================================================
+   V11-G PARENTHESIS / BIDI LOCK — final layer (2026-12-29)
+   Screenshot fault: "(Gut microbiome)" split across lines, closing paren
+   detached at the next line start; percent/number placement likewise.
+   Rule (W3C inline-bidi guidance): every opposite-direction phrase is
+   tightly wrapped in dir="ltr" markup (<bdi>), which isolates it
+   (unicode-bidi:isolate); the parentheses belong INSIDE that isolate so
+   term+parens are one unit. Short units are nowrap and can never split
+   or detach a paren at a line end/start. Long units (.ltr-flow, inner
+   text >~28 chars) may wrap INSIDE at spaces, but the plain-inline inner
+   term keeps "(" glued to the first word and ")" to the last (Unicode
+   OP/CL line-break rules). Persian-digit percents/ranges (.num-fa) are
+   plain nowrap spans inheriting RTL — NOT isolates: an isolate flips ٪
+   to the right of the digits (Chromium-verified), while inherited RTL
+   keeps "۹۰٪" with ٪ on the left, "۱۶۳۲–۱۷۲۳" with the first year on
+   the right, and neither splits at the dash/٪.
+   This block is last in the file and re-asserts the lock over the older
+   mobile/table/caption overflow-wrap rules; font-scale.css carries the
+   matching large-scale override (it loads after this file).
+   ========================================================================== */
+.ltr-paren,
+.paren-lock,
+bdi[dir="ltr"],
+.ltr-inline {
+  unicode-bidi: isolate;
+  white-space: nowrap;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+.ltr-paren,
+bdi[dir="ltr"],
+.ltr-inline { direction: ltr; }
+.num-fa { direction: inherit; unicode-bidi: normal; white-space: nowrap; overflow-wrap: normal; word-break: normal; }
+bdi.ltr-inline,
+.ltr-inline { display: inline; }
+/* Long parenthetical / long LTR run: wrap inside, never detach parens. */
+.ltr-paren.ltr-flow,
+.paren-lock.ltr-flow,
+bdi.ltr-inline.ltr-flow,
+.ltr-inline.ltr-flow,
+.num-fa.num-flow {
+  white-space: normal;
+  overflow-wrap: break-word;
+}
+.ltr-paren.ltr-flow .ltr-inline,
+.paren-lock .ltr-inline.ltr-flow {
+  display: inline;
+  white-space: normal;
+  overflow-wrap: break-word;
+}
+/* Table cells / captions inherit overflow-wrap:anywhere|break-word from
+   older layers; the unit lock must win inside them too. */
+td .ltr-paren, th .ltr-paren,
+td bdi[dir="ltr"], th bdi[dir="ltr"],
+td .ltr-inline, th .ltr-inline,
+td .num-fa, th .num-fa,
+.gallery-cap-text .ltr-paren,
+.gallery-cap-text bdi[dir="ltr"],
+.gallery-cap-text .ltr-inline,
+.gallery-cap-text .num-fa,
+figcaption .ltr-paren,
+figcaption bdi[dir="ltr"],
+figcaption .ltr-inline,
+figcaption .num-fa {
+  white-space: nowrap;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+td .ltr-paren.ltr-flow, th .ltr-paren.ltr-flow,
+td .ltr-inline.ltr-flow, th .ltr-inline.ltr-flow,
+.gallery-cap-text .ltr-paren.ltr-flow,
+.gallery-cap-text .ltr-inline.ltr-flow,
+figcaption .ltr-paren.ltr-flow,
+figcaption .ltr-inline.ltr-flow {
+  white-space: normal;
+  overflow-wrap: break-word;
+}
+@media (max-width: 768px) {
+  .ltr-paren, .paren-lock, bdi[dir="ltr"], .ltr-inline, .num-fa {
+    white-space: nowrap;
+    overflow-wrap: normal;
+    word-break: normal;
+  }
+  .ltr-paren.ltr-flow, .paren-lock.ltr-flow,
+  bdi.ltr-inline.ltr-flow, .ltr-inline.ltr-flow, .num-fa.num-flow {
+    white-space: normal;
+    overflow-wrap: break-word;
+  }
+}
+@media print {
+  .ltr-paren, .paren-lock, bdi[dir="ltr"], .ltr-inline, .num-fa {
+    white-space: nowrap;
+    overflow-wrap: normal;
+    word-break: normal;
+  }
+  .ltr-paren.ltr-flow, .paren-lock.ltr-flow,
+  bdi.ltr-inline.ltr-flow, .ltr-inline.ltr-flow, .num-fa.num-flow {
+    white-space: normal;
+    overflow-wrap: break-word;
+  }
+}
+
+/* ==========================================================================
+   V12-A PARENTHESIS / BIDI LOCK — cards, titles, meta (2026-12-29)
+   Shayan's screenshot: homepage ch16 card title
+   «فصل شانزدهم: باسیل‌های گرم منفی غیرتخمیری
+    (Non-Fermenting Gram-Negative Bacilli)»
+   split the English parenthetical across lines ("(Non-Fermenting" /
+   "Gram-Negative Bacilli)", on mobile even at the hyphen: "Gram-" /
+   "Negative"). V11-G fixed body prose, where a long parenthetical
+   (.ltr-flow) wraps inside; on card/title/meta surfaces that same wrap
+   reads as parenthesis breaking. Persian parentheticals in titles
+   (ch6/ch19) were not wrapped at all.
+   Mechanism: on every card/title/meta surface below, each parenthetical
+   unit (.ltr-paren English, .fa-paren Persian/mixed, .paren-lock
+   formula, .fig-ref) and each bare LTR term (.ltr-inline) / Persian
+   number unit (.num-fa) is an inline-block with max-width:100% and
+   normal internal wrapping. Shrink-to-fit sizing means the unit moves
+   WHOLE to the next line whenever it fits on a line of its own, and
+   only wraps inside — parens glued to the first/last word by the
+   Unicode OP/CL line-break rules — when it is wider than the whole
+   container (360px phone, 160% font scale). It can therefore never
+   split like the screenshot and never overflow sideways; a single
+   over-long word breaks only as a last resort (break-word).
+   Body prose outside these surfaces keeps the V11-G behaviour
+   (short = nowrap unit, long = wraps inside). The header brand and
+   lightbox title are deliberately excluded: both are single-line
+   nowrap/ellipsis by design, where a parenthetical cannot break.
+   font-scale.css carries the matching large-scale guard (it loads
+   after this file); articles.html / mindmap.html load this file too
+   and wrap their labels with the same classes.
+   ========================================================================== */
+.fa-paren {
+  unicode-bidi: isolate;
+  white-space: nowrap;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+.fa-paren.fa-flow {
+  white-space: normal;
+  overflow-wrap: break-word;
+}
+:is(h1, h2, h3, h4, h5, h6,
+    .portal-mod-card, .portal-pdf-bar, .portal-articles-bar,
+    .portal-chapter-pdfs, .portal-credits-bar, .cat-pill,
+    .action-pill-btn, #atlasHero, .quick-nav-card,
+    .chapter-header-row, .spread-header-row, #tocSidebar,
+    .summary-card-box, .quiz-filters, .quiz-stats, .quiz-card-item,
+    .quiz-header-titles, .fc-modal, .yt-card, .yt-library-tools,
+    figcaption, .gallery-cap-text, .gallery-fig-tag,
+    .lightbox-caption, #moduleFooterText, .toast-item,
+    .blk-callout-title, td, th,
+    .mm-board, .mm-header, .art-hero, .art-topbar, .art-tab,
+    .art-meta, .credits)
+  :is(.ltr-paren, .fa-paren, .paren-lock, .fig-ref, .ltr-inline, .num-fa) {
+  display: inline-block;
+  max-width: 100%;
+  vertical-align: baseline;
+  white-space: normal;
+  overflow-wrap: break-word;
+  word-break: normal;
+}
+/* Inner term of a parenthetical: plain inline so the unit can wrap
+   inside at spaces when (and only when) it exceeds the container;
+   "(" stays glued to the first word and ")" to the last. */
+:is(h1, h2, h3, h4, h5, h6,
+    .portal-mod-card, .portal-pdf-bar, .portal-articles-bar,
+    .portal-chapter-pdfs, .portal-credits-bar, .cat-pill,
+    .action-pill-btn, #atlasHero, .quick-nav-card,
+    .chapter-header-row, .spread-header-row, #tocSidebar,
+    .summary-card-box, .quiz-filters, .quiz-stats, .quiz-card-item,
+    .quiz-header-titles, .fc-modal, .yt-card, .yt-library-tools,
+    figcaption, .gallery-cap-text, .gallery-fig-tag,
+    .lightbox-caption, #moduleFooterText, .toast-item,
+    .blk-callout-title, td, th,
+    .mm-board, .mm-header, .art-hero, .art-topbar, .art-tab,
+    .art-meta, .credits)
+  :is(.ltr-paren, .fa-paren, .paren-lock) .ltr-inline {
+  display: inline;
+  white-space: normal;
+  overflow-wrap: break-word;
+  word-break: normal;
+}
+
+/* V12 بیشتر بدانید enrichment boxes */
+.callout.more-box{border-inline-start:4px solid #0d9488;background:rgba(13,148,136,.07)}
+.callout.more-box .more-src{display:block;margin-top:.35em;font-size:.82em;opacity:.75}

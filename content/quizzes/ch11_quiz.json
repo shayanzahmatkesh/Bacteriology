@@ -447,16 +447,16 @@
     "fa": "کسب ژن مقاومت vanA"
    },
    {
-    "en": "Acquisition of mecA*",
-    "fa": "کسب ژن مقاومت mecA*"
+    "en": "Acquisition of mecA",
+    "fa": "کسب ژن مقاومت mecA"
    },
    {
     "en": "Increased cell wall thickness",
     "fa": "افزایش ضخامت دیواره باکتری"
    }
   ],
-  "rationaleEn": "mecA on SCCmec encodes PBP2a, a transpeptidase with low affinity for beta-lactams, conferring resistance to all beta-lactams except ceftaroline. vanA underlies VRSA and wall thickening underlies VISA, not methicillin resistance.",
-  "rationaleFa": "گزینه صحیح: ج — «کسب ژن مقاومت mecA*»\nتحلیل علمی: ژن کروموزومی mecA روی کاست متحرک SCCmec قرار دارد و ترانس‌پپتیداز جایگزین PBP2a (PBP2′) را می‌سازد که میل ترکیبی بسیار پایینی به بتالاکتام‌ها دارد؛ بنابراین در حضور دارو سنتز پپتیدوگلیکان ادامه می‌یابد. نتیجه آن MRSA مقاوم به تمام بتالاکتام‌ها و کارباپنم‌ها به استثنای سفتارولین است و غربالگری با دیسک سفوکسیتین ۳۰ میکروگرم انجام می‌شود.\nرد سایر گزینه‌ها:\nالف) «تغییر در نفوذپذیری غشای سلولی» — مکانیسمی ثانویه در برخی باکتری‌هاست، نه سازوکار اصلی مقاومت به متی‌سیلین.\nب) «کسب ژن مقاومت vanA» — مقاومت به ونکومایسین (VRSA) را می‌سازد، نه مقاومت به متی‌سیلین.\nد) «افزایش ضخامت دیواره باکتری» — سازوکار VISA (به دام افتادن ونکومایسین) است.",
+  "rationaleEn": "mecA on SCCmec encodes PBP2a, a transpeptidase with low affinity for beta-lactams, conferring resistance to all conventional beta-lactams except the anti-MRSA cephalosporins ceftaroline (and ceftobiprole where approved). vanA underlies VRSA and wall thickening underlies VISA, not methicillin resistance.",
+  "rationaleFa": "گزینه صحیح: ج — «کسب ژن مقاومت mecA»\nتحلیل علمی: ژن کروموزومی mecA روی کاست متحرک SCCmec قرار دارد و ترانس‌پپتیداز جایگزین PBP2a (PBP2′) را می‌سازد که میل ترکیبی بسیار پایینی به بتالاکتام‌ها دارد؛ بنابراین در حضور دارو سنتز پپتیدوگلیکان ادامه می‌یابد. نتیجه آن MRSA مقاوم به تمام بتالاکتام‌ها و کارباپنم‌ها به استثنای سفتارولین است و غربالگری با دیسک سفوکسیتین ۳۰ میکروگرم انجام می‌شود.\nرد سایر گزینه‌ها:\nالف) «تغییر در نفوذپذیری غشای سلولی» — مکانیسمی ثانویه در برخی باکتری‌هاست، نه سازوکار اصلی مقاومت به متی‌سیلین.\nب) «کسب ژن مقاومت vanA» — مقاومت به ونکومایسین (VRSA) را می‌سازد، نه مقاومت به متی‌سیلین.\nد) «افزایش ضخامت دیواره باکتری» — سازوکار VISA (به دام افتادن ونکومایسین) است.",
   "sectionId": "ch11-s6",
   "source": "basic-science",
   "stemEn": "Which mechanism explains methicillin resistance in S. aureus (MRSA)?",
@@ -485,7 +485,7 @@
    }
   ],
   "rationaleEn": "MRSA bacteremia is treated with vancomycin or daptomycin, with teicoplanin as a glycopeptide alternative, and the vancomycin MIC must be determined. Clarithromycin, cefotaxime and gentamicin monotherapy are inadequate against MRSA.",
-  "rationaleFa": "گزینه صحیح: ب — «تیکوپلانین / ونکومایسین (گلیکوپپتیدها)»\nتحلیل علمی: در باکتریمی و اندوکاردیت MRSA، ونکومایسین یا داپتومایسین خط اول کلاسیک‌اند و تیکوپلانین جایگزین گلیکوپپتیدی است؛ تعیین MIC ونکومایسین (میکرودایلوشن یا E-test) الزامی است چون دیسک‌دیفیوژن برای آن اعتبار ندارد. فلوئوروکینولون‌ها نباید در MRSA استفاده شوند و داپتومایسین در پنومونی ممنوع است.\nرد سایر گزینه‌ها:\nالف) «کلاریترومایسین» — ماکرولید است و سویه‌های MRSA اغلب به آن مقاوم‌اند؛ برای عفونت سیستمیک MRSA مناسب نیست.\nج) «سفوتاکسیم» — سفالوسپورین نسل سه است و PBP2a را مهار نمی‌کند، بنابراین بر MRSA بی‌اثر است.\nد) «جنتامایسین» — آمینوگلیکوزید فقط برای هم‌افزایی در اندوکاردیت به کار می‌رود و مونوتراپی آن جایگاه ندارد.",
+  "rationaleFa": "گزینه صحیح: ب — «تیکوپلانین / ونکومایسین (گلیکوپپتیدها)»\nتحلیل علمی: در باکتریمی و اندوکاردیت MRSA، ونکومایسین یا داپتومایسین خط اول کلاسیک‌اند و تیکوپلانین جایگزین گلیکوپپتیدی است؛ تعیین MIC ونکومایسین (میکرودایلوشن یا E-test) الزامی است چون دیسک‌دیفیوژن برای آن اعتبار ندارد. فلوئوروکینولون‌ها نباید در MRSA استفاده شوند و داپتومایسین در پنومونی ممنوع است.\nرد سایر گزینه‌ها:\nالف) «کلاریترومایسین» — ماکرولید است و سویه‌های MRSA اغلب به آن مقاوم‌اند؛ برای عفونت سیستمیک MRSA مناسب نیست.\nج) «سفوتاکسیم» — سفالوسپورین نسل سه است و PBP2a را مهار نمی‌کند، بنابراین بر MRSA بی‌اثر است.\nد) «جنتامایسین» — آمینوگلیکوزید مونوتراپی جایگاه ندارد و در اندوکاردیت استافیلوکوکی دریچهٔ طبیعی نیز توصیه نمی‌شود.",
   "sectionId": "ch11-s6",
   "source": "basic-science",
   "stemEn": "Which antibiotic class/agent is appropriate for treating MRSA bloodstream infection?",
@@ -542,8 +542,8 @@
     "fa": "واژن — استافیلواکیناز"
    }
   ],
-  "rationaleEn": "The anterior nares are the main S. aureus carriage site (20–30% persistent carriers), and phage-encoded PVL is characteristic of CA-MRSA with SCCmec IV–V. Alpha-toxin is chromosomal, ETB is plasmid-encoded, and staphylokinase is not the CA-MRSA marker.",
-  "rationaleFa": "گزینه صحیح: ب — «بینی (سوراخ‌های قدامی بینی) — لوکوسیدین پانتون–ولنتاین (PVL)»\nتحلیل علمی: مهم‌ترین مخزن کلونیزاسیون S. aureus در ناقلین سالم، سوراخ‌های قدامی بینی است (۲۰ تا ۳۰ درصد ناقل دائمی و حدود ۶۰ درصد ناقل متناوب) و پرینه و چین‌های پوستی جایگاه‌های بعدی‌اند. سویه‌های CA-MRSA با کاست SCCmec تیپ IV و V و غالباً ژن PVL مشخص می‌شوند که از طریق باکتریوفاژ وارد ژنوم می‌شود و با لیز نوتروفیل به نکروز بافتی و عفونت‌های پوستی شدید کمک می‌کند.\nرد سایر گزینه‌ها:\nالف) «حلق — توکسین آلفا» — حلق جایگاه اصلی ناقلین نیست و آلفا-توکسین ژن کروموزومی دارد، نه فاژی.\nج) «روده بزرگ — اگزوفولیاتیو توکسین B» — روده محل استقرار شاخص ناقلین بینی نیست و ETB پلاسمیدی است، نه فاژی.\nد) «واژن — استافیلواکیناز» — واژن در TSS تامپونی مطرح است و استافیلواکیناز آنزیم حل‌کننده لخته است و شاخص فاژی CA-MRSA نیست.",
+  "rationaleEn": "The anterior nares are the main S. aureus carriage site (about 20% persistent, 30% intermittent carriers), and phage-encoded PVL is characteristic of CA-MRSA with SCCmec IV–V. Alpha-toxin is chromosomal, ETB is plasmid-encoded, and staphylokinase is not the CA-MRSA marker.",
+  "rationaleFa": "گزینه صحیح: ب — «بینی (سوراخ‌های قدامی بینی) — لوکوسیدین پانتون–ولنتاین (PVL)»\nتحلیل علمی: مهم‌ترین مخزن کلونیزاسیون S. aureus در ناقلین سالم، سوراخ‌های قدامی بینی است (حدود ۲۰ درصد ناقل دائمی، ۳۰ درصد ناقل متناوب و ۵۰ درصد غیرناقل) و پرینه و چین‌های پوستی جایگاه‌های بعدی‌اند. سویه‌های CA-MRSA با کاست SCCmec تیپ IV و V و غالباً ژن PVL مشخص می‌شوند که از طریق باکتریوفاژ وارد ژنوم می‌شود و با لیز نوتروفیل به نکروز بافتی و عفونت‌های پوستی شدید کمک می‌کند.\nرد سایر گزینه‌ها:\nالف) «حلق — توکسین آلفا» — حلق جایگاه اصلی ناقلین نیست و آلفا-توکسین ژن کروموزومی دارد، نه فاژی.\nج) «روده بزرگ — اگزوفولیاتیو توکسین B» — روده محل استقرار شاخص ناقلین بینی نیست و ETB پلاسمیدی است، نه فاژی.\nد) «واژن — استافیلواکیناز» — واژن در TSS تامپونی مطرح است و استافیلواکیناز آنزیم حل‌کننده لخته است و شاخص فاژی CA-MRSA نیست.",
   "sectionId": "ch11-s3",
   "source": "basic-science",
   "stemEn": "What is the primary carriage site of S. aureus in healthcare workers, and which phage-encoded toxin is characteristic of CA-MRSA?",
@@ -630,7 +630,7 @@
    }
   ],
   "rationaleEn": "TSST-1 is the staphylococcal superantigen causing toxic shock syndrome with fever, erythroderma, hypotension, multi-organ failure and later palm/plantar desquamation; blood cultures are typically negative. SSSS is due to exfoliative toxin, scarlet fever to streptococcal erythrogenic toxin, and erysipelas is a pyogenic streptococcal infection.",
-  "rationaleFa": "گزینه صحیح: ج — «شوک سمی / سپتیک (Toxic Shock Syndrome)»\nتحلیل علمی: TSST-1 سوپرآنتی‌ژن استافیلوکوکی با پیوند خارج شیار MHC-II و Vβ از TCR، ۲ تا ۳۰ درصد لنفوسیت‌های T را فعال کرده و با آزادسازی TNF-α موجب تب بالا، اریترودرما، افت فشار خون، درگیری چندارگانی و در نهایت پوسته‌ریزی کف دست و پا می‌شود. در TSS کلاسیک باکتری موضعی می‌ماند و کشت خون منفی است، و در صورت عدم درمان احتمال عود تا ۶۵ درصد گزارش شده است.\nرد سایر گزینه‌ها:\nالف) «پوسته پوسته شدن پوست (SSSS)» — با اگزوفولیاتیو توکسین (ETA/ETB) ایجاد می‌شود.\nب) «مخملک» — به واسطه توکسین اریتروژنیک استرپتوکوک‌ها (مانند SpeA) و پادتن استرپتوکوکی است، نه TSST-1.\nد) «بادسرخ» — عفونت چرکی درم ناشی از S. pyogenes است و توکسین آن مطرح نیست.",
+  "rationaleFa": "گزینه صحیح: ج — «شوک سمی / سپتیک (Toxic Shock Syndrome)»\nتحلیل علمی: TSST-1 سوپرآنتی‌ژن استافیلوکوکی با پیوند خارج شیار MHC-II و Vβ از TCR، ۲ تا ۳۰ درصد لنفوسیت‌های T را فعال کرده و با آزادسازی TNF-α موجب تب بالا، اریترودرما، افت فشار خون، درگیری چندارگانی و در نهایت پوسته‌ریزی کف دست و پا می‌شود. در TSS کلاسیک باکتری موضعی می‌ماند و کشت خون منفی است، و در صورت عدم درمان احتمال عود TSS قاعدگی تا حدود ۳۰ تا ۴۰ درصد گزارش شده است.\nرد سایر گزینه‌ها:\nالف) «پوسته پوسته شدن پوست (SSSS)» — با اگزوفولیاتیو توکسین (ETA/ETB) ایجاد می‌شود.\nب) «مخملک» — به واسطه توکسین اریتروژنیک استرپتوکوک‌ها (مانند SpeA) و پادتن استرپتوکوکی است، نه TSST-1.\nد) «بادسرخ» — عفونت چرکی درم ناشی از S. pyogenes است و توکسین آن مطرح نیست.",
   "sectionId": "ch11-s3",
   "source": "basic-science",
   "stemEn": "TSST-1 is involved in which syndrome?",
@@ -717,7 +717,7 @@
    }
   ],
   "rationaleEn": "S. aureus carriers harbor the organism mainly in the anterior nares, perineum and skin folds, and umbilicus; the urethra is not a recognized carriage site. The nares are the primary reservoir, with groin and umbilicus as secondary sites.",
-  "rationaleFa": "گزینه صحیح: د — «مجرای پیشابراه»\nتحلیل علمی: S. aureus در ناقلین سالم عمدتاً در سوراخ‌های قدامی بینی (محل اصلی با ۲۰ تا ۳۰ درصد ناقل دائمی)، پرینه و چین‌های پوستی، نواحی دور ناف و تا حدودی حلق استقرار می‌یابد. مجرای پیشابراه با فلور مختلط خود جایگاه شناخته‌شده ناقلی استافیلوکوک نیست و یافتن S. aureus در آن به‌عنوان عفونت یا آلودگی ارزیابی می‌شود.\nرد سایر گزینه‌ها:\nالف) «سوراخ‌های قدامی بینی» — مخزن اصلی و شناخته‌شده ناقلین است.\nب) «کشاله ران» — پرینه و چین‌های پوستی از جایگاه‌های شایع کلونیزاسیون‌اند.\nج) «سوراخ ناف» — ناف به‌ویژه در نوزادان از محل‌های شناخته‌شده کلونیزاسیون پوستی است.",
+  "rationaleFa": "گزینه صحیح: د — «مجرای پیشابراه»\nتحلیل علمی: S. aureus در ناقلین سالم عمدتاً در سوراخ‌های قدامی بینی (محل اصلی؛ حدود ۲۰ درصد ناقل دائمی)، پرینه و چین‌های پوستی، نواحی دور ناف و تا حدودی حلق استقرار می‌یابد. مجرای پیشابراه با فلور مختلط خود جایگاه شناخته‌شده ناقلی استافیلوکوک نیست و یافتن S. aureus در آن به‌عنوان عفونت یا آلودگی ارزیابی می‌شود.\nرد سایر گزینه‌ها:\nالف) «سوراخ‌های قدامی بینی» — مخزن اصلی و شناخته‌شده ناقلین است.\nب) «کشاله ران» — پرینه و چین‌های پوستی از جایگاه‌های شایع کلونیزاسیون‌اند.\nج) «سوراخ ناف» — ناف به‌ویژه در نوزادان از محل‌های شناخته‌شده کلونیزاسیون پوستی است.",
   "sectionId": "ch11-s1",
   "source": "basic-science",
   "stemEn": "Carriers of Staphylococcus aureus may harbor the bacterium at any of the following body sites EXCEPT: (Dentistry, Shahrivar 97 - Azad region)",
@@ -759,7 +759,7 @@
   "options": [
    {
     "en": "Exfoliative toxins",
-    "fa": "اگزفولیاتیوتوکسین‌ها"
+    "fa": "اگزوفولیاتیو توکسین‌ها"
    },
    {
     "en": "Enterotoxin A",
@@ -779,7 +779,7 @@
   "sectionId": "ch11-s3",
   "source": "basic-science",
   "stemEn": "Ritter disease is caused by which virulence factor of Staphylococcus aureus? (Medicine refresher, Shahrivar 98 - Ahvaz region)",
-  "stemFa": "Ritter disease (بیماری رایتر) توسط کدام‌یک از فاکتورهای بیماری‌زایی استافیلوکوکوس اروئوس ایجاد می‌شود؟ (پزشکی ریفرم شهریور۹۸ – قطب اهواز)",
+  "stemFa": "Ritter disease (بیماری رایتر) توسط کدام‌یک از فاکتورهای بیماری‌زایی استافیلوکوکوس اورئوس ایجاد می‌شود؟ (پزشکی ریفرم شهریور۹۸ – قطب اهواز)",
   "type": "basic-science"
  },
  {
@@ -861,8 +861,8 @@
     "fa": "لوکوسیدین"
    }
   ],
-  "rationaleEn": "Staphylococcal food poisoning is an intoxication from preformed, heat-stable enterotoxin, with a 1–6 h incubation, predominant vomiting, no fever and a self-limited course without antibiotics. Endotoxin is a gram-negative LPS, and hemolysins and leukocidins are cytotoxins.",
-  "rationaleFa": "گزینه صحیح: ب — «انتروتوکسین»\nتحلیل علمی: مسمومیت غذایی استافیلوکوکی یک مسمومیت خالص است که از بلع انتروتوکسین از پیش ساخته‌شده و مقاوم به حرارت ناشی می‌شود، نه از عفونت فعال روده‌ای. کمون آن ۱ تا ۶ ساعت است و با تهوع، استفراغ غالب، کرامپ شکمی و گاه اسهال بدون تب تظاهر می‌کند؛ بیماری خودمحدود است و آنتی‌بیوتیک جایگاهی ندارد.\nرد سایر گزینه‌ها:\nالف) «اندوتوکسین» — LPS دیواره گرم‌منفی است؛ S. aureus گرم‌مثبت است و اندوتوکسین ندارد.\nج) «همولیزین» — گلبول قرمز را لیز می‌کند و عامل مسمومیت غذایی نیست.\nد) «لوکوسیدین» — گلبول سفید را لیز می‌کند و در عفونت‌های نکروزان نقش دارد، نه مسمومیت غذایی.",
+  "rationaleEn": "Staphylococcal food poisoning is an intoxication from preformed, heat-stable enterotoxin, with a 0.5–8 h incubation (typically 1–6 h), predominant vomiting, no fever and a self-limited course without antibiotics. Endotoxin is a gram-negative LPS, and hemolysins and leukocidins are cytotoxins.",
+  "rationaleFa": "گزینه صحیح: ب — «انتروتوکسین»\nتحلیل علمی: مسمومیت غذایی استافیلوکوکی یک مسمومیت خالص است که از بلع انتروتوکسین از پیش ساخته‌شده و مقاوم به حرارت ناشی می‌شود، نه از عفونت فعال روده‌ای. کمون آن نیم تا ۸ ساعت (معمولاً ۱ تا ۶ ساعت) است و با تهوع، استفراغ غالب، کرامپ شکمی و گاه اسهال بدون تب تظاهر می‌کند؛ بیماری خودمحدود است و آنتی‌بیوتیک جایگاهی ندارد.\nرد سایر گزینه‌ها:\nالف) «اندوتوکسین» — LPS دیواره گرم‌منفی است؛ S. aureus گرم‌مثبت است و اندوتوکسین ندارد.\nج) «همولیزین» — گلبول قرمز را لیز می‌کند و عامل مسمومیت غذایی نیست.\nد) «لوکوسیدین» — گلبول سفید را لیز می‌کند و در عفونت‌های نکروزان نقش دارد، نه مسمومیت غذایی.",
   "sectionId": "ch11-s4",
   "source": "basic-science",
   "stemEn": "Food poisoning caused by S. aureus is due to the production of which substance? (Medicine exam, Esfand 99 - National)",
@@ -919,41 +919,12 @@
     "fa": "سفیکسیم"
    }
   ],
-  "rationaleEn": "Ceftaroline, a fifth-generation cephalosporin, is the only beta-lactam active against MRSA because it binds PBP2a; it is used in hospital-acquired pneumonia and skin infections. Cefazolin, ceftriaxone and cefixime do not cover MRSA.",
-  "rationaleFa": "گزینه صحیح: ب — «سفتارولین»\nتحلیل علمی: سفتارولین یک سفالوسپورین نسل پنجم با اثر باکتریوسیدال علیه MRSA است، زیرا می‌تواند به PBP2a نیز متصل شود؛ از آن در پنومونی بیمارستانی و عفونت‌های پوست و بافت نرم استفاده می‌شود و تنها بتالاکتام مؤثر بر MRSA است.\nرد سایر گزینه‌ها:\nالف) «سفازولین» — سفالوسپورین نسل اول است و برای MSSA به کار می‌رود، نه MRSA.\nج) «سفتریاکسون» — نسل سه و مؤثر بر گرم‌منفی‌ها و پنوموکوک است و PBP2a را مهار نمی‌کند.\nد) «سفیکسیم» — نسل سه خوراکی برای عفونت‌های گرم‌منفی است و علیه MRSA اثری ندارد.",
+  "rationaleEn": "Ceftaroline, a fifth-generation cephalosporin, is an anti-MRSA beta-lactam (with ceftobiprole where approved) because it binds PBP2a; it is used in hospital-acquired pneumonia and skin infections. Cefazolin, ceftriaxone and cefixime do not cover MRSA.",
+  "rationaleFa": "گزینه صحیح: ب — «سفتارولین»\nتحلیل علمی: سفتارولین یک سفالوسپورین نسل پنجم با اثر باکتریوسیدال علیه MRSA است، زیرا می‌تواند به PBP2a نیز متصل شود؛ از آن در پنومونی بیمارستانی و عفونت‌های پوست و بافت نرم استفاده می‌شود و از بتالاکتام‌های ضد MRSA است (همراه سفتوبیپرول در کشورهایی که تأیید شده است).\nرد سایر گزینه‌ها:\nالف) «سفازولین» — سفالوسپورین نسل اول است و برای MSSA به کار می‌رود، نه MRSA.\nج) «سفتریاکسون» — نسل سه و مؤثر بر گرم‌منفی‌ها و پنوموکوک است و PBP2a را مهار نمی‌کند.\nد) «سفیکسیم» — نسل سه خوراکی برای عفونت‌های گرم‌منفی است و علیه MRSA اثری ندارد.",
   "sectionId": "ch11-s6",
   "source": "basic-science",
   "stemEn": "Which of the following cephalosporins is effective in treating methicillin-resistant S. aureus (MRSA)? (Medicine, Shahrivar 95 - Mashhad region)",
   "stemFa": "کدام‌یک از سفالوسپورین‌های زیر در درمان سویه‌های مقاوم به متی سیلین استافیلوکوک اورئوس (MRSA) مؤثر است؟ (پزشکی شهریور۹۵ – قطب مشهد)",
-  "type": "basic-science"
- },
- {
-  "correctIndex": 0,
-  "id": "m11-moved-m17-mb-10",
-  "options": [
-   {
-    "en": "IgA protease",
-    "fa": "پروتئاز IgA"
-   },
-   {
-    "en": "Coagulase",
-    "fa": "کواگولاز"
-   },
-   {
-    "en": "Exfoliative toxin",
-    "fa": "توکسین اکسفولیاتین"
-   },
-   {
-    "en": "Toxic shock syndrome toxin",
-    "fa": "توکسین سندرم شوک سمی"
-   }
-  ],
-  "rationaleEn": "Correct: A. The question asks which is not a S. aureus virulence factor. Coagulase, exfoliatin and toxic-shock syndrome toxin are classic staphylococcal virulence determinants. IgA protease is a mucosal virulence factor of Haemophilus, Neisseria and pneumococci, not a hallmark of S. aureus.",
-  "rationaleFa": "گزینه صحیح: الف — «پروتئاز IgA»\nتحلیل علمی: سؤال منفی است و سه گزینهٔ دیگر از فاکتورهای کلاسیک ویرولانس استافیلوکوکوس اورئوس‌اند: کواگولاز، توکسین اکسفولیاتیو و توکسین سندرم شوک سمی. پروتئاز IgA به‌طور مشخص فاکتور ویرولانس مخاطی هموفیلوس، نایسریا و پنوموکوک است و در این فصل هم به‌عنوان مکانیسم هموفیلوس معرفی شده است، نه شاخص بیماری‌زایی استافیلوکوک. کواگولاز با تبدیل فیبرینوژن به فیبرین و تشکیل لخته، باکتری را از فاگوسیتوز می‌پوشاند.\nرد سایر گزینه‌ها:\nب) «کواگولاز» — کواگولاز از فاکتورهای اصلی S. aureus است و لختهٔ فیبرینی حفاظتی ایجاد می‌کند؛ پس استثنا نیست.\nج) «توکسین اکسفولیاتین» — توکسین اپیدرمولیتیک در سندرم پوست سوختهٔ استافیلوکوکی (SSSS) نقش دارد؛ پس استثنا نیست.\nد) «توکسین سندرم شوک سمی» — TSST-1 سوپرآنتی‌ژن است و سندرم شوک سمی ایجاد می‌کند؛ پس استثنا نیست.",
-  "sectionId": "ch11-s2",
-  "source": "basic-science",
-  "stemEn": "Each of the following is a virulence factor of Staphylococcus aureus except: (Dentistry, Shahrivar 98 - Azad region)",
-  "stemFa": "هر یک از موارد زیر از عوامل مؤثر در بیماری‌زایی استافیلوکوک اورئوس است، به غیر از: (دندانپزشکی شهریور۹۸ - قطب آزاد)",
   "type": "basic-science"
  }
 ]

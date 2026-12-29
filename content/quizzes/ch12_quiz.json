@@ -21,7 +21,7 @@
    }
   ],
   "rationaleEn": "Lancefield grouping is based on the cell-wall C-carbohydrate (S. pyogenes group A, S. agalactiae group B, enterococci and S. gallolyticus group D). Capsular antigens, M protein and flagellar antigens are not used; streptococci are non-motile, and pneumococci and viridans streptococci lack Lancefield antigens.",
-  "rationaleFa": "گزینه صحیح: د — «کربوهیدرات دیواره سلولی (C-carbohydrate)»\nتحلیل علمی: گروه‌بندی سرولوژیک لانسفیلد بر پایهٔ تفاوت‌های آنتی‌ژنی کربوهیدرات C دیوارهٔ سلولی استرپتوکوک‌ها انجام می‌شود که روی لایهٔ پپتیدوگلیکان قرار دارد. بر این اساس استرپتوکوک‌ها به سروگروه‌های A تا H و K تا W تقسیم می‌شوند و در آزمایشگاه با آگلوتیناسیون لاتکس علیه آنتی‌سرم اختصاصی هر گروه شناسایی می‌گردند. S. pyogenes در گروه A، S. agalactiae در گروه B و انتروکوک‌ها و S. gallolyticus (S. bovis) در گروه D قرار می‌گیرند. پنوموکوک و استرپتوکوک‌های گروه ویریدانس فاقد آنتی‌ژن لانسفیلد هستند و شناسایی آن‌ها بر پایهٔ آزمون‌های بیوشیمیایی انجام می‌شود.\nرد سایر گزینه‌ها:\nالف) «آنتی‌ژن‌های کپسولی» — کپسول مبنای سروتایپینگ و طراحی واکسن است، مانند بیش از ۹۰ سروتیپ پنوموکوک یا کپسول اسید هیالورونیک S. pyogenes، و در گروه‌بندی لانسفیلد به کار نمی‌رود.\nب) «پروتئین M» — پروتئین M مهم‌ترین فاکتور ویرولانس S. pyogenes و مبنای تایپینگ M با بیش از ۱۵۰ سروتیپ است، اما در طبقه‌بندی لانسفیلد نقشی ندارد.\nج) «آنتی‌ژن‌های فلاژلی» — استرپتوکوک‌ها کوکسی‌های غیرمتحرک و فاقد فلاژل هستند، بنابراین آنتی‌ژن فلاژلی در آن‌ها مطرح نیست.",
+  "rationaleFa": "گزینه صحیح: د — «کربوهیدرات دیواره سلولی (C-carbohydrate)»\nتحلیل علمی: گروه‌بندی سرولوژیک لانسفیلد بر پایهٔ تفاوت‌های آنتی‌ژنی کربوهیدرات C دیوارهٔ سلولی استرپتوکوک‌ها انجام می‌شود که روی لایهٔ پپتیدوگلیکان قرار دارد. بر این اساس استرپتوکوک‌ها به ۲۰ سروگروه توصیف‌شده با حروف A تا V به‌جز E و I و J تقسیم می‌شوند و در آزمایشگاه با آگلوتیناسیون لاتکس علیه آنتی‌سرم اختصاصی هر گروه شناسایی می‌گردند. S. pyogenes در گروه A، S. agalactiae در گروه B و انتروکوک‌ها و S. gallolyticus (S. bovis) در گروه D قرار می‌گیرند. پنوموکوک و استرپتوکوک‌های گروه ویریدانس فاقد آنتی‌ژن لانسفیلد هستند و شناسایی آن‌ها بر پایهٔ آزمون‌های بیوشیمیایی انجام می‌شود.\nرد سایر گزینه‌ها:\nالف) «آنتی‌ژن‌های کپسولی» — کپسول مبنای سروتایپینگ و طراحی واکسن است، مانند بیش از ۱۰۰ سروتیپ پنوموکوک یا کپسول اسید هیالورونیک S. pyogenes، و در گروه‌بندی لانسفیلد به کار نمی‌رود.\nب) «پروتئین M» — پروتئین M مهم‌ترین فاکتور ویرولانس S. pyogenes و مبنای تایپینگ M با بیش از ۱۵۰ سروتیپ است، اما در طبقه‌بندی لانسفیلد نقشی ندارد.\nج) «آنتی‌ژن‌های فلاژلی» — استرپتوکوک‌ها کوکسی‌های غیرمتحرک و فاقد فلاژل هستند، بنابراین آنتی‌ژن فلاژلی در آن‌ها مطرح نیست.",
   "sectionId": "ch12-s1",
   "source": "basic-science",
   "stemEn": "Which component is used in the Lancefield classification of streptococci?",
@@ -224,7 +224,7 @@
    }
   ],
   "rationaleEn": "PSGN is a type III immune-complex disease caused by nephritogenic group A streptococci (throat- and skin-associated M types) with complement consumption (low C3). It presents with edema, hematuria, proteinuria and hypertension; it can follow pharyngitis or pyoderma, and prognosis is good in children but worse in adults.",
-  "rationaleFa": "گزینه صحیح: د — «توسط سویه‌های نفریتوژنیک استرپتوکوک گروه A (S. pyogenes) ایجاد می‌گردد»\nتحلیل علمی: PSGN یک بیماری با واسطهٔ ایمنی از نوع ازدیاد حساسیت تیپ III است که با رسوب کمپلکس‌های ایمنی در گلومرول کلیه، مصرف کمپلمان و کاهش C3 سرم همراه می‌شود. سویه‌های نفریتوژنیک استرپتوکوک گروه A با تیپ‌های M خاص مرتبط‌اند: M1، M4، M12 و M25 با منشأ حلق و M2، M42، M49، M56، M57 و M60 با منشأ پوست. برخلاف تب روماتیسمی، این عارضه هم پس از فارنژیت (حدود ۱۰ روز بعد) و هم پس از عفونت پوستی (۳ تا ۶ هفته بعد) بروز می‌کند.\nرد سایر گزینه‌ها:\nالف) «فاقد ادم و افزایش فشار خون است» — نادرست است؛ سندرم نفریتیک با ادم (به‌ویژه دور چشم)، هماچوری کولایی، پروتئینوری و پرفشاری خون تظاهر می‌کند.\nب) «فقط از فارنژیت استرپتوکوکی حاصل می‌شود» — نادرست است؛ PSGN هم پس از فارنژیت و هم پس از عفونت پوستی ایجاد می‌شود، برخلاف تب روماتیسمی که فقط پس از فارنژیت است.\nج) «پیش‌آگهی بیماری در افراد جوان و سالمندان یکسان است» — نادرست است؛ پیش‌آگهی در کودکان و جوانان عالی است، اما در بزرگسالان و سالمندان بدتر بوده و خطر آسیب دائمی کلیه وجود دارد.",
+  "rationaleFa": "گزینه صحیح: د — «توسط سویه‌های نفریتوژنیک استرپتوکوک گروه A (S. pyogenes) ایجاد می‌گردد»\nتحلیل علمی: PSGN یک بیماری با واسطهٔ ایمنی از نوع ازدیاد حساسیت تیپ III است که با رسوب کمپلکس‌های ایمنی در گلومرول کلیه، مصرف کمپلمان و کاهش C3 سرم همراه می‌شود. سویه‌های نفریتوژنیک استرپتوکوک گروه A با تیپ‌های M خاص مرتبط‌اند: M1، M4، M12 و M25 با منشأ حلق و M2، M42، M49، M56، M57 و M60 با منشأ پوست. برخلاف تب روماتیسمی، این عارضه هم پس از فارنژیت (معمولاً ۱ تا ۳ هفته بعد) و هم پس از عفونت پوستی (۳ تا ۶ هفته بعد) بروز می‌کند.\nرد سایر گزینه‌ها:\nالف) «فاقد ادم و افزایش فشار خون است» — نادرست است؛ سندرم نفریتیک با ادم (به‌ویژه دور چشم)، هماچوری کولایی، پروتئینوری و پرفشاری خون تظاهر می‌کند.\nب) «فقط از فارنژیت استرپتوکوکی حاصل می‌شود» — نادرست است؛ PSGN هم پس از فارنژیت و هم پس از عفونت پوستی ایجاد می‌شود، برخلاف تب روماتیسمی که فقط پس از فارنژیت است.\nج) «پیش‌آگهی بیماری در افراد جوان و سالمندان یکسان است» — نادرست است؛ پیش‌آگهی در کودکان و جوانان عالی است، اما در بزرگسالان و سالمندان بدتر بوده و خطر آسیب دائمی کلیه وجود دارد.",
   "sectionId": "ch12-s2",
   "source": "basic-science",
   "stemEn": "Which is true regarding post-streptococcal glomerulonephritis (PSGN)?",
@@ -269,8 +269,8 @@
     "fa": "استرپتوکوکوس پنومونیه — هفته ۱۵–۱۷"
    },
    {
-    "en": "S. agalactiae (GBS); weeks 35–37",
-    "fa": "استرپتوکوکوس آگالاکتیه (S. agalactiae) — هفته ۳۵ تا ۳۷ بارداری"
+    "en": "S. agalactiae (GBS); weeks 36 0/7–37 6/7",
+    "fa": "استرپتوکوکوس آگالاکتیه (S. agalactiae) — هفته ۳۶ و ۰/۷ تا ۳۷ و ۶/۷ بارداری"
    },
    {
     "en": "S. pyogenes; weeks 25–27",
@@ -281,8 +281,8 @@
     "fa": "انتروکوکوس فکالیس — هفته ۳۰–۳۴"
    }
   ],
-  "rationaleEn": "GBS is the leading cause of neonatal sepsis and meningitis, and CDC recommends universal screening of pregnant women at 35-37 weeks (vagina and anorectum) with intrapartum penicillin G or ampicillin for colonized mothers. Pneumococcus, GAS and enterococcus have no such screening program.",
-  "rationaleFa": "گزینه صحیح: ب — «استرپتوکوکوس آگالاکتیه (S. agalactiae) — هفته ۳۵ تا ۳۷ بارداری»\nتحلیل علمی: استرپتوکوک گروه B در کنار E. coli K1 و لیستریا مونوسیتوژنز شایع‌ترین عامل سپسیس و مننژیت نوزادی در ماه اول زندگی است. CDC غربالگری همگانی همه زنان باردار را در هفته‌های ۳۵ تا ۳۷ با سواب واژن و آنورکتوم توصیه می‌کند و برای مادران کلونیزه یا پرخطر پنی‌سیلین G یا آمپی‌سیلین وریدی حین زایمان تجویز می‌شود. انتقال در زایمان از واژن مادر یا با آسپیراسیون ترشحات آلوده رخ می‌دهد و همین برنامهٔ پیشگیری مرگ‌ومیر نوزادی را کاهش می‌دهد.\nرد سایر گزینه‌ها:\nالف) «استرپتوکوکوس پنومونیه — هفته ۱۵–۱۷» — پنوموکوک عامل مهم مننژیت کودکان و بزرگسالان است، اما غربالگری بارداری برای آن انجام نمی‌شود.\nج) «استرپتوکوکوس پیوژنز — هفته ۲۵–۲۷» — S. pyogenes عامل عفونت‌های چرکی و تهاجمی است و شایع‌ترین عامل سپسیس نوزادی نیست؛ برنامهٔ غربالگری روتین ندارد.\nد) «انتروکوکوس فکالیس — هفته ۳۰–۳۴» — انتروکوک عمدتاً عامل عفونت بیمارستانی و ادراری است و در برنامهٔ غربالگری GBS نوزادی جای ندارد.",
+  "rationaleEn": "GBS is the leading cause of neonatal sepsis and meningitis, and current ACOG/CDC guidance recommends universal screening of pregnant women at 36 0/7–37 6/7 weeks (vagina and anorectum) with intrapartum penicillin G or ampicillin for colonized mothers. Pneumococcus, GAS and enterococcus have no such screening program.",
+  "rationaleFa": "گزینه صحیح: ب — «استرپتوکوکوس آگالاکتیه (S. agalactiae) — هفته ۳۶ و ۰/۷ تا ۳۷ و ۶/۷ بارداری»\nتحلیل علمی: استرپتوکوک گروه B در کنار E. coli K1 و لیستریا مونوسیتوژنز شایع‌ترین عامل سپسیس و مننژیت نوزادی در ماه اول زندگی است. راهنمای کنونی ACOG/CDC غربالگری همگانی همه زنان باردار را در هفته‌های ۳۶ و ۰/۷ تا ۳۷ و ۶/۷ با سواب واژن و آنورکتوم توصیه می‌کند و برای مادران کلونیزه یا پرخطر پنی‌سیلین G یا آمپی‌سیلین وریدی حین زایمان تجویز می‌شود. انتقال در زایمان از واژن مادر یا با آسپیراسیون ترشحات آلوده رخ می‌دهد و همین برنامهٔ پیشگیری مرگ‌ومیر نوزادی را کاهش می‌دهد.\nرد سایر گزینه‌ها:\nالف) «استرپتوکوکوس پنومونیه — هفته ۱۵–۱۷» — پنوموکوک عامل مهم مننژیت کودکان و بزرگسالان است، اما غربالگری بارداری برای آن انجام نمی‌شود.\nج) «استرپتوکوکوس پیوژنز — هفته ۲۵–۲۷» — S. pyogenes عامل عفونت‌های چرکی و تهاجمی است و شایع‌ترین عامل سپسیس نوزادی نیست؛ برنامهٔ غربالگری روتین ندارد.\nد) «انتروکوکوس فکالیس — هفته ۳۰–۳۴» — انتروکوک عمدتاً عامل عفونت بیمارستانی و ادراری است و در برنامهٔ غربالگری GBS نوزادی جای ندارد.",
   "sectionId": "ch12-s3",
   "source": "basic-science",
   "stemEn": "Which organism is the #1 cause of neonatal sepsis and meningitis, and when does the CDC recommend maternal screening?",
@@ -817,19 +817,19 @@
   "options": [
    {
     "en": "S. agalactiae",
-    "fa": "S-agatactiae"
+    "fa": "S. agalactiae"
    },
    {
     "en": "S- salivarius",
-    "fa": "S- salivarius"
+    "fa": "S. salivarius"
    },
    {
     "en": "S- mitis",
-    "fa": "S- mitis"
+    "fa": "S. mitis"
    },
    {
     "en": "S- mutans",
-    "fa": "S- mutans"
+    "fa": "S. mutans"
    }
   ],
   "rationaleEn": "S. agalactiae is a beta-hemolytic Lancefield group B streptococcus and not a viridans streptococcus. S. salivarius, S. mitis and S. mutans are all viridans group members.",
@@ -854,11 +854,11 @@
    },
    {
     "en": "Kingella species",
-    "fa": "کینگلا استرپتوکوکوس"
+    "fa": "کینگلا کینگه"
    },
    {
     "en": "Streptococcus mitis",
-    "fa": "کینگا میتیس"
+    "fa": "استرپتوکوکوس میتیس"
    }
   ],
   "rationaleEn": "Erysipelothrix rhusiopathiae is a zoonotic organism acquired by occupational contact with animals, meat or fish, causing erysipeloid; it does not colonize the human oropharynx. Eikenella, Kingella and S. mitis are normal oral flora.",
@@ -879,11 +879,11 @@
    },
    {
     "en": "Proteus mirabilis",
-    "fa": "پرونئوس میراسلیس"
+    "fa": "پروتئوس میرابیلیس"
    },
    {
     "en": "Bacteroides fragilis",
-    "fa": "باکترئیدس فرازیلیس"
+    "fa": "باکتروئیدس فراژیلیس"
    },
    {
     "en": "Staphylococcus saprophyticus",
@@ -895,7 +895,7 @@
   "sectionId": "ch12-s6",
   "source": "basic-science",
   "stemEn": "All of the following organisms are common causes of urinary tract infection EXCEPT: (Medicine refresher, Shahrivar 98 - Tabriz region)",
-  "stemFa": "تمامی ارگانیسم‌های زیر به‌عنوان عوامل شایع عفونت،های دستگاه ادراری هستند به‌جز: (پزشکی ریفرم شهریور۹۸ - قطب تبریز)",
+  "stemFa": "تمامی ارگانیسم‌های زیر به‌عنوان عوامل شایع عفونت‌های دستگاه ادراری هستند به‌جز: (پزشکی ریفرم شهریور۹۸ - قطب تبریز)",
   "type": "basic-science"
  }
 ]

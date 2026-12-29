@@ -25,7 +25,7 @@
   "sectionId": "ch15-s2",
   "source": "basic-science",
   "stemEn": "Which selective medium is used to isolate Vibrio cholerae from rice-water stool, and what is the colony color?",
-  "stemFa": "کدام محیط کشت اختصاصی برای جداسازی Vibrio cholerae از نمونه مدفوع اسهالی (با نمای آب برنجی / Rice-water stool*) به کار می‌رود و کلونی آن چه رنگی است؟ (پزشکی اسفند ۹۳، ۹۵، ۹۸؛ دندانپزشکی اسفند ۹۹ و شهریور ۹۸)",
+  "stemFa": "کدام محیط کشت اختصاصی برای جداسازی Vibrio cholerae از نمونه مدفوع اسهالی (با نمای آب برنجی / Rice-water stool) به کار می‌رود و کلونی آن چه رنگی است؟ (پزشکی اسفند ۹۳، ۹۵، ۹۸؛ دندانپزشکی اسفند ۹۹ و شهریور ۹۸)",
   "type": "basic-science"
  },
  {
@@ -78,8 +78,8 @@
     "fa": "کلبسیلا"
    }
   ],
-  "rationaleEn": "Vibrio LPS lacks KDO, a core sugar otherwise typical of Gram-negative LPS; Shigella, Salmonella and Klebsiella are Enterobacterales whose LPS contains KDO.",
-  "rationaleFa": "گزینه صحیح: الف — «ویبریو (Vibrio)»\nتحلیل علمی: کتودئوکسی‌اکتونوئیک اسید ($KDO$) قند هشت‌کربنه کلیدی هسته لیپوپلی‌ساکارید در اغلب باکتری‌های گرم‌منفی است و در اتصال LPS به غشای خارجی نقش دارد. در ویبریوها LPS فاقد $KDO$ است و این ویژگی ساختاری، همراه با اکسیداز مثبت و حساسیت به $O/129$، آن را از انتروباکتریاسه‌ها متمایز می‌کند. شیگلا، سالمونلا و کلبسیلا همگی از راسته Enterobacterales هستند و LPS آن‌ها هسته متعارف حاوی $KDO$ دارد. بنابراین تنها جنس ویبریو است که فقدان $KDO$ در آن مطرح می‌شود.\nرد سایر گزینه‌ها:\nب) «شیگلا» — شیگلا باسیل گرم‌منفی غیرمتحرک از انتروباکتریاسه است و هسته LPS آن حاوی $KDO$ است.\nج) «سالمونلا» — سالمونلا نیز انتروباکتریاسه و دارای LPS استاندارد با $KDO$ است.\nد) «کلبسیلا» — کلبسیلا با کپسول پلی‌ساکاریدی بزرگ شناخته می‌شود و LPS آن $KDO$ دارد.",
+  "rationaleEn": "Exam answer: Vibrio. Strictly, vibrio LPS contains a single phosphorylated Kdo residue (not the enteric Kdo2), which the routine KDO colour assay fails to detect — hence the classic “lacks KDO” formulation. Shigella, Salmonella and Klebsiella are Enterobacterales whose LPS contains conventional KDO.",
+  "rationaleFa": "گزینه صحیح: الف — «ویبریو (Vibrio)»\nتحلیل علمی: کتودئوکسی‌اکتونوئیک اسید ($KDO$) قند هشت‌کربنه کلیدی هسته لیپوپلی‌ساکارید در اغلب باکتری‌های گرم‌منفی است و در اتصال LPS به غشای خارجی نقش دارد. پاسخ امتحانی ویبریو است؛ دقیق‌تر اینکه LPS ویبریو یک باقیماندهٔ Kdo فسفریله دارد (نه Kdo2 روده‌ای) که آزمون رنگی معمول KDO آن را شناسایی نمی‌کند و از همین‌جا تعبیر کلاسیک «فاقد KDO» آمده است. این ویژگی، همراه با اکسیداز مثبت و حساسیت به $O/129$، آن را از انتروباکتریاسه‌ها متمایز می‌کند. شیگلا، سالمونلا و کلبسیلا همگی از راسته Enterobacterales هستند و LPS آن‌ها هسته متعارف حاوی $KDO$ دارد. بنابراین در چارچوب امتحانی تنها جنس ویبریو است که «فقدان KDO» در آن مطرح می‌شود.\nرد سایر گزینه‌ها:\nب) «شیگلا» — شیگلا باسیل گرم‌منفی غیرمتحرک از انتروباکتریاسه است و هسته LPS آن حاوی $KDO$ است.\nج) «سالمونلا» — سالمونلا نیز انتروباکتریاسه و دارای LPS استاندارد با $KDO$ است.\nد) «کلبسیلا» — کلبسیلا با کپسول پلی‌ساکاریدی بزرگ شناخته می‌شود و LPS آن $KDO$ دارد.",
   "sectionId": "ch15-s2",
   "source": "basic-science",
   "stemEn": "Absence of KDO (ketodeoxyoctanoic acid) in the outer membrane LPS is characteristic of which genus?",
@@ -95,8 +95,8 @@
     "fa": "تجویز آنتی‌بیوتیک — V. cholerae O1"
    },
    {
-    "en": "Fluid and electrolyte replacement; Vibrio vulnificus*",
-    "fa": "جبران آب و الکترولیت‌ها — Vibrio vulnificus*"
+    "en": "Fluid and electrolyte replacement; Vibrio vulnificus",
+    "fa": "جبران آب و الکترولیت‌ها — Vibrio vulnificus"
    },
    {
     "en": "Antitoxin; V. parahaemolyticus",
@@ -108,7 +108,7 @@
    }
   ],
   "rationaleEn": "Fluid and electrolyte replacement is the life-saving first step in cholera; V. vulnificus causes progressive wound infection with hemorrhagic bullae, cellulitis and necrotizing myositis after seawater contact. Antibiotics are adjunctive, antitoxin is not used, and vaccination is preventive.",
-  "rationaleFa": "گزینه صحیح: ب — «جبران آب و الکترولیت‌ها — Vibrio vulnificus*»\nتحلیل علمی: در وبا اسهال ترشحی حجیم می‌تواند تا ۱ لیتر در ساعت آب و الکترولیت دفع کند؛ بنابراین نخستین اقدام، جبران فوری مایع با ORS یا رینگر لاکتات وریدی است که به‌تنهایی مرگ‌ومیر را از ۲۵ تا ۵۰ درصد به کمتر از ۱ درصد می‌رساند. Vibrio vulnificus خطرناک‌ترین ویبریوی غیر وبایی است و پس از تماس زخم با آب دریا (یا صدف خام در بیمار سیروتیک) تاول‌های هموراژیک، سلولیت، فاشئیت و میوزیت نکروزان پیشرونده ایجاد می‌کند و درمان فوری آن داکسی‌سایکلین با سفتازیدیم به‌همراه دبریدمان جراحی است. شوک در وبا هیپوولمیک است و نه سپتیک، زیرا باکتری و توکسین آن وارد جریان خون نمی‌شوند.\nرد سایر گزینه‌ها:\nالف) «تجویز آنتی‌بیوتیک — V. cholerae O1» — آنتی‌بیوتیک فقط کمکی است و جایگزین مایع‌درمانی نیست؛ O1 هم عامل وبا با اسهال آبکی است، نه عامل عفونت زخم نکروزان.\nج) «تجویز آنتی‌توکسین — V. parahaemolyticus» — آنتی‌توکسین در درمان وبا به کار نمی‌رود؛ V. parahaemolyticus پس از غذای دریایی گاستروانتریت خودمحدودشونده می‌دهد و عامل عفونت زخم پیشرونده نیست.\nد) «واکسیناسیون — V. mimicus» — واکسن اقدام پیشگیرانه است و نه درمان حاد؛ V. mimicus هم عامل کلاسیک عفونت زخم نکروزان نیست.",
+  "rationaleFa": "گزینه صحیح: ب — «جبران آب و الکترولیت‌ها — Vibrio vulnificus»\nتحلیل علمی: در وبا اسهال ترشحی حجیم می‌تواند تا ۱ لیتر در ساعت آب و الکترولیت دفع کند؛ بنابراین نخستین اقدام، جبران فوری مایع با ORS یا رینگر لاکتات وریدی است که به‌تنهایی مرگ‌ومیر را از ۲۵ تا ۵۰ درصد به کمتر از ۱ درصد می‌رساند. Vibrio vulnificus خطرناک‌ترین ویبریوی غیر وبایی است و پس از تماس زخم با آب دریا (یا صدف خام در بیمار سیروتیک) تاول‌های هموراژیک، سلولیت، فاشئیت و میوزیت نکروزان پیشرونده ایجاد می‌کند و درمان فوری آن داکسی‌سایکلین با سفتازیدیم به‌همراه دبریدمان جراحی است. شوک در وبا هیپوولمیک است و نه سپتیک، زیرا باکتری و توکسین آن وارد جریان خون نمی‌شوند.\nرد سایر گزینه‌ها:\nالف) «تجویز آنتی‌بیوتیک — V. cholerae O1» — آنتی‌بیوتیک فقط کمکی است و جایگزین مایع‌درمانی نیست؛ O1 هم عامل وبا با اسهال آبکی است، نه عامل عفونت زخم نکروزان.\nج) «تجویز آنتی‌توکسین — V. parahaemolyticus» — آنتی‌توکسین در درمان وبا به کار نمی‌رود؛ V. parahaemolyticus پس از غذای دریایی گاستروانتریت خودمحدودشونده می‌دهد و عامل عفونت زخم پیشرونده نیست.\nد) «واکسیناسیون — V. mimicus» — واکسن اقدام پیشگیرانه است و نه درمان حاد؛ V. mimicus هم عامل کلاسیک عفونت زخم نکروزان نیست.",
   "sectionId": "ch15-s3",
   "source": "basic-science",
   "stemEn": "What is the #1 initial priority in cholera, and which Vibrio causes rapidly progressive bullous wound infection/myositis after seawater exposure?",
@@ -228,7 +228,7 @@
   "sectionId": "ch15-s2",
   "source": "basic-science",
   "stemEn": "Fecal transplant is used in the treatment of enteritis caused by which bacterium? (Dentistry, Esfand 97 - Hamadan region)",
-  "stemFa": "در درمان انتریت ناشی از کدام باکتری پیوند مدفوع (Feacal transplant) کاربرد دارد؟ (دندانپزشکی اسفند۹۷ - قطب همدان)",
+  "stemFa": "در درمان انتریت ناشی از کدام باکتری پیوند مدفوع (Fecal transplant) کاربرد دارد؟ (دندانپزشکی اسفند۹۷ - قطب همدان)",
   "type": "basic-science"
  },
  {
@@ -324,11 +324,11 @@
   "options": [
    {
     "en": "Peracetic acid",
-    "fa": "اسید پراستیک اسید"
+    "fa": "پراستیک اسید"
    },
    {
     "en": "Cetylpyridinium chloride",
-    "fa": "ستیل پپریدینیوم کلراید"
+    "fa": "ستیل‌پیریدینیوم کلراید"
    },
    {
     "en": "Glutaraldehyde",

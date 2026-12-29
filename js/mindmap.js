@@ -299,7 +299,10 @@
     // 1. If running on Python server (http/https), try live API first
     if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
       try {
-        const apiUrl = `/api/mindmap/${encodeURIComponent(state.modId)}?format=${ext}&lang=${encodeURIComponent(state.langMode)}`;
+        // Audit §0.1/§2.4: PDF export is always Persian, whatever the UI
+        // language; PNG/Word keep the UI language (not in scope).
+        const exportLang = ext === 'pdf' ? 'fa' : state.langMode;
+        const apiUrl = `/api/mindmap/${encodeURIComponent(state.modId)}?format=${ext}&lang=${encodeURIComponent(exportLang)}`;
         const resp = await fetch(apiUrl, { method: 'GET' });
         if (resp.ok) {
           const blob = await resp.blob();
@@ -380,6 +383,14 @@
     window.addEventListener('resize', () => {
       drawConnectors();
     });
+
+    // Audit §0.1: browser print is Persian-only regardless of UI language.
+    window.addEventListener('beforeprint', () => {
+      document.documentElement.setAttribute('data-lang-mode', 'fa');
+      document.documentElement.setAttribute('dir', 'rtl');
+      document.documentElement.setAttribute('lang', 'fa');
+    });
+    window.addEventListener('afterprint', () => applyLang(state.langMode));
 
     window.addEventListener('popstate', () => {
       renderMindmap(getModFromUrl(), { fromPopstate: true });

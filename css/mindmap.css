@@ -1,5 +1,5 @@
 /* ==========================================================================
-   MEDICAL VIROLOGY PORTAL — INTERACTIVE MINDMAP STYLES (css/mindmap.css)
+   MEDICAL BACTERIOLOGY PORTAL — INTERACTIVE MINDMAP STYLES (css/mindmap.css)
    ========================================================================== */
 .mindmap-body {
   margin: 0;
@@ -363,8 +363,38 @@ html[dir="ltr"] .mm-toast { transform: translateX(-50%); }
 }
 
 @media print {
-  @page { size: A4 landscape; margin: 8mm; }
+  /* V10 integration C: portrait, matching the export buttons'
+     "A4 portrait / A4 عمودی" promise. The board is a
+     fixed 1424px grid (420+300+420 + 2x78 gap + 128 padding) with
+     connector lines drawn in board coordinates, so it is scaled as a
+     whole with zoom (layout-aware in Chromium/Firefox, unlike
+     transform) instead of reflowed: 1424 x 0.51 = 726px = 192mm,
+     inside the 194mm printable width (210 - 2x8mm margins), and the
+     scaled height fits the 281mm printable height for typical boards. */
+  @page { size: A4 portrait; margin: 8mm; }
   .mm-header, .mm-toolbar, .mm-hint-bar, .mm-toast { display: none !important; }
   .mindmap-body, .mm-workspace, .mm-viewport { height: auto !important; overflow: visible !important; background: #fff !important; }
   .mm-stage { position: static !important; transform: none !important; }
+  .mm-board { zoom: 0.51; margin: 0 auto; }
+  /* unstyled on screen (clipped by the 100vh body); in print it would
+     otherwise render at default 16px under the half-scale board */
+  .credits { font-size: 8pt; text-align: center; margin-top: 6mm; color: #475569; }
+}
+
+/* V10 team 8: calmer hub/branch hierarchy, readable leaves (audit §6.1/§6.2) */
+.mm-center-hub { box-shadow: var(--shadow-sm); border-width: 1px; }
+.mm-hub-title { font-size: 1.3rem; }
+.mm-branch { border-width: 1px; border-radius: 12px; }
+.mm-branch-title { font-size: 0.98rem; line-height: 1.5; }
+.mm-leaf { font-size: 0.87rem; line-height: 1.65; }
+.mm-leaf .lang-en { line-height: 1.55; }
+@media print {
+  .mm-branch, .mm-center-hub { box-shadow: none !important; break-inside: avoid; }
+}
+
+/* V10 team6 (audit §0.1): browser print is Persian-only regardless of
+   UI language; JS beforeprint also forces fa/rtl. */
+@media print {
+  html[data-lang-mode] .lang-en { display: none !important; }
+  html[data-lang-mode="en"] .lang-fa { display: revert !important; }
 }

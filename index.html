@@ -12,6 +12,7 @@
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/font-scale.css">
   <link rel="stylesheet" href="css/annotation.css">
+  <link rel="stylesheet" href="css/snow.css">
 <script>
     window.MathJax = {
       tex: {
@@ -111,7 +112,7 @@
           <button type="button" class="seg-btn" data-theme-switch="dark" aria-pressed="false" aria-label="پوستهٔ تیره / Dark theme" title="تیره / Dark">☾</button>
         </div>
 
-        <button id="snowToggleBtn" class="action-pill-btn snow-toggle-btn active" type="button" aria-pressed="true" title="برف / Snow">
+        <button id="snowToggleBtn" class="action-pill-btn snow-toggle-btn active" type="button" aria-pressed="true" title="برف کریسمس / Christmas Snow">
           <span aria-hidden="true">❄️</span>
           <span class="btn-label lang-fa">برف</span>
           <span class="btn-label lang-en">Snow</span>
@@ -125,6 +126,12 @@
           <span aria-hidden="true">📑</span>
           <span class="btn-label lang-fa">مقالات (۳)</span>
           <span class="btn-label lang-en">Articles (3)</span>
+        </a>
+        <!-- GAMES LINK (specialist E, v12): اتاق بازی — شطرنج، تخته نرد، منچ، مار و پله -->
+        <a id="openGamesBtn" href="games.html" class="action-pill-btn" title="اتاق بازی: شطرنج، تخته نرد، منچ، مار و پله">
+          <span aria-hidden="true">🎲</span>
+          <span class="btn-label lang-fa">بازی‌ها</span>
+          <span class="btn-label lang-en">Games</span>
         </a>
         <a id="chapterPdfLink" href="exports/chapters/ch01.pdf" target="_blank" rel="noopener noreferrer" class="action-pill-btn module-only-ctrl" title="دانلود و چاپ PDF این فصل">
           <span aria-hidden="true">🖨️</span>
@@ -189,42 +196,42 @@
         <div class="portal-pdf-actions">
           <a href="exports/bacteriology_handout_fa.pdf" target="_blank" rel="noopener noreferrer" download class="pdf-dl-btn is-primary">
             <span class="pdf-dl-title"><span class="lang-fa">📘 دانلود PDF جزوهٔ فارسی کامل (۱۹ فصل)</span><span class="lang-en">📘 Complete Persian Lecture Handout PDF</span></span>
-            <span class="pdf-dl-meta" data-pdf-meta="handout"><span class="lang-fa">۱۹ فصل • بدون سؤالات • ۳۳۷ صفحه (۲۸٫۳۲ MB)</span><span class="lang-en">19 chapters • No MCQs • 337 pp (28.32 MB)</span></span>
+            <span class="pdf-dl-meta" data-pdf-meta="handout"><span class="lang-fa">۱۹ فصل • بدون سؤالات • ۴۰۱ صفحه (۵۰٫۳۰ MB)</span><span class="lang-en">19 chapters • No MCQs • 401 pp (50.30 MB)</span></span>
           </a>
           <a href="exports/bacteriology_questions.pdf" target="_blank" rel="noopener noreferrer" download class="pdf-dl-btn">
             <span class="pdf-dl-title"><span class="lang-fa">📝 دانلود PDF بانک سؤالات (۱۹ فصل)</span><span class="lang-en">📝 Question Bank PDF (19 Chapters)</span></span>
-            <span class="pdf-dl-meta" data-pdf-meta="questions"><span class="lang-fa">سؤالات هر ۱۹ فصل با پاسخ‌نامهٔ تشریحی • ۲۸۷ صفحه (۵٫۵۲ MB)</span><span class="lang-en">MCQs for all 19 chapters with descriptive answer keys • 287 pp (5.52 MB)</span></span>
+            <span class="pdf-dl-meta" data-pdf-meta="questions"><span class="lang-fa">سؤالات هر ۱۹ فصل با پاسخ‌نامهٔ تشریحی • ۲۰۸ صفحه (۴٫۹۱ MB)</span><span class="lang-en">MCQs for all 19 chapters with descriptive answer keys • 208 pp (4.91 MB)</span></span>
           </a>
           <button type="button" id="openFlashcardsBtn" data-open-fc="all" class="pdf-dl-btn is-fc">
             <span class="pdf-dl-title"><span class="lang-fa">🃏 فلش‌کارت تعاملی هوشمند (داخل سایت)</span><span class="lang-en">🃏 Native Interactive Flashcards</span></span>
-            <span class="pdf-dl-meta"><span class="lang-fa">مرور ۴۷۳ سؤال (۴۶۳ علوم پایه + ۱۰ تألیفی) + خلاصه‌های شب‌امتحانی با الگوریتم تکرار فاصله‌دار</span><span class="lang-en">473 MCQs (463 basic-science + 10 authored) + Exam Summaries (SM-2 Spaced Repetition)</span></span>
+            <span class="pdf-dl-meta"><span class="lang-fa">مرور ۴۷۲ سؤال (۴۶۲ علوم پایه + ۱۰ تألیفی) + خلاصه‌های شب‌امتحانی با الگوریتم تکرار فاصله‌دار</span><span class="lang-en">472 MCQs (462 basic-science + 10 authored) + Exam Summaries (SM-2 Spaced Repetition)</span></span>
           </button>
           <a href="exports/bacteriology_articles_fa.pdf" target="_blank" rel="noopener noreferrer" download class="pdf-dl-btn">
             <span class="pdf-dl-title"><span class="lang-fa">📑 دانلود PDF ترجمهٔ فارسی مقالات</span><span class="lang-en">📑 Translated Persian Articles PDF</span></span>
-            <span class="pdf-dl-meta" data-pdf-meta="articles"><span class="lang-fa">ترجمهٔ کامل ۳ مقالهٔ علمی درس • ۱۳ صفحه (۰٫۴۶ MB)</span><span class="lang-en">All 3 Course Articles in Persian • 13 pp (0.46 MB)</span></span>
+            <span class="pdf-dl-meta" data-pdf-meta="articles"><span class="lang-fa">ترجمهٔ کامل ۳ مقالهٔ علمی درس • ۱۳ صفحه (۰٫۴۷ MB)</span><span class="lang-en">All 3 Course Articles in Persian • 13 pp (0.47 MB)</span></span>
           </a>
         </div>
         <div class="portal-chapter-pdfs" aria-label="دانلود PDF مجزای هر فصل">
           <span class="portal-chapter-pdfs-label"><span class="lang-fa">PDF مجزای هر فصل (قابل چاپ):</span><span class="lang-en">Per-chapter printable PDFs:</span></span>
-          <a href="exports/chapters/ch01.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۱ • ۳۶ صفحه (۱٫۹۶ MB) / Chapter 1 PDF • 36 pp (1.96 MB)"><span class="lang-fa">📄 فصل ۱</span><span class="lang-en">📄 Ch. 1</span></a>
-          <a href="exports/chapters/ch02.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۲ • ۶۱ صفحه (۲٫۵۱ MB) / Chapter 2 PDF • 61 pp (2.51 MB)"><span class="lang-fa">📄 فصل ۲</span><span class="lang-en">📄 Ch. 2</span></a>
-          <a href="exports/chapters/ch03.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۳ • ۴۷ صفحه (۲٫۰۹ MB) / Chapter 3 PDF • 47 pp (2.09 MB)"><span class="lang-fa">📄 فصل ۳</span><span class="lang-en">📄 Ch. 3</span></a>
-          <a href="exports/chapters/ch04.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۴ • ۴۳ صفحه (۱٫۸۳ MB) / Chapter 4 PDF • 43 pp (1.83 MB)"><span class="lang-fa">📄 فصل ۴</span><span class="lang-en">📄 Ch. 4</span></a>
-          <a href="exports/chapters/ch05.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۵ • ۴۶ صفحه (۲٫۹۶ MB) / Chapter 5 PDF • 46 pp (2.96 MB)"><span class="lang-fa">📄 فصل ۵</span><span class="lang-en">📄 Ch. 5</span></a>
-          <a href="exports/chapters/ch06.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۶ • ۲۹ صفحه (۱٫۴۵ MB) / Chapter 6 PDF • 29 pp (1.45 MB)"><span class="lang-fa">📄 فصل ۶</span><span class="lang-en">📄 Ch. 6</span></a>
-          <a href="exports/chapters/ch07.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۷ • ۸۰ صفحه (۲٫۶۵ MB) / Chapter 7 PDF • 80 pp (2.65 MB)"><span class="lang-fa">📄 فصل ۷</span><span class="lang-en">📄 Ch. 7</span></a>
-          <a href="exports/chapters/ch08.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۸ • ۵۶ صفحه (۱٫۸۵ MB) / Chapter 8 PDF • 56 pp (1.85 MB)"><span class="lang-fa">📄 فصل ۸</span><span class="lang-en">📄 Ch. 8</span></a>
-          <a href="exports/chapters/ch09.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۹ • ۵۱ صفحه (۱٫۶۶ MB) / Chapter 9 PDF • 51 pp (1.66 MB)"><span class="lang-fa">📄 فصل ۹</span><span class="lang-en">📄 Ch. 9</span></a>
-          <a href="exports/chapters/ch10.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۱۰ • ۴۸ صفحه (۱٫۹۸ MB) / Chapter 10 PDF • 48 pp (1.98 MB)"><span class="lang-fa">📄 فصل ۱۰</span><span class="lang-en">📄 Ch. 10</span></a>
-          <a href="exports/chapters/ch11.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۱۱ • ۵۵ صفحه (۲٫۳۷ MB) / Chapter 11 PDF • 55 pp (2.37 MB)"><span class="lang-fa">📄 فصل ۱۱</span><span class="lang-en">📄 Ch. 11</span></a>
-          <a href="exports/chapters/ch12.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۱۲ • ۶۳ صفحه (۳٫۴۳ MB) / Chapter 12 PDF • 63 pp (3.43 MB)"><span class="lang-fa">📄 فصل ۱۲</span><span class="lang-en">📄 Ch. 12</span></a>
-          <a href="exports/chapters/ch13.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۱۳ • ۴۸ صفحه (۱٫۷۹ MB) / Chapter 13 PDF • 48 pp (1.79 MB)"><span class="lang-fa">📄 فصل ۱۳</span><span class="lang-en">📄 Ch. 13</span></a>
-          <a href="exports/chapters/ch14.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۱۴ • ۵۷ صفحه (۳٫۰۹ MB) / Chapter 14 PDF • 57 pp (3.09 MB)"><span class="lang-fa">📄 فصل ۱۴</span><span class="lang-en">📄 Ch. 14</span></a>
-          <a href="exports/chapters/ch15.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۱۵ • ۳۲ صفحه (۲٫۲۵ MB) / Chapter 15 PDF • 32 pp (2.25 MB)"><span class="lang-fa">📄 فصل ۱۵</span><span class="lang-en">📄 Ch. 15</span></a>
-          <a href="exports/chapters/ch16.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۱۶ • ۳۲ صفحه (۱٫۳۰ MB) / Chapter 16 PDF • 32 pp (1.30 MB)"><span class="lang-fa">📄 فصل ۱۶</span><span class="lang-en">📄 Ch. 16</span></a>
-          <a href="exports/chapters/ch17.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۱۷ • ۳۰ صفحه (۱٫۰۰ MB) / Chapter 17 PDF • 30 pp (1.00 MB)"><span class="lang-fa">📄 فصل ۱۷</span><span class="lang-en">📄 Ch. 17</span></a>
-          <a href="exports/chapters/ch18.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۱۸ • ۴۶ صفحه (۲٫۲۲ MB) / Chapter 18 PDF • 46 pp (2.22 MB)"><span class="lang-fa">📄 فصل ۱۸</span><span class="lang-en">📄 Ch. 18</span></a>
-          <a href="exports/chapters/ch19.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۱۹ • ۳۹ صفحه (۱٫۸۰ MB) / Chapter 19 PDF • 39 pp (1.80 MB)"><span class="lang-fa">📄 فصل ۱۹</span><span class="lang-en">📄 Ch. 19</span></a>
+          <a href="exports/chapters/ch01.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۱ • ۲۲ صفحه (۲٫۴۶ MB) / Chapter 1 PDF • 22 pp (2.46 MB)"><span class="lang-fa">📄 فصل ۱</span><span class="lang-en">📄 Ch. 1</span></a>
+          <a href="exports/chapters/ch02.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۲ • ۴۴ صفحه (۲٫۶۰ MB) / Chapter 2 PDF • 44 pp (2.60 MB)"><span class="lang-fa">📄 فصل ۲</span><span class="lang-en">📄 Ch. 2</span></a>
+          <a href="exports/chapters/ch03.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۳ • ۳۴ صفحه (۲٫۳۷ MB) / Chapter 3 PDF • 34 pp (2.37 MB)"><span class="lang-fa">📄 فصل ۳</span><span class="lang-en">📄 Ch. 3</span></a>
+          <a href="exports/chapters/ch04.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۴ • ۳۱ صفحه (۲٫۱۵ MB) / Chapter 4 PDF • 31 pp (2.15 MB)"><span class="lang-fa">📄 فصل ۴</span><span class="lang-en">📄 Ch. 4</span></a>
+          <a href="exports/chapters/ch05.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۵ • ۳۷ صفحه (۳٫۲۰ MB) / Chapter 5 PDF • 37 pp (3.20 MB)"><span class="lang-fa">📄 فصل ۵</span><span class="lang-en">📄 Ch. 5</span></a>
+          <a href="exports/chapters/ch06.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۶ • ۲۵ صفحه (۱٫۶۸ MB) / Chapter 6 PDF • 25 pp (1.68 MB)"><span class="lang-fa">📄 فصل ۶</span><span class="lang-en">📄 Ch. 6</span></a>
+          <a href="exports/chapters/ch07.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۷ • ۵۵ صفحه (۳٫۱۷ MB) / Chapter 7 PDF • 55 pp (3.17 MB)"><span class="lang-fa">📄 فصل ۷</span><span class="lang-en">📄 Ch. 7</span></a>
+          <a href="exports/chapters/ch08.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۸ • ۴۰ صفحه (۲٫۹۶ MB) / Chapter 8 PDF • 40 pp (2.96 MB)"><span class="lang-fa">📄 فصل ۸</span><span class="lang-en">📄 Ch. 8</span></a>
+          <a href="exports/chapters/ch09.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۹ • ۳۵ صفحه (۲٫۰۹ MB) / Chapter 9 PDF • 35 pp (2.09 MB)"><span class="lang-fa">📄 فصل ۹</span><span class="lang-en">📄 Ch. 9</span></a>
+          <a href="exports/chapters/ch10.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۱۰ • ۳۲ صفحه (۲٫۲۷ MB) / Chapter 10 PDF • 32 pp (2.27 MB)"><span class="lang-fa">📄 فصل ۱۰</span><span class="lang-en">📄 Ch. 10</span></a>
+          <a href="exports/chapters/ch11.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۱۱ • ۳۹ صفحه (۲٫۸۶ MB) / Chapter 11 PDF • 39 pp (2.86 MB)"><span class="lang-fa">📄 فصل ۱۱</span><span class="lang-en">📄 Ch. 11</span></a>
+          <a href="exports/chapters/ch12.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۱۲ • ۴۴ صفحه (۴٫۱۶ MB) / Chapter 12 PDF • 44 pp (4.16 MB)"><span class="lang-fa">📄 فصل ۱۲</span><span class="lang-en">📄 Ch. 12</span></a>
+          <a href="exports/chapters/ch13.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۱۳ • ۳۳ صفحه (۲٫۲۹ MB) / Chapter 13 PDF • 33 pp (2.29 MB)"><span class="lang-fa">📄 فصل ۱۳</span><span class="lang-en">📄 Ch. 13</span></a>
+          <a href="exports/chapters/ch14.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۱۴ • ۳۸ صفحه (۳٫۷۲ MB) / Chapter 14 PDF • 38 pp (3.72 MB)"><span class="lang-fa">📄 فصل ۱۴</span><span class="lang-en">📄 Ch. 14</span></a>
+          <a href="exports/chapters/ch15.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۱۵ • ۲۳ صفحه (۲٫۴۱ MB) / Chapter 15 PDF • 23 pp (2.41 MB)"><span class="lang-fa">📄 فصل ۱۵</span><span class="lang-en">📄 Ch. 15</span></a>
+          <a href="exports/chapters/ch16.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۱۶ • ۲۰ صفحه (۱٫۳۰ MB) / Chapter 16 PDF • 20 pp (1.30 MB)"><span class="lang-fa">📄 فصل ۱۶</span><span class="lang-en">📄 Ch. 16</span></a>
+          <a href="exports/chapters/ch17.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۱۷ • ۲۳ صفحه (۲٫۱۴ MB) / Chapter 17 PDF • 23 pp (2.14 MB)"><span class="lang-fa">📄 فصل ۱۷</span><span class="lang-en">📄 Ch. 17</span></a>
+          <a href="exports/chapters/ch18.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۱۸ • ۳۵ صفحه (۲٫۲۳ MB) / Chapter 18 PDF • 35 pp (2.23 MB)"><span class="lang-fa">📄 فصل ۱۸</span><span class="lang-en">📄 Ch. 18</span></a>
+          <a href="exports/chapters/ch19.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip chapter-pdf-chip" title="PDF فصل ۱۹ • ۲۵ صفحه (۱٫۸۵ MB) / Chapter 19 PDF • 25 pp (1.85 MB)"><span class="lang-fa">📄 فصل ۱۹</span><span class="lang-en">📄 Ch. 19</span></a>
         </div>
       </div>
 
@@ -255,8 +262,8 @@
         <div class="portal-art-pdfs" aria-label="دانلود فایل‌های PDF مقالات">
           <a href="exports/bacteriology_articles_fa.pdf" target="_blank" rel="noopener noreferrer" download class="art-pdf-chip is-accent">
             <span>⬇️</span>
-            <span class="lang-fa">PDF ترجمهٔ فارسی هر ۳ مقاله (۱۳ صفحه • ۰٫۴۶ MB)</span>
-            <span class="lang-en">Translated Persian Articles PDF (13 pp • 0.46 MB)</span>
+            <span class="lang-fa">PDF ترجمهٔ فارسی هر ۳ مقاله (۱۳ صفحه • ۰٫۴۷ MB)</span>
+            <span class="lang-en">Translated Persian Articles PDF (13 pp • 0.47 MB)</span>
           </a>
           <a href="articles.html" target="_blank" rel="noopener noreferrer" class="art-pdf-chip">
             <span>📎</span>
@@ -535,17 +542,18 @@ window.PORTAL_STORAGE_PREFIX = 'bact_public_';
 window.PORTAL_MODULES = window.PORTAL_MODULES || {};</script>
   <script src="js/modules/catalog.js"></script>
   <script>window.BACT_MODULES = window.BACT_MODULES || [];</script>
+  <script src="js/figure-tiers.js"></script>
   <script src="js/app.js"></script>
   <script src="js/flashcards.js"></script>
 <script>
   /* PDF metadata — single source of truth; update here after PDF regeneration. */
   window.PDF_META = {
-    handout: { fa: '۱۹ فصل • بدون سؤالات • ۳۳۷ صفحه (۲۸٫۳۲ MB)',
-               en: '19 chapters • No MCQs • 337 pp (28.32 MB)' },
-    questions: { fa: 'سؤالات هر ۱۹ فصل با پاسخ‌نامهٔ تشریحی • ۲۸۷ صفحه (۵٫۵۲ MB)',
-                 en: 'MCQs for all 19 chapters with descriptive answer keys • 287 pp (5.52 MB)' },
-    articles: { fa: 'ترجمهٔ کامل ۳ مقالهٔ علمی درس • ۱۳ صفحه (۰٫۴۶ MB)',
-                en: 'All 3 Course Articles in Persian • 13 pp (0.46 MB)' }
+    handout: { fa: '۱۹ فصل • بدون سؤالات • ۴۰۱ صفحه (۵۰٫۳۰ MB)',
+               en: '19 chapters • No MCQs • 401 pp (50.30 MB)' },
+    questions: { fa: 'سؤالات هر ۱۹ فصل با پاسخ‌نامهٔ تشریحی • ۲۰۸ صفحه (۴٫۹۱ MB)',
+                 en: 'MCQs for all 19 chapters with descriptive answer keys • 208 pp (4.91 MB)' },
+    articles: { fa: 'ترجمهٔ کامل ۳ مقالهٔ علمی درس • ۱۳ صفحه (۰٫۴۷ MB)',
+                en: 'All 3 Course Articles in Persian • 13 pp (0.47 MB)' }
   };
   document.querySelectorAll('[data-pdf-meta]').forEach(function (el) {
     var meta = window.PDF_META[el.getAttribute('data-pdf-meta')];
@@ -556,5 +564,6 @@ window.PORTAL_MODULES = window.PORTAL_MODULES || {};</script>
   });
   </script>
   <script src="js/annotation.js"></script>
+  <script src="js/snow.js"></script>
 </body>
 </html>

@@ -1,7 +1,31 @@
-# Medical Bacteriology Portal — Python Dependencies
-playwright>=1.45.0
-python-docx>=1.1.2
-pillow>=10.4.0
-segno>=1.6.0
-pymupdf>=1.24.0
-markdown-it-py>=3.0.0
+# Medical Bacteriology Portal — Python dependencies (audit §9.2)
+#
+# Audited 2026-12-29 against the ACTUAL imports of every script that
+# builds this site. Pins match the working ../pdf-engine/.venv.
+#
+# Site scripts (scripts/): regenerate_content.py and
+# build_export_assets.py are standard-library only — no deps.
+# Node.js (system) is also required: regen_pdf_data.py and
+# pdf-engine/studio_assets.js shell out to `node`, and `make validate`
+# uses `node --check`. It is not a pip package.
+#
+# PDF engine (../pdf-engine/engine.py, qa.py, regen_pdf_data.py,
+# build_all.py, textfix.py) — real generator, see Makefile `pdf-fa`:
+weasyprint==70.0        # engine.py fallback renderer (from weasyprint import HTML)
+playwright==1.66.1      # engine.py primary renderer (playwright.sync_api)
+pymupdf==2.3            # engine.py stamping/bookmarks + qa.py (import pymupdf)
+Markdown==3.11.5        # engine.py (import markdown)
+arabic-reshaper==3.1.0  # engine.py + qa.py (WeasyPrint SVG shaping)
+python-bidi==0.6.12     # engine.py + qa.py (from bidi.algorithm import get_display)
+pillow==13.0.0          # ../work/make_portrait_mindmaps.py (PIL) + weasyprint dep
+python-docx==1.2.0      # ../work/make_portrait_mindmaps.py Word export (from docx import Document)
+#
+# NOT required by any current script (removed 2026-12-29; they belonged
+# to the old python/ pipeline that is not in this tree):
+#   beautifulsoup4 (bs4) — no current script imports it
+#   segno, markdown-it-py — no current script imports them
+# If a future script imports one, re-add it here in the same commit.
+#
+# Fonts: PDF builds use the bundled Vazirmatn TTFs in ../work/fonts/
+# (engine.py FONT_DIR), not a system font; the site self-hosts
+# assets/fonts/vazirmatn-*.woff. No font package needed.

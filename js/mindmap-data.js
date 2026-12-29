@@ -924,7 +924,7 @@ window.BACT_MINDMAPS = {
   "id": "mod9",
   "fileKey": "mod09",
   "order": 9,
-  "titleFa": "فصل نهم: خانواده انتروباکتریاسه ۱ — اشرشیا کلای (Escherichia coli)",
+  "titleFa": "فصل نهم: خانواده انتروباکتریاسه ۱ — اشرشیا کلای <bdi dir=\"ltr\" class=\"ltr-paren\">(Escherichia coli)</bdi>",
   "titleEn": "Chapter 9: Enterobacteriaceae I — Escherichia coli",
   "subtitleFa": "ویژگی‌های عمومی، رده‌بندی، ساختار آنتی‌ژنی و مقاومت دارویی انتروباکتریاسه • تشخیص آزمایشگاهی انتروباکتریاسه • پاتوتایپ‌های اسهال‌زای اشرشیا کلای <bdi dir=\"ltr\" class=\"ltr-paren\">(Diarrheagenic Escherichia coli)</bdi> • اشرشیا کلای‌های بیماری‌زای خارج‌روده‌ای <bdi dir=\"ltr\" class=\"ltr-paren\">(ExPEC)</bdi>",
   "subtitleEn": "General Characteristics, Taxonomy, Antigenic Structure, and Antimicrobial Resistance of Enterobacteriaceae • Laboratory Identification of Enterobacteriaceae • Diarrheagenic Escherichia coli Pathotypes • Extraintestinal Pathogenic Escherichia coli (ExPEC)",
@@ -1162,7 +1162,7 @@ window.BACT_MINDMAPS = {
   "id": "mod11",
   "fileKey": "mod11",
   "order": 11,
-  "titleFa": "فصل یازدهم: استافیلوکوک‌ها (Staphylococci)",
+  "titleFa": "فصل یازدهم: استافیلوکوک‌ها <bdi dir=\"ltr\" class=\"ltr-paren\">(Staphylococci)</bdi>",
   "titleEn": "Chapter 11: Staphylococci",
   "subtitleFa": "طبقه‌بندی، ویژگی‌های عمومی، فیزیولوژی و بوم‌شناسی استافیلوکوک‌ها • ساختار دیوارهٔ سلولی، فاکتورهای سطحی و آنزیم‌های بیماری‌زای استافیلوکوک اورئوس • اگزوتوکسین‌ها، سیتوتوکسین‌ها و سوپرآنتی‌ژن‌های استافیلوکوک اورئوس • طیف بیماری‌های بالینی استافیلوکوک اورئوس (توکسین‌زا و چرکی)",
   "subtitleEn": "Taxonomy, General Features, Physiology, and Ecology of Staphylococci • Cell Wall Architecture, Surface Virulence Factors, and Enzymes of Staphylococcus aureus • Exotoxins, Cytotoxins, and Superantigens of Staphylococcus aureus • Clinical Spectrum of Staphylococcus aureus Diseases (Toxin-Mediated and Suppurative)",
@@ -1265,7 +1265,7 @@ window.BACT_MINDMAPS = {
   "id": "mod12",
   "fileKey": "mod12",
   "order": 12,
-  "titleFa": "فصل دوازدهم: استرپتوکوک‌ها و انتروکوک‌ها (Streptococci & Enterococci)",
+  "titleFa": "فصل دوازدهم: استرپتوکوک‌ها و انتروکوک‌ها <bdi dir=\"ltr\" class=\"ltr-paren\">(Streptococci & Enterococci)</bdi>",
   "titleEn": "Chapter 12: Streptococci and Enterococci",
   "subtitleFa": "ویژگی‌های عمومی، ساختار و طبقه‌بندی استرپتوکوک‌ها • استرپتوکوکوس پیوژنز — استرپتوکوک بتاهمولیتیک گروه A <bdi dir=\"ltr\" class=\"ltr-paren\">(GAS)</bdi> • استرپتوکوکوس آگالاکتیه (گروه B) و استرپتوکوک‌های گروه‌های C و G • استرپتوکوکوس پنومونیه (پنوموکوک)",
   "subtitleEn": "General Characteristics, Structure, and Classification of Streptococci • Streptococcus pyogenes (Group A β-Hemolytic Streptococcus — GAS) • Streptococcus agalactiae (Group B — GBS) and Groups C & G • Streptococcus pneumoniae (Pneumococcus)",
@@ -1398,7 +1398,7 @@ window.BACT_MINDMAPS = {
   "id": "mod13",
   "fileKey": "mod13",
   "order": 13,
-  "titleFa": "فصل سیزدهم: نایسریاها و موراکسلا (Neisseria & Moraxella)",
+  "titleFa": "فصل سیزدهم: نایسریاها و موراکسلا <bdi dir=\"ltr\" class=\"ltr-paren\">(Neisseria & Moraxella)</bdi>",
   "titleEn": "Chapter 13: Neisseria and Moraxella",
   "subtitleFa": "ویژگی‌های عمومی، طبقه‌بندی و فیزیولوژی خانوادهٔ نایسریاسه • نایسریا گونوره‌آ (گونوکوک): تاریخچه، فاکتورهای ویرولانس، بالین، تشخیص و درمان • نایسریا مننژیتیدیس (مننگوکوک): ساختار، پاتوژنز، بیماری‌های بالینی، تشخیص و پیشگیری • موراکسلا کاتارالیس، نایسریاهای همزیست و گروه <bdi dir=\"ltr\" class=\"ltr-inline\">HACEK</bdi> (ایکنلا و کینگلا)",
   "subtitleEn": "General Characteristics, Classification, and Physiology of Neisseriaceae • Neisseria gonorrhoeae (Gonococcus): History, Virulence, Clinical Disease, Diagnosis, and Treatment • Neisseria meningitidis (Meningococcus): Structure, Pathogenesis, Clinical Disease, Diagnosis, and Prevention • Moraxella catarrhalis, Commensal Neisseria, and the HACEK Group (Eikenella & Kingella)",
@@ -1501,7 +1501,7 @@ window.BACT_MINDMAPS = {
   "id": "mod14",
   "fileKey": "mod14",
   "order": 14,
-  "titleFa": "فصل چهاردهم: باسیل‌های گرم مثبت (Gram-Positive Bacilli)",
+  "titleFa": "فصل چهاردهم: باسیل‌های گرم مثبت <bdi dir=\"ltr\" class=\"ltr-paren\">(Gram-Positive Bacilli)</bdi>",
   "titleEn": "Chapter 14: Gram-Positive Bacilli (Spore-Forming and Non-Spore-Forming)",
   "subtitleFa": "طبقه‌بندی کلی، زیست‌شناسی اندوسپور و ویژگی‌های پایهٔ باسیل‌های گرم مثبت • جنس باسیلوس (باسیل‌های گرم مثبت اسپوردار هوازی) • جنس کلستریدیوم و کلستریدیوئیدس (باسیل‌های گرم مثبت اسپوردار بی‌هوازی) • جنس کورینه‌باکتریوم (کورینه‌باکتریوم دیفتریه و گونه‌های مرتبط)",
   "subtitleEn": "Overview, Endospore Biology, and Classification of Gram-Positive Bacilli • Genus Bacillus (Aerobic Spore-Forming Gram-Positive Bacilli) • Genera Clostridium and Clostridioides (Anaerobic Spore-Forming Gram-Positive Bacilli) • Genus Corynebacterium (Corynebacterium diphtheriae and Related Species)",
@@ -1598,10 +1598,10 @@ window.BACT_MINDMAPS = {
   "id": "mod15",
   "fileKey": "mod15",
   "order": 15,
-  "titleFa": "فصل پانزدهم: ویبریو و وبا (Vibrio & Cholera)",
+  "titleFa": "فصل پانزدهم: ویبریو و وبا <bdi dir=\"ltr\" class=\"ltr-paren\">(Vibrio & Cholera)</bdi>",
   "titleEn": "Chapter 15: Vibrio and Cholera",
   "subtitleFa": "ویژگی‌های بنیادین ویبریو و تاریخچهٔ وبا • ویبریو کلرا: ساختار، پاتوژنز مولکولی، بالین، تشخیص و درمان وبا • ویبریوهای غیر وبایی نمک‌دوست (هالوفیل) و جنس‌های خویشاوند آئروموناس و پلزیوموناس • جدول جامع تشخیص افتراقی گونه‌های ویبریو",
-  "subtitleEn": "Fundamental Features of Vibrio and History of Cholera • *Vibrio cholerae*: Structure, Molecular Pathogenesis, Clinical Findings, Diagnosis, and Treatment • Halophilic Non-Cholera *Vibrio* Species and Related Genera (*Aeromonas* & *Plesiomonas*) • Master Differential Table of Vibrio Species",
+  "subtitleEn": "Fundamental Features of Vibrio and History of Cholera • <em>Vibrio cholerae</em>: Structure, Molecular Pathogenesis, Clinical Findings, Diagnosis, and Treatment • Halophilic Non-Cholera <em>Vibrio</em> Species and Related Genera (<em>Aeromonas</em> & <em>Plesiomonas</em>) • Master Differential Table of Vibrio Species",
   "branches": [
    {
     "titleFa": "ویژگی‌های بنیادین ویبریو و تاریخچهٔ وبا",
@@ -1619,7 +1619,7 @@ window.BACT_MINDMAPS = {
    },
    {
     "titleFa": "ویبریو کلرا: ساختار، پاتوژنز مولکولی، بالین، تشخیص و درمان وبا",
-    "titleEn": "*Vibrio cholerae*: Structure, Molecular Pathogenesis, Clinical Findings, Diagnosis, and Treatment",
+    "titleEn": "<em>Vibrio cholerae</em>: Structure, Molecular Pathogenesis, Clinical Findings, Diagnosis, and Treatment",
     "items": [
      {
       "fa": "مورفولوژی، فیزیولوژی و ویژگی‌های ساختاری <bdi dir=\"ltr\" class=\"ltr-inline\">Vibrio cholerae</bdi>",
@@ -1649,7 +1649,7 @@ window.BACT_MINDMAPS = {
    },
    {
     "titleFa": "ویبریوهای غیر وبایی نمک‌دوست (هالوفیل) و جنس‌های خویشاوند آئروموناس و پلزیوموناس",
-    "titleEn": "Halophilic Non-Cholera *Vibrio* Species and Related Genera (*Aeromonas* & *Plesiomonas*)",
+    "titleEn": "Halophilic Non-Cholera <em>Vibrio</em> Species and Related Genera (<em>Aeromonas</em> & <em>Plesiomonas</em>)",
     "items": [
      {
       "fa": "۱. ویبریو پاراهمولیتیکوس <bdi dir=\"ltr\" class=\"ltr-paren\">(Vibrio parahaemolyticus)</bdi>",
@@ -1685,9 +1685,9 @@ window.BACT_MINDMAPS = {
   "id": "mod16",
   "fileKey": "mod16",
   "order": 16,
-  "titleFa": "فصل شانزدهم: باسیل‌های گرم منفی غیرتخمیری (Non-Fermenting Gram-Negative Bacilli)",
+  "titleFa": "فصل شانزدهم: باسیل‌های گرم منفی غیرتخمیری <bdi dir=\"ltr\" class=\"ltr-paren ltr-flow\">(Non-Fermenting Gram-Negative Bacilli)</bdi>",
   "titleEn": "Chapter 16: Non-Fermenting Gram-Negative Bacilli",
-  "subtitleFa": "ویژگی‌های عمومی، متابولیسم اکسیداتیو و طبقه‌بندی باسیل‌های گرم‌منفی غیرتخمیری • سودوموناس آئروژینوزا: زیست‌شناسی، عوامل ویرولانس و پاتوژنز • طیف بالینی، تشخیص آزمایشگاهی، مقاومت دارویی و درمان سودوموناس آئروژینوزا • جنس آسینتوباکتر (*<bdi dir=\"ltr\" class=\"ltr-inline\">Acinetobacter</bdi>*)",
+  "subtitleFa": "ویژگی‌های عمومی، متابولیسم اکسیداتیو و طبقه‌بندی باسیل‌های گرم‌منفی غیرتخمیری • سودوموناس آئروژینوزا: زیست‌شناسی، عوامل ویرولانس و پاتوژنز • طیف بالینی، تشخیص آزمایشگاهی، مقاومت دارویی و درمان سودوموناس آئروژینوزا • جنس آسینتوباکتر (<em><bdi dir=\"ltr\" class=\"ltr-inline\">Acinetobacter</bdi></em>)",
   "subtitleEn": "General Characteristics, Oxidative Metabolism, and Classification of Non-Fermenting Gram-Negative Bacilli • Pseudomonas aeruginosa: Biology, Virulence Factors, and Pathogenesis • Clinical Syndromes, Laboratory Diagnosis, Antimicrobial Resistance, and Therapy of Pseudomonas aeruginosa • Genus Acinetobacter",
   "branches": [
    {
@@ -1717,12 +1717,16 @@ window.BACT_MINDMAPS = {
     "titleEn": "Pseudomonas aeruginosa: Biology, Virulence Factors, and Pathogenesis",
     "items": [
      {
-      "fa": "ویژگی‌های ریخت‌شناسی، کشت و رنگدانه‌ها",
+      "fa": "ریخت‌شناسی، فیزیولوژی و سرسختی محیطی",
       "en": "Morphology, physiology and environmental toughness"
      },
      {
-      "fa": "ساختار آنتی‌ژنی، توکسین‌ها و فاکتورهای ویرولانس",
+      "fa": "رنگدانه‌ها، بو و ویژگی‌های کشت",
       "en": "Pigments, odor and culture characteristics"
+     },
+     {
+      "fa": "ساختار آنتی‌ژنی، توکسین‌ها و فاکتورهای ویرولانس",
+      "en": "Antigenic structure, toxins and virulence factors"
      }
     ]
    },
@@ -1749,7 +1753,7 @@ window.BACT_MINDMAPS = {
     ]
    },
    {
-    "titleFa": "جنس آسینتوباکتر (*<bdi dir=\"ltr\" class=\"ltr-inline\">Acinetobacter</bdi>*)",
+    "titleFa": "جنس آسینتوباکتر (<em><bdi dir=\"ltr\" class=\"ltr-inline\">Acinetobacter</bdi></em>)",
     "titleEn": "Genus Acinetobacter",
     "items": [
      {
@@ -1831,7 +1835,7 @@ window.BACT_MINDMAPS = {
   "id": "mod18",
   "fileKey": "mod18",
   "order": 18,
-  "titleFa": "فصل هجدهم: مایکوباکتریوم‌ها (Mycobacteria)",
+  "titleFa": "فصل هجدهم: مایکوباکتریوم‌ها <bdi dir=\"ltr\" class=\"ltr-paren\">(Mycobacteria)</bdi>",
   "titleEn": "Chapter 18: Mycobacteria (Mycobacterium tuberculosis, Mycobacterium leprae, and Nontuberculous Mycobacteria)",
   "subtitleFa": "درآمد و جایگاه تاکسونومیک • ساختار دیوارهٔ سلولی و اسیدهای مایکولیک • رنگ‌آمیزی اسیدفست و روش‌های میکروسکوپی • فیزیولوژی، کشت و طبقه‌بندی",
   "subtitleEn": "Introduction and Taxonomic Position • Cell-Wall Architecture and Mycolic Acids • Acid-Fast Staining and Microscopy Methods • Physiology, Culture, and Classification",
@@ -1841,8 +1845,16 @@ window.BACT_MINDMAPS = {
     "titleEn": "Introduction and Taxonomic Position",
     "items": [
      {
-      "fa": "درآمد و جایگاه تاکسونومیک",
-      "en": "Introduction and Taxonomic Position"
+      "fa": "سه گروه بالینی: کمپلکس توبرکلوزیس، M. leprae و NTM",
+      "en": "Three clinical groups: tuberculosis complex, M. leprae and NTM"
+     },
+     {
+      "fa": "کشف M. tuberculosis توسط رابرت کخ (۱۸۸۲) و M. leprae توسط هانسن (۱۸۷۳)",
+      "en": "Discovery of M. tuberculosis by Robert Koch (1882) and M. leprae by Hansen (1873)"
+     },
+     {
+      "fa": "M. tuberculosis داخل‌سلولی اختیاری؛ M. leprae داخل‌سلولی اجباری و کشت‌ناپذیر",
+      "en": "M. tuberculosis facultative intracellular; M. leprae obligate intracellular and non-culturable"
      }
     ]
    },
@@ -1851,8 +1863,16 @@ window.BACT_MINDMAPS = {
     "titleEn": "Cell-Wall Architecture and Mycolic Acids",
     "items": [
      {
-      "fa": "ساختار دیوارهٔ سلولی و اسیدهای مایکولیک",
-      "en": "Cell-Wall Architecture and Mycolic Acids"
+      "fa": "پپتیدوگلیکان، پل آرابینوگالاکتان و اسیدهای مایکولیک (۶۰ تا ۹۰ کربن)",
+      "en": "Peptidoglycan, arabinogalactan bridge and mycolic acids (60–90 carbons)"
+     },
+     {
+      "fa": "فاکتور طنابی (TDM)، سولفاتیدها، PIM و Wax D",
+      "en": "Cord factor (TDM), sulfatides, PIM and Wax D"
+     },
+     {
+      "fa": "بدون LPS و اگزوتوکسین؛ آب‌گریزی، نفوذپذیری پایین و رشد آهسته",
+      "en": "No LPS or exotoxin; hydrophobicity, low permeability and slow growth"
      }
     ]
    },
@@ -1861,8 +1881,16 @@ window.BACT_MINDMAPS = {
     "titleEn": "Acid-Fast Staining and Microscopy Methods",
     "items": [
      {
-      "fa": "رنگ‌آمیزی اسیدفست و روش‌های میکروسکوپی",
-      "en": "Acid-Fast Staining and Microscopy Methods"
+      "fa": "زیل–نیلسون: باسیل قرمز براق روی زمینهٔ آبی",
+      "en": "Ziehl–Neelsen: bright-red bacilli on a blue background"
+     },
+     {
+      "fa": "کینیون (روش سرد) و اورامین فلورسنت حساس‌تر",
+      "en": "Kinyoun (cold method) and more sensitive fluorescent auramine"
+     },
+     {
+      "fa": "لام منفی سل را رد نمی‌کند؛ گزارش فقط «باسیل اسیدفست» است",
+      "en": "A negative smear does not exclude TB; the report is only “acid-fast bacilli”"
      }
     ]
    },
@@ -1871,8 +1899,16 @@ window.BACT_MINDMAPS = {
     "titleEn": "Physiology, Culture, and Classification",
     "items": [
      {
-      "fa": "فیزیولوژی، کشت و طبقه‌بندی",
-      "en": "Physiology, Culture, and Classification"
+      "fa": "لوونشتاین–جنسن: کلونی نخودی زبر در ۳ تا ۶ هفته",
+      "en": "Löwenstein–Jensen: rough buff colonies in 3–6 weeks"
+     },
+     {
+      "fa": "Middlebrook 7H10/7H11 آگار شفاف و 7H9 مایع خودکار",
+      "en": "Middlebrook 7H10/7H11 clear agar and automated liquid 7H9"
+     },
+     {
+      "fa": "طبقه‌بندی سه‌لایه: بیماری‌زایی، قابلیت کشت و سرعت رشد/رنگدانه",
+      "en": "Three-layer classification: pathogenicity, culturability and growth rate/pigment"
      }
     ]
    },
@@ -1881,8 +1917,16 @@ window.BACT_MINDMAPS = {
     "titleEn": "The Mycobacterium tuberculosis Complex",
     "items": [
      {
-      "fa": "کمپلکس مایکوباکتریوم توبرکلوزیس",
-      "en": "The Mycobacterium tuberculosis Complex"
+      "fa": "M. tuberculosis: مخزن انسانی، عامل اصلی سل انسانی",
+      "en": "M. tuberculosis: human reservoir, main cause of human TB"
+     },
+     {
+      "fa": "M. bovis: گاو و شیر غیرپاستوریزه؛ سویهٔ والد BCG",
+      "en": "M. bovis: cattle and unpasteurized milk; parent strain of BCG"
+     },
+     {
+      "fa": "M. africanum و M. microti؛ انتقال با قطرک کمتر از ۵ میکرومتر",
+      "en": "M. africanum and M. microti; transmission by droplets under 5 micrometers"
      }
     ]
    },
@@ -1891,8 +1935,16 @@ window.BACT_MINDMAPS = {
     "titleEn": "Virulence Factors and Intramacrophage Survival",
     "items": [
      {
-      "fa": "عوامل ویرولانس و بقای داخل ماکروفاژی",
-      "en": "Virulence Factors and Intramacrophage Survival"
+      "fa": "بدون توکسین کلاسیک؛ فاکتور طنابی و تحریک TNFα",
+      "en": "No classical toxins; cord factor and TNFα stimulation"
+     },
+     {
+      "fa": "سولفاتیدها و Wax D: مهار ادغام فاگوزوم–لیزوزوم",
+      "en": "Sulfatides and Wax D: blocking phagosome–lysosome fusion"
+     },
+     {
+      "fa": "توقف بلوغ فاگوزوم: Rab5 فعال، بدون PI3P و V-ATPase، pH خنثی",
+      "en": "Arrested phagosome maturation: active Rab5, no PI3P or V-ATPase, neutral pH"
      }
     ]
    },
@@ -1901,8 +1953,16 @@ window.BACT_MINDMAPS = {
     "titleEn": "Immunopathogenesis of TB and Granuloma Formation",
     "items": [
      {
-      "fa": "پاتوژنز ایمونولوژیک سل و تشکیل گرانولوم",
-      "en": "Immunopathogenesis of TB and Granuloma Formation"
+      "fa": "استنشاق آئروسل و بلع توسط ماکروفاژ آلوئولار",
+      "en": "Aerosol inhalation and uptake by alveolar macrophages"
+     },
+     {
+      "fa": "ارائهٔ آنتی‌ژن با HLA کلاس II و پاسخ CD4/Th1",
+      "en": "Antigen presentation by HLA class II and the CD4/Th1 response"
+     },
+     {
+      "fa": "گرانولوم: اپیتلیوئید، سلول غول‌آسای لانگرهانس و سلول کف‌آلود؛ سه سرنوشت",
+      "en": "Granuloma: epithelioid, Langhans giant and foam cells; three fates"
      }
     ]
    },
@@ -1911,8 +1971,16 @@ window.BACT_MINDMAPS = {
     "titleEn": "Primary TB, Secondary TB, and the Ghon Complex",
     "items": [
      {
-      "fa": "سل اولیه، سل ثانویه و کمپلکس گون",
-      "en": "Primary TB, Secondary TB, and the Ghon Complex"
+      "fa": "سل اولیه: کانون و کمپلکس گون در بخش‌های میانی و تحتانی ریه",
+      "en": "Primary TB: Ghon focus and complex in the mid and lower lung"
+     },
+     {
+      "fa": "سل ثانویه: فعال‌شدن مجدد و درگیری قلهٔ ریه",
+      "en": "Secondary TB: reactivation and apical lung involvement"
+     },
+     {
+      "fa": "مقایسهٔ سن، زمینه و الگوی ضایعه در اولیه و ثانویه",
+      "en": "Comparing age, background and lesion pattern in primary vs secondary TB"
      }
     ]
    },
@@ -1921,8 +1989,16 @@ window.BACT_MINDMAPS = {
     "titleEn": "Caseous Necrosis, Liquefaction, and Cavitation",
     "items": [
      {
-      "fa": "نکروز پنیری، مایع‌شدن و حفره‌سازی",
-      "en": "Caseous Necrosis, Liquefaction, and Cavitation"
+      "fa": "نکروز پنیری: مرکز زرد پنیرمانند بدون هستهٔ سلولی",
+      "en": "Caseous necrosis: yellow cheese-like center without cell nuclei"
+     },
+     {
+      "fa": "مایع‌شدن: تکثیر سریع خارج‌سلولی باکتری",
+      "en": "Liquefaction: rapid extracellular bacterial multiplication"
+     },
+     {
+      "fa": "حفره‌سازی: دفع باسیل، انتقال و نفوذ دشوار دارو",
+      "en": "Cavitation: bacillary shedding, transmission and poor drug penetration"
      }
     ]
    },
@@ -1931,8 +2007,16 @@ window.BACT_MINDMAPS = {
     "titleEn": "Clinical Manifestations and Extrapulmonary TB",
     "items": [
      {
-      "fa": "تظاهرات بالینی و اشکال خارج‌ریوی سل",
-      "en": "Clinical Manifestations and Extrapulmonary TB"
+      "fa": "سل ریوی: سرفهٔ بیش از دو تا سه هفته، تعریق شبانه و کاهش وزن",
+      "en": "Pulmonary TB: cough over two to three weeks, night sweats and weight loss"
+     },
+     {
+      "fa": "سل غدد لنفاوی: شایع‌ترین شکل خارج‌ریوی و آبسهٔ سرد",
+      "en": "Lymph-node TB: commonest extrapulmonary form, cold abscess"
+     },
+     {
+      "fa": "پلورال، ادراری‌تناسلی، اسکلتی، گوارش، پریکارد، حنجره و پوست",
+      "en": "Pleural, genitourinary, skeletal, gastrointestinal, pericardial, laryngeal and skin TB"
      }
     ]
    },
@@ -1941,8 +2025,16 @@ window.BACT_MINDMAPS = {
     "titleEn": "Miliary TB, Tuberculous Meningitis, and Pott Disease",
     "items": [
      {
-      "fa": "سل میلیاری، مننژیت سلی و بیماری پات",
-      "en": "Miliary TB, Tuberculous Meningitis, and Pott Disease"
+      "fa": "سل میلیاری: کانون‌های ارزنی ۱ تا ۲ میلی‌متری منتشر",
+      "en": "Miliary TB: disseminated 1–2 mm millet-seed foci"
+     },
+     {
+      "fa": "مننژیت سلی: اگزودای قاعدهٔ مغز، فلج اعصاب کرانیال و هیدروسفالی",
+      "en": "TB meningitis: basal exudate, cranial-nerve palsies and hydrocephalus"
+     },
+     {
+      "fa": "بیماری پات: مهره‌های پشتی–کمری، کیفوز و آبسهٔ سرد",
+      "en": "Pott disease: thoracolumbar vertebrae, kyphosis and cold abscess"
      }
     ]
    },
@@ -1951,8 +2043,16 @@ window.BACT_MINDMAPS = {
     "titleEn": "TB–HIV Co-infection",
     "items": [
      {
-      "fa": "تعامل سل و <bdi dir=\"ltr\" class=\"ltr-inline\">HIV</bdi>",
-      "en": "TB–HIV Co-infection"
+      "fa": "HIV گرانولوم را تخریب و سل نهفته را فعال می‌کند",
+      "en": "HIV destroys the granuloma and reactivates latent TB"
+     },
+     {
+      "fa": "تظاهر آتیپیک: حفرهٔ کمتر، لوب تحتانی و بیماری منتشر",
+      "en": "Atypical presentation: fewer cavities, lower lobe and disseminated disease"
+     },
+     {
+      "fa": "PPD منفی‌تر و غربالگری سالانهٔ عفونت نهفته",
+      "en": "More often negative PPD and annual latent-infection screening"
      }
     ]
    },
@@ -1961,8 +2061,16 @@ window.BACT_MINDMAPS = {
     "titleEn": "Laboratory Diagnosis of TB",
     "items": [
      {
-      "fa": "تشخیص آزمایشگاهی سل",
-      "en": "Laboratory Diagnosis of TB"
+      "fa": "حداقل دو نمونهٔ خلط صبحگاهی و نمونه‌های خارج‌ریوی",
+      "en": "At least two early-morning sputum samples and extrapulmonary specimens"
+     },
+     {
+      "fa": "لام مستقیم، کشت LJ و تعیین توالی کامل ژنوم",
+      "en": "Direct smear, LJ culture and whole-genome sequencing"
+     },
+     {
+      "fa": "بافت‌شناسی و ADA؛ سنجش حساسیت نیازمند باکتری زنده",
+      "en": "Histopathology and ADA; susceptibility testing requires viable bacteria"
      }
     ]
    },
@@ -1971,8 +2079,16 @@ window.BACT_MINDMAPS = {
     "titleEn": "Tuberculin Skin Test and IGRA",
     "items": [
      {
-      "fa": "تست توبرکولین و آزمون‌های آزادسازی اینترفرون گاما",
-      "en": "Tuberculin Skin Test and IGRA"
+      "fa": "TST: خواندن سفتی پس از ۴۸ تا ۷۲ ساعت، نه قرمزی",
+      "en": "TST: reading induration after 48–72 hours, not redness"
+     },
+     {
+      "fa": "آستانه‌های ۵، ۱۰ و ۱۵ میلی‌متر بر اساس گروه خطر",
+      "en": "Thresholds of 5, 10 and 15 mm by risk group"
+     },
+     {
+      "fa": "IGRA از BCG اثر نمی‌پذیرد؛ هیچ‌کدام سل فعال را تشخیص نمی‌دهند",
+      "en": "IGRA is unaffected by BCG; neither test diagnoses active TB"
      }
     ]
    },
@@ -1981,8 +2097,16 @@ window.BACT_MINDMAPS = {
     "titleEn": "TB Treatment, First-Line Drugs, and Drug Resistance",
     "items": [
      {
-      "fa": "درمان سل، داروهای خط اول و مقاومت دارویی",
-      "en": "TB Treatment, First-Line Drugs, and Drug Resistance"
+      "fa": "رژیم استاندارد ۲ ماه HRZE و ۴ ماه HR",
+      "en": "Standard regimen: 2 months HRZE and 4 months HR"
+     },
+     {
+      "fa": "ایزونیازید: KatG و InhA، هپاتیت و نوروپاتی با پیشگیری B₆",
+      "en": "Isoniazid: KatG and InhA, hepatitis and neuropathy prevented by B₆"
+     },
+     {
+      "fa": "MDR مقاومت به ایزونیازید و ریفامپین؛ پایبندی و DOT",
+      "en": "MDR is resistance to isoniazid and rifampin; adherence and DOT"
      }
     ]
    },
@@ -1991,8 +2115,16 @@ window.BACT_MINDMAPS = {
     "titleEn": "Prevention and BCG Vaccine",
     "items": [
      {
-      "fa": "پیشگیری و واکسن <bdi dir=\"ltr\" class=\"ltr-inline\">BCG</bdi>",
-      "en": "Prevention and BCG Vaccine"
+      "fa": "BCG زندهٔ ضعیف‌شدهٔ M. bovis به‌صورت داخل‌جلدی",
+      "en": "BCG: live attenuated M. bovis given intradermally"
+     },
+     {
+      "fa": "محافظت از سل شدید کودکی و اسکار دائمی",
+      "en": "Protection against severe childhood TB and a permanent scar"
+     },
+     {
+      "fa": "ممنوعیت در نقص ایمنی شدید و عفونت منتشر BCG",
+      "en": "Contraindicated in severe immunodeficiency; disseminated BCG infection"
      }
     ]
    },
@@ -2001,8 +2133,16 @@ window.BACT_MINDMAPS = {
     "titleEn": "Mycobacterium leprae and Leprosy (Hansen's Disease)",
     "items": [
      {
-      "fa": "مایکوباکتریوم لپره و بیماری جذام",
-      "en": "Mycobacterium leprae and Leprosy (Hansen's Disease)"
+      "fa": "M. leprae کشت‌ناپذیر؛ تکثیر در پاشنهٔ موش و آرمادیلو، دوبرابرشدن ۱۴ روز",
+      "en": "M. leprae non-culturable; growth in mouse footpad and armadillo, 14-day doubling"
+     },
+     {
+      "fa": "انتقال با ترشحات بینی و تماس طولانی؛ نهفتگی ۲ تا ۱۰ سال",
+      "en": "Transmission by nasal secretions and prolonged contact; 2–10-year incubation"
+     },
+     {
+      "fa": "تمایل به بافت سرد: پوست، اعصاب محیطی و سلول‌های شوان",
+      "en": "Tropism for cool tissues: skin, peripheral nerves and Schwann cells"
      }
     ]
    },
@@ -2011,8 +2151,16 @@ window.BACT_MINDMAPS = {
     "titleEn": "Leprosy Diagnosis, Treatment, and Prevention",
     "items": [
      {
-      "fa": "تشخیص، درمان و پیشگیری جذام",
-      "en": "Leprosy Diagnosis, Treatment, and Prevention"
+      "fa": "سه علامت WHO: لکهٔ کم‌حس، عصب ضخیم و باسیل اسیدفست",
+      "en": "WHO triad: hypopigmented anesthetic patch, thickened nerve and acid-fast bacilli"
+     },
+     {
+      "fa": "MDT پاسی‌باسیلاری ۶ ماه و مولتی‌باسیلاری ۱۲ ماه",
+      "en": "MDT: paucibacillary 6 months and multibacillary 12 months"
+     },
+     {
+      "fa": "واکنش‌های ایمونولوژیک و پیشگیری از معلولیت",
+      "en": "Immunologic reactions and disability prevention"
      }
     ]
    },
@@ -2021,8 +2169,16 @@ window.BACT_MINDMAPS = {
     "titleEn": "Nontuberculous Mycobacteria and the Runyon Classification",
     "items": [
      {
-      "fa": "مایکوباکتریوم‌های غیرسلی و طبقه‌بندی رانیون",
-      "en": "Nontuberculous Mycobacteria and the Runyon Classification"
+      "fa": "NTM محیطی و فرصت‌طلب؛ انتقال انسان‌به‌انسان مطرح نیست",
+      "en": "NTM are environmental and opportunistic; no person-to-person transmission"
+     },
+     {
+      "fa": "رانیون I و II: فتوکروموژن و اسکوتوکروموژن کندرشد",
+      "en": "Runyon I and II: slow-growing photochromogens and scotochromogens"
+     },
+     {
+      "fa": "رانیون III غیرکروموژن (MAC) و IV سریع‌الرشد",
+      "en": "Runyon III nonchromogens (MAC) and IV rapid growers"
      }
     ]
    },
@@ -2031,8 +2187,16 @@ window.BACT_MINDMAPS = {
     "titleEn": "Mycobacteria versus Nocardia and Actinomyces",
     "items": [
      {
-      "fa": "مقایسهٔ مایکوباکتریوم با نوکاردیا و اکتینومایسس",
-      "en": "Mycobacteria versus Nocardia and Actinomyces"
+      "fa": "اسیدفست قوی و اسید مایکولیک بلند در مایکوباکتریوم",
+      "en": "Strong acid-fastness and long mycolic acids in Mycobacterium"
+     },
+     {
+      "fa": "نوکاردیا اسیدفست ضعیف، هوازی خاکی؛ درمان TMP-SMX",
+      "en": "Nocardia weakly acid-fast, aerobic soil organism; TMP-SMX treatment"
+     },
+     {
+      "fa": "اکتینومایسس غیراسیدفست، بی‌هوازی فلور دهان؛ پنی‌سیلین و تخلیه",
+      "en": "Actinomyces non-acid-fast, anaerobic oral flora; penicillin and drainage"
      }
     ]
    }
@@ -2122,12 +2286,16 @@ window.BACT_MINDMAPS = {
       "en": "Pathogenesis: From Follicle to Blindness"
      },
      {
-      "fa": "تشخیص آزمایشگاهی",
+      "fa": "سیستم مرحله‌بندی ساده‌شدهٔ سازمان جهانی بهداشت",
       "en": "The Simplified WHO Staging System"
      },
      {
-      "fa": "درمان و کنترل تراخم",
+      "fa": "تشخیص آزمایشگاهی",
       "en": "Laboratory Diagnosis"
+     },
+     {
+      "fa": "درمان و کنترل تراخم",
+      "en": "Treatment and Control of Trachoma"
      }
     ]
    },
@@ -2152,8 +2320,12 @@ window.BACT_MINDMAPS = {
       "en": "Neonatal Infections"
      },
      {
-      "fa": "تشخیص، درمان و پیشگیری",
+      "fa": "سندرم رایتر (آرتریت واکنشی)",
       "en": "Reiter Syndrome (Reactive Arthritis)"
+     },
+     {
+      "fa": "تشخیص، درمان و پیشگیری",
+      "en": "Diagnosis, Treatment and Prevention"
      }
     ]
    },
@@ -2208,20 +2380,24 @@ window.BACT_MINDMAPS = {
     "titleEn": "Laboratory Diagnosis: NAAT, Cell Culture, Staining, and Serology",
     "items": [
      {
+      "fa": "آزمون‌های تکثیر اسید نوکلئیک (NAAT)",
+      "en": "Nucleic Acid Amplification Tests (NAAT)"
+     },
+     {
       "fa": "نمونه‌گیری و انتقال",
-      "en": "Laboratory Diagnosis: NAAT, Cell Culture, Staining, and Serology"
+      "en": "Specimen Collection and Transport"
      },
      {
       "fa": "کشت سلولی",
-      "en": "Laboratory Diagnosis: NAAT, Cell Culture, Staining, and Serology"
+      "en": "Cell Culture"
      },
      {
       "fa": "رنگ‌آمیزی و میکروسکوپی",
-      "en": "Laboratory Diagnosis: NAAT, Cell Culture, Staining, and Serology"
+      "en": "Staining and Microscopy"
      },
      {
       "fa": "سرولوژی",
-      "en": "Laboratory Diagnosis: NAAT, Cell Culture, Staining, and Serology"
+      "en": "Serology"
      }
     ]
    },
@@ -2231,19 +2407,19 @@ window.BACT_MINDMAPS = {
     "items": [
      {
       "fa": "اصول کلی دارودرمانی",
-      "en": "Specimen Collection and Transport"
+      "en": "General Principles of Drug Therapy"
      },
      {
       "fa": "رژیم‌های درمانی بر اساس سندرم",
-      "en": "Nucleic Acid Amplification Tests (NAAT)"
+      "en": "Treatment Regimens by Syndrome"
      },
      {
       "fa": "مقاومت دارویی و شکست درمان",
-      "en": "Cell Culture"
+      "en": "Drug Resistance and Treatment Failure"
      },
      {
       "fa": "پیشگیری و کنترل",
-      "en": "Staining and Microscopy"
+      "en": "Prevention and Control"
      }
     ]
    }

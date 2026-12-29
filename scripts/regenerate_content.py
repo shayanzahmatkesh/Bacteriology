@@ -84,7 +84,8 @@ def main():
             for fig in sec.get("figures", []):
                 total_fig += 1
                 lines.append(f"![{fig.get('tagFa', '')}]({fig.get('src', '')})")
-                lines.append(f"*{fig.get('captionFa', '')}*")
+                # V11 H: <em> not *...* — no markdown asterisks in content/
+                lines.append(f"<em>{fig.get('captionFa', '')}</em>")
                 lines.append("")
             translations.append({
                 "id": sec["id"],

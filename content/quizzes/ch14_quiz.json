@@ -476,8 +476,8 @@
     "fa": "C. botulinum"
    },
    {
-    "en": "C. perferingens",
-    "fa": "C. perferingens"
+    "en": "C. perfringens",
+    "fa": "C. perfringens"
    },
    {
     "en": "C. difficile",
@@ -547,7 +547,7 @@
   "sectionId": "ch14-s4",
   "source": "basic-science",
   "stemEn": "The toxin of which of the following bacteria is encoded by phage genes? (Basic Dental Sciences, Esfand 99 - National)",
-  "stemFa": "کدام‌یک از توکسین‌های باکتریایی زیر توسط ژن‌های فاژی رمزگشایی می‌شود؟ (آزمون دندانپزشکی اسفند ۹۹ - کشوری)",
+  "stemFa": "کدام‌یک از توکسین‌های باکتریایی زیر توسط ژن‌های فاژی کد می‌شود؟ (آزمون دندانپزشکی اسفند ۹۹ - کشوری)",
   "type": "basic-science"
  },
  {

@@ -186,16 +186,16 @@
     "fa": "سروگروپ A"
    },
    {
-    "en": "Serogroup W-135",
-    "fa": "سروگروپ W-135"
+    "en": "Serogroup W",
+    "fa": "سروگروپ W"
    },
    {
     "en": "Serogroup Y",
     "fa": "سروگروپ Y"
    }
   ],
-  "rationaleEn": "Serogroup B capsular polysaccharide is poly-α-2,8-sialic acid, identical to human NCAM, so it is poorly immunogenic and no capsular vaccine exists; MenB vaccines are protein-based. A, C, Y, and W-135 are covered by the quadrivalent polysaccharide/conjugate vaccines.",
-  "rationaleFa": "گزینه صحیح: الف — «سروگروپ B»\nتحلیل علمی: کپسول سروگروپ B مننگوکوک از جنس پلی-آلفا-۲،۸-سیالیک اسید است که از نظر ساختاری با اسید سیالیک چسبندگی سلول‌های عصبی انسان (NCAM) و کپسول K1 اشرشیا کلی یکسان است. این شباهت مولکولی موجب تحمل ایمنی و ایمنی‌زایی بسیار ضعیف کپسول B شده و به همین دلیل واکسن کپسولی پلی‌ساکاریدی علیه این سروگروپ وجود ندارد. واکسن‌های ضد B مننگوکوک از نوع پروتئینی هستند. در مقابل، برای سروگروپ‌های A، C، Y و W-135 واکسن چهارظرفیتی پلی‌ساکاریدی و کونژوگه در دسترس است.\nرد سایر گزینه‌ها:\nب) «سروگروپ A» — برای سروگروپ A واکسن کپسولی موجود است و در واکسن چهارظرفیتی MenACWY پوشش داده می‌شود.\nج) «سروگروپ W-135» — سروگروپ W-135 در واکسن چهارظرفیتی پلی‌ساکاریدی و کونژوگه پوشش داده می‌شود.\nد) «سروگروپ Y» — سروگروپ Y نیز جزء واکسن چهارظرفیتی است.",
+  "rationaleEn": "Serogroup B capsular polysaccharide is poly-α-2,8-sialic acid, identical to human NCAM, so it is poorly immunogenic and no capsular vaccine exists; MenB vaccines are protein-based. A, C, Y, and W are covered by the quadrivalent polysaccharide/conjugate vaccines.",
+  "rationaleFa": "گزینه صحیح: الف — «سروگروپ B»\nتحلیل علمی: کپسول سروگروپ B مننگوکوک از جنس پلی-آلفا-۲،۸-سیالیک اسید است که از نظر ساختاری با اسید سیالیک چسبندگی سلول‌های عصبی انسان (NCAM) و کپسول K1 اشرشیا کلی یکسان است. این شباهت مولکولی موجب تحمل ایمنی و ایمنی‌زایی بسیار ضعیف کپسول B شده و به همین دلیل واکسن کپسولی پلی‌ساکاریدی علیه این سروگروپ وجود ندارد. واکسن‌های ضد B مننگوکوک از نوع پروتئینی هستند. در مقابل، برای سروگروپ‌های A، C، Y و W واکسن چهارظرفیتی پلی‌ساکاریدی و کونژوگه در دسترس است.\nرد سایر گزینه‌ها:\nب) «سروگروپ A» — برای سروگروپ A واکسن کپسولی موجود است و در واکسن چهارظرفیتی MenACWY پوشش داده می‌شود.\nج) «سروگروپ W» — سروگروپ W در واکسن چهارظرفیتی پلی‌ساکاریدی و کونژوگه پوشش داده می‌شود.\nد) «سروگروپ Y» — سروگروپ Y نیز جزء واکسن چهارظرفیتی است.",
   "sectionId": "ch13-s3",
   "source": "basic-science",
   "stemEn": "A capsular polysaccharide vaccine is currently NOT available against which serogroup of N. meningitidis?",
@@ -601,7 +601,7 @@
    }
   ],
   "rationaleEn": "Meningococcal vaccines are based on capsular antigens: quadrivalent polysaccharide/conjugate MenACWY and protein-based MenB vaccines. Killed or live attenuated whole-cell vaccines and flagellar antigens are not used; Neisseria lack flagella.",
-  "rationaleFa": "گزینه صحیح: ب — «آنتی‌ژن‌های کپسولی باکتری»\nتحلیل علمی: واکسن‌های مننگوکوکی بر پایهٔ آنتی‌ژن‌های کپسولی ساخته می‌شوند: واکسن چهارظرفیتی پلی‌ساکاریدی و کونژوگه علیه سروگروپ‌های A، C، Y و W-135 و واکسن‌های پروتئینی MenB (نظیر fHbp) برای سروگروپ B که کپسول آن ایمنی‌زایی ضعیفی دارد. کپسول پلی‌ساکاریدی مهم‌ترین فاکتور ویرولانس و اساس سروگروه‌بندی است.\nرد سایر گزینه‌ها:\nالف) «باکتری کشته‌شده» — واکسن سلول کامل کشته‌شدهٔ مننگوکوک به‌صورت روتین به کار نمی‌رود.\nج) «باکتری ضعیف شده\nد) «آنتی‌ژن‌های فلاژلی باکتری» — نایسریاها تاژک ندارند و حرکتشان از نوع تکان‌خوردن با پیلی تیپ IV است.",
+  "rationaleFa": "گزینه صحیح: ب — «آنتی‌ژن‌های کپسولی باکتری»\nتحلیل علمی: واکسن‌های مننگوکوکی بر پایهٔ آنتی‌ژن‌های کپسولی ساخته می‌شوند: واکسن چهارظرفیتی پلی‌ساکاریدی و کونژوگه علیه سروگروپ‌های A، C، Y و W و واکسن‌های پروتئینی MenB (نظیر fHbp) برای سروگروپ B که کپسول آن ایمنی‌زایی ضعیفی دارد. کپسول پلی‌ساکاریدی مهم‌ترین فاکتور ویرولانس و اساس سروگروه‌بندی است.\nرد سایر گزینه‌ها:\nالف) «باکتری کشته‌شده» — واکسن سلول کامل کشته‌شدهٔ مننگوکوک به‌صورت روتین به کار نمی‌رود.\nج) «باکتری ضعیف شده\nد) «آنتی‌ژن‌های فلاژلی باکتری» — نایسریاها تاژک ندارند و حرکتشان از نوع تکان‌خوردن با پیلی تیپ IV است.",
   "sectionId": "ch13-s3",
   "source": "basic-science",
   "stemEn": "Which option is correct regarding the N. meningitidis vaccine? (Medicine, Shahrivar 95 - Ahvaz region / Medicine, Esfand 93 - North region / Dentistry, Esfand 95 - Tabriz region / Dentistry refresher, Shahrivar 98 - Ahvaz region)",

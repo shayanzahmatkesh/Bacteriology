@@ -50,7 +50,7 @@
    }
   ],
   "rationaleEn": "Correct answer: A — \"Trachoma (prevented by facial hygiene/sanitation) — C. trachomatis (D–K)\"\nExplanation: A-C cause trachoma; D-K cause neonatal conjunctivitis and pneumonia.\nWhy the other options are wrong:\nB) \"LGV; C. psittaci\" — LGV is from L1–L3 and psittacosis from C. psittaci, not this combination.\nC) \"Psittacosis; M. pneumoniae\" — Psittacosis is from C. psittaci, not Mycoplasma pneumoniae.\nD) \"Chancroid; N. gonorrhoeae\" — Chancroid is from Haemophilus ducreyi, not gonococcus.",
-  "rationaleFa": "گزینه صحیح: الف — «تراخم (پیشگیری با شست‌وشوی صورت و بهداشت محیط) — عفونت با Chlamydia trachomatis (سرووارهای D–K)»\nتحلیل علمی: سرووارهای A، B، Ba و C عامل تراخم‌اند و کونژنکتیویت/پنومونی نوزاد با سرووارهای D–K *C. trachomatis* رخ می‌دهد.\nرد سایر گزینه‌ها:\nب) «لنفوگرانولوم ونروم — C. psittaci» — LGV با L1–L3 است و پسیتاکوز با C. psittaci، نه این ترکیب.\nج) «پسیتاکوز — Mycoplasma pneumoniae» — پسیتاکوز از C. psittaci است، نه مایکوپلاسما پنومونیه.\nد) «شانکر نرم — Neisseria gonorrhoeae» — شانکر نرم از هموفیلوس دوکریی است، نه گونوکوک.",
+  "rationaleFa": "گزینه صحیح: الف — «تراخم (پیشگیری با شست‌وشوی صورت و بهداشت محیط) — عفونت با Chlamydia trachomatis (سرووارهای D–K)»\nتحلیل علمی: سرووارهای A، B، Ba و C عامل تراخم‌اند و کونژنکتیویت/پنومونی نوزاد با سرووارهای D–K <em>C. trachomatis</em> رخ می‌دهد.\nرد سایر گزینه‌ها:\nب) «لنفوگرانولوم ونروم — C. psittaci» — LGV با L1–L3 است و پسیتاکوز با C. psittaci، نه این ترکیب.\nج) «پسیتاکوز — Mycoplasma pneumoniae» — پسیتاکوز از C. psittaci است، نه مایکوپلاسما پنومونیه.\nد) «شانکر نرم — Neisseria gonorrhoeae» — شانکر نرم از هموفیلوس دوکریی است، نه گونوکوک.",
   "sectionId": "ch19-s4",
   "source": "basic-science",
   "stemEn": "C. trachomatis serovars A, B, Ba, C cause which disease, and a neonate with bilateral conjunctivitis, interstitial pneumonia, and Giemsa inclusions has:",
@@ -62,7 +62,7 @@
   "id": "m19-op-3",
   "options": [
    {
-    "en": "LGV (C. trachomatis L1–L3) causes suppurative inguinal adenitis, proctitis, and fistulas (NOT condyloma); parrot fever is caused by Chlamydophila psittaci*",
+    "en": "LGV (C. trachomatis L1–L3) causes suppurative inguinal adenitis, proctitis, and fistulas (NOT condyloma); parrot fever is caused by Chlamydophila psittaci",
     "fa": "LGV (سرووارهای L1–L3 C. trachomatis) با تورم چرکی غدد لنفاوی اینگوئینال، پروکتیت و فیستول همراه است (کوندیلوما ایجاد نمی‌کند)؛ و عامل تب طوطی Chlamydophila psittaci است"
    },
    {
@@ -78,7 +78,7 @@
     "fa": "C. trachomatis عامل اصلی پسیتاکوز است"
    }
   ],
-  "rationaleEn": "Correct answer: A — \"LGV (C. trachomatis L1–L3) causes suppurative inguinal adenitis, proctitis, and fistulas (NOT condyloma); parrot fever is caused by Chlamydophila psittaci*\"\nExplanation: LGV (L1-L3) causes buboes, proctitis and fistulae; psittacosis is due to C. psittaci.\nWhy the other options are wrong:\nB) \"LGV causes condyloma\" — Condyloma (genital warts) is from HPV, not LGV.\nC) \"C. pneumoniae causes parrot fever\" — The agent of psittacosis is C. psittaci, not C. pneumoniae.\nD) \"C. trachomatis causes psittacosis\" — Psittacosis is from C. psittaci and C. trachomatis is not its agent.",
+  "rationaleEn": "Correct answer: A — \"LGV (C. trachomatis L1–L3) causes suppurative inguinal adenitis, proctitis, and fistulas (NOT condyloma); parrot fever is caused by Chlamydophila psittaci\"\nExplanation: LGV (L1-L3) causes buboes, proctitis and fistulae; psittacosis is due to C. psittaci.\nWhy the other options are wrong:\nB) \"LGV causes condyloma\" — Condyloma (genital warts) is from HPV, not LGV.\nC) \"C. pneumoniae causes parrot fever\" — The agent of psittacosis is C. psittaci, not C. pneumoniae.\nD) \"C. trachomatis causes psittacosis\" — Psittacosis is from C. psittaci and C. trachomatis is not its agent.",
   "rationaleFa": "گزینه صحیح: الف — «LGV (سرووارهای L1–L3 C. trachomatis) با تورم چرکی غدد لنفاوی اینگوئینال، پروکتیت و فیستول همراه است (کوندیلوما ایجاد نمی‌کند)؛ و عامل تب طوطی Chlamydophila psittaci است»\nتحلیل علمی: LGV با L1–L3 همراه آدنوپاتی چرکی اینگوینال، پروکتیت و فیستول است؛ تب طوطی از C. psittaci و منشأ پرنده است.\nرد سایر گزینه‌ها:\nب) «LGV باعث کوندیلومای مسطح می‌شود» — کوندیلوما (زگیل تناسلی) از HPV است، نه LGV.\nج) «عامل تب طوطی C. pneumoniae است» — عامل پسیتاکوز C. psittaci است نه C. pneumoniae.\nد) «C. trachomatis عامل اصلی پسیتاکوز است» — پسیتاکوز از C. psittaci است و C. trachomatis عامل آن نیست.",
   "sectionId": "ch19-s6",
   "source": "basic-science",
@@ -108,7 +108,7 @@
    }
   ],
   "rationaleEn": "Correct answer: B — \"Psittacosis\"\nExplanation: Psittacosis is caused by C. psittaci, not C. trachomatis.\nWhy the other options are wrong:\nA) \"Trachoma\" — Trachoma is from C. trachomatis serovars A–C.\nC) \"Lymphogranuloma venereum\" — LGV is from C. trachomatis L1–L3.\nD) \"Pneumonia\" — Neonatal pneumonia is from C. trachomatis D–K.",
-  "rationaleFa": "گزینه صحیح: ب — «سیتاکوزیس»\nتحلیل علمی: پسیتاکوز از *C. psittaci* است، نه *C. trachomatis*؛ تراخم، LGV و پنومونی (نوزاد) با تراکوماتیس رخ می‌دهند.\nرد سایر گزینه‌ها:\nالف) «تراخم» — تراخم با سرووارهای A–C تراکوماتیس است.\nج) «لنفوم گرانولوم و نروم» — LGV با L1–L3 تراکوماتیس است.\nد) «پنومونی» — پنومونی نوزاد با D–K تراکوماتیس است.",
+  "rationaleFa": "گزینه صحیح: ب — «سیتاکوزیس»\nتحلیل علمی: پسیتاکوز از <em>C. psittaci</em> است، نه <em>C. trachomatis</em>؛ تراخم، LGV و پنومونی (نوزاد) با تراکوماتیس رخ می‌دهند.\nرد سایر گزینه‌ها:\nالف) «تراخم» — تراخم با سرووارهای A–C تراکوماتیس است.\nج) «لنفوم گرانولوم و نروم» — LGV با L1–L3 تراکوماتیس است.\nد) «پنومونی» — پنومونی نوزاد با D–K تراکوماتیس است.",
   "sectionId": "ch19-s3",
   "source": "basic-science",
   "stemEn": "All of the following diseases are caused by Chlamydia trachomatis, except: (Dentistry, Esfand 94 - North Region)",
@@ -137,7 +137,7 @@
    }
   ],
   "rationaleEn": "Correct answer: B — \"Oculogenital serovars of Chlamydia trachomatis\"\nExplanation: D-K serovars cause neonatal inclusion conjunctivitis.\nWhy the other options are wrong:\nA) \"Ocular serovars of Chlamydia trachomatis\" — Ocular serovars A–C cause trachoma and are transmitted mainly eye-to-eye, not neonatal conjunctivitis.\nC) \"LGV serovars of Chlamydia trachomatis\" — LGV (L1–L3) is a lymphatic-genital infection, not neonatal conjunctivitis.\nD) \"Treponema pallidum subsp. endemicum\" — Treponema pallidum subsp. endemicum causes bejel and does not involve the newborn eye.",
-  "rationaleFa": "گزینه صحیح: ب — «سروتیپ‌های چشمی- تناسلی کلامیدیا تراکوماتیس»\nتحلیل علمی: کونژنکتیویت انکلوزیونی نوزاد از سرووارهای D–K (چشمی-تناسلی) *C. trachomatis* در حین زایمان منتقل می‌شود.\nرد سایر گزینه‌ها:\nالف) «سروتیپ‌های چشمی کلامیدیا تراکوماتیس» — سرووارهای چشمی A–C عامل تراخم‌اند و عمدتاً چشم‌به‌چشم منتقل می‌شوند، نه کونژنکتیویت نوزاد.\nج) «سروتیپ‌های LGV کلامیدیا تراکوماتیس» — LGV (L1–L3) عفونت لنفاوی-تناسلی است، نه کونژنکتیویت نوزاد.\nد) «تروپونما پالیدوم زیر گونه ی اندمیکوم» — ترپونما پالیدوم اندمیکوم عامل بجل (bejel) است و چشم نوزاد را درگیر نمی‌کند.",
+  "rationaleFa": "گزینه صحیح: ب — «سروتیپ‌های چشمی- تناسلی کلامیدیا تراکوماتیس»\nتحلیل علمی: کونژنکتیویت انکلوزیونی نوزاد از سرووارهای D–K (چشمی-تناسلی) <em>C. trachomatis</em> در حین زایمان منتقل می‌شود.\nرد سایر گزینه‌ها:\nالف) «سروتیپ‌های چشمی کلامیدیا تراکوماتیس» — سرووارهای چشمی A–C عامل تراخم‌اند و عمدتاً چشم‌به‌چشم منتقل می‌شوند، نه کونژنکتیویت نوزاد.\nج) «سروتیپ‌های LGV کلامیدیا تراکوماتیس» — LGV (L1–L3) عفونت لنفاوی-تناسلی است، نه کونژنکتیویت نوزاد.\nد) «تروپونما پالیدوم زیر گونه ی اندمیکوم» — ترپونما پالیدوم اندمیکوم عامل بجل (bejel) است و چشم نوزاد را درگیر نمی‌کند.",
   "sectionId": "ch19-s3",
   "source": "basic-science",
   "stemEn": "Which of the following bacteria causes inclusion conjunctivitis in newborns? (Dentistry, Shahrivar 98 - Azad Region)",

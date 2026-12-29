@@ -251,14 +251,27 @@
 
     /* Article Content Styling */
     .art-body { font-size: 1.02rem; line-height: 1.92; color: var(--text-primary); }
-    .art-body h3, .art-body h4, .art-body .sec-subhead {
-      margin: 1.35rem 0 0.55rem;
-      font-size: 1.12rem;
-      font-weight: 800;
-      color: var(--accent);
-      border-bottom: 1px solid var(--border-subtle);
-      padding-bottom: 0.25rem;
+    /* V10 team 8 heading hierarchy (audit §6.1): h3 > h4 > h5 distinct */
+    .art-body h3 {
+      margin: 1.6rem 0 0.6rem; font-size: 1.2rem; font-weight: 800;
+      color: var(--accent); line-height: 1.55;
+      border-bottom: 1px solid var(--border-strong); padding-bottom: 0.35rem;
     }
+    .art-body h4, .art-body .sec-subhead {
+      margin: 1.4rem 0 0.5rem; font-size: 1.08rem; font-weight: 800;
+      color: var(--accent); line-height: 1.55;
+      border-inline-start: 3px solid var(--accent); padding-inline-start: 0.65rem;
+    }
+    .art-body h5 {
+      margin: 1.15rem 0 0.45rem; font-size: 1rem; font-weight: 700;
+      color: var(--text-primary); line-height: 1.55;
+      border-inline-start: 2px solid var(--border-strong); padding-inline-start: 0.65rem;
+    }
+    .art-body h3, .art-body h4, .art-body h5 { break-after: avoid; break-inside: avoid; text-align: start; }
+    .art-body ol li::marker { direction: ltr; unicode-bidi: isolate; }
+    .art-body ol li { padding-inline-start: 0.3rem; }
+    .art-body figure { margin: 1.2rem auto 1.4rem; text-align: center; break-inside: avoid; }
+    .art-body figcaption { font-size: 0.88rem; line-height: 1.75; color: var(--text-secondary); text-align: start; margin-top: 0.5rem; }
     .art-body p, .art-body .blk-p { margin: 0.65rem 0; }
     .art-body ul, .art-body ol { padding-inline-start: 1.45rem; margin: 0.65rem 0; }
     .art-body li { margin: 0.4rem 0; }
@@ -321,13 +334,22 @@
         font-size: 1.06rem;
         line-height: 1.95;
       }
-      .art-body h3, .art-body h4, .art-body .sec-subhead { font-size: 1.12rem; }
+      .art-body h3 { font-size: 1.14rem; }
+      .art-body h4, .art-body .sec-subhead { font-size: 1.05rem; }
+      .art-body h5 { font-size: 1rem; }
       .art-tab-title { font-size: 0.96rem; }
       .art-btn { min-height: 40px; font-size: 0.86rem; }
     }
     @media print {
+      /* Audit §0.1: print is Persian-only even if UI is EN/bilingual. */
+      html[data-lang-mode] .lang-en { display: none !important; }
+      html[data-lang-mode="en"] .lang-fa { display: revert !important; }
       .art-topbar, .art-tabs, .art-hero { display: none !important; }
       .art-card { border: 0; box-shadow: none; padding: 0; }
+      .art-body table { display: table; overflow: visible; break-inside: auto; }
+      .art-body thead { display: table-header-group; }
+      .art-body tr { break-inside: avoid; }
+      .art-body p, .art-body li { orphans: 2; widows: 2; }
     }
   </style>
 </head>
@@ -397,6 +419,18 @@
     setTheme(savedTheme);
     themeBtn.addEventListener('click', () => setTheme(html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark'));
     document.getElementById('artPrintBtn').addEventListener('click', () => window.print());
+    // Audit §0.1: browser print is Persian-only regardless of UI language.
+    let artLangBeforePrint = 'fa';
+    window.addEventListener('beforeprint', () => {
+      artLangBeforePrint = html.getAttribute('data-lang-mode') || 'fa';
+      html.setAttribute('data-lang-mode', 'fa');
+      html.setAttribute('dir', 'rtl'); html.setAttribute('lang', 'fa');
+    });
+    window.addEventListener('afterprint', () => {
+      html.setAttribute('data-lang-mode', artLangBeforePrint);
+      html.setAttribute('dir', artLangBeforePrint === 'en' ? 'ltr' : 'rtl');
+      html.setAttribute('lang', artLangBeforePrint === 'en' ? 'en' : 'fa');
+    });
 
     // Language switcher
     function setLang(mode) {
@@ -436,6 +470,134 @@
         .replace(/\$([^$\n]{1,180})\$/g, (_, e) => `<span dir="ltr" style="font-family:Cambria,Georgia,serif;font-weight:600">${formatArtTex(e)}</span>`);
     }
 
+    // V12-A parenthesis/bidi lock: same classes and mechanism as
+    // js/app.js fixBidi + the final block of css/style.css (this page
+    // does not load app.js). English parentheticals become
+    // bdi.ltr-paren, Persian/mixed ones span.fa-paren, bare Latin runs
+    // bdi.ltr-inline; CSS moves each unit whole to the next line on
+    // card/title/meta surfaces instead of splitting it.
+    function lockParensBidi(root) {
+      if (!root || !root.querySelectorAll) return;
+      var SKIP = '.lang-en, .ltr-paren, .fa-paren, .paren-lock, .fig-ref, code, pre, textarea, script, style, option, svg, [dir="ltr"]';
+      var INLINE_OK = /^(STRONG|B|EM|I|SPAN|A|U|S|SUP|SUB|MARK|SMALL|ABBR|CITE|Q|BDI|FONT|LABEL)$/;
+      function textNodes(re) {
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+          acceptNode: function (node) {
+            var p = node.parentElement;
+            if (!p || p.closest(SKIP)) return NodeFilter.FILTER_REJECT;
+            return re.test(node.nodeValue || '')
+              ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
+          }
+        });
+        var out = [], n;
+        while ((n = walker.nextNode())) out.push(n);
+        return out;
+      }
+      // 1) Bare Latin runs -> bdi.ltr-inline (also inside parentheticals;
+      //    step 2 then carries them into the parenthetical unit).
+      var LTR_RE = /[A-Za-z][A-Za-z0-9&+.\/'’-]*(?: [A-Za-z0-9][A-Za-z0-9&+.\/'’-]*)*/g;
+      textNodes(/[A-Za-z]/).forEach(function (node) {
+        var text = node.nodeValue;
+        if (!text || !node.parentNode || node.parentElement.closest('.ltr-inline, bdi')) return;
+        var frag = document.createDocumentFragment();
+        var last = 0, m, changed = false;
+        LTR_RE.lastIndex = 0;
+        while ((m = LTR_RE.exec(text))) {
+          if (m.index > last) frag.appendChild(document.createTextNode(text.slice(last, m.index)));
+          var b = document.createElement('bdi');
+          b.className = m[0].length > 24 ? 'ltr-inline ltr-flow' : 'ltr-inline';
+          b.setAttribute('dir', 'ltr');
+          b.textContent = m[0];
+          frag.appendChild(b);
+          last = m.index + m[0].length;
+          changed = true;
+        }
+        if (last < text.length) frag.appendChild(document.createTextNode(text.slice(last)));
+        if (changed) node.parentNode.replaceChild(frag, node);
+      });
+      // 2) Balanced parentheticals (same-parent sibling range, so
+      //    "(<em>Acinetobacter</em>)" and "(EB و RB)" are covered) ->
+      //    span.fa-paren when Persian/mixed, bdi.ltr-paren when Latin.
+      function tryWrap(parent, kids, startIdx, openOff) {
+        var stack = [], total = 0, inner = '', endIdx = -1, endOff = -1;
+        for (var j = startIdx; j < kids.length && endIdx < 0; j++) {
+          var node = kids[j], text;
+          if (node.nodeType === 3) {
+            text = j === startIdx ? node.nodeValue.slice(openOff) : node.nodeValue;
+          } else if (node.nodeType === 1 && INLINE_OK.test(node.tagName) &&
+                     !node.classList.contains('lang-en')) {
+            text = node.textContent || '';
+          } else return false;
+          for (var k = 0; k < text.length; k++) {
+            var c = text[k];
+            total++;
+            if (total > 96) return false;
+            if (c === '(' || c === '[') {
+              stack.push(c);
+              if (stack.length > 1) inner += c;
+            } else if (c === ')' || c === ']') {
+              if (stack[stack.length - 1] !== (c === ')' ? '(' : '[')) return false;
+              stack.pop();
+              if (!stack.length) {
+                if (node.nodeType !== 3) return false;
+                endIdx = j;
+                endOff = (j === startIdx ? openOff : 0) + k;
+                break;
+              }
+              inner += c;
+            } else if (stack.length >= 1 && total > 1) inner += c;
+          }
+        }
+        if (endIdx < 0 || !inner.trim()) return false;
+        var isFa = /[\u0600-\u06FF]/.test(inner);
+        if (!isFa && !/[A-Za-z0-9]/.test(inner)) return false;
+        var startNode = kids[startIdx];
+        if (openOff > 0) startNode = startNode.splitText(openOff);
+        var endNode = kids[endIdx];
+        if (endNode === kids[startIdx] && openOff > 0) endNode = startNode;
+        var endSplitAt = endNode === startNode && endIdx === startIdx
+          ? endOff - openOff + 1 : endOff + 1;
+        if (endSplitAt < endNode.nodeValue.length) endNode.splitText(endSplitAt);
+        var el;
+        if (isFa) {
+          el = document.createElement('span');
+          el.className = 'fa-paren' + (total > 22 ? ' fa-flow' : '');
+        } else {
+          el = document.createElement('bdi');
+          el.className = 'ltr-paren' + (total - 2 > 28 ? ' ltr-flow' : '');
+          el.setAttribute('dir', 'ltr');
+        }
+        parent.insertBefore(el, startNode);
+        var cur = startNode;
+        while (cur) {
+          var next = cur.nextSibling;
+          el.appendChild(cur);
+          if (cur === endNode) break;
+          cur = next;
+        }
+        return true;
+      }
+      var parents = [], seen = new Set();
+      textNodes(/[(\[]/).forEach(function (node) {
+        var p = node.parentElement;
+        if (p && !seen.has(p)) { seen.add(p); parents.push(p); }
+      });
+      parents.forEach(function (parent) {
+        if (parent.closest('.fa-paren, .ltr-paren, .paren-lock')) return;
+        for (var guard = 0; guard < 200; guard++) {
+          var kids = Array.from(parent.childNodes), wrapped = false;
+          for (var i = 0; i < kids.length && !wrapped; i++) {
+            if (kids[i].nodeType !== 3) continue;
+            var s = kids[i].nodeValue;
+            for (var oi = 0; oi < s.length; oi++) {
+              if (s[oi] !== '(' && s[oi] !== '[') continue;
+              if (tryWrap(parent, kids, i, oi)) { wrapped = true; break; }
+            }
+          }
+          if (!wrapped) break;
+        }
+      });
+    }
     function render(id) {
       if (!articles.length) {
         containerEl.innerHTML = '<p>مقاله‌ای یافت نشد.</p>';
@@ -484,6 +646,7 @@
           ${art.htmlEn ? `<section class="art-en-section lang-en" dir="ltr"><span class="art-en-banner">English Full Text / Translation</span>${renderArtMath(art.htmlEn)}</section>` : ''}
         </div>
       `;
+      try { lockParensBidi(document.body); } catch (e) { /* paren lock must not break rendering */ }
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 

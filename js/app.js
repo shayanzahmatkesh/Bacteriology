@@ -740,8 +740,10 @@
      Every LTR run found in RTL text is wrapped in an isolated <span dir="ltr">.
      ========================================================================== */
   const BIDI_STRONG_RE = /[A-Za-z0-9\u06F0-\u06F9\u0660-\u0669\u00B0\u00B1\u00B5\u03BC\u00D7\u00F7\u2212\u2264\u2265\u00B7\u2070-\u209F\u00B2\u00B3\u00B9\u207A\u207B\u2080-\u2089]/;
-  const BIDI_CHAR_RE = /[A-Za-z0-9\u06F0-\u06F9\u0660-\u0669\u066A\u066B\u066C\u00B0\u00B1\u00B5\u03BC\u00D7\u00F7\u2212\u2013\u2014\u2192\u2191\u2193\u2264\u2265\u00B7\u2070-\u209F\u00B2\u00B3\u00B9\u207A\u207B\u2080-\u2089.,:;\/%+\-−×÷=<>≤≥±^_°()\[\]{}'’" \t]/;
-  const BIDI_SKIP = 'bdi, .td-ltr, .td-en-sub, .ltr-inline, .lang-en, .mt-formula, .auto-math, .chem, .formula-block, mjx-container, svg, code, pre, textarea, script, style, [dir="ltr"], [contenteditable="true"]';
+  // '&' included so "(Streptococci & Enterococci)" is ONE parenthetical
+  // run, not two terms with a bare ampersand the line can split at.
+  const BIDI_CHAR_RE = /[A-Za-z0-9\u06F0-\u06F9\u0660-\u0669\u066A\u066B\u066C\u00B0\u00B1\u00B5\u03BC\u00D7\u00F7\u2212\u2013\u2014\u2192\u2191\u2193\u2264\u2265\u00B7\u2070-\u209F\u00B2\u00B3\u00B9\u207A\u207B\u2080-\u2089.,:;\/%+&\-−×÷=<>≤≥±^_°()\[\]{}'’" \t]/;
+  const BIDI_SKIP = 'bdi, .td-ltr, .td-en-sub, .ltr-inline, .fa-paren, .lang-en, .mt-formula, .auto-math, .chem, .formula-block, mjx-container, svg, code, pre, textarea, script, style, option, [dir="ltr"], [contenteditable="true"]';
 
   function bidiRunStart(text, i) {
     const c = text[i];
@@ -778,7 +780,7 @@
       const before = r;
       r = r.replace(/[ \t]+$/, '');
       if (/[.,;:\u066B\u066C]$/.test(r)) { r = r.slice(0, -1); continue; }
-      if (/[=\/×÷→\-–—−]$/.test(r)) { r = r.slice(0, -1); continue; }
+      if (/[=\/×÷→&\-–—−]$/.test(r)) { r = r.slice(0, -1); continue; }
       const last = r[r.length - 1];
       if (last === '(' || last === '[' || last === '{') { r = r.slice(0, -1); continue; }
       if (last === ')' || last === ']' || last === '}') {
@@ -840,11 +842,34 @@
         const run = trimBidiRun(raw);
         if (!run || (!BIDI_STRONG_RE.test(run) && !/[<>≤≥]/.test(run))) { i++; continue; }
         const runStart = i + raw.indexOf(run);
+        // Bare Persian-digit numbers need no wrapper (correct order, no
+        // internal break opportunity) and wrapping them would break
+        // "(شکل ۱)" figure-ref locking across text nodes. Only percent /
+        // range units (٪, dash) get the .num-fa nowrap span below.
+        if (!/[A-Za-z0-9]/.test(run) && !/[\u066A\-\u2013]/.test(run)) {
+          i = Math.max(j, runStart + run.length);
+          continue;
+        }
         if (!parts) parts = [];
         if (runStart > last) parts.push(document.createTextNode(text.slice(last, runStart)));
-        const span = document.createElement('bdi');
-        span.className = run.length <= 24 ? 'ltr-inline' : 'ltr-inline ltr-flow';
-        span.setAttribute('dir', 'ltr');
+        let span = document.createElement('bdi');
+        if (!/[A-Za-z0-9]/.test(run) && /[\u06F0-\u06F9\u0660-\u0669]/.test(run)) {
+          // Pure Persian-digit unit (۹۰٪, ۹۸٫۷٪, ۱۶۳۲–۱۷۲۳): a plain nowrap
+          // span inheriting RTL. Any isolate (dir=ltr OR dir=rtl <bdi>)
+          // flips ٪ to the right of the digits and reverses year ranges
+          // (Chromium-verified); inherited RTL + nowrap keeps ٪ left of
+          // the digits, the first year on the right, unit unsplit.
+          span = document.createElement('span');
+          span.className = run.length <= 24 ? 'num-fa' : 'num-fa num-flow';
+        } else if (run.startsWith('(') && run.endsWith(')')) {
+          // Parenthesised English term: parens inside the isolate, one
+          // unbreakable unit; long ones wrap inside (.ltr-flow).
+          span.className = run.length - 2 <= 28 ? 'ltr-paren' : 'ltr-paren ltr-flow';
+          span.setAttribute('dir', 'ltr');
+        } else {
+          span.className = run.length <= 24 ? 'ltr-inline' : 'ltr-inline ltr-flow';
+          span.setAttribute('dir', 'ltr');
+        }
         span.textContent = run;
         parts.push(span);
         last = runStart + run.length;
@@ -859,6 +884,124 @@
     });
     lockParens(root);
     lockFigRefs(root);
+    // Parenthesis locking must never break rendering of the page itself.
+    try { lockFaParens(root); } catch (e) { console.warn('[bact-portal] fa-paren lock skipped:', e); }
+  }
+
+  // Persian (or mixed Persian/Latin) parentheticals — "(انتقال ژن، عناصر
+  // متحرک، جهش و تنظیم بیان ژن)", "(EB و RB)", "(۱۹ فصل)" — were never
+  // wrapped at all, so in card/chapter/summary titles they split across
+  // lines exactly like the English ones Shayan flagged. Wrap each balanced
+  // parenthetical (same-parent sibling range, so already-wrapped Latin runs
+  // and <em>/<strong> inside are carried along) in span.fa-paren. CSS keeps
+  // short ones nowrap in prose, lets long ones (.fa-flow) wrap inside in
+  // prose, and makes every one an inline-block unit (max-width:100%) on
+  // card/title/meta surfaces, so it moves whole to the next line and only
+  // wraps inside when wider than the whole container. Pure-Latin/number
+  // parentheticals are already .ltr-paren above and are left alone; very
+  // long prose parentheticals (>96 chars) stay flowing text, where the
+  // Unicode OP/CL line-break rules already keep parens glued to the
+  // adjacent word.
+  function lockFaParens(root) {
+    if (!root || !root.querySelectorAll) return;
+    const SKIP = '.lang-en, .ltr-paren, .fa-paren, .paren-lock, .fig-ref, .mt-formula, .auto-math, .chem, mjx-container, svg, code, pre, textarea, script, style, option, [dir="ltr"], [contenteditable="true"]';
+    const INLINE_OK = /^(STRONG|B|EM|I|SPAN|A|U|S|SUP|SUB|MARK|SMALL|ABBR|CITE|Q|BDI|FONT|LABEL)$/;
+    const FA_RE = /[\u0600-\u06FF]/;
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+      acceptNode(node) {
+        const p = node.parentElement;
+        if (!p || p.closest(SKIP)) return NodeFilter.FILTER_REJECT;
+        return /[(\[]/.test(node.nodeValue || '') ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
+      }
+    });
+    const parents = [];
+    const seen = new Set();
+    let tn;
+    while ((tn = walker.nextNode())) {
+      const p = tn.parentElement;
+      if (!seen.has(p)) { seen.add(p); parents.push(p); }
+    }
+
+    const tryWrap = (parent, kids, startIdx, openOff) => {
+      const stack = [];
+      let total = 0;
+      let inner = '';
+      let endIdx = -1;
+      let endOff = -1;
+      for (let j = startIdx; j < kids.length && endIdx < 0; j++) {
+        const node = kids[j];
+        let text;
+        if (node.nodeType === 3) {
+          text = j === startIdx ? node.nodeValue.slice(openOff) : node.nodeValue;
+        } else if (node.nodeType === 1 && INLINE_OK.test(node.tagName) &&
+                   !node.classList.contains('lang-en')) {
+          text = node.textContent || '';
+        } else {
+          return false;
+        }
+        for (let k = 0; k < text.length; k++) {
+          const c = text[k];
+          total++;
+          if (total > 96) return false;
+          if (c === '(' || c === '[') {
+            stack.push(c);
+            if (stack.length > 1) inner += c;
+          } else if (c === ')' || c === ']') {
+            const want = c === ')' ? '(' : '[';
+            if (stack[stack.length - 1] !== want) return false;
+            stack.pop();
+            if (!stack.length) {
+              // Close must land in a text node we can split; a close
+              // inside an inline element cannot be wrapped from here
+              // (that element's own parent scan handles its interior).
+              if (node.nodeType !== 3) return false;
+              endIdx = j;
+              endOff = (j === startIdx ? openOff : 0) + k;
+              break;
+            }
+            inner += c;
+          } else if (stack.length >= 1 && total > 1) {
+            inner += c;
+          }
+        }
+      }
+      if (endIdx < 0 || !inner.trim() || !FA_RE.test(inner)) return false;
+      let startNode = kids[startIdx];
+      if (openOff > 0) startNode = startNode.splitText(openOff);
+      let endNode = kids[endIdx];
+      if (endNode === kids[startIdx] && openOff > 0) endNode = startNode;
+      const endSplitAt = endNode === startNode && endIdx === startIdx
+        ? endOff - openOff + 1 : endOff + 1;
+      if (endSplitAt < endNode.nodeValue.length) endNode.splitText(endSplitAt);
+      const span = document.createElement('span');
+      span.className = total > 22 ? 'fa-paren fa-flow' : 'fa-paren';
+      parent.insertBefore(span, startNode);
+      let cur = startNode;
+      while (cur) {
+        const next = cur.nextSibling;
+        span.appendChild(cur);
+        if (cur === endNode) break;
+        cur = next;
+      }
+      return true;
+    };
+
+    parents.forEach(parent => {
+      if (parent.closest && parent.closest('.fa-paren, .ltr-paren, .paren-lock')) return;
+      for (let guard = 0; guard < 200; guard++) {
+        const kids = Array.from(parent.childNodes);
+        let wrapped = false;
+        for (let i = 0; i < kids.length && !wrapped; i++) {
+          if (kids[i].nodeType !== 3) continue;
+          const s = kids[i].nodeValue;
+          for (let oi = 0; oi < s.length; oi++) {
+            if (s[oi] !== '(' && s[oi] !== '[') continue;
+            if (tryWrap(parent, kids, i, oi)) { wrapped = true; break; }
+          }
+        }
+        if (!wrapped) break;
+      }
+    });
   }
 
   // Keep "(شکل ۱)" / "(Figure 1)" on one line: wrap each reference in a nowrap span.
@@ -955,9 +1098,9 @@
         lock.appendChild(document.createTextNode('\u2060' + closeText));
       }
     };
-    const els = Array.from(root.querySelectorAll('.mt-formula, .auto-math, .ltr-inline, .chem'));
+    const els = Array.from(root.querySelectorAll('.mt-formula, .auto-math, .ltr-inline, .chem, .num-fa'));
     els.forEach(el => {
-      if (!el.isConnected || el.closest('.paren-lock')) return;
+      if (!el.isConnected || el.closest('.paren-lock, .ltr-paren')) return;
       // Nearest "(" before the element (direct sibling or just outside inline wrappers)
       let openUnit = null, openTxt = null, openIdx = -1;
       let cur = el;
@@ -992,7 +1135,25 @@
       }
       if (!openUnit && !closeUnit) return;
       if (openUnit && closeUnit && openUnit === closeUnit) {
-        wrapUnit(openUnit, openTxt, openIdx, closeTxt, closeEnd);
+        const unitText = openUnit.textContent || '';
+        if (!/[\u0600-\u06FF]/.test(unitText) && openUnit.parentNode) {
+          const parent = openUnit.parentNode;
+          const lock = document.createElement('bdi');
+          lock.className = unitText.length <= 28 ? 'ltr-paren' : 'ltr-paren ltr-flow';
+          lock.setAttribute('dir', 'ltr');
+          parent.insertBefore(lock, openUnit);
+          const openCh = openTxt.nodeValue[openIdx];
+          const closeCh = closeTxt.nodeValue[closeEnd - 1];
+          openTxt.nodeValue = openTxt.nodeValue.slice(0, openIdx);
+          if (!openTxt.nodeValue) openTxt.remove();
+          lock.appendChild(document.createTextNode(openCh));
+          lock.appendChild(openUnit);
+          closeTxt.nodeValue = closeTxt.nodeValue.slice(closeEnd);
+          if (!closeTxt.nodeValue) closeTxt.remove();
+          lock.appendChild(document.createTextNode(closeCh));
+        } else {
+          wrapUnit(openUnit, openTxt, openIdx, closeTxt, closeEnd);
+        }
       } else {
         if (openUnit) wrapUnit(openUnit, openTxt, openIdx, null, -1);
         if (closeUnit) wrapUnit(closeUnit, null, -1, closeTxt, closeEnd);
@@ -1117,6 +1278,7 @@
   }
 
   window.BACT_typesetMath = typesetMath;
+  window.BACT_fixBidi = fixBidi;
 
   function untypesetMath(root) {
     (root || document).querySelectorAll('.mt-formula, .auto-math').forEach(el => {
@@ -1309,6 +1471,20 @@
     localizeAttributes(mode);
   }
 
+  // Audit §0.1: browser print / save-as-PDF is Persian-only, even when the
+  // UI is EN or bilingual. Swap attrs for print, restore UI mode after;
+  // localStorage is untouched (applyLang would persist 'fa').
+  window.addEventListener('beforeprint', () => {
+    document.documentElement.setAttribute('data-lang-mode', 'fa');
+    document.documentElement.setAttribute('dir', 'rtl');
+    document.documentElement.setAttribute('lang', 'fa');
+  });
+  window.addEventListener('afterprint', () => {
+    document.documentElement.setAttribute('data-lang-mode', state.langMode);
+    document.documentElement.setAttribute('dir', state.langMode === 'en' ? 'ltr' : 'rtl');
+    document.documentElement.setAttribute('lang', state.langMode === 'en' ? 'en' : 'fa');
+  });
+
   // Tooltips/placeholders written as "فارسی / English" cannot be split by CSS.
   // Pick the side that matches the current language mode instead.
   function localizeAttributes(mode) {
@@ -1347,27 +1523,6 @@
   }
 
   // ---------- Homepage Rendering ----------
-  function buildWinterCardDecor(idx) {
-    const snowPath = (idx % 2 === 0)
-      ? `<path class="snow-fill-shade" d="M0 13 Q35 2 75 11 T155 9 T235 12 T315 8 T400 13 L400 18 Q365 25 330 16 Q295 26 260 17 Q215 24 175 15 Q130 25 90 16 Q45 24 0 17 Z"/>
-         <path class="snow-fill-main" d="M0 11 Q35 0 75 9 T155 7 T235 10 T315 6 T400 11 L400 15 Q365 21 330 13 Q295 22 260 14 Q215 20 175 12 Q130 21 90 13 Q45 20 0 14 Z"/>
-         <path class="snow-icicle" d="M58 17 L62 27 L66 17 Z M188 15 L191 25 L195 15 Z M336 16 L340 27 L344 16 Z"/>`
-      : `<path class="snow-fill-shade" d="M0 12 Q45 3 95 11 T195 8 T295 12 T400 10 L400 17 Q355 24 310 15 Q265 25 220 16 Q170 25 125 15 Q65 24 0 16 Z"/>
-         <path class="snow-fill-main" d="M0 10 Q45 1 95 9 T195 6 T295 10 T400 8 L400 14 Q355 20 310 12 Q265 21 220 13 Q170 21 125 12 Q65 20 0 13 Z"/>
-         <path class="snow-icicle" d="M96 15 L99 26 L103 15 Z M264 17 L268 27 L272 17 Z"/>`;
-    return `
-      <span class="winter-snow-cap" aria-hidden="true">
-        <svg viewBox="0 0 400 30" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">${snowPath}</svg>
-      </span>
-      <span class="winter-flake-corner" aria-hidden="true">
-        <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
-          <path d="M16 3v26M3 16h26M6.8 6.8l18.4 18.4M25.2 6.8L6.8 25.2"/>
-          <path d="M13 6l3 3 3-3M13 26l3-3 3 3M6 13l3 3-3 3M26 13l-3 3 3 3"/>
-        </svg>
-      </span>
-    `;
-  }
-
   function renderHomepage() {
     const grid = $('#portalModulesGrid');
     if (!grid) return;
@@ -1379,16 +1534,15 @@
       const chCount = (mod.data && mod.data.chapters) ? mod.data.chapters.length : (mod.chapterCount || 0);
       const chPdfHref = `exports/chapters/ch${String(idx + 1).padStart(2, '0')}.pdf`;
       const card = document.createElement('article');
-      card.className = 'portal-mod-card winter-card-snow';
+      card.className = 'portal-mod-card';
       card.setAttribute('data-mod', id);
       card.innerHTML = `
-        ${buildWinterCardDecor(idx)}
         <div>
           <div class="pmod-top">
             <span class="pmod-icon" aria-hidden="true">${mod.icon || '🦠'}</span>
             <span class="pmod-status">
-              <span class="lang-fa">❄️ فصل ${idx + 1}</span>
-              <span class="lang-en">❄️ Chapter ${idx + 1}</span>
+              <span class="lang-fa">فصل ${idx + 1}</span>
+              <span class="lang-en">Chapter ${idx + 1}</span>
             </span>
           </div>
           <h3 class="pmod-title-fa lang-fa">${mod.titleFa}</h3>
@@ -1495,6 +1649,7 @@
       safePushHistory({ view: 'home', modId: null, targetId: null }, '#home');
     }
     closeLightbox({ fromPopstate: true });
+    stopAllYoutubeVideos();
     openModuleToken++;
     showModuleLoading(false);
     if (state.editMode) toggleEditMode(false);
@@ -1608,6 +1763,7 @@
       <span class="lang-en">${mod.titleEn} • Instructor: ${PORTAL_INSTRUCTOR_EN} • Authors: ${PORTAL_AUTHORS_EN}</span>
     `;
     fixBidi($('#atlasHero'));
+    fixBidi($('#moduleFooterText'));
   }
 
   // ---------- TOC Sidebar ----------
@@ -1881,6 +2037,14 @@
       ? sp.galleryFigures : ((sp && sp.figures) || []);
   }
 
+  // V11 specialist C: figure size tier by detail density
+  // (js/figure-tiers.js, generated from work/v11-figure-tiers.json).
+  function figTierClass(fig) {
+    const tier = (fig && fig.tier) ||
+      (window.BACT_FIGURE_TIERS && fig && window.BACT_FIGURE_TIERS[fig.src]);
+    return tier ? ' fig-tier-' + String(tier).toLowerCase() : '';
+  }
+
   function buildGalleryHTML(chIdx, spIdx, figures) {
     const f = figures[0];
     const delBtn = IS_PUBLIC ? '' : `<button type="button" class="blk-btn del editor-only-el" data-gal-del="${chIdx},${spIdx},0">حذف تصویر</button>`;
@@ -1935,7 +2099,7 @@
         </div>
         <div class="gallery-stage">
           ${navBtns}
-          <div class="gallery-media" data-open-lightbox="${chIdx},${spIdx},0">
+          <div class="gallery-media${figTierClass(f)}" data-open-lightbox="${chIdx},${spIdx},0">
             <img src="${galleryText(resolveFigSrc(f.src))}" data-orig-src="${galleryText(f.src)}" alt="${galleryText(figPlain(f, 'tag'))}" loading="lazy" decoding="async">
           </div>
         </div>
@@ -1960,6 +2124,17 @@
     return ` <a class="figure-source-link" href="${galleryText(fig.sourceUrl)}" target="_blank" rel="noopener noreferrer"><span class="lang-fa">منبع تصویر ↗</span><span class="lang-en">Image source ↗</span></a>`;
   }
 
+  // Stop any playing inline video (removes the iframe, restores the thumbnail).
+  // Called when leaving a module so a hidden iframe never keeps playing audio.
+  function stopAllYoutubeVideos() {
+    document.querySelectorAll('#youtubeGridContainer .yt-card').forEach(card => {
+      if (card.querySelector('iframe, .yt-file-notice')) {
+        const btn = card.querySelector('.yt-stop-btn');
+        if (btn) btn.click();
+      }
+    });
+  }
+
   function renderYoutubeVideos(mod) {
     const sec = $('#ne-videos-section');
     const grid = $('#youtubeGridContainer');
@@ -1979,8 +2154,8 @@
     }
     grid.innerHTML = `<div class="yt-library-tools"><label><span class="lang-fa">جست‌وجوی ویدیوهای این فصل</span><span class="lang-en">Search chapter videos</span><input type="search" class="yt-search" placeholder="عنوان / Topic / Channel" aria-label="Search chapter videos"></label><span class="yt-results" role="status" aria-live="polite"></span></div>` + videos.map((v) => `
       <article class="yt-card" data-yt-id="${galleryText(v.id)}">
-        <div class="yt-stage" data-play-yt="${galleryText(v.id)}" role="button" tabindex="0" aria-label="پخش ویدیو: ${galleryText(v.titleEn)}">
-          <img class="yt-thumb" src="${galleryText(v.thumb || `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`)}" alt="${galleryText(v.titleEn)}" loading="lazy">
+        <div class="yt-stage" data-play-yt="${galleryText(v.id)}" role="button" tabindex="0" aria-label="پخش ویدیو: ${galleryText(v.titleFa || v.titleEn)}">
+          <img class="yt-thumb" src="${galleryText(v.thumb || `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`)}" alt="${galleryText(v.titleFa || v.titleEn)}" loading="lazy">
           <div class="yt-overlay">
             <span class="yt-play-btn" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><path d="M8 5v14l11-7z"/></svg>
@@ -1996,7 +2171,7 @@
           </h3>
           <p class="yt-desc">
             <span class="lang-fa">${galleryText(v.descFa || '')}</span>
-            <span class="lang-en">${galleryText(v.titleEn || '')}</span>
+            <span class="lang-en">${galleryText(v.descEn || '')}</span>
           </p>
           <div class="yt-card-actions">
             <button type="button" class="yt-watch-inline-btn" data-play-yt="${galleryText(v.id)}">
@@ -2013,7 +2188,23 @@
         </div>
       </article>
     `).join('');
+    fixBidi(grid);
+    if (badge) fixBidi(badge);
 
+    const stopCard = card => {
+      const stage = card.querySelector('.yt-stage');
+      if (stage.dataset.poster) stage.innerHTML = stage.dataset.poster;
+      stage.dataset.playing = '0';
+      stage.classList.remove('is-playing');
+      stage.setAttribute('role', 'button');
+      stage.tabIndex = 0;
+      card.querySelector('.yt-stop-btn').classList.add('hidden');
+    };
+    grid.querySelectorAll('.yt-card').forEach(card => {
+      const stage = card.querySelector('.yt-stage');
+      stage.dataset.poster = stage.innerHTML;
+      card.querySelector('.yt-stop-btn').addEventListener('click', () => stopCard(card));
+    });
     const search = grid.querySelector('.yt-search');
     const filterVideos = () => {
       const query = search.value.trim().toLocaleLowerCase();
@@ -2028,20 +2219,6 @@
     };
     search.addEventListener('input', filterVideos);
     filterVideos();
-    const stopCard = card => {
-      const stage = card.querySelector('.yt-stage');
-      stage.innerHTML = stage.dataset.poster;
-      stage.dataset.playing = '0';
-      stage.classList.remove('is-playing');
-      stage.setAttribute('role', 'button');
-      stage.tabIndex = 0;
-      card.querySelector('.yt-stop-btn').classList.add('hidden');
-    };
-    grid.querySelectorAll('.yt-card').forEach(card => {
-      const stage = card.querySelector('.yt-stage');
-      stage.dataset.poster = stage.innerHTML;
-      card.querySelector('.yt-stop-btn').addEventListener('click', () => stopCard(card));
-    });
     grid.querySelectorAll('[data-play-yt]').forEach(trigger => {
       const activate = () => {
         const card = trigger.closest('.yt-card');
@@ -2057,18 +2234,20 @@
           stage.dataset.playing = '1';
           stage.classList.add('is-playing');
           const watchUrl = `https://www.youtube.com/watch?v=${encodeURIComponent(vid)}`;
-          window.open(watchUrl, '_blank', 'noopener,noreferrer');
+          stage.removeAttribute('role');
+          stage.removeAttribute('tabindex');
           stage.innerHTML = `
             <div class="yt-file-notice">
               <div class="yt-file-notice-icon">▶</div>
-              <p class="lang-fa">ویدیو در تب جدید یوتیوب باز شد.<br><small>برای پخش مستقیم داخل صفحه (بدون محدودیت file:// یوتیوب)، پروژه را با سرور محلی (<code>http://127.0.0.1:8000</code>) یا روی وب باز کنید.</small></p>
-              <p class="lang-en">Opened on YouTube in a new tab.<br><small>Run via local server (<code>http://127.0.0.1:8000</code>) or HTTPS for inline playback without YouTube Error 153.</small></p>
+              <p class="lang-fa">پخش داخل صفحه در حالت فایل محلی (file://) ممکن نیست.<br><small>برای پخش مستقیم داخل صفحه (بدون محدودیت file:// یوتیوب)، پروژه را با سرور محلی (<code>http://127.0.0.1:8000</code>) یا روی وب باز کنید.</small></p>
+              <p class="lang-en">Inline playback is not available from a local file (file://).<br><small>Run via local server (<code>http://127.0.0.1:8000</code>) or HTTPS for inline playback without YouTube Error 153.</small></p>
               <a class="yt-watch-inline-btn" href="${watchUrl}" target="_blank" rel="noopener noreferrer">
-                <span class="lang-fa">باز کردن مجدد در یوتیوب ↗</span>
+                <span class="lang-fa">مشاهده در یوتیوب ↗</span>
                 <span class="lang-en">Open on YouTube ↗</span>
               </a>
             </div>
           `;
+          fixBidi(stage);
           return;
         }
         stage.dataset.playing = '1';
@@ -2077,7 +2256,7 @@
         stage.removeAttribute('role');
         stage.removeAttribute('tabindex');
         const title = videos.find(v => v.id === vid);
-        stage.innerHTML = `<iframe class="yt-iframe" src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(vid)}?autoplay=1&rel=0&playsinline=1&cc_load_policy=1${originParam}" title="${galleryText(title && (title.titleFa || title.titleEn) || 'Educational video')}" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`;
+        stage.innerHTML = `<iframe class="yt-iframe" src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(vid)}?autoplay=1&rel=0&playsinline=1&cc_load_policy=1&enablejsapi=1${originParam}" title="${galleryText(title && (title.titleFa || title.titleEn) || 'Educational video')}" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`;
       };
       trigger.addEventListener('click', activate);
       if (trigger.tagName !== 'BUTTON') trigger.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target === trigger) { e.preventDefault(); activate(); } });
@@ -2088,6 +2267,8 @@
   function renderSummary(mod) {
     $('#summaryTitleFa').textContent = mod.summaryTitleFa || ('خلاصهٔ جامع ' + mod.titleFa);
     $('#summaryTitleEn').textContent = mod.summaryTitleEn || ('High-Yield Summary — ' + mod.titleEn);
+    fixBidi($('#summaryTitleFa'));
+    fixBidi($('#summaryTitleEn'));
     const grid = $('#summaryGridContainer');
     grid.innerHTML = '';
     (mod.summary || []).forEach(card => {
@@ -2167,6 +2348,7 @@
         </button>
       `;
     }).join('');
+    fixBidi(filtersEl);
 
     const listEl = $('#quizList');
     listEl.innerHTML = '';
@@ -2337,6 +2519,7 @@
     $('#qStatPercent').innerHTML = statHtml('دقت', 'Accuracy', answered ? faNum(pct) + '٪' : '—', answered ? pct + '%' : '—');
     $('#quizProgress').max = total || 1;
     $('#quizProgress').value = answered;
+    fixBidi($('.quiz-stats'));
   }
 
   function showReturnQuizFab(qId, passage) {
@@ -3699,6 +3882,7 @@
     $('.gallery-fig-tag', box).innerHTML = figText(f, 'tag') || 'تصویر';
     $('.gallery-media img', box).src = resolveFigSrc(f.src); $('.gallery-media img', box).setAttribute('data-orig-src', f.src);
     $('.gallery-media', box).dataset.openLightbox = `${chIdx},${spIdx},${idx}`;
+    $('.gallery-media', box).className = 'gallery-media' + figTierClass(f);
     const zoomBtn = $('.gallery-zoom-btn', box);
     if (zoomBtn) zoomBtn.dataset.openLightbox = `${chIdx},${spIdx},${idx}`;
     
@@ -3715,7 +3899,7 @@
   }
 
 
-  // ---------- Homepage Snowfall, Reading Progress & Study Key Toggle ----------
+  // ---------- Reading Progress, Study Key Toggle & Homepage Category Filter ----------
   function initPortalEffects() {
     const studyKeyBtn = $('#quizStudyModeBtn');
     if (studyKeyBtn) {
@@ -3766,6 +3950,41 @@
     }
   }
 
+  // Flashcard modal chrome (header title/subtitle/stats, toolbar pills,
+  // grade/nav controls) is rendered by js/flashcards.js, which only
+  // typesets the card stage. Its subtitle/grade labels carry Persian
+  // parentheticals ("(۴۶۳ امتحانی + ۱۰ تألیفی)", "دوباره (1)") that split
+  // like the card titles did. Observe the modal chrome and run the same
+  // bidi lock over it whenever flashcards.js re-renders it; disconnect
+  // while fixing so our own wrapping does not retrigger the observer.
+  function watchFlashcardChrome() {
+    if (!('MutationObserver' in window)) return;
+    const fixChrome = modal => {
+      const parts = $$('.fc-header, .fc-toolbar, .fc-controls', modal);
+      parts.forEach(el => fixBidi(el));
+    };
+    const attach = modal => {
+      if (!modal || modal.dataset.bidiWatched) return;
+      modal.dataset.bidiWatched = '1';
+      let queued = false;
+      const obs = new MutationObserver(() => {
+        if (queued) return;
+        queued = true;
+        requestAnimationFrame(() => {
+          queued = false;
+          obs.disconnect();
+          fixChrome(modal);
+          obs.observe(modal, { childList: true, subtree: true, characterData: true });
+        });
+      });
+      obs.observe(modal, { childList: true, subtree: true, characterData: true });
+      fixChrome(modal);
+    };
+    attach($('.fc-modal'));
+    new MutationObserver(() => attach($('.fc-modal')))
+      .observe(document.body, { childList: true });
+  }
+
   // ---------- Init ----------
   async function init() {
     adaptBactModules();
@@ -3777,6 +3996,12 @@
     applyLang(state.langMode);
     applyTheme(state.themeMode);
     renderHomepage();
+    // Static index.html text (hero, PDF/article bars, meta pills, category
+    // pills, sidebar/quiz/summary headings…) never went through fixBidi;
+    // one pass over the body locks its parentheticals the same way.
+    // Idempotent: already-wrapped units are skipped on later passes.
+    fixBidi(document.body);
+    watchFlashcardChrome();
     bindEvents();
     initPortalEffects();
     updateStorageUsage();
@@ -3791,75 +4016,6 @@
     }
   }
 
-  function initSnowfall() {
-    const canvas = $('#snowCanvas');
-    const snowBtn = $('#snowToggleBtn');
-    if (!canvas) return;
-    const ctx = canvas.getContext('2d');
-    if (!ctx) return;
-    const motionPref = window.matchMedia('(prefers-reduced-motion: reduce)');
-    let snowEnabled = localStorage.getItem('bact_snow_mode') !== 'off' && !motionPref.matches;
-    let rafId = null;
-    const flakes = [];
-    const resize = () => {
-      const dpr = Math.min(window.devicePixelRatio || 1, 2);
-      canvas.width = window.innerWidth * dpr;
-      canvas.height = window.innerHeight * dpr;
-      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    };
-    resize();
-    window.addEventListener('resize', resize, { passive: true });
-    const count = Math.min(46, Math.max(20, Math.floor(window.innerWidth / 34)));
-    for (let i = 0; i < count; i++) {
-      flakes.push({
-        x: Math.random() * window.innerWidth,
-        y: Math.random() * window.innerHeight,
-        r: 1.4 + Math.random() * 2.6,
-        vy: 0.42 + Math.random() * 0.85,
-        vx: (Math.random() - 0.5) * 0.45,
-        a: 0.35 + Math.random() * 0.5
-      });
-    }
-    const draw = () => {
-      ctx.clearRect(0, 0, window.innerWidth, window.innerHeight);
-      if (!snowEnabled || !document.body.classList.contains('on-home')) {
-        rafId = null;
-        return;
-      }
-      const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
-      for (const f of flakes) {
-        f.y += f.vy;
-        f.x += f.vx + Math.sin(f.y * 0.015) * 0.28;
-        if (f.y > window.innerHeight + 6) { f.y = -6; f.x = Math.random() * window.innerWidth; }
-        if (f.x > window.innerWidth + 6) f.x = -6;
-        if (f.x < -6) f.x = window.innerWidth + 6;
-        ctx.beginPath();
-        ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
-        ctx.fillStyle = isDark ? `rgba(207, 250, 254, ${f.a * 0.65})` : `rgba(13, 115, 119, ${f.a * 0.32})`;
-        ctx.fill();
-      }
-      rafId = requestAnimationFrame(draw);
-    };
-    const syncBtn = () => {
-      if (!snowBtn) return;
-      snowBtn.classList.toggle('active', snowEnabled);
-      snowBtn.setAttribute('aria-pressed', String(snowEnabled));
-      canvas.style.display = snowEnabled ? '' : 'none';
-      if (snowEnabled && !rafId && document.body.classList.contains('on-home')) rafId = requestAnimationFrame(draw);
-    };
-    if (snowBtn) {
-      snowBtn.addEventListener('click', () => {
-        snowEnabled = !snowEnabled;
-        try { localStorage.setItem('bact_snow_mode', snowEnabled ? 'on' : 'off'); } catch (_) {}
-        syncBtn();
-      });
-    }
-    new MutationObserver(() => {
-      if (snowEnabled && document.body.classList.contains('on-home') && !rafId) rafId = requestAnimationFrame(draw);
-    }).observe(document.body, { attributes: true, attributeFilter: ['class'] });
-    syncBtn();
-  }
-
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', () => { init(); initSnowfall(); });
-  else { init(); initSnowfall(); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', () => { init(); });
+  else { init(); }
 })();
