@@ -689,7 +689,7 @@
   ],
   "rationaleEn": "Correct answer: D — \"Trimethoprim\"\nExplanation: Trimethoprim inhibits bacterial dihydrofolate reductase.\nWhy the other options are wrong:\nA) \"Isoniazid\" — Isoniazid, after activation by KatG, inhibits mycolic-acid synthesis in the mycobacterial wall.\nB) \"Lincomycin\" — Lincomycin is a lincosamide binding 50S and inhibiting translation.\nC) \"Bacitracin\" — Bacitracin binds bactoprenol pyrophosphate and prevents dephosphorylation and recycling of the wall-precursor carrier.",
   "rationaleFa": "گزینه صحیح: د — «تری‌متوپریم»\nتحلیل علمی: تری‌متوپریم آنالوگ رقابتی دی‌هیدروفولات و مهارکنندهٔ انتخابی آنزیم دی‌هیدروفولات ردوکتاز (DHFR) باکتریایی است و تبدیل DHF به THF را متوقف می‌کند؛ ترکیب آن با سولفامتوکسازول (کوتریموکسازول) مهار متوالی مسیر فولات و اثر سینرژیستی/باکتریوسیدال ایجاد می‌کند. ایزونیازید مایکولیک اسید، لینکومایسین 50S و باسیتراسین دفسفوریلاسیون باکتوپرنول را هدف می‌گیرند.\nرد سایر گزینه‌ها:\nالف) «ایزونیازید» — ایزونیازید پس از فعال‌شدن با KatG سنتز مایکولیک اسید دیوارهٔ مایکوباکتریوم را مهار می‌کند.\nب) «لینکومایسین» — لینکومایسین لینکوزامید است و به 50S متصل شده و ترجمه را مهار می‌کند.\nج) «باسیتراسین» — باسیتراسین با اتصال به باکتوپرنول پیروفسفات مانع دفسفوریلاسیون و چرخهٔ انتقال پیش‌ساز دیواره می‌شود.",
-  "sectionId": "ch7-s1",
+  "sectionId": "ch7-s5",
   "source": "basic-science",
   "stemEn": "Which antibiotic inhibits bacterial dihydrofolate reductase?",
   "stemFa": "کدام‌یک از آنتی‌بیوتیک‌های زیر آنزیم دی‌هیدروفولات ردوکتاز را در باکتری‌ها مهار می‌کند؟ (آزمون پزشکی خرداد ۱۴۰۰ – میان‌دوره کشوری)",
@@ -950,7 +950,7 @@
   ],
   "rationaleEn": "Correct answer: C — \"Colistin\"\nExplanation: Colistin increases membrane permeability.\nWhy the other options are wrong:\nA) \"Ciprofloxacin\" — Ciprofloxacin is a fluoroquinolone inhibiting DNA gyrase; it does not destroy the membrane.\nB) \"Bacitracin\" — Bacitracin inhibits the wall via bactoprenol and has no membrane-destroying effect.\nD) \"Streptomycin\" — Streptomycin is an aminoglycoside binding 30S.",
   "rationaleFa": "گزینه صحیح: ج — «کولیستین (Colistin)»\nتحلیل علمی: کولیستین با بار مثبت به LPS و فسفولیپیدهای غشا متصل می‌شود و با اختلال شبیه دترجنت، نفوذپذیری غشا را افزایش داده و باعث لیز باکتری می‌شود. سیپروفلوکساسین DNA، باسیتراسین دیواره (باکتوپرنول) و استرپتومایسین ریبوزوم 30S را هدف می‌گیرند.\nرد سایر گزینه‌ها:\nالف) «سیپروفلوکساسین» — سیپروفلوکساسین فلوروکینولون است و DNA ژیراز را مهار می‌کند؛ غشا را تخریب نمی‌کند.\nب) «باسیتراسین» — باسیتراسین با اتصال به باکتوپرنول دیواره را مهار می‌کند و اثر تخریبی بر غشا ندارد.\nد) «استرپتومایسین» — استرپتومایسین آمینوگلیکوزید است و به 30S متصل می‌شود.",
-  "sectionId": "ch7-s1",
+  "sectionId": "ch7-s5",
   "source": "basic-science",
   "stemEn": "Which antimicrobial agent kills bacteria by increasing cell membrane permeability?",
   "stemFa": "کدام‌یک از داروهای ضدمیکروبی زیر با افزایش نفوذپذیری غشای سلولی در باکتری‌ها موجب مرگ آن‌ها می‌شود؟ (دندانپزشکی و پزشکی کلاسیک شهریور ۹۸ – قطب شیراز)",
@@ -1089,12 +1089,12 @@
     "fa": "آمپی‌سیلین"
    },
    {
-    "en": "Daptomycin (or streptogramins)",
-    "fa": "داپتومایسین (Daptomycin) یا استرپتوگرامین‌ها"
+    "en": "Daptomycin (or linezolid)",
+    "fa": "داپتومایسین (Daptomycin) یا لینزولید"
    }
   ],
-  "rationaleEn": "Correct answer: D — \"Daptomycin (or streptogramins)\"\nExplanation: VRE is treated with daptomycin, streptogramins or linezolid.\nWhy the other options are wrong:\nA) \"Penicillin\" — Penicillin has no reliable effect on VRE; most VRE strains are also ampicillin-resistant.\nB) \"Gentamicin\" — Gentamicin alone is not an effective antibiotic and gives no reliable synergy in VRE; its target is also 30S.\nC) \"Ampicillin\" — Ampicillin has no reliable therapeutic effect in VRE.",
-  "rationaleFa": "گزینه صحیح: د — «داپتومایسین (Daptomycin) یا استرپتوگرامین‌ها»\nتحلیل علمی: در VRE، که انتروکوک پیش‌ساز دیواره را به D-Ala–D-Lac تغییر داده، ونکومایسین و معمولاً آمپی‌سیلین مؤثر نیستند؛ داپتومایسین (ایجاد کانال K+ وابسته به کلسیم در غشا) و استرپتوگرامین‌ها (کوئینوپریستین/دالفوپریستین) از گزینه‌های درمانی‌اند و لینزولید نیز جایگزین دیگر است. جنتامایسین به‌تنهایی در VRE اثر سینرژیستی قابل اتکا ندارد.\nرد سایر گزینه‌ها:\nالف) «پنی‌سیلین» — پنی‌سیلین بر VRE اثر قابل اتکا ندارد؛ بیشتر سویه‌های VRE به آمپی‌سیلین هم مقاوم‌اند.\nب) «جنتامایسین» — جنتامایسین به‌تنهایی آنتی‌بیوتیک مؤثری نیست و در VRE سینرژی مطمئن ایجاد نمی‌کند؛ ضمن آنکه هدفش 30S است.\nج) «آمپی‌سیلین» — آمپی‌سیلین در VRE فاقد اثر درمانی قابل اتکاست.",
+  "rationaleEn": "Correct answer: D — \"Daptomycin (or linezolid)\"\nExplanation: VRE is treated with daptomycin or linezolid; quinupristin/dalfopristin is inactive against E. faecalis (intrinsic resistance via lsa) and is an option only for E. faecium.\nWhy the other options are wrong:\nA) \"Penicillin\" — Penicillin has no reliable effect on VRE; most VRE strains are also ampicillin-resistant.\nB) \"Gentamicin\" — Gentamicin alone is not an effective antibiotic and gives no reliable synergy in VRE; its target is also 30S.\nC) \"Ampicillin\" — Ampicillin has no reliable therapeutic effect in VRE.",
+  "rationaleFa": "گزینه صحیح: د — «داپتومایسین (Daptomycin) یا لینزولید»\nتحلیل علمی: در VRE، که انتروکوک پیش‌ساز دیواره را به D-Ala–D-Lac تغییر داده، ونکومایسین و معمولاً آمپی‌سیلین مؤثر نیستند؛ داپتومایسین (ایجاد کانال K+ وابسته به کلسیم در غشا) و لینزولید از گزینه‌های درمانی‌اند؛ کوئینوپریستین/دالفوپریستین علیه E. faecalis ذاتاً بی‌اثر است (ژن lsa) و فقط برای E. faecium مطرح است. جنتامایسین به‌تنهایی در VRE اثر سینرژیستی قابل اتکا ندارد.\nرد سایر گزینه‌ها:\nالف) «پنی‌سیلین» — پنی‌سیلین بر VRE اثر قابل اتکا ندارد؛ بیشتر سویه‌های VRE به آمپی‌سیلین هم مقاوم‌اند.\nب) «جنتامایسین» — جنتامایسین به‌تنهایی آنتی‌بیوتیک مؤثری نیست و در VRE سینرژی مطمئن ایجاد نمی‌کند؛ ضمن آنکه هدفش 30S است.\nج) «آمپی‌سیلین» — آمپی‌سیلین در VRE فاقد اثر درمانی قابل اتکاست.",
   "sectionId": "ch7-s6",
   "source": "basic-science",
   "stemEn": "Which antibiotic is most effective for treating vancomycin-resistant Enterococcus faecalis (VRE)?",
@@ -1530,7 +1530,7 @@
   ],
   "rationaleEn": "Bactericidal penicillin combined with bacteriostatic chloramphenicol is the classic antagonistic pair, since growth arrest blunts cell-wall killing. Ampicillin-sulbactam, penicillin-tobramycin and trimethoprim-sulfonamide are synergistic combinations.",
   "rationaleFa": "گزینه صحیح: الف — «پنی‌سیلین- کلرامفنیکل»\nتحلیل علمی: آنتاگونیسم آنتی‌بیوتیکی وقتی رخ می‌دهد که داروی باکتریواستاتیک (کلرامفنیکل با اتصال به زیرواحد 50S ریبوزوم، سنتز پروتئین را مهار می‌کند) اثر باکتریسیدال داروی دیگر را کاهش دهد؛ زیرا کشتن باکتری توسط پنی‌سیلین به سنتز فعال پپتیدوگلیکان و رشد وابسته است و توقف پروتئین‌سازی کارایی آن را کم می‌کند. نمونه کلاسیک این آنتاگونیسم، ترکیب پنی‌سیلین با کلرامفنیکل یا تتراسایکلین در مننژیت پنوموکوکی است. به همین دلیل انتخاب هم‌زمان داروهای باکتریسیدال و باکتریواستاتیک می‌تواند نتیجه درمان را تضعیف کند.\nرد سایر گزینه‌ها:\nب) «آمپی سیلین - سولباکتام» — سینرژی است: سولباکتام بتالاکتاماز را مهار می‌کند و آمپی‌سیلین پایدارتر اثر می‌کند.\nج) «پنی‌سیلین- توبرامایسین» — هم‌افزایی دارد: آسیب دیواره سلولی ورود آمینوگلیکوزید را افزایش می‌دهد (نمونه کلاسیک اندوکاردیت انتروکوکی).\nد) «تریمتوپریم- سولفونامید» — سینرژی است، چون دو مرحله متوالی مسیر فولات (دی‌هیدروپتروات سینتاز و دی‌هیدروفولات ردوکتاز) مهار می‌شوند.",
-  "sectionId": "ch7-s2",
+  "sectionId": "ch7-s1",
   "source": "basic-science",
   "stemEn": "Which pair of antibiotics below has antagonistic effects? (Medicine, Esfand 97 - Azad region / Medicine, Shahrivar 98 - Azad region)",
   "stemFa": "کدام‌یک از مجموعه دو آنتی‌بیوتیک زیر اثرات آنتاگونیسم دارند؟ (پزشکی اسفند۹۷ - قطب آزاد / پزشکی ریفرم شهریور۹۸ - قطب آزاد)",

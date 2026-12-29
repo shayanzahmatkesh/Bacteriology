@@ -468,24 +468,24 @@
   "id": "m9-op-17",
   "options": [
    {
-    "en": "TCBS; --++",
-    "fa": "محیط TCBS — الگوی - - + +"
+    "en": "TCBS; indole negative, methyl red negative, VP positive, citrate positive",
+    "fa": "محیط TCBS — الگوی ایندول منفی، متیل‌رد منفی، VP مثبت، سیترات مثبت"
    },
    {
-    "en": "Sorbitol MacConkey agar (SMAC) with colorless colonies; ++--",
-    "fa": "محیط سوربیتول مک‌کانکی آگار (SMAC) با کلونی بی‌رنگ — الگوی + + - -"
+    "en": "Sorbitol MacConkey agar (SMAC) with colorless colonies; indole positive, methyl red positive, VP negative, citrate negative",
+    "fa": "محیط سوربیتول مک‌کانکی آگار (SMAC) با کلونی بی‌رنگ — الگوی ایندول مثبت، متیل‌رد مثبت، VP منفی، سیترات منفی"
    },
    {
-    "en": "Thayer-Martin; +-+-",
-    "fa": "محیط تایر–مارتین — الگوی + - + -"
+    "en": "Thayer-Martin; indole positive, methyl red negative, VP positive, citrate negative",
+    "fa": "محیط تایر–مارتین — الگوی ایندول مثبت، متیل‌رد منفی، VP مثبت، سیترات منفی"
    },
    {
-    "en": "Bordet-Gengou; -+-+",
-    "fa": "محیط برده–ژانگو — الگوی - + - +"
+    "en": "Bordet-Gengou; indole negative, methyl red positive, VP negative, citrate positive",
+    "fa": "محیط برده–ژانگو — الگوی ایندول منفی، متیل‌رد مثبت، VP منفی، سیترات مثبت"
    }
   ],
-  "rationaleEn": "O157:H7 is sorbitol-negative and gives colorless colonies on SMAC, while E. coli's IMViC is $+\\,+\\,-\\,-$; TCBS, Thayer-Martin and Bordet-Gengou are media for Vibrio, Neisseria and Bordetella.",
-  "rationaleFa": "گزینه صحیح: ب — «محیط سوربیتول مک‌کانکی آگار (SMAC) با کلونی بی‌رنگ — الگوی + + - -»\nتحلیل علمی: O157:H7 سوربیتول را تخمیر نمی‌کند و روی سوربیتول مک‌کانکی آگار (SMAC) کلونی بی‌رنگ می‌سازد، در حالی که سایر سویه‌های اشرشیا کلای کلونی صورتی دارند؛ سپس با آنتی‌سرم O157 و H7 تأیید می‌شود. الگوی IMViC اشرشیا کلای $+\\,+\\,-\\,-$ است: ایندول و متیل رد مثبت، VP و سیترات منفی.\nرد سایر گزینه‌ها:\nالف) «محیط TCBS — الگوی - - + +» — TCBS محیط ویبریو است و انتروباکتریاسه را مهار می‌کند؛ الگوی $-\\,-\\,+\\,+$ نیز الگوی کلبسیلا/انتروباکتر است، نه اشرشیا کلای.\nج) «محیط تایر–مارتین — الگوی + - + -» — تایرمارتین (شکلات آگار با آنتی‌بیوتیک) برای نایسریا است و الگوی $+\\,-\\,+\\,-$ مربوط به اشرشیا کلای نیست.\nد) «محیط برده–ژانگو — الگوی - + - +» — برده‌ژانگو محیط بوردتلا پرتوسیس است و الگوی $-\\,+\\,-\\,+$ مربوط به اشرشیا کلای نیست.",
+  "rationaleEn": "O157:H7 is sorbitol-negative and gives colorless colonies on SMAC, while E. coli's IMViC is indole positive, methyl red positive, VP negative, citrate negative; TCBS, Thayer-Martin and Bordet-Gengou are media for Vibrio, Neisseria and Bordetella.",
+  "rationaleFa": "گزینه صحیح: ب — «محیط سوربیتول مک‌کانکی آگار (SMAC) با کلونی بی‌رنگ — الگوی ایندول مثبت، متیل‌رد مثبت، VP منفی، سیترات منفی»\nتحلیل علمی: O157:H7 سوربیتول را تخمیر نمی‌کند و روی سوربیتول مک‌کانکی آگار (SMAC) کلونی بی‌رنگ می‌سازد، در حالی که سایر سویه‌های اشرشیا کلای کلونی صورتی دارند؛ سپس با آنتی‌سرم O157 و H7 تأیید می‌شود. الگوی IMViC اشرشیا کلای ایندول مثبت، متیل‌رد مثبت، VP منفی، سیترات منفی است: ایندول و متیل رد مثبت، VP و سیترات منفی.\nرد سایر گزینه‌ها:\nالف) «محیط TCBS — الگوی ایندول منفی، متیل‌رد منفی، VP مثبت، سیترات مثبت» — TCBS محیط ویبریو است و انتروباکتریاسه را مهار می‌کند؛ الگوی ایندول منفی، متیل‌رد منفی، VP مثبت، سیترات مثبت نیز الگوی کلبسیلا/انتروباکتر است، نه اشرشیا کلای.\nج) «محیط تایر–مارتین — الگوی ایندول مثبت، متیل‌رد منفی، VP مثبت، سیترات منفی» — تایرمارتین (شکلات آگار با آنتی‌بیوتیک) برای نایسریا است و الگوی ایندول مثبت، متیل‌رد منفی، VP مثبت، سیترات منفی مربوط به اشرشیا کلای نیست.\nد) «محیط برده–ژانگو — الگوی ایندول منفی، متیل‌رد مثبت، VP منفی، سیترات مثبت» — برده‌ژانگو محیط بوردتلا پرتوسیس است و الگوی ایندول منفی، متیل‌رد مثبت، VP منفی، سیترات مثبت مربوط به اشرشیا کلای نیست.",
   "sectionId": "ch9-s2",
   "source": "basic-science",
   "stemEn": "Which medium isolates EHEC O157:H7 from stool and what is the classic IMViC profile of E. coli?",

@@ -346,5 +346,34 @@
   "stemEn": "Which of the following genetic factors plays no role in the transfer of antibiotic resistance genes in bacteria? (Dentistry, Esfand 95 - Mashhad region)",
   "stemFa": "کدام‌یک از عوامل ژنتیکی زیر در انتقال ژن‌های مقاومت آنتی‌بیوتیکی در باکتری‌ها نقشی ندارند؟ (دندانپزشکی اسفند ۹۵ - قطب مشهد)",
   "type": "basic-science"
+ },
+ {
+  "correctIndex": 1,
+  "id": "m8-mb-41",
+  "options": [
+   {
+    "en": "X-Radiation",
+    "fa": "اشعهٔ ایکس"
+   },
+   {
+    "en": "Ultra Violet",
+    "fa": "اشعهٔ ماورای بنفش"
+   },
+   {
+    "en": "Glutaraldehyde",
+    "fa": "گلوتارآلدهید"
+   },
+   {
+    "en": "Steam under pressure",
+    "fa": "بخار تحت فشار"
+   }
+  ],
+  "rationaleEn": "Correct: B (Ultra Violet). Photoreactivation uses photolyase and visible light to repair UV-induced pyrimidine dimers; it does not reverse X-ray damage, glutaraldehyde cross-linking or autoclave damage.",
+  "rationaleFa": "گزینه صحیح: ب — «اشعهٔ ماورای بنفش»\nتحلیل علمی: فتوراکتیواسیون (ترمیم وابسته به نور) مکانیسمی است که در آن آنزیم فوتولیاز با انرژی نور مرئی، دایمرهای پیریمیدینی ایجادشده توسط پرتو فرابنفش را می‌شکند و DNA را ترمیم می‌کند. بنابراین این پدیده در مقابل آسیب UV قابل مشاهده است و در باکتری‌های دارای فوتولیاز فعال، بقای پس از تابش UV را افزایش می‌دهد. پرتو ایکس، گلوتارآلدهید و بخار تحت فشار هیچ‌یک هدف این ترمیم نوری نیستند.\nرد سایر گزینه‌ها:\nالف) «X-Radiation» — پرتو یونیزان است و آسیب آن عمدتاً شکست دو رشته‌ای DNA است که با فتوراکتیواسیون ترمیم نمی‌شود.\nج) «Glutaraldehyde» — آلدهید استریلیزان است که پروتئین و DNA را با اتصال عرضی تخریب می‌کند؛ آسیب شیمیایی است نه UV.\nد) «Steam under pressur» — اتوکلاو با حرارت مرطوب ساختارها را دناتوره می‌کند و مکانیسم ترمیم نوری برای آن مصداق ندارد.",
+  "sectionId": "ch6-s3",
+  "source": "basic-science",
+  "stemEn": "The phenomenon of photoreactivation in bacteria can reverse the damage caused by which of the following? (Dentistry exam, Aban 1400 - National)",
+  "stemFa": "پدیده Photo reactivation در باکتری‌ها، در مقابل کدام‌یک از موارد زیر می‌تواند ایجاد شود؟ (آزمون دندانپزشکی آبان۱۴۰۰ - کشوری)",
+  "type": "basic-science"
  }
 ]

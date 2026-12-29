@@ -1004,6 +1004,24 @@
     });
   }
 
+  document.addEventListener('click', e => {
+    const ref = e.target.closest && e.target.closest('.fig-ref');
+    if (!ref) return;
+    const m = ref.textContent.match(/(?:شکل|Figure)\s*([۰-۹0-9]+)/);
+    if (!m) return;
+    const num = m[1].replace(/[۰-۹]/g, d => '۰۱۲۳۴۵۶۷۸۹'.indexOf(d));
+    const spread = ref.closest('.atlas-spread') || document;
+    const target = spread.querySelector(`.inline-figure[data-fig-num="${num}"]`) ||
+      document.querySelector(`.inline-figure[data-fig-num="${num}"]`);
+    if (target) {
+      target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      target.classList.remove('fig-highlight');
+      void target.offsetWidth;
+      target.classList.add('fig-highlight');
+      setTimeout(() => target.classList.remove('fig-highlight'), 2400);
+    }
+  });
+
   // Keep "(شکل ۱)" / "(Figure 1)" on one line: wrap each reference in a nowrap span.
   function lockFigRefs(root) {
     if (!root || !root.querySelectorAll) return;
@@ -1864,6 +1882,86 @@
     typesetMath(container);
   }
 
+  // v13: figures inline under their related paragraph/block, with a
+  // visible number badge; never an end-of-section gallery.
+  function inlineFigureHTML(chIdx, spIdx, fig, idx) {
+    const num = fig.number || (idx + 1);
+    const meta = (window.BACT_FIGURE_META && window.BACT_FIGURE_META[fig.src]) || {};
+    return `<figure class="inline-figure${figTierClass(fig)}" id="fig-${chIdx + 1}-${num}" data-fig-num="${num}" data-fig-src="${galleryText(fig.src)}" data-fig-aspect="${meta.a || ''}">
+      <div class="inline-fig-media" data-open-lightbox="${chIdx},${spIdx},${idx}" role="button" tabindex="0" aria-label="شکل ${faNum(num)}">
+        <span class="inline-fig-badge"><span class="lang-fa">شکل ${faNum(num)}</span><span class="lang-en">Figure ${num}</span></span>
+        <img src="${galleryText(resolveFigSrc(fig.src))}" data-orig-src="${galleryText(fig.src)}" alt="${galleryText(figPlain(fig, 'tag'))}" loading="lazy" decoding="async">
+      </div>
+      <figcaption class="inline-fig-caption"><strong class="inline-fig-title"><span class="lang-fa">شکل ${faNum(num)}. </span><span class="lang-en">Figure ${num}. </span>${figText(fig, 'tag')}</strong>
+      <span class="inline-fig-cap-text">${figCaptionText(fig)}</span></figcaption>
+    </figure>`;
+  }
+  function insertInlineFigures(chIdx, spIdx, sp, blocksWrap) {
+    const figs = sp.figures || [];
+    if (!figs.length) return;
+    const blocks = Array.from(blocksWrap.children);
+    const faDigits = n => String(n).replace(/[0-9]/g, d => '۰۱۲۳۴۵۶۷۸۹'[d]);
+    // v15: figures must appear in numeric order (1,2,3...) in the chapter.
+    // Process in number order and never insert a figure before the
+    // previously placed one: several figures often share one anchor block,
+    // and inserting each directly after the anchor reversed them (6 before 5).
+    const orderedFigs = figs.map((fig, idx) => ({ fig, idx }))
+      .sort((a, b) => (a.fig.number || a.idx + 1) - (b.fig.number || b.idx + 1));
+    let prevFigEl = null;
+    orderedFigs.forEach(({ fig, idx }) => {
+      if (!fig || !fig.src) return;
+      if (blocksWrap.querySelector(`img[src="${CSS.escape(fig.src)}"]`)) return;
+      const num = fig.number || (idx + 1);
+      const refs = [`(شکل ${faDigits(num)})`, `(شکل ${num})`, `(Figure ${num})`];
+      let anchor = blocks.find(b => refs.some(r => b.textContent.includes(r)));
+      if (!anchor) {
+        const at = Math.min(blocks.length - 1, Math.floor((idx + 1) * blocks.length / (figs.length + 1)));
+        anchor = blocks[Math.max(0, at)];
+      }
+      const tpl = document.createElement('template');
+      tpl.innerHTML = inlineFigureHTML(chIdx, spIdx, fig, idx).trim();
+      const el = tpl.content.firstElementChild;
+      // Insertion point: after the anchor block, but always after the
+      // previous (lower-numbered) figure so order stays monotonic even
+      // when anchors coincide or a later figure's ref sits earlier.
+      let ref = anchor;
+      if (prevFigEl && (!ref || ref === prevFigEl ||
+          (ref.compareDocumentPosition(prevFigEl) & Node.DOCUMENT_POSITION_FOLLOWING))) {
+        ref = prevFigEl;
+      }
+      if (ref && ref.nextSibling) blocksWrap.insertBefore(el, ref.nextSibling);
+      else if (ref) blocksWrap.appendChild(el);
+      else blocksWrap.appendChild(el);
+      prevFigEl = el;
+    });
+    // v14: pair ONLY when both stay print/screen readable side by side:
+    // tier M/S, aspect >= 0.8 (not tall portrait), similar aspect.
+    // Otherwise stack full-width so detail is never lost (Shayan).
+    const pairable = el => {
+      const a = parseFloat(el.dataset.figAspect || '0');
+      return a >= 0.8 && a <= 2.2 &&
+        !el.classList.contains('fig-tier-xl') &&
+        !el.classList.contains('fig-tier-l');
+    };
+    let node = blocksWrap.firstElementChild;
+    while (node) {
+      const next = node.nextElementSibling;
+      if (node.classList && node.classList.contains('inline-figure') &&
+          next && next.classList.contains('inline-figure') &&
+          pairable(node) && pairable(next)) {
+        const a1 = parseFloat(node.dataset.figAspect), a2 = parseFloat(next.dataset.figAspect);
+        const pair = document.createElement('div');
+        pair.className = 'inline-fig-pair';
+        // Balanced widths by aspect ratio -> equal image heights.
+        pair.style.gridTemplateColumns =
+          `minmax(0,${a1.toFixed(2)}fr) minmax(0,${a2.toFixed(2)}fr)`;
+        blocksWrap.insertBefore(pair, node);
+        pair.appendChild(node); pair.appendChild(next);
+        node = pair.nextElementSibling;
+      } else node = next;
+    }
+  }
+
   function buildSpreadElement(chIdx, spIdx, sp) {
     const art = document.createElement('article');
     art.className = 'atlas-spread' + (sp.hideHeader ? ' hide-spread-header' : '');
@@ -1899,7 +1997,7 @@
       </div>
       <div class="spread-blocks"></div>
       <div class="empty-hint">برای افزودن محتوا به این بخش از دکمه‌های زیر استفاده کنید.</div>
-      ${sp.galleryFigures && sp.galleryFigures.length ? buildGalleryHTML(chIdx, spIdx, sp.galleryFigures) : ''}
+      
       ${addBar}
     `;
 
@@ -1907,6 +2005,7 @@
     (sp.blocks || []).forEach((blk, bIdx) => {
       blocksWrap.appendChild(buildBlockElement(chIdx, spIdx, bIdx, blk));
     });
+    insertInlineFigures(chIdx, spIdx, sp, blocksWrap);
 
     // Inline figures are the only copy shown, so give them the lightbox the
     // end-of-section gallery used to provide.

@@ -4347,3 +4347,60 @@ figcaption .ltr-inline.ltr-flow {
 /* V12 بیشتر بدانید enrichment boxes */
 .callout.more-box{border-inline-start:4px solid #0d9488;background:rgba(13,148,136,.07)}
 .callout.more-box .more-src{display:block;margin-top:.35em;font-size:.82em;opacity:.75}
+
+/* v13 inline figures */
+.inline-figure{margin:1rem auto;max-width:640px;text-align:center;background:var(--surface,#fff);border:1px solid var(--border,#e2e8f0);border-radius:14px;padding:.7rem;scroll-margin-top:90px}
+.inline-fig-media{position:relative;cursor:zoom-in}
+.inline-fig-media img{max-width:100%;height:auto;border-radius:10px}
+.inline-fig-badge{position:absolute;top:.5rem;inset-inline-start:.5rem;background:var(--accent-primary,#0f766e);color:#fff;font-weight:800;font-size:.82rem;padding:.18rem .65rem;border-radius:999px;z-index:2;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.inline-fig-caption{margin-top:.55rem;font-size:.92rem;line-height:1.9;color:var(--text-secondary,#475569);text-align:center}
+.inline-fig-title{color:var(--accent-primary,#0f766e)}
+.fig-ref{cursor:pointer;color:var(--accent-primary,#0f766e);font-weight:700;white-space:nowrap}
+.fig-ref:hover{text-decoration:underline}
+.inline-figure.fig-highlight{outline:3px solid var(--accent-primary,#0f766e);outline-offset:3px;transition:outline-color .3s}
+@media(max-width:640px){.inline-figure{max-width:100%;padding:.5rem}}
+.inline-fig-pair{display:grid;grid-template-columns:1fr 1fr;gap:1rem;align-items:start;margin:1rem 0}
+.inline-fig-pair .inline-figure{margin:0;max-width:100%}
+@media(max-width:560px){.inline-fig-pair{grid-template-columns:1fr}}
+
+/* ===== v14 figure component redesign (Shayan: broken frames, tiny pairs) =====
+   Single figure: one card, image fills card width (never natural-size tiny),
+   tier max-widths with a readable floor. Pair: ONE shared frame, equal-height
+   media row (grid 1fr), captions aligned on the same baseline row, column
+   widths balanced by aspect ratio (set inline by app.js). Stacks on mobile. */
+.inline-figure{display:flex;flex-direction:column;margin:1.1rem auto;width:100%;
+  background:var(--surface,#fff);border:1px solid var(--border,#dbe4ea);
+  border-radius:16px;padding:.8rem;box-shadow:0 2px 10px rgba(15,60,60,.06)}
+.inline-figure.fig-tier-xl{max-width:780px}
+.inline-figure.fig-tier-l{max-width:700px}
+.inline-figure.fig-tier-m{max-width:600px}
+.inline-figure.fig-tier-s{max-width:520px}
+.inline-figure:not([class*="fig-tier"]){max-width:640px}
+.inline-fig-media{flex:1;display:grid;place-items:center;background:#fff;border-radius:10px;overflow:hidden}
+.inline-fig-media img{width:100%;height:auto;max-height:560px;object-fit:contain;display:block}
+.inline-fig-caption{margin-top:.6rem;padding-top:.55rem;border-top:1px solid var(--border,#e6edf2);
+  font-size:.93rem;line-height:1.9;text-align:center}
+.inline-fig-pair{display:grid;gap:1rem;align-items:stretch;margin:1.1rem 0;
+  background:var(--surface,#fff);border:1px solid var(--border,#dbe4ea);
+  border-radius:16px;padding:.8rem;box-shadow:0 2px 10px rgba(15,60,60,.06)}
+.inline-fig-pair .inline-figure{margin:0;max-width:100%;width:100%;height:100%;
+  border:none;border-radius:0;padding:0;box-shadow:none;background:transparent}
+.inline-fig-pair .inline-fig-media img{max-height:430px}
+@media(max-width:680px){
+  .inline-fig-pair{grid-template-columns:1fr !important;padding:.6rem}
+  .inline-figure{padding:.6rem}
+  .inline-fig-media img{max-height:70vh}
+}
+@media print{
+  .inline-fig-pair{break-inside:avoid;box-shadow:none}
+  .inline-figure{break-inside:avoid;box-shadow:none}
+  .inline-fig-media img{max-height:105mm}
+  .inline-fig-pair .inline-fig-media img{max-height:78mm}
+}
+
+/* v14 math alignment: MathJax inline baseline, display centered */
+.mt-formula mjx-container,.auto-math mjx-container{vertical-align:middle !important;line-height:1}
+mjx-container[jax="SVG"]{direction:ltr;unicode-bidi:isolate}
+.formula-block,.display-formula{display:flex;justify-content:center;align-items:center;
+  direction:ltr;text-align:center;margin:.7rem auto;overflow-x:auto;max-width:100%}
+.formula-block mjx-container,.display-formula mjx-container{margin:0 auto !important}
