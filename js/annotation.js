@@ -11,7 +11,17 @@
        localStorage, anchored per chapter + section,
      • text anchors = section id + character offsets + quoted text, so a
        highlight survives reload, font-size changes and re-renders, and can
-       be re-found by its quote if the chapter text shifts.
+       be re-found by its quote if the chapter text shifts,
+     • pen points are anchored to the content under them (v2): the nearest
+       character when drawn over/near text, else the nearest block, else a
+       figure/table box — with offsets stored in em (text/block) or as a
+       fraction of the box (media), never as a fraction of the section or
+       column. A fraction of a tall section drifts whenever reflow is
+       non-uniform (browser zoom, the 80–160% font control, resize,
+       rotation), which is exactly how strokes used to slide off their
+       line. Character anchors follow their word through re-wrapping;
+       FA↔EN switches map to the counterpart language block at the same
+       relative text position. Saved v1 strokes are converted in place.
    The layer is inert while the read tool is active: the canvas captures no
    input, nothing is written to the chapter DOM, and print CSS hides it.
    This is the portal's ONLY annotation tool (the older app.js study
@@ -197,7 +207,7 @@
       saveTimer = null;
       try {
         localStorage.setItem(LS_PREFIX + state.modId, JSON.stringify({
-          v: 1, highlights: state.highlights, strokes: state.strokes
+          v: 2, highlights: state.highlights, strokes: state.strokes
         }));
       } catch (e) {
         updateStatus(isEn() ? 'Storage is full; annotations could not be saved'
@@ -229,7 +239,7 @@
      the hidden one is counted consistently, so offsets are stable across
      FA/EN/bilingual switches). */
   function buildTextIndex() {
-    var nodes = [], starts = [], text = '';
+    var nodes = [], starts = [], text = '', map = new Map();
     var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
       acceptNode: function (node) {
         if (!node.nodeValue) return NodeFilter.FILTER_REJECT;
@@ -242,9 +252,17 @@
     while ((n = walker.nextNode())) {
       starts.push(text.length);
       nodes.push(n);
+      map.set(n, text.length);
       text += n.nodeValue;
     }
-    return { nodes: nodes, starts: starts, text: text };
+    return { nodes: nodes, starts: starts, text: text, map: map };
+  }
+  /* Cached index for pen anchoring; invalidated whenever the chapter DOM
+     is re-rendered (see markLayoutDirty / queueSync). */
+  var penIndex = null;
+  function getPenIndex() {
+    if (!penIndex) penIndex = buildTextIndex();
+    return penIndex;
   }
   function offsetOfPoint(index, container, offset) {
     var bp = document.createRange();
@@ -260,13 +278,16 @@
   }
   function rangeFromOffsets(index, start, end) {
     function locate(pos) {
-      for (var i = index.nodes.length - 1; i >= 0; i--) {
-        if (pos >= index.starts[i]) {
-          return { node: index.nodes[i],
-                   offset: Math.min(pos - index.starts[i], index.nodes[i].nodeValue.length) };
-        }
+      var lo = 0, hi = index.starts.length - 1, i = -1;
+      while (lo <= hi) {
+        var mid = (lo + hi) >> 1;
+        if (index.starts[mid] <= pos) { i = mid; lo = mid + 1; } else hi = mid - 1;
       }
-      return index.nodes.length ? { node: index.nodes[0], offset: 0 } : null;
+      if (i < 0) {
+        return index.nodes.length ? { node: index.nodes[0], offset: 0 } : null;
+      }
+      return { node: index.nodes[i],
+               offset: Math.min(pos - index.starts[i], index.nodes[i].nodeValue.length) };
     }
     var a = locate(start), b = locate(end);
     if (!a || !b) return null;
@@ -380,39 +401,782 @@
   }
 
   /* ------------------------------------------------------------- pen */
-  /* Stroke points: x = fraction of the reading column width,
-     y = fraction of the anchor section's height. Both survive resize,
-     rotation and font-size changes far better than raw pixels. */
+  /* Stroke model v2 — every point is anchored to the content under it:
+       kind 't' (text):  nearest character (global text offset, the same
+                         index highlights use) + dx/dy in em from that
+                         character. Follows its word through re-wrapping
+                         at any zoom / font size / column width.
+       kind 'b' (block): nearest block element + dx in em from its
+                         inline-start edge, dy in em from its top. For
+                         margin notes and gaps between blocks.
+       kind 'm' (media): figure / image / table box + x/y as a fraction
+                         of that box (boxes scale with the column, not
+                         with the font).
+     Anchor identity = section id + child-index path to the element (+ a
+     tag/class signature and ordinal as a re-render fallback), so it
+     survives chapter re-renders. The language container path + the
+     character's relative position inside it map a stroke to the
+     counterpart FA/EN block when its own language is hidden.
+     Point record: [dxEm, dyEm, xFrac, yFrac, anchorIndex].
+     v1 points ([xFrac of column, yFrac of section]) are converted on
+     load — see convertLegacyStroke. */
+  var ANCHOR_SEL = '.content-block, .spread-header-row, .chapter-header, ' +
+    'figure, .topic-figure, .gallery-item, .summary-card, .quiz-card-item, ' +
+    '.callout, .blk-callout, .table-wrap, .atlas-table-wrap, li, tr, td, th, ' +
+    'h2, h3, h4, p, img';
+  var layoutVersion = 0;
+  var resolvedCache = null; // {version, scrollX, scrollY, byStroke:Map}
+
+  function markLayoutDirty() {
+    layoutVersion++;
+    resolvedCache = null;
+  }
+  function round4(v) { return Math.round(v * 10000) / 10000; }
+  function rootFontPx() {
+    return parseFloat(getComputedStyle(document.documentElement).fontSize) || 16;
+  }
+  function fontPxOf(el) {
+    return parseFloat(getComputedStyle(el).fontSize) || 16;
+  }
+  function sigOf(el) {
+    var cls = (el.className && el.className.baseVal !== undefined)
+      ? '' : String(el.className || '').split(/\s+/)[0];
+    return el.tagName + (cls ? '.' + cls : '');
+  }
+  function pathOf(ancestor, el) {
+    var path = [], cur = el;
+    while (cur && cur !== ancestor) {
+      var parent = cur.parentElement;
+      if (!parent) return null;
+      path.unshift(Array.prototype.indexOf.call(parent.children, cur));
+      cur = parent;
+    }
+    return cur === ancestor ? path : null;
+  }
+  function elAtPath(ancestor, path) {
+    var cur = ancestor;
+    if (!cur || !Array.isArray(path)) return null;
+    for (var i = 0; i < path.length; i++) {
+      if (!cur.children || !cur.children[path[i]]) return null;
+      cur = cur.children[path[i]];
+    }
+    return cur;
+  }
+  function langElOf(el) {
+    var cur = el && el.nodeType === 1 ? el : (el && el.parentElement);
+    while (cur && cur !== root) {
+      if (cur.classList && cur.classList.contains('lang-fa')) return { el: cur, lang: 'fa' };
+      if (cur.classList && cur.classList.contains('lang-en')) return { el: cur, lang: 'en' };
+      cur = cur.parentElement;
+    }
+    return null;
+  }
+  function isShown(el) {
+    if (!el) return false;
+    var r = el.getBoundingClientRect();
+    return r.width > 0 && r.height > 0;
+  }
+  function sectionElOf(secId) {
+    var el = secId === 'atlasMain' ? root : document.getElementById(secId);
+    return (el && root.contains(el)) ? el : null;
+  }
+  /* Section containing the point, else the vertically nearest section
+     (strokes in the gap between sections still anchor somewhere sane). */
   function sectionAtPoint(clientX, clientY) {
     var secs = root.querySelectorAll(SECTION_SEL);
-    var best = null;
+    var best = null, nearest = null;
     for (var i = 0; i < secs.length; i++) {
       var r = secs[i].getBoundingClientRect();
+      if (!r.width && !r.height) continue;
       if (clientX >= r.left && clientX <= r.right &&
           clientY >= r.top && clientY <= r.bottom) {
         if (!best || r.height < best.rect.height) best = { el: secs[i], rect: r };
       }
+      var dy = clientY < r.top ? r.top - clientY
+        : (clientY > r.bottom ? clientY - r.bottom : 0);
+      if (!nearest || dy < nearest.dy) nearest = { el: secs[i], rect: r, dy: dy };
     }
+    return best || nearest || { el: root, rect: root.getBoundingClientRect() };
+  }
+  function anchorCandidates(secEl) {
+    var els = secEl.querySelectorAll(ANCHOR_SEL), out = [];
+    for (var i = 0; i < els.length; i++) {
+      var el = els[i];
+      if (el.closest('.editor-only-el, .empty-hint, .block-controls, .spread-controls')) continue;
+      var r = el.getBoundingClientRect();
+      if (!r.width || !r.height) continue; /* hidden language etc. */
+      out.push({ el: el, rect: r, sig: sigOf(el) });
+    }
+    return out;
+  }
+  function pickCandidate(cands, x, y) {
+    /* Score = distance to the box + a size penalty, so a point in the
+       margin beside a paragraph anchors to that paragraph rather than
+       to the huge container that technically contains the point, and
+       a point inside nested blocks anchors to the innermost one. */
+    var best = null;
+    for (var i = 0; i < cands.length; i++) {
+      var c = cands[i], r = c.rect;
+      var dx = x < r.left ? r.left - x : (x > r.right ? x - r.right : 0);
+      var dy = y < r.top ? r.top - y : (y > r.bottom ? y - r.bottom : 0);
+      var score = Math.hypot(dx, dy) + Math.sqrt(r.width * r.height) / 18;
+      if (!best || score < best.score) best = { c: c, score: score };
+    }
+    return best ? best.c : null;
+  }
+  function isMediaEl(el) {
+    return el.tagName === 'IMG' || el.tagName === 'FIGURE' ||
+      /(^|\s)(topic-figure|gallery-item|table-wrap|atlas-table-wrap)(\s|$)/.test(String(el.className || ''));
+  }
+  /* Global text span [start, end) covered by an element, in pen-index
+     coordinates (excluded nodes such as formulas do not count). */
+  function textSpanOf(el, index) {
+    var walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, {
+      acceptNode: function (node) {
+        if (!node.nodeValue) return NodeFilter.FILTER_REJECT;
+        var p = node.parentElement;
+        if (!p || p.closest(EXCLUDE_SEL)) return NodeFilter.FILTER_REJECT;
+        return NodeFilter.FILTER_ACCEPT;
+      }
+    });
+    var n, start = -1, end = -1;
+    while ((n = walker.nextNode())) {
+      var s = index.map.get(n);
+      if (s === undefined) continue;
+      if (start < 0) start = s;
+      end = s + n.nodeValue.length;
+    }
+    return start < 0 ? null : { start: start, end: end };
+  }
+  function charRectAt(index, offset) {
+    var range = rangeFromOffsets(index, offset, offset + 1);
+    if (!range) return null;
+    var rects = range.getClientRects();
+    for (var i = 0; i < rects.length; i++) {
+      if (rects[i].width || rects[i].height) return rects[i];
+    }
+    return null;
+  }
+  /* Nearest character to a viewport point. The canvas sits above the
+     text, so it must not take part in hit-testing for this query.
+     Several vertical samples are tried because a point just below a
+     line (an underline) is geometrically as close to the NEXT line's
+     characters as to the underlined word's; the line above the point
+     wins ties, which is what an underline/circle means. */
+  function caretCharAt(x, y) {
+    var index = getPenIndex();
+    var em = rootFontPx();
+    var samples = [0, -0.6, 0.6, -1.15, 1.15];
+    var seen = {}, best = null;
+    canvas.style.pointerEvents = 'none';
+    try {
+      for (var s = 0; s < samples.length; s++) {
+        var node = null, offset = 0, sy = y + samples[s] * em;
+        if (document.caretPositionFromPoint) {
+          var pos = document.caretPositionFromPoint(x, sy);
+          if (pos) { node = pos.offsetNode; offset = pos.offset; }
+        } else if (document.caretRangeFromPoint) {
+          var range = document.caretRangeFromPoint(x, sy);
+          if (range) { node = range.startContainer; offset = range.startOffset; }
+        }
+        if (!node || node.nodeType !== 3 || !root.contains(node)) continue;
+        var parent = node.parentElement;
+        if (!parent || parent.closest(EXCLUDE_SEL)) continue;
+        var base = index.map.get(node);
+        if (base === undefined) continue;
+        offset = Math.max(0, Math.min(offset, Math.max(0, node.nodeValue.length - 1)));
+        var global = base + offset;
+        if (seen[global]) continue;
+        seen[global] = true;
+        var rect = charRectAt(index, global);
+        if (!rect) continue;
+        var font = fontPxOf(parent);
+        var dxr = x < rect.left ? rect.left - x : (x > rect.right ? x - rect.right : 0);
+        var dyr = y < rect.top ? rect.top - y : (y > rect.bottom ? y - rect.bottom : 0);
+        var score = Math.hypot(dxr, dyr) +
+          (rect.top > y ? font * 0.45 : 0) +   /* char below point: likely next line */
+          (rect.bottom < y ? font * 0.08 : 0); /* char above point: underlined line */
+        if (!best || score < best.score) {
+          best = { node: node, offset: global, rect: rect, font: font, score: score };
+        }
+      }
+    } catch (e) { /* fall through to block anchoring */ }
+    canvas.style.pointerEvents = '';
     return best;
   }
-  function toStrokePoint(clientX, clientY, secEl, secRect) {
-    var mainRect = root.getBoundingClientRect();
+
+  /* Nearest character by geometry, for points outside the viewport
+     (v1 migration) where caretRangeFromPoint cannot be used. Line
+     rects per text node are cached on the conversion context. */
+  function geoCharAt(ctx, anchorEl, x, y) {
+    var index = getPenIndex();
+    if (!ctx.geoCache || ctx.geoScrollX !== window.scrollX ||
+        ctx.geoScrollY !== window.scrollY) {
+      ctx.geoCache = new Map();
+      ctx.geoScrollX = window.scrollX;
+      ctx.geoScrollY = window.scrollY;
+    }
+    var entries = ctx.geoCache.get(anchorEl);
+    if (!entries) {
+      entries = [];
+      var walker = document.createTreeWalker(anchorEl, NodeFilter.SHOW_TEXT, {
+        acceptNode: function (node) {
+          if (!node.nodeValue || !node.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
+          var p = node.parentElement;
+          if (!p || p.closest(EXCLUDE_SEL)) return NodeFilter.FILTER_REJECT;
+          return NodeFilter.FILTER_ACCEPT;
+        }
+      });
+      var n;
+      while ((n = walker.nextNode())) {
+        var base = index.map.get(n);
+        if (base === undefined) continue;
+        var range = document.createRange();
+        range.selectNodeContents(n);
+        var rects = [];
+        var list = range.getClientRects();
+        for (var i = 0; i < list.length; i++) {
+          if (list[i].width || list[i].height) rects.push(list[i]);
+        }
+        if (rects.length) entries.push({ node: n, base: base, rects: rects });
+      }
+      ctx.geoCache.set(anchorEl, entries);
+    }
+    var best = null;
+    entries.forEach(function (entry) {
+      entry.rects.forEach(function (r) {
+        var dxr = x < r.left ? r.left - x : (x > r.right ? x - r.right : 0);
+        var dyr = y < r.top ? r.top - y : (y > r.bottom ? y - r.bottom : 0);
+        var score = Math.hypot(dxr, dyr) + (r.top > y ? 7 : 0) + (r.bottom < y ? 1.3 : 0);
+        if (!best || score < best.score) best = { entry: entry, score: score };
+      });
+    });
+    if (!best) return null;
+    var node = best.entry.node, base = best.entry.base, len = node.nodeValue.length;
+    var font = fontPxOf(node.parentElement);
+    var bestChar = null;
+    function probe(off) {
+      var rect = charRectAt(index, base + off);
+      if (!rect) return;
+      var dxr = x < rect.left ? rect.left - x : (x > rect.right ? x - rect.right : 0);
+      var dyr = y < rect.top ? rect.top - y : (y > rect.bottom ? y - rect.bottom : 0);
+      var score = Math.hypot(dxr, dyr) +
+        (rect.top > y ? font * 0.45 : 0) + (rect.bottom < y ? font * 0.08 : 0);
+      if (!bestChar || score < bestChar.score) {
+        bestChar = { node: node, offset: base + off, rect: rect, font: font, score: score };
+      }
+    }
+    var step = len > 600 ? 4 : 1, approx = 0;
+    for (var off = 0; off < len; off += step) {
+      var before = bestChar && bestChar.score;
+      probe(off);
+      if (bestChar && bestChar.score !== before) approx = off;
+    }
+    if (step > 1) {
+      for (var o2 = Math.max(0, approx - step); o2 < Math.min(len, approx + step + 1); o2++) probe(o2);
+    }
+    return bestChar;
+  }
+
+  /* Build (or reuse) the anchor descriptor for one drawn point and
+     return the stored point record. `ctx` caches the section's
+     candidate list + scroll position for the duration of a stroke. */
+  function anchorPoint(ctx, x, y, allowChar) {
+    var secEl = ctx.secEl;
+    /* Candidate rects were captured at stroke start; a scroll since
+       then shifts them all by the same delta. */
+    var adjX = x + (window.scrollX - ctx.scrollX);
+    var adjY = y + (window.scrollY - ctx.scrollY);
+    var cand = pickCandidate(ctx.cands, adjX, adjY);
+    var anchorEl = cand ? cand.el : secEl;
+    var anchorRect = cand
+      ? { left: cand.rect.left - (window.scrollX - ctx.scrollX),
+          right: cand.rect.right - (window.scrollX - ctx.scrollX),
+          top: cand.rect.top - (window.scrollY - ctx.scrollY),
+          bottom: cand.rect.bottom - (window.scrollY - ctx.scrollY),
+          width: cand.rect.width, height: cand.rect.height }
+      : secEl.getBoundingClientRect();
+    var kind = isMediaEl(anchorEl) ? 'm' : 'b';
+    var ch = null;
+    if (allowChar && kind !== 'm') {
+      ch = allowChar === 'geo' ? geoCharAt(ctx, anchorEl, x, y)
+        : (caretCharAt(x, y) || geoCharAt(ctx, anchorEl, x, y));
+      if (ch) {
+        var dxr = x < ch.rect.left ? ch.rect.left - x
+          : (x > ch.rect.right ? x - ch.rect.right : 0);
+        var dyr = y < ch.rect.top ? ch.rect.top - y
+          : (y > ch.rect.bottom ? y - ch.rect.bottom : 0);
+        /* Only anchor to a character the point is actually near
+           (underline / circle / arrow tip); far margin notes keep
+           block anchoring so they do not chase a distant word. */
+        if (Math.hypot(dxr, dyr) > Math.max(44, ch.font * 2.4)) ch = null;
+      }
+      if (ch) kind = 't';
+    }
+    var langInfo = langElOf(ch ? ch.node : anchorEl);
+    /* Dedupe by anchor element AND character: xf/yf are relative to
+       the anchor element, so reusing a descriptor created against a
+       different element would corrupt them. */
+    var key = (secEl.id || 'atlasMain') + '|' + kind + '|' +
+      (pathOf(secEl, anchorEl) || []).join('.') + '|' +
+      (ch ? 'c' + ch.offset : '');
+    var ai = ctx.anchorMap.get(key);
+    if (ai === undefined) {
+      var ordinal = 0;
+      ctx.cands.forEach(function (c) {
+        if (c.sig === sigOf(anchorEl) && c.el !== anchorEl &&
+            (c.el.compareDocumentPosition(anchorEl) & Node.DOCUMENT_POSITION_FOLLOWING)) ordinal++;
+      });
+      var desc = {
+        s: secEl.id || 'atlasMain',
+        p: pathOf(secEl, anchorEl) || [],
+        k: kind,
+        l: langInfo ? langInfo.lang : '',
+        g: sigOf(anchorEl),
+        o: ordinal,
+        ah: Math.round((anchorRect.height / fontPxOf(anchorEl)) * 10) / 10
+      };
+      if (langInfo) desc.lp = pathOf(secEl, langInfo.el) || [];
+      if (ch) {
+        desc.c = ch.offset;
+        var spanEl = langInfo ? langInfo.el : anchorEl;
+        var span = textSpanOf(spanEl, getPenIndex());
+        desc.f = span && span.end > span.start
+          ? round4(Math.max(0, Math.min(1, (ch.offset - span.start) / (span.end - span.start))))
+          : 0;
+      }
+      ai = ctx.stroke.anchors.length;
+      ctx.stroke.anchors.push(desc);
+      ctx.anchorMap.set(key, ai);
+    }
+    var font = ch ? ch.font : fontPxOf(anchorEl);
+    var dir = getComputedStyle(anchorEl).direction;
+    var dx, dy;
+    if (kind === 't') {
+      dx = (x - (ch.rect.left + ch.rect.right) / 2) / font;
+      dy = (y - ch.rect.top) / font;
+    } else if (kind === 'm') {
+      dx = (x - anchorRect.left) / font;
+      dy = (y - anchorRect.top) / font;
+    } else {
+      dx = (dir === 'rtl' ? anchorRect.right - x : x - anchorRect.left) / font;
+      dy = (y - anchorRect.top) / font;
+    }
     return [
-      Math.round(((clientX - mainRect.left) / Math.max(1, mainRect.width)) * 10000) / 10000,
-      Math.round(((clientY - secRect.top) / Math.max(1, secRect.height)) * 100000) / 100000
+      round4(dx), round4(dy),
+      round4((x - anchorRect.left) / Math.max(1, anchorRect.width)),
+      round4((y - anchorRect.top) / Math.max(1, anchorRect.height)),
+      ai,
+      /* dy from anchor top in em: lets block-mode points that lie
+         outside their anchor (margin/gap) keep an em offset beyond
+         the block edge instead of a fraction of its height. */
+      round4((y - anchorRect.top) / fontPxOf(anchorEl))
     ];
   }
-  function strokeScreenPoints(stroke, mainRect, secRects) {
-    var secRect = secRects[stroke.sec];
-    if (!secRect) {
-      var el = stroke.sec === 'atlasMain' ? root : document.getElementById(stroke.sec);
-      secRect = (el && root.contains(el)) ? el.getBoundingClientRect() : mainRect;
-      secRects[stroke.sec] = secRect;
+  function newStrokeContext(stroke, secEl) {
+    return {
+      stroke: stroke, secEl: secEl,
+      cands: anchorCandidates(secEl),
+      anchorMap: new Map(),
+      scrollX: window.scrollX, scrollY: window.scrollY
+    };
+  }
+
+  /* Counterpart language element for a hidden anchor: the adjacent
+     sibling block in the other language (FA/EN blocks sit side by
+     side), or the opposite-language descendant of a bilingual anchor. */
+  function counterpartLangEl(secEl, desc) {
+    if (!desc.l) return null;
+    var opp = desc.l === 'fa' ? 'en' : 'fa';
+    var langEl = desc.lp ? elAtPath(secEl, desc.lp) : null;
+    if (langEl && langEl.parentElement) {
+      var sibs = langEl.parentElement.children;
+      var at = Array.prototype.indexOf.call(sibs, langEl);
+      for (var d = 1; d < sibs.length; d++) {
+        var cand = [sibs[at + d], sibs[at - d]];
+        for (var i = 0; i < 2; i++) {
+          var s = cand[i];
+          if (s && s.classList && s.classList.contains('lang-' + opp) && isShown(s)) return s;
+        }
+      }
     }
-    return stroke.pts.map(function (p) {
-      return [mainRect.left + p[0] * mainRect.width,
-              secRect.top + p[1] * secRect.height];
+    var anchorEl = elAtPath(secEl, desc.p);
+    if (anchorEl) {
+      var inner = anchorEl.querySelector('.lang-' + opp);
+      if (inner && isShown(inner)) return inner;
+    }
+    var inSec = secEl.querySelector('.lang-' + opp);
+    return (inSec && isShown(inSec)) ? inSec : null;
+  }
+  function resolveAnchorEl(secEl, desc, cands) {
+    var el = elAtPath(secEl, desc.p);
+    if (el && sigOf(el) === desc.g) return el;
+    /* Re-render shifted the path: fall back to the same-signature
+       element at the recorded ordinal. */
+    var same = cands.filter(function (c) { return c.sig === desc.g; });
+    if (same.length) return same[Math.min(desc.o || 0, same.length - 1)].el;
+    return el || secEl;
+  }
+  /* Current rect of an anchor descriptor's character, mapping to the
+     counterpart language block when its own language is hidden. */
+  function charRectForDesc(desc) {
+    var secEl = sectionElOf(desc.s);
+    if (!secEl || desc.c === undefined) return null;
+    var index = getPenIndex();
+    var rect = charRectAt(index, desc.c);
+    if (rect) return rect;
+    var counter = counterpartLangEl(secEl, desc);
+    var span = counter && textSpanOf(counter, index);
+    if (!span || span.end <= span.start) return null;
+    var off = Math.min(span.end - 1,
+      span.start + Math.round((desc.f || 0) * (span.end - span.start)));
+    return charRectAt(index, off);
+  }
+  /* Resolve one stored point to current client coordinates, or null
+     when its content is not present/shown in the current language. */
+  function resolvePoint(desc, pt, cache, mode) {
+    var secEl = sectionElOf(desc.s);
+    if (!secEl) return null;
+    var cacheKey = desc.s + '|' + desc.p.join('.') + '|' + desc.k + '|' +
+      (mode || '') + '|' + (desc.c === undefined ? '' : desc.c);
+    if (cache.has(cacheKey)) {
+      var hit = cache.get(cacheKey);
+      return hit ? hit(pt) : null;
+    }
+    var cands = cache.candsBySec[desc.s] ||
+      (cache.candsBySec[desc.s] = anchorCandidates(secEl));
+    var el = resolveAnchorEl(secEl, desc, cands);
+    var index = getPenIndex();
+    var solver = null;
+
+    if (mode === 't' && desc.k === 't' && desc.c !== undefined) {
+      var rect = charRectForDesc(desc);
+      if (rect) {
+        var font = fontPxOf(el);
+        solver = function (p) {
+          return [(rect.left + rect.right) / 2 + p[0] * font, rect.top + p[1] * font];
+        };
+      }
+    }
+    if (!solver) {
+      var target = el, crossLang = false;
+      if (!isShown(target)) {
+        var counter2 = counterpartLangEl(secEl, desc);
+        if (!counter2) { cache.set(cacheKey, null); return null; }
+        /* Descend the same relative path inside the counterpart block
+           when the anchor lived inside its language container. */
+        target = counter2;
+        crossLang = true;
+        var langEl = desc.lp ? elAtPath(secEl, desc.lp) : null;
+        if (langEl && langEl !== el) {
+          var rel = pathOf(langEl, el);
+          var descended = rel && elAtPath(counter2, rel);
+          if (descended && sigOf(descended) === desc.g && isShown(descended)) {
+            target = descended;
+          }
+        }
+      }
+      var trect = target.getBoundingClientRect();
+      var tfont = fontPxOf(target);
+      if (desc.k === 'm') {
+        solver = function (p) {
+          var xf = crossLang && desc.l ? 1 - p[2] : p[2];
+          return [trect.left + xf * trect.width, trect.top + p[3] * trect.height];
+        };
+      } else {
+        /* Block mode: relative position inside the anchor block.
+           x as a fraction of block width (column width does not change
+           with the font control, so margin notes stay put; it does
+           change with zoom/resize, and the fraction follows), y as a
+           fraction of block height (blocks grow with the font).
+           Cross-language mirrors x. */
+        solver = function (p) {
+          var xf = crossLang && desc.l ? 1 - p[2] : p[2];
+          var y;
+          if (p[5] !== undefined && (p[3] < -0.02 || p[3] > 1.02)) {
+            var beyond = p[3] > 1 ? p[5] - (desc.ah || 0) : p[5];
+            y = (p[3] > 1 ? trect.bottom : trect.top) + beyond * tfont;
+          } else {
+            y = trect.top + p[3] * trect.height;
+          }
+          return [trect.left + xf * trect.width, y];
+        };
+      }
+    }
+    cache.set(cacheKey, solver);
+    return solver(pt);
+  }
+  /* Tight text strokes (underline, circle around a word, scribble over
+     a line: every point char-anchored, at most ~3.4em tall) follow
+     their characters through re-wrapping. Taller/freeform strokes
+     (margin notes, brackets, arrows, circling a whole paragraph)
+     would scatter if each point chased its nearest character, so
+     they resolve in block mode and keep their shape relative to the
+     blocks they were drawn over. */
+  function computeStrokeMode(stroke) {
+    if (!stroke.anchors || !stroke.anchors.length) return 'b';
+    var allChar = stroke.anchors.every(function (a) { return a.k === 't'; });
+    if (!allChar) {
+      /* Narrow freeform (margin line, bracket): anisotropic rigid —
+         x in px from the block edge, y font-scaled from a character. */
+      if (stroke.roPx && stroke.bb && stroke.bb[0] <= 7) return 'a';
+      return 'b';
+    }
+    if (stroke.bb) {
+      if (stroke.bb[1] > 3.4) {
+        return (stroke.roPx && stroke.bb[0] <= 7) ? 'a' : 'b';
+      }
+      /* Small tight stroke (circle/underline of a word): rigid around
+         one primary character, so arcs that sampled neighbouring
+         lines do not scatter when those lines re-wrap. Wide tight
+         strokes (long underline) follow their characters instead. */
+      return (stroke.ro && stroke.bb[0] <= 16) ? 'r' : 't';
+    }
+    var minY = Infinity, maxY = -Infinity;
+    stroke.pts.forEach(function (p) {
+      minY = Math.min(minY, p[3]); maxY = Math.max(maxY, p[3]);
     });
+    return (maxY - minY) <= 0.35 ? 't' : 'b';
+  }
+  function finalizeStroke(stroke, clientPts) {
+    if (!clientPts.length) return;
+    var minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
+    var sumX = 0, sumY = 0;
+    clientPts.forEach(function (p) {
+      minX = Math.min(minX, p[0]); maxX = Math.max(maxX, p[0]);
+      minY = Math.min(minY, p[1]); maxY = Math.max(maxY, p[1]);
+      sumX += p[0]; sumY += p[1];
+    });
+    var rootFont = rootFontPx();
+    stroke.bb = [round4((maxX - minX) / rootFont),
+                 round4((maxY - minY) / rootFont)];
+    /* Primary anchor = median character anchor. A circle's arcs sample
+       the lines above/below the word as well as the word itself; the
+       median character is on the word, so the rigid shape follows it. */
+    var charAnchors = [];
+    stroke.anchors.forEach(function (desc, i) {
+      if (desc.k === 't' && desc.c !== undefined) charAnchors.push(i);
+    });
+    charAnchors.sort(function (a, b) {
+      return stroke.anchors[a].c - stroke.anchors[b].c;
+    });
+    if (charAnchors.length) {
+      var pa = charAnchors[charAnchors.length >> 1];
+      var prect = charRectForDesc(stroke.anchors[pa]);
+      if (prect) {
+        var pcx = (prect.left + prect.right) / 2;
+        stroke.pa = pa;
+        stroke.ro = clientPts.map(function (p) {
+          return [round4((p[0] - pcx) / rootFont),
+                  round4((p[1] - prect.top) / rootFont)];
+        });
+      }
+    }
+    /* Anisotropic rigid data: x offset in px from the primary block's
+       left edge, y offset in px from the primary character's top,
+       plus the draw-time column width / root font for rescaling. */
+    if (charAnchors.length) {
+      var pbDesc = stroke.anchors[stroke.pts[clientPts.length >> 1][4] || 0];
+      var pbSec = pbDesc && sectionElOf(pbDesc.s);
+      var pbEl = pbSec && resolveAnchorEl(pbSec, pbDesc, anchorCandidates(pbSec));
+      var paRect = charRectForDesc(stroke.anchors[stroke.pa]);
+      if (pbEl && paRect) {
+        var pbRect = pbEl.getBoundingClientRect();
+        stroke.pb = stroke.anchors.indexOf(pbDesc);
+        stroke.roPx = clientPts.map(function (p) {
+          return [round4(p[0] - pbRect.left), round4(p[1] - paRect.top)];
+        });
+        stroke.drawW = Math.round(root.getBoundingClientRect().width);
+        stroke.drawFont = rootFont;
+      }
+    }
+    stroke.mode = computeStrokeMode(stroke);
+  }
+  function resolveStrokePoints(stroke, cache) {
+    if (!stroke.anchors || !stroke.anchors.length) {
+      /* Not yet converted v1 stroke: old column/section fractions. */
+      var secEl0 = sectionElOf(stroke.sec);
+      if (!secEl0 || !Array.isArray(stroke.pts)) return [];
+      var mainRect = root.getBoundingClientRect();
+      var secRect = secEl0.getBoundingClientRect();
+      return stroke.pts.map(function (p) {
+        return [mainRect.left + p[0] * mainRect.width,
+                secRect.top + p[1] * secRect.height];
+      });
+    }
+    /* Cull whole strokes whose section is far off-screen: resolving
+       character rects for the entire chapter on every scroll frame
+       would be wasteful, and nothing there can be seen or erased. */
+    var secEl = sectionElOf(stroke.sec);
+    if (secEl && secEl !== root) {
+      var r = secEl.getBoundingClientRect();
+      if (r.bottom < -800 || r.top > window.innerHeight + 800) return [];
+    }
+    var mode = stroke.mode || computeStrokeMode(stroke);
+    if (mode === 'a' && stroke.roPx && stroke.pb !== undefined &&
+        stroke.anchors[stroke.pb] && stroke.anchors[stroke.pa]) {
+      var pbDesc2 = stroke.anchors[stroke.pb];
+      var pbSec2 = sectionElOf(pbDesc2.s);
+      var pbEl2 = pbSec2 && resolveAnchorEl(pbSec2, pbDesc2, anchorCandidates(pbSec2));
+      var paRect2 = charRectForDesc(stroke.anchors[stroke.pa]);
+      if (pbEl2 && isShown(pbEl2) && paRect2) {
+        var pbLeft = pbEl2.getBoundingClientRect().left;
+        var xScale = stroke.drawW
+          ? root.getBoundingClientRect().width / stroke.drawW : 1;
+        var yScale = stroke.drawFont ? rootFontPx() / stroke.drawFont : 1;
+        return stroke.roPx.map(function (o) {
+          return [pbLeft + o[0] * xScale, paRect2.top + o[1] * yScale];
+        });
+      }
+      /* fall through to per-point block resolution */
+    }
+    if (mode === 'r' && stroke.ro && stroke.pa !== undefined &&
+        stroke.anchors[stroke.pa]) {
+      var prect = charRectForDesc(stroke.anchors[stroke.pa]);
+      if (!prect) return [];
+      var pcx = (prect.left + prect.right) / 2, ptop = prect.top;
+      var rfont = rootFontPx();
+      return stroke.ro.map(function (o) {
+        return [pcx + o[0] * rfont, ptop + o[1] * rfont];
+      });
+    }
+    var pts = [];
+    for (var i = 0; i < stroke.pts.length; i++) {
+      var pt = stroke.pts[i];
+      var desc = stroke.anchors[pt[4] || 0];
+      if (!desc) continue;
+      var xy = resolvePoint(desc, pt, cache, mode);
+      if (xy) pts.push(xy);
+    }
+    return pts;
+  }
+  function newResolveCache() {
+    var cache = new Map();
+    cache.candsBySec = {};
+    return cache;
+  }
+  /* Screen points for every stroke, cached across pure scrolls (the
+     whole layer just translates) and recomputed after any layout
+     change — zoom, font scale, resize, rotation, language switch. */
+  function allStrokeScreenPoints() {
+    if (resolvedCache && resolvedCache.version === layoutVersion &&
+        !state.drawing) {
+      var dx = window.scrollX - resolvedCache.scrollX;
+      var dy = window.scrollY - resolvedCache.scrollY;
+      if (!dx && !dy) return resolvedCache.byStroke;
+      var shifted = new Map();
+      resolvedCache.byStroke.forEach(function (pts, id) {
+        shifted.set(id, pts.map(function (p) { return [p[0] - dx, p[1] - dy]; }));
+      });
+      resolvedCache = { version: layoutVersion, scrollX: window.scrollX,
+                        scrollY: window.scrollY, byStroke: shifted };
+      return shifted;
+    }
+    var cache = newResolveCache();
+    var byStroke = new Map();
+    state.strokes.forEach(function (stroke) {
+      byStroke.set(stroke.id, resolveStrokePoints(stroke, cache));
+    });
+    if (!state.drawing) {
+      resolvedCache = { version: layoutVersion, scrollX: window.scrollX,
+                        scrollY: window.scrollY, byStroke: byStroke };
+    }
+    return byStroke;
+  }
+
+  /* Convert a saved v1 stroke (column/section fractions) to v2 in
+     place, preserving its position at the current layout exactly:
+     each old point is re-anchored to the block/media box under it.
+     Returns false when its section is not rendered yet (retried on
+     the next chapter sync). */
+  function convertLegacyStroke(stroke) {
+    if (stroke.v === 2 && stroke.anchors) return true;
+    var secEl = sectionElOf(stroke.sec);
+    if (!secEl || !Array.isArray(stroke.pts) || !stroke.pts.length) return false;
+    var mainRect = root.getBoundingClientRect();
+    var secRect = secEl.getBoundingClientRect();
+    if (!mainRect.width || !secRect.height) return false;
+    var fresh = { anchors: [] };
+    var ctxBySec = {};
+    var clientPts = [];
+    var pts = stroke.pts.map(function (p) {
+      var x = mainRect.left + p[0] * mainRect.width;
+      var y = secRect.top + p[1] * secRect.height;
+      clientPts.push([x, y]);
+      /* Whole-column legacy strokes anchor into the section actually
+         under each point, not the entire reading column. */
+      var pointSec = secEl === root ? sectionAtPoint(x, y).el : secEl;
+      var key = pointSec.id || 'atlasMain';
+      if (!ctxBySec[key]) ctxBySec[key] = newStrokeContext(fresh, pointSec);
+      return anchorPoint(ctxBySec[key], x, y, 'geo');
+    });
+    if (secEl === root && fresh.anchors.length) stroke.sec = fresh.anchors[0].s;
+    stroke.anchors = fresh.anchors;
+    stroke.pts = pts;
+    stroke.v = 2;
+    finalizeStroke(stroke, clientPts);
+    if (!stroke.wEm) stroke.wEm = round4((stroke.width || 3) / rootFontPx());
+    return true;
+  }
+  /* Conversion reads the current layout, so it must wait until that
+     layout has settled (webfonts + images): converting against a
+     half-loaded chapter would anchor strokes to the wrong line
+     permanently. Until then v1 strokes draw with their old fraction
+     model (resolveStrokePoints fallback). */
+  var fontsSettled = !(document.fonts && document.fonts.ready);
+  if (!fontsSettled) {
+    document.fonts.ready.then(function () {
+      fontsSettled = true;
+      convertLegacyStrokes();
+      markLayoutDirty(); queueRedraw();
+    });
+  }
+  window.addEventListener('load', function () {
+    convertLegacyStrokes();
+    markLayoutDirty(); queueRedraw();
+  });
+  var convertGate = { sig: null, stableSince: 0, firstTry: 0, timer: null };
+  function layoutSignature() {
+    var sig = Math.round(root.getBoundingClientRect().height) + 'x' +
+      Math.round(root.getBoundingClientRect().width);
+    root.querySelectorAll(SECTION_SEL).forEach(function (sec) {
+      sig += ',' + Math.round(sec.getBoundingClientRect().height);
+    });
+    return sig;
+  }
+  function convertLegacyStrokes() {
+    var hasLegacy = state.strokes.some(function (s) {
+      return !(s.v === 2 && s.anchors);
+    });
+    if (!hasLegacy) return false;
+    if (!fontsSettled || document.readyState !== 'complete') return true;
+    /* Wait for a stable layout: section heights still move while
+       MathJax typesets and figure images load, and converting
+       against a transient height anchors the stroke to the wrong
+       line permanently. Force after 8s so it cannot stall forever. */
+    var now = performance.now();
+    if (!convertGate.firstTry) convertGate.firstTry = now;
+    var sig = layoutSignature();
+    if (sig !== convertGate.sig) {
+      convertGate.sig = sig;
+      convertGate.stableSince = now;
+    }
+    if (now - convertGate.stableSince < 700 && now - convertGate.firstTry < 8000) {
+      clearTimeout(convertGate.timer);
+      convertGate.timer = setTimeout(function () {
+        convertLegacyStrokes(); queueRedraw();
+      }, 750);
+      return true;
+    }
+    convertGate.firstTry = 0;
+    var changed = false, pending = false;
+    state.strokes.forEach(function (stroke) {
+      if (stroke.v === 2 && stroke.anchors) return;
+      if (convertLegacyStroke(stroke)) changed = true;
+      else pending = true;
+    });
+    if (changed) { markLayoutDirty(); saveStore(true); }
+    return pending;
   }
 
   var redrawQueued = false;
@@ -422,23 +1186,35 @@
     requestAnimationFrame(function () { redrawQueued = false; drawStrokes(); });
   }
   function drawStrokes() {
-    var w = window.innerWidth, h = window.innerHeight;
-    ctx.clearRect(0, 0, w, h);
+    var dpr = canvasLayout.dpr || 1;
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
     if (!state.strokes.length && !state.eraserPos) return;
-    var mainRect = root.getBoundingClientRect();
-    var secRects = {};
+    /* Draw in client coordinates: the fixed canvas may sit offset from
+       the visual viewport origin while pinch-zoomed/panned, and
+       getBoundingClientRect / pointer coordinates are visual-viewport
+       based, so translate by the canvas's own rect. */
+    var cr = canvas.getBoundingClientRect();
+    ctx.setTransform(dpr, 0, 0, dpr, -cr.left * dpr, -cr.top * dpr);
+    var byStroke = allStrokeScreenPoints();
+    var rootFont = rootFontPx();
     ctx.lineCap = 'round';
     ctx.lineJoin = 'round';
     state.strokes.forEach(function (stroke) {
-      var pts = strokeScreenPoints(stroke, mainRect, secRects);
+      var pts = byStroke.get(stroke.id) || [];
       if (!pts.length) return;
       var minY = Infinity, maxY = -Infinity;
       pts.forEach(function (p) { minY = Math.min(minY, p[1]); maxY = Math.max(maxY, p[1]); });
-      if (maxY < -40 || minY > h + 40) return; /* off-screen: skip */
+      if (maxY < -40 || minY > window.innerHeight + 40) return; /* off-screen */
       ctx.strokeStyle = COLORS[stroke.color] ? COLORS[stroke.color].pen
         : (/^#[0-9a-f]{6}$/i.test(stroke.color || '') ? stroke.color : COLORS.yellow.pen);
       ctx.fillStyle = ctx.strokeStyle;
-      ctx.lineWidth = stroke.width || 3;
+      /* Width in em of the root font: grows with the font-size control,
+         stays put under plain resize, and browser zoom scales the
+         whole canvas with the page. */
+      ctx.lineWidth = stroke.wEm
+        ? Math.min(16, Math.max(1, stroke.wEm * rootFont))
+        : (stroke.width || 3);
       if (pts.length === 1) {
         ctx.beginPath();
         ctx.arc(pts[0][0], pts[0][1], ctx.lineWidth / 2, 0, Math.PI * 2);
@@ -465,11 +1241,25 @@
       ctx.setLineDash([]);
     }
   }
+  /* Size the backing store from the LAYOUT viewport (clientWidth/Height,
+     i.e. the canvas's own CSS size — innerWidth includes the classic
+     scrollbar and would compress every stroke horizontally). Pinch
+     zoom changes neither layout size nor dpr, so this no-ops then and
+     the compositor scales canvas + content together, keeping strokes
+     glued; browser zoom changes both and re-sizes + redraws. */
+  var canvasLayout = { w: 0, h: 0, dpr: 1 };
   function resizeCanvas() {
+    var w = document.documentElement.clientWidth || window.innerWidth;
+    var h = document.documentElement.clientHeight || window.innerHeight;
     var dpr = Math.min(2, window.devicePixelRatio || 1);
-    canvas.width = Math.round(window.innerWidth * dpr);
-    canvas.height = Math.round(window.innerHeight * dpr);
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    if (w === canvasLayout.w && h === canvasLayout.h && dpr === canvasLayout.dpr) {
+      queueRedraw();
+      return;
+    }
+    canvasLayout = { w: w, h: h, dpr: dpr };
+    canvas.width = Math.round(w * dpr);
+    canvas.height = Math.round(h * dpr);
+    markLayoutDirty();
     queueRedraw();
   }
 
@@ -482,11 +1272,10 @@
     return Math.hypot(px - cx, py - cy);
   }
   function eraseAt(clientX, clientY) {
-    var mainRect = root.getBoundingClientRect();
-    var secRects = {};
+    var byStroke = allStrokeScreenPoints();
     var removedStrokes = [], removedHighlights = [];
     state.strokes = state.strokes.filter(function (stroke) {
-      var pts = strokeScreenPoints(stroke, mainRect, secRects);
+      var pts = byStroke.get(stroke.id) || [];
       var hit = pts.length === 1
         ? Math.hypot(clientX - pts[0][0], clientY - pts[0][1]) <= 14
         : pts.some(function (p, i) {
@@ -517,6 +1306,7 @@
         state.erasing.strokes.push.apply(state.erasing.strokes, removedStrokes);
         state.erasing.highlights.push.apply(state.erasing.highlights, removedHighlights);
       }
+      markLayoutDirty();
       saveStore();
       updateStatus();
     }
@@ -537,17 +1327,19 @@
       return;
     }
     var found = sectionAtPoint(e.clientX, e.clientY);
-    var secEl = found ? found.el : root;
-    var secRect = found ? found.rect : mainRect;
     var stroke = {
-      id: uid(), sec: secEl.id || 'atlasMain', color: state.color,
-      width: state.width, pts: [toStrokePoint(e.clientX, e.clientY, secEl, secRect)],
-      ts: Date.now()
+      id: uid(), sec: found.el.id || 'atlasMain', color: state.color,
+      width: state.width, wEm: round4(state.width / rootFontPx()),
+      v: 2, anchors: [], pts: [], ts: Date.now()
     };
+    var ctx2 = newStrokeContext(stroke, found.el);
+    stroke.pts.push(anchorPoint(ctx2, e.clientX, e.clientY, true));
     state.strokes.push(stroke);
     /* Live-drawing metadata stays off the stroke object so the stored
        record is always plain JSON. */
-    state.drawing = { stroke: stroke, secEl: secEl, last: [e.clientX, e.clientY] };
+    state.drawing = { stroke: stroke, ctx: ctx2, last: [e.clientX, e.clientY],
+      clientPts: [[e.clientX, e.clientY]] };
+    markLayoutDirty();
     queueRedraw();
   });
   canvas.addEventListener('pointermove', function (e) {
@@ -560,21 +1352,39 @@
     var drawing = state.drawing;
     if (!drawing || !e.isPrimary) return;
     e.preventDefault();
-    var events = (e.getCoalescedEvents && e.getCoalescedEvents()) || [e];
-    var secRect = drawing.secEl.getBoundingClientRect();
+    var events = (e.getCoalescedEvents && e.getCoalescedEvents()) || null;
+    if (!events || !events.length) events = [e];
     events.forEach(function (ev) {
       if (Math.hypot(ev.clientX - drawing.last[0], ev.clientY - drawing.last[1]) < 2) return;
       if (drawing.stroke.pts.length >= 2000) return;
-      drawing.stroke.pts.push(toStrokePoint(ev.clientX, ev.clientY, drawing.secEl, secRect));
+      /* A long stroke may cross into the next section: re-anchor its
+         context there so later points belong to that section. */
+      var secEl = drawing.ctx.secEl;
+      var sr = secEl.getBoundingClientRect();
+      if (ev.clientY < sr.top - 40 || ev.clientY > sr.bottom + 40) {
+        var found = sectionAtPoint(ev.clientX, ev.clientY);
+        if (found.el !== secEl) {
+          var keepAnchors = drawing.stroke.anchors;
+          drawing.ctx = newStrokeContext(drawing.stroke, found.el);
+          drawing.stroke.anchors = keepAnchors;
+          /* anchorMap keys include the section id, but indices must
+             continue into the same anchors array: rebuild the map. */
+          drawing.ctx.anchorMap = new Map();
+        }
+      }
+      drawing.stroke.pts.push(anchorPoint(drawing.ctx, ev.clientX, ev.clientY, true));
       drawing.last = [ev.clientX, ev.clientY];
+      drawing.clientPts.push([ev.clientX, ev.clientY]);
     });
     queueRedraw();
   });
   function endPointer(e) {
     if (state.drawing) {
       var stroke = state.drawing.stroke;
+      finalizeStroke(stroke, state.drawing.clientPts);
       state.drawing = null;
       state.history.push({ kind: 'add-stroke', id: stroke.id });
+      markLayoutDirty();
       saveStore();
       updateStatus();
       queueRedraw();
@@ -676,6 +1486,7 @@
       state.highlights = entry.highlights;
       state.strokes = entry.strokes;
     }
+    markLayoutDirty();
     saveStore();
     paintHighlights();
     queueRedraw();
@@ -696,6 +1507,7 @@
     state.history.push({ kind: 'clear',
       highlights: state.highlights, strokes: state.strokes });
     state.highlights = []; state.strokes = [];
+    markLayoutDirty();
     saveStore(true);
     paintHighlights();
     queueRedraw();
@@ -767,12 +1579,18 @@
       maybeMigrate();
       if (!modId && state.open) setOpen(false); /* tool itself is kept */
     }
+    penIndex = null;
+    markLayoutDirty();
+    convertLegacyStrokes();
     paintHighlights();
     queueRedraw();
     updateStatus();
     /* MathJax / images may settle a moment after render and shift text
        nodes; one delayed repaint keeps anchors honest. */
-    setTimeout(function () { paintHighlights(); queueRedraw(); }, 900);
+    setTimeout(function () {
+      penIndex = null; markLayoutDirty(); convertLegacyStrokes();
+      paintHighlights(); queueRedraw();
+    }, 900);
   }
   function queueSync() {
     clearTimeout(syncTimer);
@@ -781,21 +1599,70 @@
   ['atlasContent', 'summaryGridContainer', 'quizList', 'youtubeGridContainer']
     .forEach(function (id) {
       var el = document.getElementById(id);
-      if (el) new MutationObserver(queueSync).observe(el, { childList: true });
+      if (el) new MutationObserver(function () {
+        penIndex = null; markLayoutDirty(); queueSync();
+      }).observe(el, { childList: true });
     });
   new MutationObserver(queueSync).observe(document.body,
     { attributes: true, attributeFilter: ['class'] });
-  new MutationObserver(function () { queueRedraw(); queueSync(); })
-    .observe(document.documentElement,
+  /* Language / theme / direction / root-style (font scale) changes move
+     every anchor: invalidate immediately, not after the sync debounce,
+     so the very next frame already draws on the new layout. */
+  new MutationObserver(function () {
+    markLayoutDirty(); queueRedraw(); queueSync();
+  }).observe(document.documentElement,
       { attributes: true, attributeFilter: ['data-lang-mode', 'data-theme', 'style', 'dir'] });
   window.addEventListener('hashchange', queueSync);
   window.addEventListener('popstate', queueSync);
   window.addEventListener('scroll', queueRedraw, { passive: true });
   window.addEventListener('resize', resizeCanvas);
+  window.addEventListener('orientationchange', function () {
+    /* Layout size settles a tick after the event on mobile browsers. */
+    setTimeout(resizeCanvas, 60);
+    setTimeout(resizeCanvas, 350);
+  });
   if (window.visualViewport) {
+    /* Pinch zoom / pan: resizeCanvas no-ops while the layout size is
+       unchanged (the compositor scales the canvas with the page);
+       redraw still runs so the canvas-rect translation in drawStrokes
+       tracks the visual viewport offset. */
     window.visualViewport.addEventListener('resize', resizeCanvas);
+    window.visualViewport.addEventListener('scroll', queueRedraw);
   }
-  if (window.ResizeObserver) new ResizeObserver(queueRedraw).observe(root);
+  if (window.ResizeObserver) {
+    new ResizeObserver(function () { markLayoutDirty(); queueRedraw(); }).observe(root);
+  }
+  /* Font-size control (80–160%): the root font-size transitions over
+     ~160ms, so redraw every frame until it settles instead of once at
+     the start (which left strokes at the pre-transition position). */
+  var fontRedrawUntil = 0, fontRedrawRunning = false;
+  document.addEventListener('bact:font-scale', function () {
+    fontRedrawUntil = performance.now() + 320;
+    if (fontRedrawRunning) return;
+    fontRedrawRunning = true;
+    (function step() {
+      markLayoutDirty();
+      drawStrokes();
+      if (performance.now() < fontRedrawUntil) requestAnimationFrame(step);
+      else fontRedrawRunning = false;
+    })();
+  });
+  /* Browser zoom changes devicePixelRatio (and usually fires resize,
+     but not in every browser / embed): watch it explicitly. */
+  (function watchDpr() {
+    if (!window.matchMedia) return;
+    var mq = window.matchMedia('(resolution: ' + (window.devicePixelRatio || 1) + 'dppx)');
+    var onChange = function () { resizeCanvas(); watchDpr(); };
+    if (mq.addEventListener) mq.addEventListener('change', onChange, { once: true });
+    else if (mq.addListener) mq.addListener(onChange);
+  })();
+  /* Late image / webfont loads reflow text under existing strokes. */
+  root.addEventListener('load', function () {
+    markLayoutDirty(); queueRedraw();
+  }, true);
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(function () { markLayoutDirty(); queueRedraw(); });
+  }
 
   /* One-time migration of the removed app.js study toolbar's pen strokes
      (IndexedDB / localStorage key bact_public_pen_<modId>, SVG path "d" in
@@ -832,7 +1699,10 @@
         });
         added++;
       });
-      if (added) { saveStore(true); queueRedraw(); updateStatus(); }
+      if (added) {
+        convertLegacyStrokes(); /* whole-column fractions -> v2 anchors */
+        saveStore(true); queueRedraw(); updateStatus();
+      }
     };
     var key = (window.PORTAL_STORAGE_PREFIX || 'bact_portal_v1_') + 'pen_' + modId;
     var fromLocal = null;
@@ -870,6 +1740,7 @@
   setTool(state.tool);
   setOpen(state.open && !!state.modId);
   maybeMigrate();
+  convertLegacyStrokes();
   paintHighlights();
   updateStatus();
   setTimeout(syncChapter, 600);
@@ -888,6 +1759,17 @@
         highlights: state.highlights.length, strokes: state.strokes.length,
         highlightAPI: supportsHighlightAPI
       };
+    },
+    /* Resolved client-coordinate points per stroke (automated checks
+       that strokes stay on their text across zoom/font/resize). */
+    getStrokePoints: function () {
+      var byStroke = allStrokeScreenPoints();
+      return state.strokes.map(function (s) {
+        return { id: s.id, sec: s.sec, v: s.v || 1,
+                 pts: (byStroke.get(s.id) || []).map(function (p) {
+                   return [Math.round(p[0] * 10) / 10, Math.round(p[1] * 10) / 10];
+                 }) };
+      });
     }
   };
 })();
