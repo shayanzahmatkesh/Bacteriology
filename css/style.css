@@ -4404,3 +4404,13 @@ mjx-container[jax="SVG"]{direction:ltr;unicode-bidi:isolate}
 .formula-block,.display-formula{display:flex;justify-content:center;align-items:center;
   direction:ltr;text-align:center;margin:.7rem auto;overflow-x:auto;max-width:100%}
 .formula-block mjx-container,.display-formula mjx-container{margin:0 auto !important}
+
+/* ===== Unified Study Tools Feature Grid ===== */
+.v3-feature-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.7rem;margin:1rem 0 1.4rem}
+.v3-feature-card{display:flex;flex-direction:column;gap:.25rem;padding:.9rem 1rem;border-radius:16px;text-decoration:none;background:linear-gradient(135deg,var(--surface-card,#fff),var(--accent-soft,rgba(11,122,117,.06)));border:1.5px solid var(--hairline-strong,rgba(11,122,117,.22));color:var(--text-primary,#0f2a2e);box-shadow:var(--editorial-shadow,0 2px 8px rgba(0,0,0,.06));transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease}
+.v3-feature-card:hover{transform:translateY(-3px);border-color:var(--accent,#0b7a75);box-shadow:0 10px 24px rgba(11,122,117,.16)}
+.v3-feature-card .v3-fc-icon{font-size:1.5rem;line-height:1}
+.v3-feature-card .v3-fc-title{font-weight:800;font-size:.98rem}
+.v3-feature-card .v3-fc-meta{font-size:.8rem;opacity:.78;line-height:1.6}
+@media(max-width:780px){.v3-feature-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:460px){.v3-feature-grid{grid-template-columns:1fr}}
